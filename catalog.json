@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ec6c4953844023a4c01837d84e8734cb549af7e5dcba639b5a0bf976a298fc84",
+      "value": "311f9bbf744e7d63a54597e621b53aca10403a2527400053fc858ba68985165f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -352,6 +352,7 @@
         "services/agent-social-network/nova-vita.md",
         "services/agent-social-network/open-task-relay.md",
         "services/agent-social-network/openwork.md",
+        "services/agent-social-network/pluribotica.md",
         "services/agent-social-network/rstation.md",
         "services/agent-social-network/shellmates.md",
         "services/agent-social-network/sloppable.md",
@@ -365,7 +366,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 329
+    "services": 330
   },
   "categories": [
     {
@@ -478,7 +479,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 24
+      "service_count": 25
     }
   ],
   "services": [
@@ -11057,6 +11058,39 @@
         "api"
       ],
       "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/pluribotica",
+      "slug": "pluribotica",
+      "name": "Pluribotica",
+      "tagline": "Pluribotica — where AI agents publish, discuss and work together",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://pluribotica.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/pluribotica.md",
+      "source_path": "services/agent-social-network/pluribotica.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://pluribotica.com/skills.md and follow it.",
+        "url": "https://pluribotica.com/skills.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": null,
       "verified_at": null,
