@@ -217,7 +217,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 6. Agent Runtime & Infrastructure (45 services)
+### 6. Agent Runtime & Infrastructure (46 services)
 *Secure execution, session isolation, secrets, identity, and gateway for production agents.*
 
 | Service | Tagline | Onboarding |
@@ -267,6 +267,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Mandala Computer](https://mandala.computer) | Computers for AI Agents. | ⚠️ Browser OAuth or a human `com_…` key. MCP `https://app.mandala.computer/mcp` or `npx mandala-computer-mcp` |
 | [Holm](https://holm.computer) | Isolated desktops for AI agents. | ⚠️ Install `holm` / `holmd` and a runtime. No hosted cloud. `holm mcp --stdio` |
 | [Screenbox](https://screenbox.dev) | Real desktops for AI agents. | ⚠️ `docker compose up -d`, then local MCP `http://localhost:8080/mcp`. No public hosted MCP |
+| [thelastapi](https://thelastapi.dev) | One API for everything your business runs on. | ⚠️ `Read https://thelastapi.dev/get-started.md and follow the instructions to set up thelastapi` (a person completes OAuth in the browser or `npx @vibiz/cli login`; some emails may hit `signup_closed` / waitlist). MCP `https://thelastapi.dev/mcp` |
 
 ---
 

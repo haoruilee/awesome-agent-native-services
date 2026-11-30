@@ -1686,6 +1686,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/thelastapi/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/three-ws/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

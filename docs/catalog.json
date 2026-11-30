@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-11-27",
-  "generated_at": "2026-11-27",
+  "catalog_version": "2026-11-30",
+  "generated_at": "2026-11-30",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "bcb39b0a326cf36d209c39010968061b46646d236064fcd172e39b0c3bf96b7c",
+      "value": "d235c17be8f70627229d66295c95f31a7f200545753d0d851fcb74d036dc51e8",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -183,6 +183,7 @@
         "services/agent-runtime-and-infrastructure/screenbox.md",
         "services/agent-runtime-and-infrastructure/serena.md",
         "services/agent-runtime-and-infrastructure/simular-box.md",
+        "services/agent-runtime-and-infrastructure/thelastapi.md",
         "services/agent-runtime-and-infrastructure/three-ws.md",
         "services/agent-runtime-and-infrastructure/uta-trust-api.md",
         "services/agent-runtime-and-infrastructure/vectoree.md",
@@ -367,7 +368,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 331
+    "services": 332
   },
   "categories": [
     {
@@ -410,7 +411,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 52
+      "service_count": 53
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -5798,6 +5799,51 @@
         "https://mcp.box.simular.ai/mcp",
         "https://box.simular.ai/.well-known/mcp/server-card.json",
         "https://github.com/simular-ai/box-plugin"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/thelastapi",
+      "slug": "thelastapi",
+      "name": "thelastapi",
+      "tagline": "One API for everything your business runs on.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://thelastapi.dev",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/thelastapi.md",
+      "source_path": "services/agent-runtime-and-infrastructure/thelastapi.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://thelastapi.dev/get-started.md and follow the instructions to set up thelastapi.",
+        "url": "https://thelastapi.dev/get-started.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-11-30: homepage, agents docs, keys docs, get-started.md, llms.txt and llms-full.txt returned HTTP 200; /v1/health returned {\"ok\":true}. An unauthenticated MCP initialize POST to https://thelastapi.dev/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://thelastapi.dev/.well-known/oauth-protected-resource/mcp\". npm @vibiz/cli latest 0.3.86",
+      "verified_at": "2026-11-30",
+      "verification_sources": [
+        "https://thelastapi.dev",
+        "https://thelastapi.dev/docs/agents",
+        "https://thelastapi.dev/docs/keys",
+        "https://thelastapi.dev/get-started.md",
+        "https://thelastapi.dev/llms.txt",
+        "https://thelastapi.dev/llms-full.txt",
+        "https://thelastapi.dev/mcp",
+        "https://thelastapi.dev/.well-known/oauth-protected-resource/mcp"
       ]
     },
     {
