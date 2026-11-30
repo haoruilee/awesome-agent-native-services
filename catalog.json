@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9201d40c1b2f4ab3a219a2ea0f742c57823104232a88cad7869dcb405b765dba",
+      "value": "bcb39b0a326cf36d209c39010968061b46646d236064fcd172e39b0c3bf96b7c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -113,6 +113,7 @@
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
         "services/commerce-and-payments/affixio.md",
+        "services/commerce-and-payments/agent402-pay-mcp.md",
         "services/commerce-and-payments/agentspay.md",
         "services/commerce-and-payments/ap2.md",
         "services/commerce-and-payments/circle-agent-stack.md",
@@ -366,7 +367,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 330
+    "services": 331
   },
   "categories": [
     {
@@ -402,7 +403,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 22
+      "service_count": 23
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -3532,6 +3533,37 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/agent402-pay-mcp",
+      "slug": "agent402-pay-mcp",
+      "name": "Agent402 Pay MCP",
+      "tagline": "Let your AI agent pay for APIs",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://github.com/agent402-dev/agent402-toolkit/tree/main/packages/pay-mcp",
+      "repository": "https://github.com/agent402-dev/agent402-toolkit",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent402-pay-mcp.md",
+      "source_path": "services/commerce-and-payments/agent402-pay-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (local stdio server on the agent machine)",
+        "instruction": "# Optional: create a dedicated payment wallet key file (prints its address; never overwrites a file)\nnpx -y @agent402-dev/pay-mcp init\n\n# MCP: add to mcp_servers\n\"command\": \"npx\", \"args\": [\"-y\", \"@agent402-dev/pay-mcp\"],\n\"env\": { \"X402_KEYPAIR_PATH\": \"<key file>\", \"X402_ALLOWED_DOMAINS\": \"<api.example.com>\", \"X402_TRUSTED_PAY_TO\": \"<recipient address>\" }",
+        "url": "https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/llms-install.md"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
