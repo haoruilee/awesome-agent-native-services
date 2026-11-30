@@ -1656,11 +1656,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theagentnative.com/services/tadka/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://theagentnative.com/services/tavily/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

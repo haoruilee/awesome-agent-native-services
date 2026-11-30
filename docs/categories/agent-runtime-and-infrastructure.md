@@ -111,7 +111,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://github.com/agent-substrate/substrate" rel="noopener noreferrer">Agent Substrate</a></h2>
+    <h2 class="service-card__title"><a href="https://ate.dev" rel="noopener noreferrer">Agent Substrate</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/agent-substrate/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">A performant, high density runtime environment for large scale agent deployments.</p>
     <div class="service-card__actions">

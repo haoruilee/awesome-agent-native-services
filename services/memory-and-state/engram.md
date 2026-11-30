@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-08-27 ([repo metadata](https://api.github.com/repos/Gentleman-Programming/engram)); Homebrew tap + `engram setup <agent>` matrix |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-24 ([repo metadata](https://api.github.com/repos/Gentleman-Programming/engram)); release [v3.7.2](https://github.com/Gentleman-Programming/engram/releases/tag/v3.7.2) published 2026-11-14; not archived; SPDX MIT. [Site](https://engram.gentlemanprogramming.com/) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

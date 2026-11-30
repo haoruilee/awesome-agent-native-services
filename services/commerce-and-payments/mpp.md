@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | MIT (`wevm/mppx`); protocol/site repos are separate (see Official Repo) |
-| **Latest-month signal** | Last `wevm/mppx` push 2026-08-27 ([repo metadata](https://api.github.com/repos/wevm/mppx)); thinner star count than neighboring commerce OSS — still the documented TypeScript SDK |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last `wevm/mppx` push 2026-11-30 ([repo metadata](https://api.github.com/repos/wevm/mppx)); release [mppx@0.22.3](https://github.com/wevm/mppx/releases/tag/mppx@0.22.3) published 2026-11-30; SPDX MIT. [mpp.dev](https://mpp.dev) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

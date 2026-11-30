@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/MemPalace/mempalace)); default branch `develop`; PyPI package `mempalace` |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-27 ([repo metadata](https://api.github.com/repos/MemPalace/mempalace)); release [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) published 2026-11-12; default branch `develop`; PyPI `mempalace` 3.12.0; SPDX MIT. [mempalaceofficial.com](https://mempalaceofficial.com) returned HTTP 403 (Cloudflare challenge) to the audit client; the repository homepage still points at that host |
+| **Verified at** | 2026-11-30 |
 
 ---
 

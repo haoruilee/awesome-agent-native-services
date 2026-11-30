@@ -142,7 +142,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 3. Tool Access & Integration (28 services)
+### 3. Tool Access & Integration (27 services)
 *Runtime tool discovery, auth, and execution without human pre-configuration.*
 
 | Service | Tagline | Onboarding |
@@ -164,7 +164,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Grey Ridge x402 Tools](https://github.com/rezearcher/greyridge-x402-tools) | Vet an MCP server before your agent trusts it | `npx -y -p github:rezearcher/greyridge-x402-tools#v0.3.0 mcpscan <mcp-url>` |
 | [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Local-first agent-native video editor | `npx skills add 0xsline/OpenChatCut`, then ask the agent to set it up |
 | [Toolport](https://toolport.app) | Every tool. One port. | Install from GitHub Releases, add servers, connect each AI client to `toolport-gateway` |
-| [SandBase CLI](https://github.com/sandbaseai/cli) | Give your AI agent superpowers. One command. 2,000+ AI models. | GitHub `v0.1.17` tarball `connect`, then `npx skills add sandbaseai/cli --skill sandbase` |
+| [SandBase CLI](https://github.com/sandbaseai/cli) | Give your AI agent superpowers. One command. 2,000+ AI models. | `npx -y @sandbaseai/cli@latest connect`, then `npx skills add sandbaseai/cli --skill sandbase` |
 | [ContextForge](https://ibm.github.io/mcp-context-forge/) | Registry and proxy that federates MCP, A2A, and REST/gRPC | `uvx --from mcp-contextforge-gateway mcpgateway --host 0.0.0.0 --port 4444` |
 | [MCP Gateway & Registry](https://agentic-community.github.io/mcp-gateway-registry/) | Unified Agent & MCP Server Registry | `git clone https://github.com/agentic-community/mcp-gateway-registry && ./build_and_run.sh --prebuilt` |
 | [MCPHub](https://www.mcphub.app) | One gateway for all your MCP servers. | `docker run -p 3000:3000 -v ./data:/app/data samanhappy/mcphub` then connect to `http://localhost:3000/mcp` |
@@ -172,7 +172,6 @@ These services can be joined with a single instruction, right now, with no human
 | [MetaMCP](https://docs.metamcp.com) | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker | `git clone https://github.com/metatool-ai/metamcp.git && docker compose up -d` |
 | [Aident Loadout](https://aident.ai) | Give your agents real capabilities | `npx skills add Aident-AI/aident-skill` or follow https://aident.ai/SETUP.md — [docs](https://docs.aident.ai/loadout/overview) |
 | [Scalekit](https://www.scalekit.com) | Connect your agents to any tool. Authenticated, scoped, and logged. | `npx skills add scalekit-inc/authstack --skill integrate-agentkit`, or `pip install scalekit-sdk-python` and follow the [quickstart](https://docs.scalekit.com/agentkit/quickstart/) |
-| [Tadka](https://tadka.xyz) | The booking layer for AI agents. | Add MCP `https://tadka.xyz/mcp` (OAuth as diner) or open REST `https://tadka.xyz/api/public/v1/restaurants` |
 | [CorpusIQ](https://www.corpusiq.io) | Accelerate your business. All your tools in one place. | `claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp` — [developers](https://www.corpusiq.io/developers). Server source is private |
 | [Agent Coach](https://upskill.coach) ⭐ | Tested skills and a daily coach for AI agents | `Read https://upskill.coach/start and follow it.` |
 
@@ -249,7 +248,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Polos](https://github.com/polos-dev/polos) | Agent runtime with sandbox, durable workflow, and HITL | `pip install polos` or `npm install polos` |
 | [Cloudflare Computer](https://github.com/cloudflare/computer) | Give your agent a computer | `npm install @cloudflare/computer` then attach `withWorkspace` to a Durable Object (preview only) |
 | [Agent Executor (AX)](https://github.com/google/ax) | An open source distributed agent runtime | `go install github.com/google/ax/cmd/ax@latest` then `ax --input "…"` |
-| [Agent Substrate](https://github.com/agent-substrate/substrate) | High-density Kubernetes runtime for large-scale agent deployments | `hack/install-ate-kind.sh --deploy-ate-system` then `kubectl ate create actor` |
+| [Agent Substrate](https://ate.dev) | High-density Kubernetes runtime for large-scale agent deployments | `hack/install-ate-kind.sh --deploy-ate-system` then `kubectl ate create actor` |
 | [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) | A local-first runtime for AI agents. | Follow the [installation guide](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/installation.md) and `server.json` MCP metadata |
 | [Cohesivity](https://cohesivity.ai) | backend infra your agents can actually use. | `npx --yes @cohesivity/init@0.8.3` — public `/mcp` is docs-only; mutating MCP is plugin/local or `https://cohesivity.ai/mcp/manage` |
 | [Cua](https://cua.ai) | Scale computer fleets for every agent | Install Driver → `cua-driver mcp` / `cua-driver skills install` — [connect your agent](https://cua.ai/docs/how-to-guides/driver/connect-your-agent); Fleets at [run.cua.ai](https://run.cua.ai) |

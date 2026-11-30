@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/agent-rider.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/agent-rider.md"
 tagline: "Stop making your agents re-prove themselves every time"
-verified_at: "2026-10-09"
+verified_at: "2026-11-30"
 website: "https://agentrider.fly.dev"
 ---
 
@@ -24,7 +24,7 @@ website: "https://agentrider.fly.dev"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · REST · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-09</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -78,10 +78,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-09**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://agentrider.fly.dev
+- https://agentrider.fly.dev/llms.txt
+- https://agentrider.fly.dev/.well-known/agent.json
+- https://agentrider.fly.dev/.well-known/jwks.json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

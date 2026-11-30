@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/code-execution/dormice.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/dormice.md"
 tagline: "The SQLite of agent sandboxes — a self-hosted sandbox platform for AI agents. One machine, sandboxes that live forever, idle costs nothing"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://github.com/BitMiracle-AI/Dormice"
 repository: "https://github.com/BitMiracle-AI/Dormice"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/BitMiracle-AI/Dormice"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · CLI · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -81,10 +81,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/BitMiracle-AI/Dormice
+- https://github.com/BitMiracle-AI/Dormice
+- https://raw.githubusercontent.com/BitMiracle-AI/Dormice/main/deploy/install.sh
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/code-execution/' | relative_url }}"><small>Collection</small><strong>← Code Execution</strong></a>

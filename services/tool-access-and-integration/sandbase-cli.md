@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-23; immutable [`v0.1.17`](https://github.com/sandbaseai/cli/releases/tag/v0.1.17) published 2026-08-19 |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-22 ([repo metadata](https://api.github.com/repos/sandbaseai/cli)); release [v0.3.11](https://github.com/sandbaseai/cli/releases/tag/v0.3.11) published 2026-11-22; npm `@sandbaseai/cli` latest is 0.3.11; not archived; SPDX Apache-2.0. [sandbase.ai](https://www.sandbase.ai) HTTP 200. README install is `npx -y @sandbaseai/cli@latest connect` |
+| **Verified at** | 2026-11-30 |
 
 This entry catalogs **SandBase CLI** — the local MCP bridge and published Agent Skill — not the broader SandBase store, harness, or skills org. Issue [#103](https://github.com/haoruilee/awesome-agent-native-services/issues/103) was submitted by an authorized promoter.
 
@@ -36,20 +36,22 @@ https://github.com/sandbaseai/cli
 
 **Interaction pattern:** `local MCP bridge` (stdio) after one browser approval
 
-The official repo's current canonical install is the immutable GitHub Release tarball, not npm `latest`:
+Official repository: https://github.com/sandbaseai/cli
+
+The README's current install is npm `latest`, which matched GitHub release v0.3.11 on 2026-11-30:
 
 ```sh
-npx -y https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz connect
+npx -y @sandbaseai/cli@latest connect
 ```
 
 Approve the SandBase browser authorization once. The CLI stores a restricted local credential, installs the on-demand stdio MCP bridge for detected clients, and the agent then uses `discover → inspect → run`.
 
-**Release split (verified 2026-08-25):** the GitHub Release tarball is built from the immutable `v0.1.17` tag (SHA-256 `1ad535b2899ca460b57b3c268aef278fee28fd28e649a89b92951514fd71fffa`). The npm `latest` tag currently serves **v0.1.14** while tokenless trusted publishing is being enabled. Do not treat `npx @sandbaseai/cli` as the current CLI.
+**Checked 2026-11-30:** npm `@sandbaseai/cli` latest is 0.3.11, the same version as GitHub release [v0.3.11](https://github.com/sandbaseai/cli/releases/tag/v0.3.11) (published 2026-11-22). The older v0.1.17 tarball still downloads, and it is not the current CLI. The 2026-08-25 note that npm `latest` was v0.1.14 is no longer true.
 
 Read-only compatibility catalog (no sign-in, no config writes):
 
 ```sh
-npx -y https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz catalog --json
+npx -y @sandbaseai/cli@latest catalog --json
 ```
 
 Optional published skill (install after connect; this is still a one-time browser-approval flow, not a one-URL join):
@@ -133,7 +135,7 @@ Tool Access is the correct category: the primitive is runtime discovery and dele
 ## Autonomy Model
 
 ```
-Operator runs the v0.1.17 GitHub Release `connect` command
+Operator runs `npx -y @sandbaseai/cli@latest connect`
     -> CLI opens OAuth device-flow + PKCE browser approval (one human click)
     -> credential stored locally (0600), MCP bridge added for the target client
     -> agent calls sandbase_discover, then sandbase_inspect, then sandbase_run
@@ -167,7 +169,7 @@ No daemon. The client launches the stdio bridge on demand. The CLI is not a gene
 | Agent Skill | `npx skills add sandbaseai/cli --skill sandbase` |
 | Installer notes | [llms-install.md](https://github.com/sandbaseai/cli/blob/main/llms-install.md) |
 | Parent platform API | Separate HTTP API on sandbase.ai — not this catalog entry |
-| npm package | `@sandbaseai/cli` exists; `latest` is v0.1.14 as of 2026-08-25 |
+| npm package | `@sandbaseai/cli` latest is 0.3.11 as of 2026-11-30 |
 
 ---
 

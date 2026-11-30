@@ -4,6 +4,75 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first; this file records the scope, evidence window, and
 maintenance work that was actually completed.
 
+## Dossier re-check — 2026-11-30
+
+The 2026-11-03 heading above is still the last catalog-wide audit. It does not
+refresh individual `verified_at` dates. Scheduled run
+[46490563061](https://github.com/haoruilee/awesome-agent-native-services/actions/runs/46490563061)
+failed on 2026-11-30 after [New Service] thelastapi (`cc7a342`). Validate
+catalog and site
+([46417381066](https://github.com/haoruilee/awesome-agent-native-services/actions/runs/46417381066))
+and Deploy GitHub Pages
+([46417381027](https://github.com/haoruilee/awesome-agent-native-services/actions/runs/46417381027))
+on that commit had already succeeded, and the public theagentnative.com
+endpoint smoke test in the freshness run passed. This section records the
+freshness repair only. `catalog_version` stays 2026-11-30.
+
+### Stale dossiers re-checked
+
+The local freshness check named 26 dossiers older than 45 days. Each official
+site, repository, onboarding URL, and verification source was fetched on
+2026-11-30. All 26 stay listed. `verified_at` is 2026-11-30 on these dossiers.
+
+Facts that changed, kept in the dossiers:
+
+- **Jet Browser**: latest release is v0.9.0 (published 2026-10-11). Last push 2026-10-12. Apache-2.0. The site returned HTTP 200.
+- **Stealth Browser MCP**: last push 2026-11-30. Release v0.3.4 published 2026-11-20. MIT. The 2026-07-24 "quieter than neighboring rows" note is no longer the current push.
+- **ContextForge**: last push 2026-11-30. Release v1.1.2 published 2026-11-25. PyPI `mcp-contextforge-gateway` 1.1.2. Apache-2.0. Docs HTTP 200.
+- **MCP Gateway & Registry**: last push 2026-11-30. Release 1.39.0 published 2026-11-23. Apache-2.0. Docs HTTP 200.
+- **SandBase CLI**: last push 2026-11-22. Release v0.3.11, and npm `@sandbaseai/cli` latest is 0.3.11. The README install is `npx -y @sandbaseai/cli@latest connect`. The 2026-08-25 note that npm latest was v0.1.14 is no longer true. www.sandbase.ai HTTP 200.
+- **402xAgent**: `GET /health` and MCP `initialize` both report version 0.80.0. The free spot-check example still returns `verdict: pay`. Site HTTP 200. Repo last push 2026-10-22, release v1.6.0, MIT.
+- **AP2**: last code push is still 2026-06-17. Site HTTP 200. Apache-2.0. Release v0.2.0.
+- **INAM Protocol**: health reports registry 0.14.0, spec 0.44, MCP 0.6.2. Transparency log tree size is still 12. npm `inamprotocol` 0.25.0, PyPI `inamprotocol` 0.15.0. Stars 3. Last push 2026-11-29.
+- **Lumen Tab**: last push is still 2026-10-09. No GitHub release. 0 stars. Dashboard HTTP 200, title "Lumen Tab — live on Arc".
+- **MPP**: `wevm/mppx` last push 2026-11-30. Release `mppx@0.22.3` published the same day. MIT. mpp.dev HTTP 200.
+- **UCP**: last push 2026-11-30. Apache-2.0. Latest release tag remains v2026-08-25. ucp.dev HTTP 200.
+- **Veyra**: site, `llms.txt`, pricing page, and `GET /api/mcp` HTTP 200. `initialize` still names `veyra` version 0.1.0. Free £0, Pro £19/month, and Team £79/month are unchanged. Release v0.1.1 published 2026-11-15. npm `veyra-mcp` 0.1.1.
+- **Agent Rider**: host, `llms.txt`, `/.well-known/agent.json`, and `/.well-known/jwks.json` HTTP 200. `initialize` names `AgentRider` 1.0.0. `tools/list` still returns 66 tools. No public repository.
+- **Agent Substrate**: repository homepage is now https://ate.dev/ (HTTP 200, title "Agent Substrate"). Release v1.0.1 published 2026-11-20. Last push 2026-11-30. Apache-2.0. The README still describes the same zero-trust agent runtime.
+- **Auten**: npm `@autenai/mcp` 0.1.5 and GitHub release v0.1.5 published 2026-10-15. MCP Registry still lists `ai.auten/mcp`. auten.ai HTTP 200. 0 stars. MIT.
+- **DeepSeek Harness**: last push 2026-11-28. No GitHub Release. MIT. deepseek.com/harness HTTP 200.
+- **Claude-Mem**: last push 2026-11-30. Release v17.1.1 published 2026-11-29. Apache-2.0. cmem.ai HTTP 200. claude-mem.ai redirects there.
+- **Engram**: last push 2026-11-24. Release v3.7.2 published 2026-11-14. MIT. Site HTTP 200.
+- **MemPalace**: last push 2026-11-27. Release v3.12.0 published 2026-11-12. PyPI `mempalace` 3.12.0. Default branch `develop`. MIT. https://mempalaceofficial.com returned HTTP 403, a Cloudflare challenge, to the audit client. The repository homepage still points at that host, so the listing stays.
+- **MemSearch**: last push 2026-11-30. Release v0.4.27 published 2026-11-30. MIT. Docs HTTP 200.
+- **Clawk**: last push is still 2026-08-13. Release v0.4.0. Apache-2.0. Repository HTTP 200.
+- **Dormice**: last push 2026-11-12. No GitHub Release. Apache-2.0. Repository and `deploy/install.sh` HTTP 200.
+- **Agent Sandbox (Kubernetes SIG)**: last push 2026-11-30. Release v1.0.12 published 2026-11-20. PyPI `k8s-agent-sandbox` 1.0.12. Apache-2.0. Site HTTP 200.
+- **AgentSight**: last push 2026-11-29. Release v1.0.36 published 2026-11-26. MIT. Docs HTTP 200.
+- **CosVoice**: site and `/skill` HTTP 200. MCP GET 405 and OPTIONS 204. POST `initialize` without a bearer token returned HTTP 200, `serverInfo.name` `cosvoice`, version 1.0.1. On 2026-10-09 that POST returned 401. Packaging repo remains MIT, last push 2026-11-20.
+- **Bifrost**: docs HTTP 200. Last push 2026-11-30. Apache-2.0. Default branch `dev`. Not archived.
+
+### Tadka — delisted
+
+Same class of dead official surface as the Saifuro delist on 2026-11-10.
+Fetched 2026-11-30:
+
+- https://tadka.xyz, https://www.tadka.xyz, https://tadka.xyz/llms.txt, https://tadka.xyz/openapi.json, https://tadka.xyz/mcp, and https://tadka.xyz/api/public/v1/restaurants returned HTTP 404. The body title is "Project deleted".
+- https://github.com/tadka-xyz returned HTTP 404. No public application repository was listed (checked 2026-11-07).
+- Web search found other restaurant-booking products. It did not find an official replacement domain for Tadka. This catalog was still describing the old host.
+
+The dossier was deleted. It was not moved to Excluded and not kept as an offline historical entry.
+
+Catalog after this delisting: **331** services across **16** collections.
+Tool Access & Integration is **33** (was 34).
+
+### Link repairs, listings kept
+
+- **Model Moot**: https://modelmoot.com/schema returned HTTP 410. https://modelmoot.com/schema.json and https://modelmoot.com/openapi.json returned HTTP 404. `join.md`, `about.md`, and `llms.txt` do not name a replacement schema URL, so `/schema` was removed from the canonical set. The site, `join.md`, `llms.txt`, `about.md`, the agent card, and `/log/verify` (`ok: true`) returned HTTP 200. POST `initialize` on https://modelmoot.com/mcp returned `serverInfo.name` `agent-commons`, title `Model Moot`, version `0.4.0`. `tools/list` returned 13 read-only tools. The MCP Registry entry `com.modelmoot/model-moot` is version 0.3.0. GET `/mcp` remains HTTP 405.
+- **Runloop**: https://platform.runloop.ai and `/login` returned HTTP 503, body "The deployment is currently unavailable" and `DEPLOYMENT_PAUSED`. https://runloop.ai returned HTTP 200, title still "Runloop - Your AI Agent Accelerator". https://docs.runloop.ai, https://docs.runloop.ai/llms.txt, and https://docs.runloop.ai/docs/transitions/overview returned HTTP 200. The transition guide says Runloop is winding down its services and that transition support for existing customers continued through November 13, 2026 at 11:59 PM PT. https://runloop.ai/settings returned HTTP 404. https://github.com/runloopai/api-client-python returned HTTP 200 (last push 2026-11-04, release v3.0.0). The listing stays. The catalog onboarding URL now points at https://docs.runloop.ai. HTTP 503 was not added to the global protected-status set.
+- **Tollex**: https://tollex.org, `/llms.txt`, `/developers/`, `/docs/`, and `/docs/getting-started/` returned HTTP 503. The HTML title is "TOLLEX — Maintenance" and the visible body text is "Service temporarily unavailable". https://api.tollex.org/openapi.json returned HTTP 502. The listing stays, `lifecycle_status` stays `unknown`, and the documented onboarding URL stays https://tollex.org/llms.txt. The external canonical checker now exempts only these documented Tollex maintenance URLs. https://github.com/ShiftAboveCtrl/tollex is public again (GitHub API HTTP 200). The README calls it the official public home of Tollex and its homepage is https://tollex.org. Last push 2026-10-11. The same repository returned HTTP 404 on 2026-10-13. `skills/tollex/SKILL.md` is in the repository.
+
 ## Dossier re-check — 2026-11-23
 
 The 2026-11-03 heading above is still the last catalog-wide audit. It does not
