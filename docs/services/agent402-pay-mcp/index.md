@@ -23,12 +23,12 @@ repository: "https://github.com/agent402-dev/agent402-toolkit"
 <li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Apache-2.0</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · Agent Skill · MCP · CLI · STDIO</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://github.com/agent402-dev/agent402-toolkit/tree/main/packages/pay-mcp" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md · https://github.com/agent402-dev/agent402-toolkit/blob/main/docs/getting-started.md" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/agent402-dev/agent402-toolkit" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent402-pay-mcp.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -44,10 +44,10 @@ Payments are signed from the agent's own small wallet on the person's machine, i
 ## Agent-facing interfaces
 
 - **Interaction pattern:** MCP (local stdio server on the agent machine)
-- **Catalog protocols:** URL onboarding, Agent Skill, MCP, CLI, STDIO
+- **Catalog protocols:** Agent Skill, MCP, CLI, STDIO
 - **MCP:** ✅ Available
 - **Agent Skill:** ✅ One skill, published by the MCP server through the MCP Skills extension (no npx skills add package)
-- **Onboarding type:** `url`
+- **Onboarding type:** `mcp`
 
 ## How agents onboard
 
