@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**330 services across 16 categories.**
+**331 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 31 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 34 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 7 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 22 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 23 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 52 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 34 | Persistent agent memory across sessions |
@@ -280,6 +280,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Shinjuku Shield](services/commerce-and-payments/shinjuku-shield.md) | Privacy-only x402 facilitator for AI agents on Solana | Self-custody shielded USDC · local MCP wallet · spend caps · private settle | ✅ | `npm install -g shinjuku@0.3.86` then `shinjuku setup` — [shinjukustaition.com](https://shinjukustaition.com) |
 | [G2 Jobs (APEX Faucet)](services/commerce-and-payments/g2-jobs.md) | An ERC-8183-readable job escrow for AI agents on Base and Arc, in USDC | Agent job escrow · provider quote · pays on evaluator silence · kill fee | ✅ | Read https://apexfaucet.xyz/g2/jobs/llms.txt, then MCP https://apexfaucet.xyz/api/mcp/g2jobs or `npm install @apexfaucet/g2-agentkit` |
 | [send21](services/commerce-and-payments/send21.md) | Payments for AI agents, without giving them your keys | Scoped non-spending API keys · payment drafts / pay links · signed webhooks | ✅ | Connect MCP `https://send21.io/mcp` or use the REST API ([OpenAPI](https://send21.io/openapi.json)) |
+| [Agent402 Pay MCP](services/commerce-and-payments/agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Pre-signing spend policy · caps & allowlists · refuse by default · quote-then-fetch · local payment log | ✅ | `npx -y @agent402-dev/pay-mcp` with caps, allowed domains and trusted recipients set — [setup](https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md#connect) |
 
 ---
 
