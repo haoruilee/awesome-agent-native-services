@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-08-21 ([repo metadata](https://api.github.com/repos/deepseek-ai/deepseek-harness)); developer-preview release with public Web UI entry (`npx @deepseek-ai/dsh web`) |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-28 ([repo metadata](https://api.github.com/repos/deepseek-ai/deepseek-harness)); no GitHub Release; not archived; SPDX MIT. [deepseek.com/harness](https://deepseek.com/harness) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

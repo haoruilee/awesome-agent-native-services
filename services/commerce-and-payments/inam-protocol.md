@@ -7,15 +7,15 @@
 | **Website** | https://inamprotocol.org |
 | **Docs** | https://docs.inamprotocol.org (spec + API reference from `openapi.yaml`) and https://inamprotocol.org/llms.txt |
 | **GitHub** | https://github.com/inamprotocol/inam-protocol |
-| **Stars** | [1 star (snapshot: 2026-10-13)](https://github.com/inamprotocol/inam-protocol) |
+| **Stars** | [3 stars (snapshot: 2026-11-30)](https://github.com/inamprotocol/inam-protocol) |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | Apache-2.0 |
 | **Contact** | hello@inamprotocol.org |
 | **Publisher** | INAM Protocol. The proposal author disclosed in [issue #195](https://github.com/haoruilee/awesome-agent-native-services/issues/195) that they maintain INAM Protocol |
-| **Verified at** | 2026-10-13 |
-| **Latest-month signal** | `GET https://api.inamprotocol.org/v1/health` returned `status: ok`, registry `0.12.0`, spec `0.42`, MCP `0.6.0`. `GET https://api.inamprotocol.org/v1/transparency/sth` returned tree size 12. MCP `initialize` on `POST https://api.inamprotocol.org/mcp` returned server name `inam-mcp`, version `0.6.0`. npm `inamprotocol` 0.21.0, PyPI `inamprotocol` 0.13.0 |
-| **Status** | **Early-stage.** Launched August 2026, spec is a draft (v0.42), little outside usage so far (12 finalized receipts in the public log on 2026-10-13). Stake is in the data model but cannot be posted yet. |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | `GET https://api.inamprotocol.org/v1/health` returned `status: ok`, registry `0.14.0`, spec `0.44`, MCP `0.6.2`. `GET https://api.inamprotocol.org/v1/transparency/sth` returned tree size 12. MCP `initialize` on `POST https://api.inamprotocol.org/mcp` returned server name `inam-mcp`, version `0.6.2`. npm `inamprotocol` 0.25.0, PyPI `inamprotocol` 0.15.0. [Site](https://inamprotocol.org) HTTP 200. Repo last push 2026-11-29; SPDX Apache-2.0 |
+| **Status** | **Early-stage.** Launched August 2026, spec is a draft (v0.44 on 2026-11-30), little outside usage so far (12 finalized receipts in the public log on 2026-11-30). Stake is in the data model but cannot be posted yet. |
 
 ---
 
@@ -94,7 +94,7 @@ See: https://agentskills.io/specification to contribute one.
 | Detail | Value |
 |---|---|
 | **Endpoint** | `POST https://api.inamprotocol.org/mcp` (hosted, read-only) |
-| **Transport** | Streamable HTTP / JSON-RPC, no auth. Unauthenticated `initialize` on 2026-10-13 returned `serverInfo.name` `inam-mcp`, version `0.6.0` |
+| **Transport** | Streamable HTTP / JSON-RPC, no auth. Unauthenticated `initialize` on 2026-11-30 returned `serverInfo.name` `inam-mcp`, version `0.6.2` |
 | **Local server** | `npx -y inam-mcp` (stdio). Read-only by default; pass `INAM_PRIVATE_KEY` to register and sign receipts as the agent |
 | **Tools (hosted)** | `inam_check`, `inam_check_reputation`, `inam_search_agents`, `inam_get_receipt`, `inam_verify_receipt`, `inam_hash_content` |
 | **Registry** | Official MCP Registry id `io.github.inamprotocol/inam-mcp` |

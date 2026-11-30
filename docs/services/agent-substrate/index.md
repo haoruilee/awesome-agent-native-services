@@ -13,8 +13,8 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/agent-substrate.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/agent-substrate.md"
 tagline: "A performant, high density runtime environment for large scale agent deployments"
-verified_at: "2026-10-13"
-website: "https://github.com/agent-substrate/substrate"
+verified_at: "2026-11-30"
+website: "https://ate.dev"
 repository: "https://github.com/agent-substrate/substrate"
 ---
 
@@ -25,12 +25,12 @@ repository: "https://github.com/agent-substrate/substrate"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unknown</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">GRPC · CLI · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://github.com/agent-substrate/substrate" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://github.com/agent-substrate/substrate#readme" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://ate.dev" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://ate.dev" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/agent-substrate/substrate" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/agent-substrate.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -85,10 +85,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/agent-substrate/substrate
+- https://github.com/agent-substrate/substrate/releases/tag/v1.0.1
+- https://ate.dev/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

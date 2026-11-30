@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Observability & Tracing Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/eunomia-bpf/agentsight)); docs updated 2026-08-24 |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-29 ([repo metadata](https://api.github.com/repos/eunomia-bpf/agentsight)); release [v1.0.36](https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.36) published 2026-11-26; SPDX MIT. [Docs](https://eunomia.dev/agentsight/) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

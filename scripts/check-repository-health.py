@@ -28,7 +28,22 @@ AUDIT_DATE_RE = re.compile(
 )
 # 402: x402 paywalled endpoints answer Payment Required by design.
 # 419: Hacker News rate-limit/anti-bot response for automated fetches.
+# 503 is intentionally absent. Tollex maintenance URLs are a separate,
+# explicit exemption below and must not make every paused host pass.
 PROTECTED_STATUSES = {400, 401, 402, 403, 405, 406, 418, 419, 425, 429, 451}
+TOLLEX_MAINTENANCE_URLS = {
+    "https://tollex.org",
+    "https://tollex.org/",
+    "https://tollex.org/llms.txt",
+    "https://tollex.org/developers",
+    "https://tollex.org/developers/",
+    "https://tollex.org/docs",
+    "https://tollex.org/docs/",
+    "https://tollex.org/docs/getting-started",
+    "https://tollex.org/docs/getting-started/",
+    "https://tollex.org/docs/api",
+    "https://tollex.org/docs/api/",
+}
 
 
 @dataclass(frozen=True)
@@ -201,6 +216,26 @@ def check_tollex_maintenance_record() -> list[str]:
             "commerce-and-payments/tollex: MCP or Agent Skill status changed "
             f"({service['mcp_status']}, {service['agent_skill_status']})"
         )
+    if service.get("repository") != "https://github.com/ShiftAboveCtrl/tollex":
+        failures.append(
+            "commerce-and-payments/tollex: official repository link is missing"
+        )
+    if 503 in PROTECTED_STATUSES:
+        failures.append(
+            "commerce-and-payments/tollex: HTTP 503 must not be a global protected status"
+        )
+    for url in (
+        service.get("website"),
+        onboarding.get("url"),
+        "https://tollex.org/developers/",
+        "https://tollex.org/docs/",
+        "https://tollex.org/docs/getting-started/",
+    ):
+        if url not in TOLLEX_MAINTENANCE_URLS:
+            failures.append(
+                "commerce-and-payments/tollex: documented maintenance URL is not exempted "
+                f"({url})"
+            )
     dossier = (ROOT / "services/commerce-and-payments/tollex.md").read_text(encoding="utf-8")
     website = dossier.split("## Official Website", 1)[1].split("## Official Repo", 1)[0]
     lowered = website.lower()
@@ -975,6 +1010,13 @@ def check_external_url(url: str, timeout: int, retries: int) -> LinkResult:
                 return LinkResult(url, status, "ok", final_url)
             if status in PROTECTED_STATUSES:
                 return LinkResult(url, status, "protected", final_url)
+            if status == 503 and trim_url(url) in TOLLEX_MAINTENANCE_URLS:
+                return LinkResult(
+                    url,
+                    status,
+                    "exempt",
+                    f"documented Tollex maintenance HTTP 503 ({final_url})",
+                )
             last_detail = f"HTTP {status} ({final_url})"
         except (TimeoutError, URLError, OSError, ValueError) as error:
             last_detail = str(error)
@@ -997,9 +1039,12 @@ def check_external_links(
         for future in concurrent.futures.as_completed(future_urls):
             result = future.result()
             results.append(result)
-            prefix = {"ok": "OK", "protected": "ACCESS", "failed": "FAIL"}[
-                result.result
-            ]
+            prefix = {
+                "ok": "OK",
+                "protected": "ACCESS",
+                "exempt": "EXEMPT",
+                "failed": "FAIL",
+            }[result.result]
             print(f"{prefix:6} {result.url} — {result.detail}")
 
     results.sort(key=lambda result: result.url)
@@ -1009,6 +1054,7 @@ def check_external_links(
             "checked": len(results),
             "ok": sum(result.result == "ok" for result in results),
             "protected": sum(result.result == "protected" for result in results),
+            "exempt": sum(result.result == "exempt" for result in results),
             "failed": sum(result.result == "failed" for result in results),
         },
         "results": [asdict(result) for result in results],

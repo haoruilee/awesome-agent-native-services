@@ -4,23 +4,23 @@
 
 | | |
 |---|---|
-| **Website** | https://github.com/agent-substrate/substrate |
-| **Docs** | https://github.com/agent-substrate/substrate#readme |
+| **Website** | https://ate.dev |
+| **Docs** | https://ate.dev |
 | **GitHub** | https://github.com/agent-substrate/substrate |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/agent-substrate/substrate?style=social)](https://github.com/agent-substrate/substrate) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/agent-substrate/substrate)); early development, APIs expected to change |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/agent-substrate/substrate)); release [v1.0.1](https://github.com/agent-substrate/substrate/releases/tag/v1.0.1) published 2026-11-20; not archived; SPDX Apache-2.0. [ate.dev](https://ate.dev/) HTTP 200, title "Agent Substrate" |
+| **Verified at** | 2026-11-30 |
 
 ---
 
 ## Official Website
 
-No separate marketing site is listed on the repository (`homepage` is empty). The canonical entry is the GitHub README:
+https://ate.dev
 
-https://github.com/agent-substrate/substrate
+The repository homepage is https://ate.dev/. Checked 2026-11-30: that site returned HTTP 200 and the title is "Agent Substrate". The README still describes a zero-trust sandbox runtime for agents on Kubernetes. Source remains https://github.com/agent-substrate/substrate.
 
 ---
 

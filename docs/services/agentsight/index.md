@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/observability-and-tracing/agentsight.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/agentsight.md"
 tagline: "lightweight system-level observability for AI Agents"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://eunomia.dev/agentsight/"
 repository: "https://github.com/eunomia-bpf/agentsight"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/eunomia-bpf/agentsight"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unknown</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">CLI · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -81,10 +81,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/eunomia-bpf/agentsight
+- https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.36
+- https://eunomia.dev/agentsight/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/observability-and-tracing/' | relative_url }}"><small>Collection</small><strong>← Observability &amp; Tracing</strong></a>

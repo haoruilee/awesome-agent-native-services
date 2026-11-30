@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Code Execution Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/kubernetes-sigs/agent-sandbox)); Python package `k8s-agent-sandbox`; SIG Apps CRD |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/kubernetes-sigs/agent-sandbox)); release [v1.0.12](https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12) published 2026-11-20; PyPI `k8s-agent-sandbox` 1.0.12; SPDX Apache-2.0. [Site](https://agent-sandbox.sigs.k8s.io) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

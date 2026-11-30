@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/ap2.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/ap2.md"
 tagline: "An open protocol for the emerging Agent Economy"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://ap2-protocol.org"
 repository: "https://github.com/google-agentic-commerce/AP2"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/google-agentic-commerce/AP2"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unknown</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">SDK · A2A · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -46,7 +46,7 @@ Mandates chain into a non-repudiable audit trail for human-present and human-not
 
 This is the **mandate layer next to catalog x402**: x402 is HTTP 402 settlement; AP2 is proof of user intent the merchant and networks can verify. UCP documents AP2 as its secure-payment path.
 
-**Freshness:** `pushed_at` on the GitHub repo was 2026-06-17 at verification. Treat the spec and samples as the source of truth; do not infer weekly release cadence.
+**Freshness:** rechecked 2026-11-30. `pushed_at` is still 2026-06-17. Treat the spec and samples as the source of truth; do not infer weekly release cadence.
 
 ---
 
@@ -83,10 +83,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/google-agentic-commerce/AP2
+- https://ap2-protocol.org
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>
