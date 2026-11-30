@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2b19d10e49ad68d7f82a18a4915db2638c00c79192f3a56c54eb9dedddec50d7",
+      "value": "bcb39b0a326cf36d209c39010968061b46646d236064fcd172e39b0c3bf96b7c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -3551,13 +3551,12 @@
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent402-pay-mcp.md",
       "source_path": "services/commerce-and-payments/agent402-pay-mcp.md",
       "onboarding": {
-        "type": "url",
+        "type": "mcp",
         "pattern": "MCP (local stdio server on the agent machine)",
         "instruction": "# Optional: create a dedicated payment wallet key file (prints its address; never overwrites a file)\nnpx -y @agent402-dev/pay-mcp init\n\n# MCP: add to mcp_servers\n\"command\": \"npx\", \"args\": [\"-y\", \"@agent402-dev/pay-mcp\"],\n\"env\": { \"X402_KEYPAIR_PATH\": \"<key file>\", \"X402_ALLOWED_DOMAINS\": \"<api.example.com>\", \"X402_TRUSTED_PAY_TO\": \"<recipient address>\" }",
         "url": "https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/llms-install.md"
       },
       "protocols": [
-        "url-onboarding",
         "agent-skill",
         "mcp",
         "cli",
