@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Website** | https://github.com/agent402-dev/agent402-toolkit/tree/main/packages/pay-mcp |
-| **Docs** | https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md · https://github.com/agent402-dev/agent402-toolkit/blob/main/docs/getting-started.md |
+| **Docs** | https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md |
 | **GitHub** | https://github.com/agent402-dev/agent402-toolkit |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
@@ -30,7 +30,7 @@ https://github.com/agent402-dev/agent402-toolkit (npm: [`@agent402-dev/pay-mcp`]
 
 **Interaction pattern:** MCP (local stdio server on the agent machine)
 
-⚠️ No URL onboarding: this is a local stdio MCP server. It needs a small, dedicated wallet key file and spending-policy environment variables on the machine, set once by the person. With no configuration, every payment is refused.
+⚠️ Local stdio only: this MCP server runs on the person's machine. It needs a small, dedicated wallet key file and spending-policy environment variables on the machine, set once by the person. With no configuration, every payment is refused.
 
 ```bash
 # Optional: create a dedicated payment wallet key file (prints its address; never overwrites a file)
