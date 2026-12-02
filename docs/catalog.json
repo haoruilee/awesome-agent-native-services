@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b3b4267049b7d705181fc9751dc5572d93723fbf57063bef4477bb0d38d35a8d",
+      "value": "0340978ef4d35506ddead534eb0a35eebfbc0387fcb2a565978642dbd19a8b9f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -272,6 +272,7 @@
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
         "services/code-execution/forkd.md",
+        "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
         "services/code-execution/opensandbox.md",
@@ -368,7 +369,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 332
+    "services": 333
   },
   "categories": [
     {
@@ -439,7 +440,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "observability-and-tracing",
@@ -8674,6 +8675,42 @@
       "verification_sources": [
         "https://api.github.com/repos/deeplethe/sandstorm"
       ]
+    },
+    {
+      "id": "code-execution/kosa8",
+      "slug": "kosa8",
+      "name": "kosa8",
+      "tagline": "Zero Trust cybersecurity infrastructure for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://kosa8.com",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/kosa8.md",
+      "source_path": "services/code-execution/kosa8.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://kosa8.com/AGENTS.md and follow the instructions.",
+        "url": "https://kosa8.com/AGENTS.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "code-execution/kubernetes-agent-sandbox",
