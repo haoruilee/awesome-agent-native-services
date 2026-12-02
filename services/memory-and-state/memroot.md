@@ -52,16 +52,10 @@ People still have to do these things:
 
 After that, the agent checks and saves memories on its own. Setup installs the plugin with its hooks and registers the MCP server for each agent chosen.
 
-CLI (installs the plugin and registers the MCP server; `--agent claude|codex|grok|agy` picks agents, `--yes` accepts the shown defaults without prompts):
+CLI (installs the plugin and registers the MCP server; `--agent claude`, `codex`, `grok` or `agy` picks the agent):
 
 ```bash
 npx memroot@latest setup
-```
-
-Remote MCP only, without the plugin's hooks (OAuth sign-in on first use):
-
-```bash
-claude mcp add --transport http memroot https://api.memroot.dev/mcp
 ```
 
 Claude apps (web, Desktop, mobile, Cowork) and ChatGPT can add the same server as a connector, without hooks: [Claude guide](https://memroot.dev/docs/claude), [ChatGPT guide](https://memroot.dev/docs/chatgpt).
@@ -156,7 +150,7 @@ The memory belongs to a person, a project or a team rather than to one agent, so
 |---|---|
 | URL onboarding | https://memroot.dev/llms.txt (⚠️ a person signs in in the browser once) |
 | MCP | `https://api.memroot.dev/mcp` (Streamable HTTP, OAuth 2.1 with Dynamic Client Registration) |
-| CLI | `memroot` (npm), `npx memroot@latest setup`; also `doctor`, `status`, `project` and `capture` commands |
+| CLI | `memroot` (npm), `npx memroot@latest setup`; also `doctor`, `update`, `import` and `capture off` |
 | Plugin hooks | Claude Code, Codex, Grok and Antigravity CLI lifecycle hooks, installed by setup |
 | Docs for agents | https://memroot.dev/llms.txt and https://memroot.dev/llms-full.txt |
 
