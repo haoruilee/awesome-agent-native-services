@@ -1121,6 +1121,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/memroot/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/memsearch/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

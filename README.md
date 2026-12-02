@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**331 services across 16 categories.**
+**332 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 23 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 34 | Persistent agent memory across sessions |
+| 8 | [Memory & State](#8-memory--state-services) | 35 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 17 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 21 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 14 | Agent trajectory tracing and evaluation |
@@ -420,6 +420,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [ContextStream](services/memory-and-state/contextstream.md) [![⭐](https://img.shields.io/github/stars/contextstream/mcp-server?style=social)](https://github.com/contextstream/mcp-server) | Persistent memory. Millisecond code search. | Hosted/local MCP · project code search · saved decisions/lessons · Slipstream agents | ✅ | `curl -fsSL https://contextstream.io/scripts/mcp.sh | bash` — hosted MCP `https://mcp.contextstream.io/mcp` |
 | [Zambo](services/memory-and-state/zambo.md) [![⭐](https://img.shields.io/github/stars/zambodotdev/zambo-mcp?style=social)](https://github.com/zambodotdev/zambo-mcp) | Give your AI hands, memory, and proof. | Handover · Cross-AI memory · Verifiable receipt per call | ✅ | Add `https://zambo.dev/mcp` as a remote MCP server; no API key to start |
 | [Loom](services/memory-and-state/loom.md) [![⭐](https://img.shields.io/github/stars/ClickHouse/loom?style=social)](https://github.com/ClickHouse/loom) | Shared memory, document search and code intelligence for AI agents. | Transcript extraction · Conflict policies · Semantic recall · Shared namespaces | ✅ | Deploy Loom, configure providers and a writer token, then connect an HTTP MCP client to the server’s `/mcp` endpoint — [released setup](https://github.com/ClickHouse/loom/blob/v1.2.0/docs/features/integrations/mcp-clients.md) |
+| [Memroot](services/memory-and-state/memroot.md) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | Memory packs for the task · typed lessons with evidence and Git context · agent archive/restore · "Agent save" attribution · remote MCP (OAuth) | ✅ | Read https://memroot.dev/llms.txt and follow its "Connecting a coding agent" steps (⚠️ runs `npx memroot@latest setup`; a person signs in once with OAuth in the browser) |
 
 ---
 
