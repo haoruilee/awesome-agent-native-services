@@ -69,7 +69,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 |---|---|
 | URL onboarding | https://memroot.dev/llms.txt (⚠️ a person signs in in the browser once) |
 | MCP | `https://api.memroot.dev/mcp` (Streamable HTTP, OAuth 2.1 with Dynamic Client Registration) |
-| CLI | `memroot` (npm), `npx memroot@latest setup`; also `doctor`, `status`, `project` and `capture` commands |
+| CLI | `memroot` (npm), `npx memroot@latest setup`; also `doctor`, `update`, `import` and `capture off` |
 | Plugin hooks | Claude Code, Codex, Grok and Antigravity CLI lifecycle hooks, installed by setup |
 | Docs for agents | https://memroot.dev/llms.txt and https://memroot.dev/llms-full.txt |
 
