@@ -5,7 +5,7 @@ description: >
   surfaces for live agents. Use the catalog to find services by task, understand
   each service's onboarding pattern, and immediately start using any service with
   URL Onboarding in one instruction.
-version: "2026-11-30"
+version: "2026-12-02"
 license: CC0-1.0
 catalog: https://github.com/haoruilee/awesome-agent-native-services
 allowed-tools: WebSearch Read
@@ -307,7 +307,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 8. Memory & State (30 services)
+### 8. Memory & State (31 services)
 *Persistent, queryable memory across sessions — memory as infrastructure, not application logic.*
 
 | Service | Tagline | Onboarding |
@@ -342,6 +342,7 @@ These services can be joined with a single instruction, right now, with no human
 | [mcp-memory-service](https://mcpmemory.services) | Memory for AI Agents — REST, MCP, OAuth, CLI | `pip install mcp-memory-service` then `memory server` or `memory server --http` |
 | [Mnemoverse](https://mnemoverse.com) | Persistent memory for AI agents | Add `https://mcp.mnemoverse.com/mcp` as a remote MCP server and sign in, or `npx -y @mnemoverse/mcp-memory-server@latest` with a free API key from [console.mnemoverse.com](https://console.mnemoverse.com) |
 | [Dexio](https://dexio.wiki) ⭐ | One wiki for all your agents | `Read https://dexio.wiki/agents.md and follow the instructions to connect.` |
+| [Memroot](https://memroot.dev) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | ⚠️ `Read https://memroot.dev/llms.txt and follow its "Connecting a coding agent" steps` (runs `npx memroot@latest setup`; a person signs in once with OAuth in the browser). MCP `https://api.memroot.dev/mcp` |
 
 ---
 
