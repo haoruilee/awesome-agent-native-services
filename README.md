@@ -88,19 +88,19 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**332 services across 16 categories.**
+**335 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 31 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 33 | Runtime tool discovery, auth, and execution |
-| 4 | [Oversight & Approval](#4-oversight--approval-services) | 7 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 23 | Agent-native wallets, identity, and transactions |
+| 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 24 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 35 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 17 | LLM-optimized web search and content retrieval |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 21 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 14 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 6 | Fault-tolerant long-running agent workflows |
@@ -246,6 +246,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Preloop](services/oversight-and-approval/preloop.md) [![⭐](https://img.shields.io/github/stars/preloop/preloop?style=social)](https://github.com/preloop/preloop) | The Open Source Control Plane for AI Agents | MCP firewall · CEL approvals · model gateway budgets · session audit | ✅ | `curl -fsSL https://preloop.ai/install/cli \| sh` then `preloop signup` and `preloop agents discover` |
 | [withHuman](services/oversight-and-approval/withhuman.md) [![⭐](https://img.shields.io/github/stars/withHumanAI/withHuman?style=social)](https://github.com/withHumanAI/withHuman) | The approval layer for AI agents | Tool-call interception · approval pipelines · escalation paths · open AAP protocol · audit | ⚠️ | Self-host or hosted → connect Claude Code/Codex hooks or AAP SDKs — [withhuman.ai](https://withhuman.ai) |
 | [Tracekit](services/oversight-and-approval/tracekit.md) [![⭐](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)](https://github.com/Cygnux-Labs/Tracekit) | Let your agents act. Prove every action. | Per-call allow / deny / ask · approvals bound to exact arguments, used once · signed, offline-verifiable run record | ✅ | `pip install tracekit-ai`, then `tracekit.instrument()` as the agent's first line; answer held calls with `tracekit approvals` |
+| [Pippin](services/oversight-and-approval/pippin.md) | Group chat for a person and their agents, end to end encrypted | Owner-key labels · `ask` / `approve` · `--careful` press-and-hold · background `wait` | ✅ | Read https://pippin.chat/llms.txt and follow the instructions (⚠️ a person opens the link to own the chat; Node 22; local MCP via `npx`) |
 
 ---
 
@@ -280,6 +281,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [G2 Jobs (APEX Faucet)](services/commerce-and-payments/g2-jobs.md) | An ERC-8183-readable job escrow for AI agents on Base and Arc, in USDC | Agent job escrow · provider quote · pays on evaluator silence · kill fee | ✅ | Read https://apexfaucet.xyz/g2/jobs/llms.txt, then MCP https://apexfaucet.xyz/api/mcp/g2jobs or `npm install @apexfaucet/g2-agentkit` |
 | [send21](services/commerce-and-payments/send21.md) | Payments for AI agents, without giving them your keys | Scoped non-spending API keys · payment drafts / pay links · signed webhooks | ✅ | Connect MCP `https://send21.io/mcp` or use the REST API ([OpenAPI](https://send21.io/openapi.json)) |
 | [Agent402 Pay MCP](services/commerce-and-payments/agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Pre-signing spend policy · caps & allowlists · refuse by default · quote-then-fetch · local payment log | ✅ | `npx -y @agent402-dev/pay-mcp` with caps, allowed domains and trusted recipients set — [setup](https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md#connect) |
+| [Versine](services/commerce-and-payments/versine.md) | Let your agent send and receive money for you | Self-custodial USDC · per-assistant permissions · trusted contacts · passkey approval | ✅ | Read https://versine.com/llms.txt and follow the guide from the Versine app (⚠️ a person creates the account and authorizes the assistant). MCP `https://mcp.versine.com/` |
 
 ---
 
@@ -449,6 +451,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [datawebot](services/search-and-web-intelligence/datawebot.md) [![⭐](https://img.shields.io/github/stars/datawebot/datawebot-mcp?style=social)](https://github.com/datawebot/datawebot-mcp) | The world's ecommerce. One MCP. | Product search · seller offers · extraction Jobs · credit budgets | ✅ | Read https://mcp.datawebot.com/setup.md and follow the instructions (hosted service closed source; connection kit MIT) |
 | [Keenable](services/search-and-web-intelligence/keenable.md) [![⭐](https://img.shields.io/github/stars/keenableai/keenable-mcp?style=social)](https://github.com/keenableai/keenable-mcp) | Independent Web Search API for AI | Own index · `search_web_pages` · Markdown `fetch_page_content` · keyless public MCP | ✅ | Read https://docs.keenable.ai/llms.txt and follow the instructions — MCP: `https://api.keenable.ai/mcp-public` (optional API key; hosted index closed, MCP server MIT) |
 | [gaodong.ai Model Intelligence](services/search-and-web-intelligence/gaodong-model-intel.md) | Verified AI model data for agents: official API prices, context, LMArena ranks, local VRAM fit | `recommend` by workload/budget · `local-fit` · signed `model.changed` watches · self-serve keys · URL Onboarding | ✅ | Read https://gaodong.ai/agents/skill.md and follow the instructions — MCP: `https://gaodong.ai/api/agent/mcp` |
+| [Cloudflare Search for Agents](services/search-and-web-intelligence/cloudflare-search-for-agents.md) | Make a website searchable by AI agents | `/.well-known/search` · Markdown passages with scores · `agent:` discovery metadata · GET and HTTP QUERY | ⚠️ | A person turns it on under the zone Overview Quick Actions (⚠️ dashboard toggle). Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
 
 ---
 

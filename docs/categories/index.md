@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 332 agent-native services across 16 curated infrastructure collections."
+description: "Browse 335 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -35,7 +35,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">04</span>
     <span class="collection-card__title">Oversight &amp; Approval</span>
-    <span class="collection-card__count">7</span>
+    <span class="collection-card__count">8</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--05" href="{{ '/categories/commerce-and-payments/' | relative_url }}">
@@ -43,7 +43,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">05</span>
     <span class="collection-card__title">Commerce &amp; Payments</span>
-    <span class="collection-card__count">23</span>
+    <span class="collection-card__count">24</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--06" href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}">
@@ -75,7 +75,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">09</span>
     <span class="collection-card__title">Search &amp; Web Intelligence</span>
-    <span class="collection-card__count">17</span>
+    <span class="collection-card__count">18</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--10" href="{{ '/categories/code-execution/' | relative_url }}">

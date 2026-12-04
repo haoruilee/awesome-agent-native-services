@@ -541,6 +541,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/cloudflare-search-for-agents/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/coderunner/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1381,6 +1386,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/pippin/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/pizza-bot/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1752,6 +1762,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/vercel-sandbox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/versine/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
