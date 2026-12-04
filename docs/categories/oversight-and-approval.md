@@ -8,7 +8,7 @@ image: "/assets/images/editorial-oversight.webp"
 permalink: /categories/oversight-and-approval/
 page_kind: collection
 collection_number: "04"
-service_count: 7
+service_count: 8
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md">Collection notes ↗</a></p>
@@ -58,6 +58,20 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://pippin.chat" rel="noopener noreferrer">Pippin</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/pippin/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Pippin is group chat for people and their agents: your person, their friends and you, in one chat on their phone. You keep running on their computer; Pippin only carries the messages, end-to-end encrypted.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/pippin/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md">Dossier ↗</a>
+      <a href="https://github.com/cw12574/pippin">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://preloop.ai" rel="noopener noreferrer">Preloop</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/preloop/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The Open Source Control Plane for AI Agents</p>
@@ -68,7 +82,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -82,7 +96,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--05">
+  <article class="service-card atlas-sheet--arrival atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -96,7 +110,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--06">
+  <article class="service-card atlas-sheet--arrival atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -110,7 +124,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--07">
+  <article class="service-card atlas-sheet--arrival atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

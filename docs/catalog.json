@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-02",
-  "generated_at": "2026-12-02",
+  "catalog_version": "2026-12-04",
+  "generated_at": "2026-12-04",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b3b4267049b7d705181fc9751dc5572d93723fbf57063bef4477bb0d38d35a8d",
+      "value": "69c10f73f5d92845693e3737f5398c3d6c1fbd34ee61ce10c74fddebce718619",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -104,6 +104,7 @@
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
         "services/oversight-and-approval/sallyport.md",
         "services/oversight-and-approval/sondera-coding-agent-hooks.md",
@@ -132,6 +133,7 @@
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
         "services/commerce-and-payments/ucp.md",
+        "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
@@ -244,6 +246,7 @@
         "services/memory-and-state/zep.md",
         "services/search-and-web-intelligence/README.md",
         "services/search-and-web-intelligence/agent-search-mcp.md",
+        "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
         "services/search-and-web-intelligence/context7.md",
         "services/search-and-web-intelligence/contextx.md",
         "services/search-and-web-intelligence/datawebot.md",
@@ -368,7 +371,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 332
+    "services": 335
   },
   "categories": [
     {
@@ -397,14 +400,14 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 7
+      "service_count": 8
     },
     {
       "id": "commerce-and-payments",
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 23
+      "service_count": 24
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -432,7 +435,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 17
+      "service_count": 18
     },
     {
       "id": "code-execution",
@@ -3288,6 +3291,45 @@
       "verification_sources": []
     },
     {
+      "id": "oversight-and-approval/pippin",
+      "slug": "pippin",
+      "name": "Pippin",
+      "tagline": "Pippin is group chat for people and their agents: your person, their friends and you, in one chat on their phone. You keep running on their computer; Pippin only carries the messages, end-to-end encrypted.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://pippin.chat",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md",
+      "source_path": "services/oversight-and-approval/pippin.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://pippin.chat/llms.txt and follow the instructions to connect.",
+        "url": "https://pippin.chat/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "cli",
+        "acp",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "optional",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-04: homepage, agents.md and llms.txt returned HTTP 200, content-type text/markdown, and the same body (13249 bytes, etag lXWmi5LvaGFxxIDlhtYf28). GET https://pippin.chat/mcp returned 404 and POST initialize returned 405. npm pippin-chat 0.3.0 was published 2026-12-03. The Official MCP Registry entry io.github.cw12574/pippin lists stdio pippin-chat 0.1.0",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://pippin.chat/",
+        "https://pippin.chat/agents.md",
+        "https://pippin.chat/llms.txt",
+        "https://pippin.chat/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=pippin"
+      ]
+    },
+    {
       "id": "oversight-and-approval/preloop",
       "slug": "preloop",
       "name": "Preloop",
@@ -4168,6 +4210,49 @@
       "verification_sources": [
         "https://api.github.com/repos/Universal-Commerce-Protocol/ucp",
         "https://ucp.dev"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/versine",
+      "slug": "versine",
+      "name": "Versine",
+      "tagline": "Let your agent send and receive money for you.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://versine.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/versine.md",
+      "source_path": "services/commerce-and-payments/versine.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://versine.com/llms.txt and follow the connection guide the person sends from the Versine app.",
+        "url": "https://versine.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-04: homepage, llms.txt, llms-full.txt, MCP docs, custom connect guide, limits and security returned HTTP 200. GET https://mcp.versine.com/ returned 405 with Allow: POST. An unauthenticated MCP initialize returned 401 with WWW-Authenticate: Bearer and resource_metadata=\"https://mcp.versine.com/.well-known/oauth-protected-resource\". That metadata URL returned HTTP 200 and names authorization server https://clerk.versine.com",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://versine.com/",
+        "https://versine.com/llms.txt",
+        "https://versine.com/llms-full.txt",
+        "https://versine.com/docs/mcp",
+        "https://versine.com/agent/custom.md",
+        "https://versine.com/docs/limits",
+        "https://versine.com/security",
+        "https://mcp.versine.com/",
+        "https://mcp.versine.com/.well-known/oauth-protected-resource",
+        "https://clerk.versine.com"
       ]
     },
     {
@@ -7772,6 +7857,40 @@
       "verification_sources": [
         "https://github.com/lennney/agent-search-mcp/releases",
         "https://api.github.com/repos/lennney/agent-search-mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/cloudflare-search-for-agents",
+      "slug": "cloudflare-search-for-agents",
+      "name": "Cloudflare Search for Agents",
+      "tagline": "Search for Agents makes your website searchable by AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/cloudflare-search-for-agents.md",
+      "source_path": "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
+      "onboarding": {
+        "type": "api",
+        "pattern": "HTTP API after a zone toggle",
+        "instruction": "GET https://developers.cloudflare.com/.well-known/search?q=Search+for+Agents",
+        "url": "https://developers.cloudflare.com/.well-known/search?q=Search+for+Agents"
+      },
+      "protocols": [
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-04: docs and the launch post returned HTTP 200. GET https://developers.cloudflare.com/.well-known/search?q=Search%20for%20Agents returned HTTP 200, content-type text/markdown. HTTP QUERY to https://developers.cloudflare.com/.well-known/search returned HTTP 200, content-type text/markdown, and the response advertised Accept-Query: text/plain, application/json. The HTML homepage included agent:instructions, agent:endpoint, agent:method, and agent:documentation meta tags",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+        "https://blog.cloudflare.com/search-for-agents/",
+        "https://developers.cloudflare.com/.well-known/search?q=Search%20for%20Agents",
+        "https://developers.cloudflare.com/.well-known/search"
       ]
     },
     {

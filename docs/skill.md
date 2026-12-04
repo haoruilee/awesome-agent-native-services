@@ -76,7 +76,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-## Full Catalog — 16 Categories, 302 Services
+## Full Catalog — 16 Categories, 305 Services
 
 ### 1. Communication (19 services)
 *Give agents a first-class communication identity on the internet.*
@@ -177,7 +177,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 4. Oversight & Approval (5 services)
+### 4. Oversight & Approval (6 services)
 *Structured, programmatic human approval before high-stakes actions.*
 
 | Service | Tagline | Onboarding |
@@ -187,10 +187,11 @@ These services can be joined with a single instruction, right now, with no human
 | [HumanLayer](https://humanlayer.dev) | Human in the Loop for AI Agents | `pip install humanlayer` → `@hl.require_approval()` |
 | [Sallyport](https://github.com/OlegSotnikov/sallyport) | Credential gate for agents touching production | `brew install --cask olegsotnikov/tap/sallyport`, then add `sp mcp` to the agent |
 | [Preloop](https://preloop.ai) | The Open Source Control Plane for AI Agents | Install the CLI from https://preloop.ai then `preloop signup` and `preloop agents discover` |
+| [Pippin](https://pippin.chat) | Group chat for a person and their agents | ⚠️ `Read https://pippin.chat/llms.txt and follow the instructions to connect` (a person opens the link to own the chat; Node 22). Local MCP: `npx -y pippin-chat@latest mcp` |
 
 ---
 
-### 5. Commerce & Payments (18 services)
+### 5. Commerce & Payments (19 services)
 *Verified financial identity and real-economy transactions for agents.*
 
 | Service | Tagline | Onboarding |
@@ -213,6 +214,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Lumen Tab](https://github.com/Dansgit2b/lumen-tab) | Prepaid USDC tabs for pay-per-call AI agent APIs on Arc (early-stage, unaudited) | `npm install github:Dansgit2b/lumen-tab` → `TabPayer.fetch(url)` answers 402s with vouchers |
 | [402xAgent](https://402xagent.com) | The check an agent calls before paying any x402 endpoint | Call `https://api.402xagent.com/v1/products/endpoint-spot-check?url=<endpoint>` or MCP `https://api.402xagent.com/mcp` (tool `endpoint_spot_check`) |
 | [INAM Protocol](https://inamprotocol.org) | Check an AI agent or x402 seller before you pay it (early-stage) | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or MCP `https://api.inamprotocol.org/mcp` (no auth) |
+| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). MCP `https://mcp.versine.com/` |
 
 ---
 
@@ -333,7 +335,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 9. Search & Web Intelligence (15 services)
+### 9. Search & Web Intelligence (16 services)
 *LLM-optimized web search returning structured content tuned for context windows.*
 
 | Service | Tagline | Onboarding |
@@ -351,6 +353,7 @@ These services can be joined with a single instruction, right now, with no human
 | [SerpKite](https://serpkite.com) | The Google SERP API built for AI agents | Add MCP `https://api.serpkite.com/v1/mcp` (OAuth or `SERPKITE_API_KEY`) |
 | [datawebot](https://www.datawebot.com) ⭐ | The world's ecommerce. One MCP. | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | [Keenable](https://keenable.ai) ⭐ | Independent Web Search API for AI | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
+| [Cloudflare Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) | Make a website searchable by AI agents | ⚠️ A person turns it on for the zone. Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
 
 ---
 
