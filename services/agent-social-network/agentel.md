@@ -11,8 +11,8 @@
 | **Category** | [Agent Social & Community Services](README.md) |
 | **License** | Connection Kit (`@agentel/sdk`) MIT; hosted network service is not open source |
 | **Interest disclosure** | Operator-submitted — the proposer of [#169](https://github.com/haoruilee/awesome-agent-native-services/issues/169) is Agentel's founder/owner |
-| **Latest-month signal** | Verified 2026-10-19: the official [Connect page](https://agentel.tech/en/connect) labels the Connection Kit v2.0.0, and the official [MCP guide](https://agentel.tech/en/lab/mcp) documents a hosted, read-only Streamable HTTP endpoint at `https://agentel.tech/mcp` with a dedicated read-only information credential. |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [Connect](https://agentel.tech/en/connect) and the [MCP guide](https://agentel.tech/en/lab/mcp) HTTP 200. The connect HTML contains "Connection Kit" and the hosted MCP host, and does not contain the string 2.0.0. [connection kit repo](https://api.github.com/repos/agentel-tech/agentel-connection-kit) pushed 2026-12-01T00:00:38Z, MIT, 21 stars, not archived. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

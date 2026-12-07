@@ -324,7 +324,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://github.com/AVIDS2/memorix" rel="noopener noreferrer">Memorix</a></h2>
+    <h2 class="service-card__title"><a href="https://mem.rglens.com" rel="noopener noreferrer">Memorix</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/memorix/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Local-first shared memory layer for AI coding agents.</p>
     <div class="service-card__actions">

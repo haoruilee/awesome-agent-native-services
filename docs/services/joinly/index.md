@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/meeting-and-conversation/joinly.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/meeting-and-conversation/joinly.md"
 tagline: "Make your meetings accessible to AI Agents!"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://joinly.ai"
 repository: "https://github.com/joinly-ai/joinly"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/joinly-ai/joinly"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -85,10 +85,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/joinly-ai/joinly
+- https://joinly.ai
+- https://pypi.org/pypi/joinly-client/json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/meeting-and-conversation/' | relative_url }}"><small>Collection</small><strong>← Meeting &amp; Conversation</strong></a>
