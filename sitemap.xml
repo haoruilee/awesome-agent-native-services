@@ -636,6 +636,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/creativeclaw/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/crosswalk/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -766,6 +771,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/forma/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/framelink-figma-mcp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -852,6 +862,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/hyperbrowser/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/hyperframes/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

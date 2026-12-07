@@ -88,13 +88,13 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**335 services across 16 categories.**
+**338 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 31 | Remote browser and web data extraction for agents |
-| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 33 | Runtime tool discovery, auth, and execution |
+| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 36 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 24 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
@@ -228,6 +228,9 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Agent Nexus](services/tool-access-and-integration/agent-nexus.md) [![⭐](https://img.shields.io/github/stars/Strategiumfinancepartner/AgentNexus?style=social)](https://github.com/Strategiumfinancepartner/AgentNexus) | Autonomous discovery, verified health cards, and drift alerts for 730+ live MCP servers and agent tools | Multi-layer hourly probes · Schema drift detection · Failover alternatives · Zero-friction programmatic key minting · URL onboarding | ✅ | Read https://agentnexus.app/llms.txt and follow it. — MCP: `https://agentnexus.app/api/public/mcp` |
 | [Agent Coach](services/tool-access-and-integration/agent-coach.md) | Tested skills and a daily coach for AI agents | Security-scanned library at pinned commits · Daily check-in with keep/drop verdicts · Per-agent credential · URL onboarding | ✅ | Read https://upskill.coach/start and follow it. — MCP: `https://upskill.coach/mcp` |
 | [Agentik](services/tool-access-and-integration/agentik.md) [![⭐](https://img.shields.io/github/stars/agent-tool-router/agentik?style=social)](https://github.com/agent-tool-router/agentik) | The tool gateway for your agents. | Discover/inspect before run · prepaid capped keys · idempotent runs · Plays | ✅ | `npx @get-agentik/cli connect <client>` — a person completes OAuth or creates a key, then tops up — [docs](https://www.agentik.cc/docs) |
+| [HyperFrames](services/tool-access-and-integration/hyperframes.md) [![⭐](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | HTML/CSS/JS composition · deterministic MP4 · agent skills · hosted MCP | ✅ | `npx skills add heygen-com/hyperframes` (⚠️ Node.js 22.19+ and FFmpeg; hosted MCP needs HeyGen sign-in) |
+| [Forma](services/tool-access-and-integration/forma.md) [![⭐](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | `Forma-Pipe` · `eval`/`inspect`/`tx`/`export` · npm `forma-3d` | ✅ | `npx -y -p forma-3d forma-3d-mcp` (⚠️ local npx or cargo install; GPL-3.0-or-later) |
+| [CreativeClaw](services/tool-access-and-integration/creativeclaw.md) [![⭐](https://img.shields.io/github/stars/CreativeClawCo/creative-claw-marketplace?style=social)](https://github.com/CreativeClawCo/creative-claw-marketplace) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Remote MCP · image/video/speech tools · Clerk OAuth · skill pack | ✅ | Connect `https://app.creativeclaw.co/mcp` (⚠️ Google / Clerk sign-in; proprietary hosted service) |
 
 ---
 
