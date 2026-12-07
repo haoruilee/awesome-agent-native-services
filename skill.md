@@ -5,7 +5,7 @@ description: >
   surfaces for live agents. Use the catalog to find services by task, understand
   each service's onboarding pattern, and immediately start using any service with
   URL Onboarding in one instruction.
-version: "2026-12-04"
+version: "2026-12-06"
 license: CC0-1.0
 catalog: https://github.com/haoruilee/awesome-agent-native-services
 allowed-tools: WebSearch Read
@@ -285,11 +285,12 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 7. Agent Harnesses & Operator Surfaces (16 services)
+### 7. Agent Harnesses & Operator Surfaces (17 services)
 *Durable agent-loop control, multi-agent orchestration, and live operator surfaces tied to concrete sessions.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Factory](https://oyafactory.com/) | It’s 2026. Still shipping with one agent? | ⚠️ [Install the desktop app](https://github.com/OyadotAI/keel-releases/releases/latest) |
 | [oh-my-codex (OMX)](https://oh-my-codex.dev) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | `npm install -g oh-my-codex` → `omx setup --scope project --merge-agents` → `omx doctor` |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | `npx ruflo@latest init --codex` |
 | [QM](https://qm.ycombinator.com) | Multiplayer agent harness for work | `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <fly-or-aws>` |
