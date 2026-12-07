@@ -59,6 +59,7 @@ Agent-native memory services solve this by providing:
 | [Zambo](zambo.md) [![⭐](https://img.shields.io/github/stars/zambodotdev/zambo-mcp?style=social)](https://github.com/zambodotdev/zambo-mcp) | Give your AI hands, memory, and proof. | Remote MCP (Streamable HTTP), handover sessions, cross-AI memory, per-call receipts | ✅ |
 | [Loom](loom.md) [![⭐](https://img.shields.io/github/stars/ClickHouse/loom?style=social)](https://github.com/ClickHouse/loom) | Shared memory, document search and code intelligence for AI agents. | Transcript extraction, conflict policies, semantic recall, shared namespaces, HTTP MCP and SDKs | ✅ |
 | [Memroot](memroot.md) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | Remote MCP (Streamable HTTP, OAuth), `memroot` CLI, plugin hooks for Claude Code, Codex, Grok and Antigravity CLI | ✅ |
+| [ValorBrain](valorbrain.md) [![⭐](https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social)](https://github.com/ValorBrain/valorbrain-cli) | Shared memory for people and AI agents | Remote MCP (Bearer or OAuth), stdio MCP bridge, CLI, REST API, per-harness hooks | ✅ |
 
 
 

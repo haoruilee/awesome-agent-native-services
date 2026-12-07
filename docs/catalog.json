@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8ac4013ef343721ca1625f3cf3f2b6277140ea2f92945af2f35ee14a4d2ec9cb",
+      "value": "528452df5a9105adfab0d19a4ceeeea50cf129f51556014cdcf7267136edbe1e",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -246,6 +246,7 @@
         "services/memory-and-state/recall.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
+        "services/memory-and-state/valorbrain.md",
         "services/memory-and-state/zambo.md",
         "services/memory-and-state/zep.md",
         "services/search-and-web-intelligence/README.md",
@@ -376,7 +377,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 340
+    "services": 341
   },
   "categories": [
     {
@@ -433,7 +434,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 35
+      "service_count": 36
     },
     {
       "id": "search-and-web-intelligence",
@@ -7934,6 +7935,50 @@
       "verification_sources": [
         "https://github.com/TencentCloud/TencentDB-Agent-Memory/releases",
         "https://api.github.com/repos/TencentCloud/TencentDB-Agent-Memory"
+      ]
+    },
+    {
+      "id": "memory-and-state/valorbrain",
+      "slug": "valorbrain",
+      "name": "ValorBrain",
+      "tagline": "Shared memory for people and AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://valorbrain.si",
+      "repository": "https://github.com/ValorBrain/valorbrain-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/valorbrain.md",
+      "source_path": "services/memory-and-state/valorbrain.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ — with two disclosures the page requires of the agent:",
+        "instruction": "Read https://valorbrain.si/connect.md and follow the instructions",
+        "url": "https://valorbrain.si/connect.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-07: homepage, connect.md, llms.txt, pricing.md, security.md, docs and the credential matrix returned HTTP 200. An unauthenticated MCP initialize POST to https://mcpbrain.valor.digital/mcp returned 401 with WWW-Authenticate: Bearer realm=\"ValorBrain MCP\", scope=\"read write\", resource_metadata=\"https://mcpbrain.valor.digital/.well-known/oauth-protected-resource\". npm @valorbrain/cli latest 0.2.3 (MIT), @valorbrain/connect latest 0.15.0",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://valorbrain.si",
+        "https://valorbrain.si/connect.md",
+        "https://valorbrain.si/llms.txt",
+        "https://valorbrain.si/pricing.md",
+        "https://valorbrain.si/security.md",
+        "https://docs.valorbrain.com.br",
+        "https://valorbrain-api.valor.digital/.well-known/valorbrain-credentials.json",
+        "https://mcpbrain.valor.digital/mcp",
+        "https://mcpbrain.valor.digital/.well-known/oauth-protected-resource"
       ]
     },
     {
