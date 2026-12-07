@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "69c10f73f5d92845693e3737f5398c3d6c1fbd34ee61ce10c74fddebce718619",
+      "value": "ee3ad5eca140de0527b3a860a802e078699b67a3a2321066599d7e5c226798f7",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -80,10 +80,13 @@
         "services/tool-access-and-integration/composio.md",
         "services/tool-access-and-integration/contextforge.md",
         "services/tool-access-and-integration/corpusiq.md",
+        "services/tool-access-and-integration/creativeclaw.md",
+        "services/tool-access-and-integration/forma.md",
         "services/tool-access-and-integration/framelink-figma-mcp.md",
         "services/tool-access-and-integration/github-mcp-server.md",
         "services/tool-access-and-integration/google-mcp-toolbox.md",
         "services/tool-access-and-integration/greyridge-x402-tools.md",
+        "services/tool-access-and-integration/hyperframes.md",
         "services/tool-access-and-integration/mcp-gateway-registry.md",
         "services/tool-access-and-integration/mcpgateway.md",
         "services/tool-access-and-integration/mcphub.md",
@@ -371,7 +374,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 335
+    "services": 338
   },
   "categories": [
     {
@@ -393,7 +396,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 33
+      "service_count": 36
     },
     {
       "id": "oversight-and-approval",
@@ -2544,6 +2547,81 @@
       ]
     },
     {
+      "id": "tool-access-and-integration/creativeclaw",
+      "slug": "creativeclaw",
+      "name": "CreativeClaw",
+      "tagline": "The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://creativeclaw.co/",
+      "repository": "https://github.com/CreativeClawCo/creative-claw-marketplace",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/creativeclaw.md",
+      "source_path": "services/tool-access-and-integration/creativeclaw.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP",
+        "instruction": "https://app.creativeclaw.co/mcp",
+        "url": "https://app.creativeclaw.co/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://creativeclaw.co/ HTTP 200; https://creativeclaw.co/llms.txt HTTP 200 (tagline above); https://creativeclaw.co/developers/ HTTP 200; GET https://app.creativeclaw.co/mcp HTTP 405; POST initialize HTTP 401 Unauthorized; https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp HTTP 200 with authorization server https://clerk.creativeclaw.co ; https://github.com/CreativeClawCo/creative-claw-marketplace HTTP 200",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://creativeclaw.co/",
+        "https://creativeclaw.co/llms.txt",
+        "https://creativeclaw.co/developers/",
+        "https://app.creativeclaw.co/mcp",
+        "https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp",
+        "https://clerk.creativeclaw.co",
+        "https://github.com/CreativeClawCo/creative-claw-marketplace"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/forma",
+      "slug": "forma",
+      "name": "Forma",
+      "tagline": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://github.com/wrong-nebula/forma",
+      "repository": "https://github.com/wrong-nebula/forma",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/forma.md",
+      "source_path": "services/tool-access-and-integration/forma.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP",
+        "instruction": "npx -y -p forma-3d forma-3d-mcp",
+        "url": "https://github.com/wrong-nebula/forma"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://github.com/wrong-nebula/forma HTTP 200; https://github.com/wrong-nebula/forma/blob/main/AGENTS.md HTTP 200; README title line is the tagline above; README license line states GPL-3.0-or-later; https://api.github.com/repos/wrong-nebula/forma returns license SPDX GPL-3.0. No separate marketing site is listed",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://github.com/wrong-nebula/forma",
+        "https://github.com/wrong-nebula/forma/blob/main/AGENTS.md",
+        "https://api.github.com/repos/wrong-nebula/forma"
+      ]
+    },
+    {
       "id": "tool-access-and-integration/framelink-figma-mcp",
       "slug": "framelink-figma-mcp",
       "name": "Framelink MCP for Figma",
@@ -2665,6 +2743,44 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "tool-access-and-integration/hyperframes",
+      "slug": "hyperframes",
+      "name": "HyperFrames",
+      "tagline": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://hyperframes.heygen.com/",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/hyperframes.md",
+      "source_path": "services/tool-access-and-integration/hyperframes.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "Agent Skill, then local render or the hosted connector",
+        "instruction": "npx skills add heygen-com/hyperframes",
+        "url": "https://mcp.heygen.com/mcp/hyperframes/"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://hyperframes.heygen.com/ HTTP 200; https://hyperframes.heygen.com/llms.txt HTTP 200; https://github.com/heygen-com/hyperframes HTTP 200 (public, Apache-2.0); https://hyperframes.heygen.com/guides/mcp.md HTTP 200 names production MCP https://mcp.heygen.com/mcp/hyperframes/ ; POST that endpoint without a bearer token returned HTTP 401 Bearer token required; resource metadata https://mcp.heygen.com/.well-known/oauth-protected-resource/mcp/hyperframes HTTP 200",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://hyperframes.heygen.com/",
+        "https://hyperframes.heygen.com/llms.txt",
+        "https://github.com/heygen-com/hyperframes",
+        "https://hyperframes.heygen.com/guides/mcp.md",
+        "https://mcp.heygen.com/mcp/hyperframes/",
+        "https://mcp.heygen.com/.well-known/oauth-protected-resource/mcp/hyperframes"
+      ]
     },
     {
       "id": "tool-access-and-integration/mcp-gateway-registry",

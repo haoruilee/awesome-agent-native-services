@@ -142,7 +142,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 3. Tool Access & Integration (27 services)
+### 3. Tool Access & Integration (30 services)
 *Runtime tool discovery, auth, and execution without human pre-configuration.*
 
 | Service | Tagline | Onboarding |
@@ -174,6 +174,9 @@ These services can be joined with a single instruction, right now, with no human
 | [Scalekit](https://www.scalekit.com) | Connect your agents to any tool. Authenticated, scoped, and logged. | `npx skills add scalekit-inc/authstack --skill integrate-agentkit`, or `pip install scalekit-sdk-python` and follow the [quickstart](https://docs.scalekit.com/agentkit/quickstart/) |
 | [CorpusIQ](https://www.corpusiq.io) | Accelerate your business. All your tools in one place. | `claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp` — [developers](https://www.corpusiq.io/developers). Server source is private |
 | [Agent Coach](https://upskill.coach) ⭐ | Tested skills and a daily coach for AI agents | `Read https://upskill.coach/start and follow it.` |
+| [HyperFrames](https://hyperframes.heygen.com/) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | `npx skills add heygen-com/hyperframes` (⚠️ Node.js 22.19+ and FFmpeg; hosted MCP needs HeyGen sign-in) — [MCP guide](https://hyperframes.heygen.com/guides/mcp.md) |
+| [Forma](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | `npx -y -p forma-3d forma-3d-mcp` (⚠️ local npx or cargo; GPL-3.0-or-later) — [AGENTS.md](https://github.com/wrong-nebula/forma/blob/main/AGENTS.md) |
+| [CreativeClaw](https://creativeclaw.co/) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Connect `https://app.creativeclaw.co/mcp` (⚠️ Google / Clerk sign-in; proprietary). Skill pack: `npx skills add CreativeClawCo/creative-claw-marketplace` |
 
 ---
 

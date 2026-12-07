@@ -49,6 +49,9 @@ Agent-native tool access services solve all three problems with primitives that 
 | [Agent Coach](agent-coach.md) | Tested skills and a daily coach for AI agents | URL onboarding (`/start`), REST, OpenAPI, remote MCP | ✅ |
 | [CorpusIQ](corpusiq.md) [![⭐](https://img.shields.io/github/stars/CorpusIQ/corpusiq-docs?style=social)](https://github.com/CorpusIQ/corpusiq-docs) | Accelerate your business. All your tools in one place. | Hosted Streamable HTTP MCP · OAuth device flow · OpenAPI 3.1 · llms.txt | ✅ |
 | [Agentik](agentik.md) [![⭐](https://img.shields.io/github/stars/agent-tool-router/agentik?style=social)](https://github.com/agent-tool-router/agentik) | The tool gateway for your agents. | Remote MCP · REST/OpenAPI · CLI · TypeScript SDK | ✅ |
+| [HyperFrames](hyperframes.md) [![⭐](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | HTML/CSS/JS to deterministic MP4 · agent skills · hosted MCP | ✅ |
+| [Forma](forma.md) [![⭐](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | Local stdio MCP · `eval`/`inspect`/`tx`/`export` · CLI · WASM | ✅ |
+| [CreativeClaw](creativeclaw.md) [![⭐](https://img.shields.io/github/stars/CreativeClawCo/creative-claw-marketplace?style=social)](https://github.com/CreativeClawCo/creative-claw-marketplace) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Remote MCP (Clerk OAuth) · image/video/speech tools · skill pack | ✅ |
 
 
 
