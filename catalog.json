@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-04",
-  "generated_at": "2026-12-04",
+  "catalog_version": "2026-12-06",
+  "generated_at": "2026-12-06",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "69c10f73f5d92845693e3737f5398c3d6c1fbd34ee61ce10c74fddebce718619",
+      "value": "b6866d7ff4c6feb6ac37fd4101ac03bce101bf18f0b836cf66bd736312f4812d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -62,6 +62,7 @@
         "services/browser-and-web-execution/obscura.md",
         "services/browser-and-web-execution/olostep.md",
         "services/browser-and-web-execution/opencli.md",
+        "services/browser-and-web-execution/oya-browser.md",
         "services/browser-and-web-execution/playwright-mcp.md",
         "services/browser-and-web-execution/skyvern.md",
         "services/browser-and-web-execution/stealth-browser-mcp.md",
@@ -371,7 +372,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 335
+    "services": 336
   },
   "categories": [
     {
@@ -386,7 +387,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 31
+      "service_count": 32
     },
     {
       "id": "tool-access-and-integration",
@@ -1960,6 +1961,40 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/oya-browser",
+      "slug": "oya-browser",
+      "name": "Oya Browser",
+      "tagline": "Oya completes one payer portal case. You keep the steps as code.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://oyabrowser.com/",
+      "repository": "https://github.com/OyadotAI/oya-browser",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md",
+      "source_path": "services/browser-and-web-execution/oya-browser.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Desktop or cloud MCP",
+        "instruction": "On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex).",
+        "url": "https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-06",
+      "verification_sources": [
+        "https://github.com/OyadotAI/oya-browser"
+      ]
     },
     {
       "id": "browser-and-web-execution/playwright-mcp",
