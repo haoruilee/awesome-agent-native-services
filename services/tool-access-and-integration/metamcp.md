@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-06-22 ([repo metadata](https://api.github.com/repos/metatool-ai/metamcp)) — quieter than MCPHub/ContextForge; default branch `ai-dev`. README still notes maintenance delay while merging PRs; repo public, not archived, docs live as of 2026-10-20. Still admitted: MIT + clear MCP aggregator/gateway OSS not already listed |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/metatool-ai/metamcp) reports archived=true, default branch `ai-dev`, last push 2026-11-12T03:16:39Z, MIT, 2759 stars. [docs.metamcp.com](https://docs.metamcp.com) HTTP 200. README still describes the MCP aggregator. The archive flag is a git state; the docs host still answers, so this listing stays. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -28,7 +28,7 @@ Docs H1 area (live 2026-09-04): **“MetaMCP Documentation”** with tagline **�
 
 https://github.com/metatool-ai/metamcp
 
-README title (live 2026-09-04): **“MetaMCP (MCP Aggregator, Orchestrator, Middleware, Gateway in one docker)”**
+Checked 2026-12-07: the GitHub API reports this repository archived (`archived=true`), default branch `ai-dev`, last push 2026-11-12. The README title is still **“MetaMCP (MCP Aggregator, Orchestrator, Middleware, Gateway in one docker)”** and the README still links the docs host, which returned HTTP 200. The README also names a community-maintained fork. An archived git repository is not treated here as an ended docs host while that host answers.
 
 GitHub description matches that tagline exactly. Body: “MetaMCP is a MCP proxy that lets you dynamically aggregate MCP servers into a unified MCP server, and apply middlewares. MetaMCP itself is a MCP server so it can be easily plugged into ANY MCP clients.”
 

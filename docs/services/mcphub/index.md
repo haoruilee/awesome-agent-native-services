@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/mcphub.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/mcphub.md"
 tagline: "One gateway for all your MCP servers"
-verified_at: "2026-10-19"
+verified_at: "2026-12-07"
 website: "https://www.mcphub.app"
 repository: "https://github.com/samanhappy/mcphub"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/samanhappy/mcphub"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -87,10 +87,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/samanhappy/mcphub
+- https://www.mcphub.app
+- https://docs.mcphub.app/
 - https://demo.mcphub.app/
 
 <nav class="service-page__nav" aria-label="Service placement">

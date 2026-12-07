@@ -185,7 +185,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://github.com/deeplethe/sandstorm" rel="noopener noreferrer">forkd</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/forkd/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A microVM sandbox runtime for AI agent fan-out.</p>
+    <p class="service-card__tagline">One machine, thousands of sandboxes.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/forkd/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/forkd.md">Dossier ↗</a>

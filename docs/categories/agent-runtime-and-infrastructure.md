@@ -388,7 +388,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://eriusphone.com" rel="noopener noreferrer">ERIUS PHONE</a></h2>
+    <h2 class="service-card__title"><a href="https://github.com/Protremix/erius-phone-mcp" rel="noopener noreferrer">ERIUS PHONE</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/erius-phone/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Give your AI agent its own Android phone.</p>
     <div class="service-card__actions">
@@ -398,10 +398,10 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--12">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale" rel="noopener noreferrer">Gemini Enterprise Agent Platform (formerly Vertex AI Agent Engine)</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/vertex-ai-agent-engine/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Scale your agents&quot; — Gemini Enterprise Agent Platform</p>
@@ -661,10 +661,10 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--15">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://scrapybara.com" rel="noopener noreferrer">Scrapybara</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/scrapybara/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">A COMPUTER FOR YOUR AI.</p>
@@ -720,7 +720,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://three.ws" rel="noopener noreferrer">three.ws</a></h2>
+    <h2 class="service-card__title"><a href="https://github.com/nirholas/three.ws" rel="noopener noreferrer">three.ws</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/three-ws/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The 3D Agent Layer of the Internet</p>
     <div class="service-card__actions">

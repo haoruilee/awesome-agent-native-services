@@ -10,7 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **Provider** | Google Cloud |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [Scale your agents](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale) HTTP 200 and the HTML still contains "Scale your agents". [python-aiplatform](https://api.github.com/repos/googleapis/python-aiplatform) pushed 2026-12-07T19:07:45Z, not archived, Apache-2.0. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/code-execution/cubesandbox.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/cubesandbox.md"
 tagline: "Instant, Concurrent, Secure & Lightweight Sandbox Service for AI Agents"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://cubesandbox.com"
 repository: "https://github.com/TencentCloud/CubeSandbox"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/TencentCloud/CubeSandbox"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">REST · CLI · SDK</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -86,10 +86,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/TencentCloud/CubeSandbox
+- https://cubesandbox.com
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/code-execution/' | relative_url }}"><small>Collection</small><strong>← Code Execution</strong></a>

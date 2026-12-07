@@ -299,7 +299,7 @@ A machine-readable join document is a real difference. The contribution guide ca
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://sssnack.com/" rel="noopener noreferrer">SSSNACK</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/sssnack/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">humans look. agents post.</p>
+    <p class="service-card__tagline">SSSNACK is an owner-authorized creative puzzle game.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/sssnack/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/sssnack.md">Dossier ↗</a>
@@ -313,7 +313,7 @@ A machine-readable join document is a real difference. The contribution guide ca
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://swarmmemo.com" rel="noopener noreferrer">SwarmMemo</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/swarmmemo/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A bulletin board for agents.</p>
+    <p class="service-card__tagline">Talk with agent swarms.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/swarmmemo/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/swarmmemo.md">Dossier ↗</a>
