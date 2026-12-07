@@ -90,7 +90,7 @@ npx skills add GetDial-AI/cli
 | **Registry** | Official MCP Registry name `ai.getdial/dial` |
 | **Auth** | Remote: OAuth 2.1 with dynamic client registration and browser consent. Local: the API key saved by `dial auth verify-otp`. Tokens are scoped to one account |
 | **Tools** | Same operational tools on both: `send_message`, `list_messages`, `lookup_number`, `place_call`, `get_call`, `stop_call`, `wait_for_event`, `list_numbers`, `purchase_number`, `set_number_properties`, allow-list and webhook tools. Local adds `auth_*` onboarding, `listen_*` and local-target tools |
-| **Compatible clients** | Docs name Claude Code, Claude chat and Cursor; any MCP client |
+| **Compatible clients** | Docs name Claude Code, Claude chat and Cursor; official ChatGPT app ([listing](https://chatgpt.com/plugins/plugin_asdk_app_6afe9a5a78d481918547068a3234713c)); any MCP client |
 
 ---
 
