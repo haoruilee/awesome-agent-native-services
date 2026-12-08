@@ -1546,6 +1546,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/sandbase-sandbox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/sandboxer/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

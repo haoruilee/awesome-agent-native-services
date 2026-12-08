@@ -41,6 +41,7 @@ Agent-native code execution services solve this with:
 | [Buddy Sandboxes](buddy-sandboxes.md) | Persistent Linux VMs for AI-generated code and agents | MCP (OAuth or token), TypeScript SDK, REST API, `bdy` CLI, in-sandbox `this` command, Agent Skill | ✅ |
 | [ParallelSandbox](parallelsandbox.md) | A row of in-progress test builds of your app. | MCP (Streamable HTTP, OAuth), MIT stdio adapter, REST API, browser log SDK, Agent Skill | ✅ |
 | [Sandboxer](sandboxer.md) | The agent swarm platform | MCP (Streamable HTTP, OAuth or API key), stdio adapter, REST API (OpenAPI), TypeScript/Python SDKs, `sbx` CLI | ✅ |
+| [SandBase Sandbox](sandbase-sandbox.md) | A dedicated sandbox for every agent run. | E2B SDK 2.51.0, Sandbox API, Console | ⚠️ |
 
 
 ---
