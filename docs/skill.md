@@ -360,7 +360,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 10. Code Execution (20 services)
+### 10. Code Execution (21 services)
 *Secure isolated runtimes for AI-generated code with LLM-formatted output.*
 
 | Service | Tagline | Onboarding |
@@ -385,6 +385,7 @@ These services can be joined with a single instruction, right now, with no human
 | [ParallelPreview](https://parallelpreview.com/en/) | A row of versions to use. | `Read https://parallelpreview.com/skill/SKILL.md and follow the instructions to install the skill and connect` (a person completes OAuth in the browser once) |
 | [Sandboxer](https://sandboxer.com) | The agent swarm platform | `Read https://sandboxer.com/docs/mcp.md and follow the agent setup steps` (a person signs in with OAuth or creates an API key once) |
 | [SandBase Sandbox](https://www.sandbase.ai/sandbox) | A dedicated sandbox for every agent run. | ⚠️ Follow https://www.sandbase.ai/docs/sandbox/quickstart (`e2b==2.51.0` and a SandBase API key). Not a one-sentence join |
+| [kosa8](https://kosa8.com) | Zero Trust cybersecurity infrastructure for AI agents | `Read https://kosa8.com/AGENTS.md and follow the instructions` (a keyless trial runs code at once; a person approves the device sign-in or creates an API key for a full account) |
 
 ---
 
