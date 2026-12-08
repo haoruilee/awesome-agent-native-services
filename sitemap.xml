@@ -766,6 +766,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/fmf-tools/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/forkd/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

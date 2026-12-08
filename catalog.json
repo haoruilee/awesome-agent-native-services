@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "5724c0b95c08048f12accd44f40817f3107295c4a23ba5607ddcadd509510015",
+      "value": "446e795b0d27d78f1287a0d66e75d8d59472df7d1b7a436e69613397a2007f54",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -81,6 +81,7 @@
         "services/tool-access-and-integration/contextforge.md",
         "services/tool-access-and-integration/corpusiq.md",
         "services/tool-access-and-integration/creativeclaw.md",
+        "services/tool-access-and-integration/fmf-tools.md",
         "services/tool-access-and-integration/forma.md",
         "services/tool-access-and-integration/framelink-figma-mcp.md",
         "services/tool-access-and-integration/github-mcp-server.md",
@@ -375,7 +376,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 339
+    "services": 340
   },
   "categories": [
     {
@@ -397,7 +398,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 36
+      "service_count": 37
     },
     {
       "id": "oversight-and-approval",
@@ -2584,6 +2585,46 @@
         "https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp",
         "https://clerk.creativeclaw.co",
         "https://github.com/CreativeClawCo/creative-claw-marketplace"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/fmf-tools",
+      "slug": "fmf-tools",
+      "name": "FMF Tools",
+      "tagline": "Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://tools.fmf-x402.workers.dev",
+      "repository": "https://github.com/GeminiGeorge22/fmf-tools",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/fmf-tools.md",
+      "source_path": "services/tool-access-and-integration/fmf-tools.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://tools.fmf-x402.workers.dev/llms.txt and follow the instructions",
+        "url": "https://tools.fmf-x402.workers.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-07: homepage, llms.txt, docs and OpenAPI all HTTP 200. An unpaid POST https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup returned HTTP 402 with an x402 offer of $0.00125 (USDC on Base) and an MPP offer of $0.00125 (Tempo)",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://tools.fmf-x402.workers.dev",
+        "https://tools.fmf-x402.workers.dev/llms.txt",
+        "https://tools.fmf-x402.workers.dev/docs",
+        "https://tools.fmf-x402.workers.dev/openapi.json",
+        "https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup"
       ]
     },
     {
