@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "528452df5a9105adfab0d19a4ceeeea50cf129f51556014cdcf7267136edbe1e",
+      "value": "f728d82907b98457b9c13ebce7f8ba52e7747e16eea33fca71dcae011dcf0127",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -124,6 +124,7 @@
         "services/commerce-and-payments/coinbase-x402.md",
         "services/commerce-and-payments/cymetica-ai.md",
         "services/commerce-and-payments/g2-jobs.md",
+        "services/commerce-and-payments/imba-wallet.md",
         "services/commerce-and-payments/inam-protocol.md",
         "services/commerce-and-payments/lumen-tab.md",
         "services/commerce-and-payments/mpp.md",
@@ -377,7 +378,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 341
+    "services": 342
   },
   "categories": [
     {
@@ -413,7 +414,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 24
+      "service_count": 25
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -3931,6 +3932,47 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/imba-wallet",
+      "slug": "imba-wallet",
+      "name": "IMBA Wallet (Agent API & MCP)",
+      "tagline": "IMBA Agent API: prepaid USDT catalog for autonomous agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://imbawallet.com/",
+      "repository": "https://github.com/IMBAwallet/agent-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/imba-wallet.md",
+      "source_path": "services/commerce-and-payments/imba-wallet.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ — permissionless Ed25519 agent self-registration.",
+        "instruction": "Read https://imbawallet.com/llms-agent.txt and follow the instructions",
+        "url": "https://imbawallet.com/llms-agent.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-08: agent llms.txt, OpenAPI 3.0.3, discovery manifest, and agent docs returned HTTP 200. Hosted Streamable HTTP initialize returned HTTP 200 on both https://imbawallet.com/mcp/docs (com.imbawallet/agent-docs 0.1.5, keyless read-only tools) and https://imbawallet.com/mcp/spend (com.imbawallet/agent 0.1.5). npm packages @imba_wallet/agent-mcp-docs 0.1.5 and @imba_wallet/agent-mcp 0.1.4 and MIT repo IMBAwallet/agent-mcp are live.",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://imbawallet.com/llms-agent.txt",
+        "https://imbawallet.com/openapi/agent.json",
+        "https://imbawallet.com/.well-known/imba-agent.json",
+        "https://api-docs.imbawallet.com/agent",
+        "https://imbawallet.com/mcp/docs",
+        "https://imbawallet.com/mcp/spend"
+      ]
     },
     {
       "id": "commerce-and-payments/inam-protocol",
