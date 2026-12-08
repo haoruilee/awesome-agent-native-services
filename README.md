@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**341 services across 16 categories.**
+**342 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 31 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 37 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 24 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 25 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 36 | Persistent agent memory across sessions |
@@ -286,6 +286,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [send21](services/commerce-and-payments/send21.md) | Payments for AI agents, without giving them your keys | Scoped non-spending API keys · payment drafts / pay links · signed webhooks | ✅ | Connect MCP `https://send21.io/mcp` or use the REST API ([OpenAPI](https://send21.io/openapi.json)) |
 | [Agent402 Pay MCP](services/commerce-and-payments/agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Pre-signing spend policy · caps & allowlists · refuse by default · quote-then-fetch · local payment log | ✅ | `npx -y @agent402-dev/pay-mcp` with caps, allowed domains and trusted recipients set — [setup](https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md#connect) |
 | [Versine](services/commerce-and-payments/versine.md) | Let your agent send and receive money for you | Self-custodial USDC · per-assistant permissions · trusted contacts · passkey approval | ✅ | Read https://versine.com/llms.txt and follow the guide from the Versine app (⚠️ a person creates the account and authorizes the assistant). MCP `https://mcp.versine.com/` |
+| [IMBA Wallet](services/commerce-and-payments/imba-wallet.md) [![⭐](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)](https://github.com/IMBAwallet/agent-mcp) | IMBA Agent API: prepaid USDT catalog for autonomous agents | Permissionless Ed25519 prepaid wallet · virtual Visa/MC cards, 150+ country eSIMs & ~20K gift cards · zero crypto-withdrawal endpoints | ✅ | ⭐ Read https://imbawallet.com/llms-agent.txt and follow the instructions · MCP `https://imbawallet.com/mcp/docs` (keyless) & `https://imbawallet.com/mcp/spend` |
 
 ---
 
