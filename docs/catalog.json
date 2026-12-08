@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-07",
-  "generated_at": "2026-12-07",
+  "catalog_version": "2026-12-08",
+  "generated_at": "2026-12-08",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "93658496830996e9147bab1f90f2509a20265841202c7c69786124b5418bcc2d",
+      "value": "5724c0b95c08048f12accd44f40817f3107295c4a23ba5607ddcadd509510015",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -284,6 +284,7 @@
         "services/code-execution/parallelsandbox.md",
         "services/code-execution/riza.md",
         "services/code-execution/runloop.md",
+        "services/code-execution/sandbase-sandbox.md",
         "services/code-execution/sandboxer.md",
         "services/code-execution/smolvm.md",
         "services/code-execution/the-vibe-hosting.md",
@@ -374,7 +375,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 338
+    "services": 339
   },
   "categories": [
     {
@@ -445,7 +446,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "observability-and-tracing",
@@ -9120,6 +9121,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/sandbase-sandbox",
+      "slug": "sandbase-sandbox",
+      "name": "SandBase Sandbox",
+      "tagline": "A dedicated sandbox for every agent run.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://www.sandbase.ai/sandbox",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/sandbase-sandbox.md",
+      "source_path": "services/code-execution/sandbase-sandbox.md",
+      "onboarding": {
+        "type": "sdk",
+        "pattern": "E2B SDK ⚠️ — a person creates a SandBase API key first",
+        "instruction": "Follow https://www.sandbase.ai/docs/sandbox/quickstart — install e2b==2.51.0 and export a SandBase API key as E2B_API_KEY.",
+        "url": "https://www.sandbase.ai/docs/sandbox/quickstart"
+      },
+      "protocols": [
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-08: product page HTTP 200, tagline \"A dedicated sandbox for every agent run.\"; E2B quickstart HTTP 200, sets E2B_API_URL to the SandBase host and requires a SandBase API key; sandbox overview HTTP 200. GET https://sandbox.sandbase.ai/v2/templates?limit=1 without a key returned HTTP 401 sandbox request rejected",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://www.sandbase.ai/sandbox",
+        "https://www.sandbase.ai/docs/sandbox/quickstart",
+        "https://www.sandbase.ai/docs/sandbox/",
+        "https://sandbox.sandbase.ai/v2/templates?limit=1"
+      ]
     },
     {
       "id": "code-execution/sandboxer",

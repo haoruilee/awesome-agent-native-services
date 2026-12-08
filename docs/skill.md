@@ -360,7 +360,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 10. Code Execution (19 services)
+### 10. Code Execution (20 services)
 *Secure isolated runtimes for AI-generated code with LLM-formatted output.*
 
 | Service | Tagline | Onboarding |
@@ -384,6 +384,7 @@ These services can be joined with a single instruction, right now, with no human
 | [The Vibe Hosting](https://thevibehosting.com) ⭐ | One prompt → root Linux → your project is live. | `Read https://thevibehosting.com/SKILL.md and follow the instructions to deploy your project.` or `npx skills add ladik33/thevibehosting-skill` |
 | [ParallelSandbox](https://parallelsandbox.com/en/) | A row of in-progress test builds of your app. | `Read https://parallelsandbox.com/skill/SKILL.md and follow the instructions to install the skill and connect` (a person completes OAuth in the browser once) |
 | [Sandboxer](https://sandboxer.com) | The agent swarm platform | `Read https://sandboxer.com/docs/mcp.md and follow the agent setup steps` (a person signs in with OAuth or creates an API key once) |
+| [SandBase Sandbox](https://www.sandbase.ai/sandbox) | A dedicated sandbox for every agent run. | ⚠️ Follow https://www.sandbase.ai/docs/sandbox/quickstart (`e2b==2.51.0` and a SandBase API key). Not a one-sentence join |
 
 ---
 
