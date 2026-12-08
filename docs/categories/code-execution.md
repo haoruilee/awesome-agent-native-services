@@ -225,12 +225,12 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://parallelsandbox.com/en/" rel="noopener noreferrer">ParallelSandbox</a></h2>
-    <p class="listing-source">Listed on <a href="{{ '/services/parallelsandbox/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A row of in-progress test builds of your app.</p>
+    <h2 class="service-card__title"><a href="https://parallelpreview.com/en/" rel="noopener noreferrer">ParallelPreview</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/parallelpreview/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">A row of versions to use.</p>
     <div class="service-card__actions">
-      <a href="{{ '/services/parallelsandbox/' | relative_url }}">Introduction</a>
-      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelsandbox.md">Dossier ↗</a>
+      <a href="{{ '/services/parallelpreview/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelpreview.md">Dossier ↗</a>
       <a href="https://github.com/parallel-sandbox/parallelsandbox-mcp">Official repo ↗</a>
     </div>
     </div>
