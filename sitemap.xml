@@ -1776,6 +1776,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/valorbrain/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/vapi/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
