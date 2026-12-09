@@ -8,7 +8,7 @@ image: "/assets/images/editorial-sandbox.webp"
 permalink: /categories/code-execution/
 page_kind: collection
 collection_number: "10"
-service_count: 20
+service_count: 23
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md">Collection notes ↗</a></p>
@@ -81,7 +81,21 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--05">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--05">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://boxfork.dev" rel="noopener noreferrer">boxfork</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/boxfork/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">A sandbox for each agent. Fork it like a file.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/boxfork/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/boxfork.md">Dossier ↗</a>
+      <a href="https://github.com/mvplab-ai/boxfork">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -95,7 +109,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--06">
+  <article class="service-card atlas-sheet--arrival atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -109,7 +123,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--07">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -123,7 +137,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -137,7 +151,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--09">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -151,7 +165,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -165,7 +179,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--11">
+  <article class="service-card atlas-sheet--arrival atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -179,13 +193,13 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--12">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://github.com/deeplethe/sandstorm" rel="noopener noreferrer">forkd</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/forkd/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A microVM sandbox runtime for AI agent fan-out.</p>
+    <p class="service-card__tagline">One machine, thousands of sandboxes.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/forkd/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/forkd.md">Dossier ↗</a>
@@ -193,7 +207,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--13">
+  <article class="service-card atlas-sheet--arrival atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -207,7 +221,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--14">
+  <article class="service-card atlas-sheet--arrival atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -221,21 +235,21 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--15">
+  <article class="service-card atlas-sheet--arrival atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://parallelsandbox.com/en/" rel="noopener noreferrer">ParallelSandbox</a></h2>
-    <p class="listing-source">Listed on <a href="{{ '/services/parallelsandbox/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A row of in-progress test builds of your app.</p>
+    <h2 class="service-card__title"><a href="https://parallelpreview.com/en/" rel="noopener noreferrer">ParallelPreview</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/parallelpreview/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">A row of versions to use.</p>
     <div class="service-card__actions">
-      <a href="{{ '/services/parallelsandbox/' | relative_url }}">Introduction</a>
-      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelsandbox.md">Dossier ↗</a>
+      <a href="{{ '/services/parallelpreview/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelpreview.md">Dossier ↗</a>
       <a href="https://github.com/parallel-sandbox/parallelsandbox-mcp">Official repo ↗</a>
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--16">
+  <article class="service-card atlas-sheet--service atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -249,7 +263,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--01">
+  <article class="service-card atlas-sheet--service atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -263,7 +277,33 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--02">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--03">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.sandbase.ai/sandbox" rel="noopener noreferrer">SandBase Sandbox</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/sandbase-sandbox/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">A dedicated sandbox for every agent run.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/sandbase-sandbox/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/sandbase-sandbox.md">Dossier ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://sandboxer.com" rel="noopener noreferrer">Sandboxer</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/sandboxer/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">The agent swarm platform.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/sandboxer/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/sandboxer.md">Dossier ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -277,7 +317,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--03">
+  <article class="service-card atlas-sheet--service atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -290,7 +330,7 @@ The comparison is [Sandboxes and code execution for agents](/guides/sandboxes-an
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--04">
+  <article class="service-card atlas-sheet--service atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

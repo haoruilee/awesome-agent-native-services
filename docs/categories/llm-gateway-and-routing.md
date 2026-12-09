@@ -38,10 +38,10 @@ The unit of control is the thing to read for. A single key shared by every agent
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--02">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://docs.getbifrost.ai" rel="noopener noreferrer">Bifrost</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/bifrost/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The fastest way to build AI applications that never go down.</p>
@@ -134,13 +134,13 @@ The unit of control is the thing to read for. A single key shared by every agent
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--09">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://www.respan.ai/" rel="noopener noreferrer">Respan (Keywords AI)</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/keywords-ai/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Route, observe, and evaluate every LLM call</p>
+    <p class="service-card__tagline">Respan is the AI gateway with built-in observability, evals, and security testing.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/keywords-ai/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/keywords-ai.md">Dossier ↗</a>

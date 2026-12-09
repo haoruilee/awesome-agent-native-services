@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/lumen-tab.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/lumen-tab.md"
 tagline: "Prepaid USDC tabs for pay-per-call AI agent APIs on Arc"
-verified_at: "2026-10-11"
+verified_at: "2026-11-30"
 website: "https://dansgit2b.github.io/lumen-tab/"
 repository: "https://github.com/Dansgit2b/lumen-tab"
 ---
@@ -22,11 +22,11 @@ repository: "https://github.com/Dansgit2b/lumen-tab"
 <li><span class="service-page__chip-label">Collection</span><span class="service-page__chip-value">Commerce &amp; Payments</span></li>
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
 <li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">MIT</span></li>
-<li><span class="service-page__chip-label">Status</span><span class="service-page__chip-value">Early-stage. Days old, 0 stars, not audited, no production users yet. SDK not yet published to npm (install from GitHub). No MCP server or SKILL.md. Start with small deposits.</span></li>
+<li><span class="service-page__chip-label">Status</span><span class="service-page__chip-value">Early-stage. Created 2026-10-09, 0 stars on 2026-11-30, not audited, no production users yet. SDK not yet published to npm (install from GitHub). No MCP server or SKILL.md. Start with small deposits.</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">SDK · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-11</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -75,9 +75,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-11**.
+Last verified **2026-11-30**.
 
 Sources:
+- https://api.github.com/repos/Dansgit2b/lumen-tab
+- https://dansgit2b.github.io/lumen-tab/
 - https://github.com/Dansgit2b/lumen-tab/blob/main/DEPLOYMENTS.md
 
 <nav class="service-page__nav" aria-label="Service placement">

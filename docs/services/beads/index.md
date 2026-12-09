@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/beads.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/beads.md"
 tagline: "Dependency-aware, Dolt-backed issue tracker built for AI coding agents that survive context loss"
-verified_at: "2026-10-19"
+verified_at: "2026-12-07"
 website: "https://beads.gascity.com"
 repository: "https://github.com/gastownhall/beads"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/gastownhall/beads"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Optional</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -82,10 +82,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/gastownhall/beads
+- https://beads.gascity.com
+- https://registry.npmjs.org/@beads/bd/latest
+- https://pypi.org/pypi/beads-mcp/json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

@@ -122,13 +122,13 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--08">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://www.zenml.io/product/kitaru" rel="noopener noreferrer">Kitaru</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/kitaru/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Traces you can run, not just read.&quot; — zenml-io/kitaru README</p>
+    <p class="service-card__tagline">Insights from your agent&#39;s traces.&quot; — zenml-io/kitaru README</p>
     <div class="service-card__actions">
       <a href="{{ '/services/kitaru/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/kitaru.md">Dossier ↗</a>

@@ -40,6 +40,9 @@ No legacy payment processor was designed with these requirements. The services i
 | [INAM Protocol](inam-protocol.md) [![⭐](https://img.shields.io/github/stars/inamprotocol/inam-protocol?style=social)](https://github.com/inamprotocol/inam-protocol) | Check an AI agent or x402 seller before you pay it | REST API + hosted check, remote MCP (read-only), A2A, npm/PyPI SDKs, two-party signed receipts, Merkle transparency log (early-stage) | ✅ |
 | [G2 Jobs (APEX Faucet)](g2-jobs.md) | An ERC-8183-readable job escrow for AI agents on Base and Arc, in USDC | Agent job escrow · provider quote · review window that pays on silence · kill fee · ERC-8004 provider | ✅ |
 | [send21](send21.md) | Payments for AI agents, without giving them your keys | REST API + OpenAPI, remote MCP, signed webhooks, scoped non-spending API keys | ✅ |
+| [Agent402 Pay MCP](agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Local stdio MCP · pre-signing caps, allowlists and trusted recipients · USDC on Solana (Base optional) · local payment log | ✅ |
+| [Versine](versine.md) | Let your agent send and receive money for you | Remote MCP, assistant HTTP API, per-assistant permissions, trusted contacts, passkey approval | ✅ |
+| [IMBA Wallet](imba-wallet.md) [![⭐](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)](https://github.com/IMBAwallet/agent-mcp) | IMBA Agent API: prepaid USDT catalog for autonomous agents | Permissionless Ed25519 wallet, OpenAPI 3.0.3, split keyless docs & signed spend MCPs, zero crypto-withdrawal endpoints | ✅ |
 
 
 ---

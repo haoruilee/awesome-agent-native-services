@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | MIT for the docs, client configs and `@autenai/mcp` launcher; the runner is closed source ([terms](https://auten.ai/terms)) |
-| **Latest-month signal** | npm `@autenai/mcp` 0.1.4 published 2026-10-10; listed in the official MCP registry as `ai.auten/mcp`; young project (no stars yet) |
-| **Verified at** | 2026-10-11 |
+| **Latest-month signal** | npm `@autenai/mcp` 0.1.5, GitHub release [v0.1.5](https://github.com/auten-ai/auten-mcp/releases/tag/v0.1.5) published 2026-10-15; listed in the official MCP registry as [`ai.auten/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/ai.auten%2Fmcp/versions/latest); 0 stars; SPDX MIT. [auten.ai](https://auten.ai) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

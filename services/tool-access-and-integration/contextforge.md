@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/IBM/mcp-context-forge)); PyPI `mcp-contextforge-gateway`; image `ghcr.io/ibm/mcp-context-forge` |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/IBM/mcp-context-forge)); release [v1.1.2](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.2) published 2026-11-25; PyPI `mcp-contextforge-gateway` 1.1.2; not archived; SPDX Apache-2.0. [Docs](https://ibm.github.io/mcp-context-forge/) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

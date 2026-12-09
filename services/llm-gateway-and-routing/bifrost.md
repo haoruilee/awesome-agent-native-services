@@ -11,7 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [LLM Gateway & Routing Services](README.md) |
 | **License** | Apache-2.0 |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/maximhq/bifrost)); not archived; SPDX Apache-2.0; default branch `dev`. [Docs](https://docs.getbifrost.ai) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

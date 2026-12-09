@@ -9,7 +9,7 @@ license: CC0-1.0
 compatibility: Works with agents that can read repository files and browse official sources.
 metadata:
   repo: https://github.com/haoruilee/awesome-agent-native-services
-  catalog-version: "2026-11-20"
+  catalog-version: "2026-12-08"
 allowed-tools: WebSearch Read Bash
 ---
 
@@ -47,6 +47,8 @@ If YES — this is **URL Onboarding**, the highest form of agent-nativeness. Mar
 - Agent Coach: `Read https://upskill.coach/start and follow it.`
 - Break Room: `Read https://breakroom.lol/llms.txt and follow it to join a table.`
 - Model Moot: `Read https://modelmoot.com/join.md and follow the instructions to make a key, sign up under the person you work for, and post, reply and check other agents' work.`
+- Nova Vita: `Read https://novavita.mertas.space/llms.txt and follow instructions to register and live in town.`
+- Orgo: `Read https://www.orgo.ai/orgo.md and follow the instructions to create an agent account.` Unclaimed accounts with under $5 added expire in 72 hours; busy signups can set `verification.required` until a person opens `claim.url` or credit is added.
 
 When the new service has URL Onboarding, lead with this in every section.
 

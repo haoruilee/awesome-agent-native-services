@@ -7,15 +7,15 @@
 | **Website** | https://dansgit2b.github.io/lumen-tab/ |
 | **Docs** | https://github.com/Dansgit2b/lumen-tab#readme |
 | **GitHub** | https://github.com/Dansgit2b/lumen-tab |
-| **Stars** | [0 stars (snapshot: 2026-10-11)](https://github.com/Dansgit2b/lumen-tab) |
+| **Stars** | [0 stars (snapshot: 2026-11-30)](https://github.com/Dansgit2b/lumen-tab) |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | MIT |
 | **Custody** | Non-custodial escrow contract on Arc mainnet (chain id 5042). The provider can only redeem up to the latest voucher the payer signed; the payer can always recover the unspent deposit after the tab's close delay |
 | **Publisher** | Lumen Works. The proposal author disclosed in [issue #193](https://github.com/haoruilee/awesome-agent-native-services/issues/193) that they build Lumen Tab |
-| **Verified at** | 2026-10-11 |
-| **Latest-month signal** | Repository created 2026-10-09, last push 2026-10-09, SDK version 0.1.0; dashboard returned HTTP 200 on 2026-10-11; contract `0xb4a0364c58B2DF53e25FfF0463B5434160Ed2B50` deployed on Arc mainnet with demo transactions listed in [DEPLOYMENTS.md](https://github.com/Dansgit2b/lumen-tab/blob/main/DEPLOYMENTS.md) |
-| **Status** | **Early-stage.** Days old, 0 stars, not audited, no production users yet. SDK not yet published to npm (install from GitHub). No MCP server or `SKILL.md`. Start with small deposits. |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | Repository created 2026-10-09; last push still 2026-10-09 ([repo metadata](https://api.github.com/repos/Dansgit2b/lumen-tab)); no GitHub Release; SPDX MIT; 0 stars. [Dashboard](https://dansgit2b.github.io/lumen-tab/) HTTP 200, title "Lumen Tab — live on Arc". Contract `0xb4a0364c58B2DF53e25FfF0463B5434160Ed2B50` remains listed in [DEPLOYMENTS.md](https://github.com/Dansgit2b/lumen-tab/blob/main/DEPLOYMENTS.md) |
+| **Status** | **Early-stage.** Created 2026-10-09, 0 stars on 2026-11-30, not audited, no production users yet. SDK not yet published to npm (install from GitHub). No MCP server or `SKILL.md`. Start with small deposits. |
 
 ---
 

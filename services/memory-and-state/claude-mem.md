@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 (relicensed from AGPL-3.0 in [v13.0.0, 2026-05-08](https://github.com/thedotmack/claude-mem/blob/main/CHANGELOG.md)) |
-| **Latest-month signal** | Last GitHub push 2026-08-26 ([repo metadata](https://api.github.com/repos/thedotmack/claude-mem)); npm/plugin installers for Claude Code, Cursor, Windsurf, OpenCode, Codex CLI, Antigravity CLI, OpenClaw |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/thedotmack/claude-mem)); release [v17.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1) published 2026-11-29; not archived; SPDX Apache-2.0. [cmem.ai](https://cmem.ai/) HTTP 200; [claude-mem.ai](https://claude-mem.ai) redirects there |
+| **Verified at** | 2026-11-30 |
 
 ---
 
