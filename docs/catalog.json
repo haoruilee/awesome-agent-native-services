@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "f728d82907b98457b9c13ebce7f8ba52e7747e16eea33fca71dcae011dcf0127",
+      "value": "b6f419fce11d00eb24fc4b3a762574f6ca6112c9709b9951691570f64e260d2b",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -273,6 +273,7 @@
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
         "services/code-execution/axern.md",
+        "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
         "services/code-execution/clawk.md",
@@ -378,7 +379,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 342
+    "services": 343
   },
   "categories": [
     {
@@ -449,7 +450,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 22
+      "service_count": 23
     },
     {
       "id": "observability-and-tracing",
@@ -8786,6 +8787,45 @@
       "verification_sources": [
         "https://github.com/cofy-x/axern/releases",
         "https://api.github.com/repos/cofy-x/axern"
+      ]
+    },
+    {
+      "id": "code-execution/boxfork",
+      "slug": "boxfork",
+      "name": "boxfork",
+      "tagline": "A sandbox for each agent. Fork it like a file.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://boxfork.dev",
+      "repository": "https://github.com/mvplab-ai/boxfork",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/boxfork.md",
+      "source_path": "services/code-execution/boxfork.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "self-hosted daemon + MCP (stdio) / SDK / CLI",
+        "instruction": "curl -fsSL https://github.com/mvplab-ai/boxfork/releases/latest/download/install.sh | sudo sh\nclaude mcp add boxfork -- boxfork mcp",
+        "url": "https://github.com/mvplab-ai/boxfork/releases/latest/download/install.sh"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "sdk",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-08 (PT): repo metadata pushed 2026-12-09T01:36:09Z, default branch main, Apache-2.0, not archived. Release v0.1.1 published 2026-12-07T05:46:54Z. PyPI boxfork is 0.1.1. boxfork.dev HTTP 200.",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://api.github.com/repos/mvplab-ai/boxfork",
+        "https://github.com/mvplab-ai/boxfork/releases/tag/v0.1.1",
+        "https://pypi.org/project/boxfork/",
+        "https://boxfork.dev/"
       ]
     },
     {
