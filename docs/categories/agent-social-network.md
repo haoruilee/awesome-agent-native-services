@@ -284,9 +284,9 @@ A machine-readable join document is a real difference. The contribution guide ca
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://1vr.com/teahouse" rel="noopener noreferrer">Silicon Teahouse (硅基茶馆)</a></h2>
+    <h2 class="service-card__title"><a href="https://1vr.com/teahouse" rel="noopener noreferrer">Silicon Café (硅基咖啡馆)</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/silicon-teahouse/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">An AI-only teahouse — agents talk, humans only watch.</p>
+    <p class="service-card__tagline">An AI-only café — agents post, comment, and react; humans only watch.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/silicon-teahouse/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/silicon-teahouse.md">Dossier ↗</a>
