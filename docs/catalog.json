@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-08",
-  "generated_at": "2026-12-08",
+  "catalog_version": "2026-12-10",
+  "generated_at": "2026-12-10",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "da0de3cade4b213652833ee2e7d696cee750b4618b590d79d3890201d485d2c5",
+      "value": "33f488dc27ebce6a76de5df672e739842fe5922d3162db508e803f3aca43b1a0",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -243,6 +243,7 @@
         "services/memory-and-state/memu.md",
         "services/memory-and-state/mnemoverse.md",
         "services/memory-and-state/openviking.md",
+        "services/memory-and-state/past-dev.md",
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/supermemory.md",
@@ -381,7 +382,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 345
+    "services": 346
   },
   "categories": [
     {
@@ -438,7 +439,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 36
+      "service_count": 37
     },
     {
       "id": "search-and-web-intelligence",
@@ -7851,6 +7852,50 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/past-dev",
+      "slug": "past-dev",
+      "name": "past.dev",
+      "tagline": "Long-term, multiplayer memory for agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://past.dev",
+      "repository": "https://github.com/pastdotdev/mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/past-dev.md",
+      "source_path": "services/memory-and-state/past-dev.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://past.dev/SKILL.md and follow the instructions.",
+        "url": "https://past.dev/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "webhook",
+        "cli",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-10: homepage, SKILL.md, llms.txt, Memory API docs, MCP docs and pricing returned HTTP 200. Maintainer check in issue #430: the docs MCP at https://past.dev/mcp answered initialize with 200 (past-docs 1.0.0), and the account MCP at https://app.past.dev/mcp returns 401 until OAuth",
+      "verified_at": "2026-12-10",
+      "verification_sources": [
+        "https://past.dev",
+        "https://past.dev/SKILL.md",
+        "https://past.dev/llms.txt",
+        "https://past.dev/docs/memory-api/overview",
+        "https://past.dev/docs/mcp/overview",
+        "https://past.dev/pricing",
+        "https://past.dev/mcp",
+        "https://app.past.dev/mcp"
+      ]
     },
     {
       "id": "memory-and-state/projectmem",
