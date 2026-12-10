@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**345 services across 16 categories.**
+**346 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 25 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 36 | Persistent agent memory across sessions |
+| 8 | [Memory & State](#8-memory--state-services) | 37 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 24 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 14 | Agent trajectory tracing and evaluation |
@@ -429,6 +429,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Loom](services/memory-and-state/loom.md) [![⭐](https://img.shields.io/github/stars/ClickHouse/loom?style=social)](https://github.com/ClickHouse/loom) | Shared memory, document search and code intelligence for AI agents. | Transcript extraction · Conflict policies · Semantic recall · Shared namespaces | ✅ | Deploy Loom, configure providers and a writer token, then connect an HTTP MCP client to the server’s `/mcp` endpoint — [released setup](https://github.com/ClickHouse/loom/blob/v1.2.0/docs/features/integrations/mcp-clients.md) |
 | [Memroot](services/memory-and-state/memroot.md) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | Memory packs for the task · typed lessons with evidence and Git context · agent archive/restore · "Agent save" attribution · remote MCP (OAuth) | ✅ | Read https://memroot.dev/llms.txt and follow its "Connecting a coding agent" steps (⚠️ runs `npx memroot@latest setup`; a person signs in once with OAuth in the browser) |
 | [ValorBrain](services/memory-and-state/valorbrain.md) [![⭐](https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social)](https://github.com/ValorBrain/valorbrain-cli) | Shared memory for people and AI agents | Session-start pack · keyed facts with human/agent authority · per-agent task ledger · agent handoff · read/write audit | ✅ | Read https://valorbrain.si/connect.md and follow the instructions (⚠️ the agent tells its human what the hooks send before installing them; the human claims the account by email to keep it past 30 days) |
+| [past.dev](services/memory-and-state/past-dev.md) | Long-term, multiplayer memory for agents. | Identity-scoped recall with dated source excerpts · superseded values kept · audiences per data point · unclaimed projects an agent can create · remote MCP (OAuth) | ✅ | Read https://past.dev/SKILL.md and follow the instructions (⚠️ the agent waits for the person's yes on a setup checklist; a person signs in to claim the project within 7 days) |
 
 ---
 
