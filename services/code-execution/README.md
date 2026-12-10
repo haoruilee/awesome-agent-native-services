@@ -43,6 +43,7 @@ Agent-native code execution services solve this with:
 | [Sandboxer](sandboxer.md) | The agent swarm platform | MCP (Streamable HTTP, OAuth or API key), stdio adapter, REST API (OpenAPI), TypeScript/Python SDKs, `sbx` CLI | ✅ |
 | [SandBase Sandbox](sandbase-sandbox.md) | A dedicated sandbox for every agent run. | E2B SDK 2.51.0, Sandbox API, Console | ⚠️ |
 | [boxfork](boxfork.md) [![⭐](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)](https://github.com/mvplab-ai/boxfork) | A sandbox for each agent. Fork it like a file. | Self-hosted daemon (gVisor), HTTP API, Python/TypeScript SDKs, `boxfork mcp` (stdio), CLI | ✅ |
+| [kosa8](kosa8.md) | Zero Trust cybersecurity infrastructure for AI agents | MCP (Streamable HTTP, OAuth or API key), REST API (OpenAPI), Python/TypeScript/Go/Ruby/Java SDKs, CLI, keyless trial, URL onboarding (`AGENTS.md`), Agent Skill | ✅ |
 
 
 ---

@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**343 services across 16 categories.**
+**345 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -101,7 +101,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 36 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 22 | Secure sandboxes for AI-generated code |
+| 10 | [Code Execution](#10-code-execution-services) | 24 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 14 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 6 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
@@ -492,6 +492,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Sandboxer](services/code-execution/sandboxer.md) | The agent swarm platform | Persistent Ubuntu microVM per sandbox · Built-in coding agents prompted/steered over the API · Memory-preserving stop/resume · Idle auto-pause, wake on request · Copy-on-write forks · Per-sandbox token + scoped keys | ✅ | Read https://sandboxer.com/docs/mcp.md and follow the agent setup steps, or `claude mcp add --transport http --scope user sandboxer https://sandboxer.com/mcp` (⚠️ a person signs in with OAuth or creates an API key once) |
 | [SandBase Sandbox](services/code-execution/sandbase-sandbox.md) | A dedicated sandbox for every agent run. | Per-run sandbox · E2B SDK 2.51.0 · commands and files · pause/resume where supported | ⚠️ | Follow https://www.sandbase.ai/docs/sandbox/quickstart — `python -m pip install 'e2b==2.51.0'` and set `E2B_API_URL` (⚠️ a person creates a SandBase API key first; not a one-sentence join) |
 | [boxfork](services/code-execution/boxfork.md) [![⭐](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)](https://github.com/mvplab-ai/boxfork) | A sandbox for each agent. Fork it like a file. | gVisor sandbox per agent · Snapshot, fork and reset · MCP session sandbox cleaned up on disconnect · Whole-GPU sandbox (`gpu=1`) · One API key, no per-agent identity | ✅ | `curl -fsSL https://github.com/mvplab-ai/boxfork/releases/latest/download/install.sh \| sudo sh` then `claude mcp add boxfork -- boxfork mcp` (⚠️ needs a Linux machine someone provides and a running daemon; not a one-sentence join) |
+| [kosa8](services/code-execution/kosa8.md) | Zero Trust cybersecurity infrastructure for AI agents | Sealed microVM per task · Fork/snapshot into live copies · Host-side secrets broker (agent never holds the key) · Host-enforced egress · Hash-chained audit log | ✅ | Read https://kosa8.com/AGENTS.md and follow the instructions (⚠️ a keyless trial runs code at once, but a person approves the device sign-in or creates an API key for a full account) |
 
 ---
 
