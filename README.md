@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**346 services across 16 categories.**
+**347 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 25 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
-| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 18 | Durable agent-loop control and live operator visibility |
+| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 19 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 37 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 24 | Secure sandboxes for AI-generated code |
@@ -362,6 +362,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 | Service | Tagline | Primitives | MCP | How to Use |
 |---|---|---|---|---|
+| [Oya Factory](services/agent-harnesses-and-control-planes/oya-factory.md) | It’s 2026. Still shipping with one agent? | Per-task worktrees · session transcripts · command approvals · turn gates | ✅ | ⚠️ [Install the desktop app](https://github.com/OyadotAI/keel-releases/releases/latest) |
 | [oh-my-codex (OMX)](services/agent-harnesses-and-control-planes/oh-my-codex.md) [![⭐](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=social)](https://github.com/Yeachan-Heo/oh-my-codex) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | Durable goals · role workflows · teams/worktrees · authority leases · replay | ⚠️ | `npm install -g oh-my-codex` → `omx setup --scope project --merge-agents` → `omx doctor` |
 | [Ruflo](services/agent-harnesses-and-control-planes/ruflo.md) [![⭐](https://img.shields.io/github/stars/ruvnet/ruflo?style=social)](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | Swarms · memory · background workers · federation · budgets | ✅ | `npx ruflo@latest init --codex` |
 | [QM](services/agent-harnesses-and-control-planes/qm.md) [![⭐](https://img.shields.io/github/stars/yc-software/qm?style=social)](https://github.com/yc-software/qm) | Multiplayer agent harness for work | Personal/shared scopes · durable sandboxes · policy · crons/watches | ⚠️ | `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <fly-or-aws>` |

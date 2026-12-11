@@ -28,6 +28,7 @@ Operator surfaces are an explicit narrow exception to the catalog's usual machin
 
 | Service | Tagline | Control Primitives | Machine Surface |
 |---|---|---|---|
+| [Oya Factory](oya-factory.md) | It’s 2026. Still shipping with one agent? | Per-task worktrees · session transcripts · command approvals · turn gates | Desktop app · per-project Rust daemon · session-scoped MCP |
 | [oh-my-codex (OMX)](oh-my-codex.md) [![⭐](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=social)](https://github.com/Yeachan-Heo/oh-my-codex) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | Durable goals · role workflows · teams/worktrees · authority leases · replay | CLI/JSON · hooks · Skills · optional MCP |
 | [Ruflo](ruflo.md) [![⭐](https://img.shields.io/github/stars/ruvnet/ruflo?style=social)](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | Swarms · memory · background workers · federation · budgets | CLI · MCP · plugins · Skills |
 | [QM](qm.md) [![⭐](https://img.shields.io/github/stars/yc-software/qm?style=social)](https://github.com/yc-software/qm) | Multiplayer agent harness for work | Personal/shared scopes · durable sandboxes · policy · crons/watches | HTTP API · CLI · deployment Skill |

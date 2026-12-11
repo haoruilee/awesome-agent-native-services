@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "33f488dc27ebce6a76de5df672e739842fe5922d3162db508e803f3aca43b1a0",
+      "value": "65a52cf41728bf00fa5626194a905e3505a92d7d06a65ed772d35d521611a4f6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -205,6 +205,7 @@
         "services/agent-harnesses-and-control-planes/longhorizon-harness.md",
         "services/agent-harnesses-and-control-planes/loopx.md",
         "services/agent-harnesses-and-control-planes/oh-my-codex.md",
+        "services/agent-harnesses-and-control-planes/oya-factory.md",
         "services/agent-harnesses-and-control-planes/peerd.md",
         "services/agent-harnesses-and-control-planes/pizza-bot.md",
         "services/agent-harnesses-and-control-planes/qm.md",
@@ -382,7 +383,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 346
+    "services": 347
   },
   "categories": [
     {
@@ -432,7 +433,7 @@
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 18
+      "service_count": 19
     },
     {
       "id": "memory-and-state",
@@ -6591,6 +6592,38 @@
       "verification_sources": [
         "https://github.com/Yeachan-Heo/oh-my-codex/releases",
         "https://api.github.com/repos/Yeachan-Heo/oh-my-codex"
+      ]
+    },
+    {
+      "id": "agent-harnesses-and-control-planes/oya-factory",
+      "slug": "oya-factory",
+      "name": "Oya Factory",
+      "tagline": "It’s 2026. Still shipping with one agent?",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://oyafactory.com/",
+      "repository": "https://github.com/OyadotAI/keel",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/oya-factory.md",
+      "source_path": "services/agent-harnesses-and-control-planes/oya-factory.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Desktop installation and session-scoped MCP",
+        "instruction": "Install the [desktop release](https://github.com/OyadotAI/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.",
+        "url": "https://github.com/OyadotAI/keel-releases/releases/latest"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-06",
+      "verification_sources": [
+        "https://github.com/OyadotAI/keel"
       ]
     },
     {

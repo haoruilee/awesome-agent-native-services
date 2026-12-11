@@ -1366,6 +1366,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/oya-factory/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/parallel/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
