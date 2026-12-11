@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-10-17 ([repo metadata](https://api.github.com/repos/MaxFreedomPollard/Compartment)); PyPI `compartment` 4.11.0 (2026-09-30) |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/MaxFreedomPollard/Compartment) pushed 2026-12-06T01:04:46Z, not archived, Apache-2.0; [GitHub Pages](https://maxfreedompollard.github.io/Compartment/) HTTP 200; PyPI [compartment](https://pypi.org/pypi/compartment/json) 4.17.0 uploaded 2026-12-01. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

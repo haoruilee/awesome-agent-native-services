@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Meeting & Conversation](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-09-01 ([repo metadata](https://api.github.com/repos/joinly-ai/joinly)) — repo public, not archived, 569 stars on 2026-10-20; image `ghcr.io/joinly-ai/joinly` (package page HTTP 200); PyPI `joinly-client`; optional cloud host `cloud.joinly.ai` still has no DNS record as of 2026-10-20 — self-host Docker remains the listed onboarding |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/joinly-ai/joinly) last push still 2026-09-01T11:27:36Z, not archived, MIT, 576 stars; [joinly.ai](https://joinly.ai) HTTP 200; PyPI [joinly-client](https://pypi.org/pypi/joinly-client/json) 0.1.18. The optional cloud hostname still has no DNS record. Self-host Docker remains the listed onboarding. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

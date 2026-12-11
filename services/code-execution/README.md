@@ -33,14 +33,17 @@ Agent-native code execution services solve this with:
 | [Clawk](clawk.md) [![⭐](https://img.shields.io/github/stars/clawkwork/clawk?style=social)](https://github.com/clawkwork/clawk) | Give a coding agent its own disposable Linux machine, not yours | Local hypervisor VM, DNS-aware egress allow-list, JSON CLI | ⚠️ |
 | [Dormice](dormice.md) [![⭐](https://img.shields.io/github/stars/BitMiracle-AI/Dormice?style=social)](https://github.com/BitMiracle-AI/Dormice) | The SQLite of agent sandboxes — self-hosted, idle costs nothing | acquireSandbox, HTTP RPC, E2B SDK compat, dor CLI | ⚠️ |
 | [CubeSandbox](cubesandbox.md) [![⭐](https://img.shields.io/github/stars/TencentCloud/CubeSandbox?style=social)](https://github.com/TencentCloud/CubeSandbox) | Instant, Concurrent, Secure & Lightweight Sandbox Service for AI Agents | E2B-compat REST, cubemastercli, CubeCoW, credential vault | ⚠️ |
-| [forkd](forkd.md) [![⭐](https://img.shields.io/github/stars/deeplethe/sandstorm?style=social)](https://github.com/deeplethe/sandstorm) | A microVM sandbox runtime for AI agent fan-out. | Firecracker CoW fork, live BRANCH, REST/SDK, forkd-mcp | ✅ |
+| [forkd](forkd.md) [![⭐](https://img.shields.io/github/stars/deeplethe/sandstorm?style=social)](https://github.com/deeplethe/sandstorm) | One machine, thousands of sandboxes. | Sandstorm v0.6, gVisor default, Firecracker optional | ✅ |
 | [SmolVM](smolvm.md) [![⭐](https://img.shields.io/github/stars/CelestoAI/celesto?style=social)](https://github.com/CelestoAI/celesto) | SmolVM: secure microVM sandboxes for AI agents | Python SDK, smolvm CLI, browser sandbox, snapshots | ⚠️ |
 | [Latchkey](latchkey.md) | CI your coding agents can run, read and fix | MCP (Streamable HTTP), REST Jobs API (OpenAPI 3.1), CLI, agent.txt | ✅ |
 | [The Vibe Hosting](the-vibe-hosting.md) | One prompt → root Linux → your project is live. | REST API, SSH, URL onboarding (`SKILL.md`), Agent Skill (`npx skills add`) | ⚠️ |
 | [briq](briq.md) | Cloud sandboxes for your agents | MCP (Streamable HTTP, OAuth), REST API (OpenAPI 3.1), TypeScript SDK, Python client, CLI, Agent Skill | ✅ |
 | [Buddy Sandboxes](buddy-sandboxes.md) | Persistent Linux VMs for AI-generated code and agents | MCP (OAuth or token), TypeScript SDK, REST API, `bdy` CLI, in-sandbox `this` command, Agent Skill | ✅ |
-| [ParallelSandbox](parallelsandbox.md) | A row of in-progress test builds of your app. | MCP (Streamable HTTP, OAuth), MIT stdio adapter, REST API, browser log SDK, Agent Skill | ✅ |
+| [ParallelPreview](parallelpreview.md) | A row of versions to use. | MCP (Streamable HTTP, OAuth), MIT stdio adapter, REST API, browser log SDK, Agent Skill | ✅ |
 | [Sandboxer](sandboxer.md) | The agent swarm platform | MCP (Streamable HTTP, OAuth or API key), stdio adapter, REST API (OpenAPI), TypeScript/Python SDKs, `sbx` CLI | ✅ |
+| [SandBase Sandbox](sandbase-sandbox.md) | A dedicated sandbox for every agent run. | E2B SDK 2.51.0, Sandbox API, Console | ⚠️ |
+| [boxfork](boxfork.md) [![⭐](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)](https://github.com/mvplab-ai/boxfork) | A sandbox for each agent. Fork it like a file. | Self-hosted daemon (gVisor), HTTP API, Python/TypeScript SDKs, `boxfork mcp` (stdio), CLI | ✅ |
+| [kosa8](kosa8.md) | Zero Trust cybersecurity infrastructure for AI agents | MCP (Streamable HTTP, OAuth or API key), REST API (OpenAPI), Python/TypeScript/Go/Ruby/Java SDKs, CLI, keyless trial, URL onboarding (`AGENTS.md`), Agent Skill | ✅ |
 
 
 ---

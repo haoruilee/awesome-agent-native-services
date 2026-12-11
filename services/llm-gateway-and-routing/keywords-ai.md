@@ -1,6 +1,6 @@
 # Respan (Keywords AI)
 
-> **"Route, observe, and evaluate every LLM call"**
+> **"Respan is the AI gateway with built-in observability, evals, and security testing."**
 
 | | |
 |---|---|
@@ -9,7 +9,8 @@
 | **GitHub** | N/A (hosted platform; integrate via OpenAI-compatible HTTP) |
 | **Classification** | `agent-native` |
 | **Category** | [LLM Gateway & Routing Services](README.md) |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [www.respan.ai](https://www.respan.ai/) HTTP 200; [docs overview](https://www.respan.ai/docs/documentation/overview) HTTP 200 and describes "the AI gateway with built-in observability, evals, and security testing"; [about](https://www.respan.ai/about) HTTP 200 and still says "Respan (formerly Keywords AI)"; [api.respan.ai](https://api.respan.ai/) HTTP 200 with `"status":"ok"`. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -17,7 +18,7 @@
 
 https://www.respan.ai/
 
-Title: *Respan | LLM Engineering Platform*. [About](https://www.respan.ai/about) still says *Respan (formerly Keywords AI)*. Rebrand post: [Announcing our new brand: Respan](https://www.respan.ai/blog/introducing-respan) (“Today, Keywords AI is officially rebranded as Respan.”). Old site `https://www.keywordsai.co` is no longer the official homepage.
+Docs overview on 2026-12-07: "Respan is the AI gateway with built-in observability, evals, and security testing." [About](https://www.respan.ai/about) still says *Respan (formerly Keywords AI)*. Rebrand post: [Announcing our new brand: Respan](https://www.respan.ai/blog/introducing-respan) (“Today, Keywords AI is officially rebranded as Respan.”). Old site `https://www.keywordsai.co` is no longer the official homepage.
 
 ---
 

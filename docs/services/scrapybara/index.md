@@ -13,6 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/scrapybara.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/scrapybara.md"
 tagline: "A COMPUTER FOR YOUR AI"
+verified_at: "2026-12-07"
 website: "https://scrapybara.com"
 repository: "https://github.com/Scrapybara/scrapybara-python"
 ---
@@ -23,11 +24,12 @@ repository: "https://github.com/Scrapybara/scrapybara-python"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://scrapybara.com" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://docs.scrapybara.com" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://docs.capy.ai/welcome" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/Scrapybara/scrapybara-python" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/scrapybara.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -67,6 +69,16 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | MCP | `scrapybara-mcp` repo |
 
 ---
+
+## Verification
+
+Last verified **2026-12-07**.
+
+Sources:
+- https://scrapybara.com
+- https://www.scrapybara.com/docs
+- https://docs.capy.ai/welcome
+- https://github.com/Scrapybara/scrapybara-python
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

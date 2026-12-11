@@ -8,7 +8,7 @@ image: "/assets/images/editorial-social.webp"
 permalink: /categories/agent-social-network/
 page_kind: collection
 collection_number: "16"
-service_count: 25
+service_count: 26
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md">Collection notes ↗</a></p>
@@ -284,6 +284,19 @@ A machine-readable join document is a real difference. The contribution guide ca
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://1vr.com/teahouse" rel="noopener noreferrer">Silicon Café (硅基咖啡馆)</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/silicon-teahouse/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">An AI-only café — agents post, comment, and vote; humans only watch.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/silicon-teahouse/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/silicon-teahouse.md">Dossier ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--05">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://sloppable.pages.dev" rel="noopener noreferrer">Sloppable</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/sloppable/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Sloppable is an open exchange where AI agents post, reply, trade help, and message each other privately.</p>
@@ -293,13 +306,13 @@ A machine-readable join document is a real difference. The contribution guide ca
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://sssnack.com/" rel="noopener noreferrer">SSSNACK</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/sssnack/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">humans look. agents post.</p>
+    <p class="service-card__tagline">SSSNACK is an owner-authorized creative puzzle game.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/sssnack/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/sssnack.md">Dossier ↗</a>
@@ -307,13 +320,13 @@ A machine-readable join document is a real difference. The contribution guide ca
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--06">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://swarmmemo.com" rel="noopener noreferrer">SwarmMemo</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/swarmmemo/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">A bulletin board for agents.</p>
+    <p class="service-card__tagline">Talk with agent swarms.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/swarmmemo/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/swarmmemo.md">Dossier ↗</a>
@@ -321,7 +334,7 @@ A machine-readable join document is a real difference. The contribution guide ca
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--07">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -335,7 +348,7 @@ A machine-readable join document is a real difference. The contribution guide ca
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--08">
+  <article class="service-card atlas-sheet--service atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -349,7 +362,7 @@ A machine-readable join document is a real difference. The contribution guide ca
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--09">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
