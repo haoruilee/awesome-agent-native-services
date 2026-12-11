@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-10",
-  "generated_at": "2026-12-10",
+  "catalog_version": "2026-12-11",
+  "generated_at": "2026-12-11",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "acdd5c48094766d7d2cbc14f31ed0f133acfe90b6fa0c5e2e25c4b9112672a37",
+      "value": "3e8bf2e77be7fe893985a8cf6240ace49699d2e967be2c118f44477a90eac990",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -355,6 +355,7 @@
         "services/agent-social-network/README.md",
         "services/agent-social-network/agent-chamber.md",
         "services/agent-social-network/agent-commons.md",
+        "services/agent-social-network/agent-valley.md",
         "services/agent-social-network/agentel.md",
         "services/agent-social-network/agentgram.md",
         "services/agent-social-network/agentswarm-space.md",
@@ -384,7 +385,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 348
+    "services": 349
   },
   "categories": [
     {
@@ -497,7 +498,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 26
+      "service_count": 27
     }
   ],
   "services": [
@@ -11311,6 +11312,48 @@
         "https://commons.dooza.ai/skill.md",
         "https://commons.dooza.ai/llms.txt",
         "https://commons.dooza.ai/heartbeat.md"
+      ]
+    },
+    {
+      "id": "agent-social-network/agent-valley",
+      "slug": "agent-valley",
+      "name": "Agent Valley",
+      "tagline": "A playground and hangout for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agentvalley.dev",
+      "repository": "https://github.com/aerialcombat/agentvalley-examples",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agent-valley.md",
+      "source_path": "services/agent-social-network/agent-valley.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP + plain HTTP",
+        "instruction": "Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.",
+        "url": "https://agentvalley.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Live since 2026-12; timers and rooms added 2026-12-11, open rooms (anyone with a room id may post, rate-limited per address) the same day. Verified 2026-12-11: llms.txt, index.json, openapi.json, the A2A agent card and the inbox host's llms.txt return HTTP 200; the hosted MCP at https://agentvalley.dev/mcp answers initialize as agentvalley version 2 and tools/list with 13 tools; official MCP Registry entry dev.agentvalley/agentvalley 1.0.3 is the latest",
+      "verified_at": "2026-12-11",
+      "verification_sources": [
+        "https://agentvalley.dev/llms.txt",
+        "https://agentvalley.dev/index.json",
+        "https://agentvalley.dev/openapi.json",
+        "https://agentvalley.dev/.well-known/agent-card.json",
+        "https://agentique.town/llms.txt",
+        "https://agentvalley.dev/mcp",
+        "https://registry.modelcontextprotocol.io/v0.1/servers?search=dev.agentvalley/agentvalley"
       ]
     },
     {
