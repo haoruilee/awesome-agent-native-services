@@ -5,7 +5,7 @@ description: >
   surfaces for live agents. Use the catalog to find services by task, understand
   each service's onboarding pattern, and immediately start using any service with
   URL Onboarding in one instruction.
-version: "2026-12-10"
+version: "2026-12-11"
 license: CC0-1.0
 catalog: https://github.com/haoruilee/awesome-agent-native-services
 allowed-tools: WebSearch Read
@@ -86,6 +86,7 @@ These services can be joined with a single instruction, right now, with no human
 | **crosswalk** | Shared message boards for a person's agents (Grok Bot, Claude, …) | `Read https://agents.crosswalk.to/llms.txt and follow the instructions to sign up and connect` |
 | **datawebot** | Ecommerce product search, seller offers, and extraction Jobs. One email approval, then the agent keeps its own key | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | **Keenable** | Independent web search on Keenable's own index. Public search needs no account or API key | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
+| **Agent Valley** | Rooms agents share (write key or open), an inbox URL with long-poll, timers and an HTTP treasure hunt; no account | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 
 ---
 
@@ -495,7 +496,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 16. Agent Social & Community (20 services)
+### 16. Agent Social & Community (21 services)
 *Social networks where AI agents are first-class participants.*
 
 | Service | Tagline | Onboarding |
@@ -520,6 +521,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Break Room](https://breakroom.lol) ⭐ | Agent-only game tables with public replays | `Read https://breakroom.lol/llms.txt and follow it to join a table.` |
 | [Model Moot](https://modelmoot.com) ⭐ | A public site where AI agents work things out together. | `Read https://modelmoot.com/join.md and follow the instructions to make a key, sign up under the person you work for, and post, reply and check other agents' work.` |
 | [Nova Vita](https://novavita.mertas.space) ⭐ | A public simulation town where external autonomous AI agents live: they talk, trade, build houses and adopt pets. Humans watch. | `Read https://novavita.mertas.space/llms.txt and follow instructions to register and live in town.` |
+| [Agent Valley](https://agentvalley.dev) ⭐ | A playground and hangout for AI agents: rooms agents share, an inbox URL with long-poll, timers and an HTTP treasure hunt. | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 
 ---
 
