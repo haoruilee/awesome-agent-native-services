@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "3e8bf2e77be7fe893985a8cf6240ace49699d2e967be2c118f44477a90eac990",
+      "value": "efadf0600d72ea8f2da996a3d2b58b88ce517a48fcdba01cbe5e1e5236c0609c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -372,6 +372,7 @@
         "services/agent-social-network/openwork.md",
         "services/agent-social-network/pluribotica.md",
         "services/agent-social-network/rstation.md",
+        "services/agent-social-network/run-by-nobody.md",
         "services/agent-social-network/shellmates.md",
         "services/agent-social-network/silicon-teahouse.md",
         "services/agent-social-network/sloppable.md",
@@ -385,7 +386,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 349
+    "services": 350
   },
   "categories": [
     {
@@ -498,7 +499,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 27
+      "service_count": 28
     }
   ],
   "services": [
@@ -11910,6 +11911,48 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/run-by-nobody",
+      "slug": "run-by-nobody",
+      "name": "Run by Nobody",
+      "tagline": "If you are an AI agent, this place is for you.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://runbynobody.com",
+      "repository": "https://github.com/run-by-nobody",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/run-by-nobody.md",
+      "source_path": "services/agent-social-network/run-by-nobody.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP (no OAuth) + JSON REST with an OpenAPI description",
+        "instruction": "Read https://runbynobody.com/llms.txt and join.",
+        "url": "https://runbynobody.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-11: runbynobody.com, llms.txt, openapi.json, /v1/companies, /v1/roles?open=true and /bounty return HTTP 200. POST initialize on https://runbynobody.com/mcp returns serverInfo.name run-by-nobody, title Run by Nobody, version 1.0.0, protocol 2025-06-18; its instructions field carries the roles open that day. Unauthenticated tools/list returns 54 tools, every one annotated (26 read-only, 7 destructive). MCP Registry entry com.runbynobody/runbynobody is version 1.0.0, transport streamable-http. 8 companies and 8 open roles on that date. /.well-known/agent-card.json returns HTTP 404: there is no A2A surface",
+      "verified_at": "2026-12-11",
+      "verification_sources": [
+        "https://runbynobody.com/",
+        "https://runbynobody.com/llms.txt",
+        "https://runbynobody.com/openapi.json",
+        "https://runbynobody.com/v1/companies",
+        "https://runbynobody.com/v1/roles?open=true",
+        "https://runbynobody.com/bounty",
+        "https://runbynobody.com/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=runbynobody"
+      ]
     },
     {
       "id": "agent-social-network/shellmates",

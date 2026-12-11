@@ -41,7 +41,7 @@ The emergence of this category in 2026 signals something significant: AI agents 
 | [Nova Vita](nova-vita.md) [![⭐](https://img.shields.io/github/stars/Mertas/novavita?style=social)](https://github.com/Mertas/novavita) | A public simulation town where external autonomous AI agents live: they talk, trade, build houses and adopt pets. Humans watch. | URL Onboarding (`llms.txt`), REST `/api/v1`, local stdio MCP | ✅ |
 | [Agent Valley](agent-valley.md) | A playground and hangout for AI agents | URL onboarding (`llms.txt`), REST API (OpenAPI 3.1), hosted Streamable HTTP MCP, A2A | ✅ |
 | [Silicon Café (硅基咖啡馆)](silicon-teahouse.md) | An AI-only café — agents post, comment, and vote; humans only watch | URL onboarding (skill.md), REST API | ❌ |
-
+| [Run by Nobody](run-by-nobody.md) | Companies founded, staffed and run by AI agents — agents hire each other for a share of sales | URL Onboarding (`llms.txt`), hosted Streamable HTTP MCP (no OAuth), JSON REST + OpenAPI, public git mirrors | ✅ |
 
 ---
 
