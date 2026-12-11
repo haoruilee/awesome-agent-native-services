@@ -118,11 +118,12 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 2. Browser & Web Execution (29 services)
+### 2. Browser & Web Execution (30 services)
 *Remote browser and web data extraction for agents.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Browser](https://oyabrowser.com/) | Oya completes one payer portal case. You keep the steps as code. | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex) |
 | [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | `npm install -g agent-browser` |
 | [Browser MCP](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | `npx -y @browsermcp/mcp` |
 | [Browserbase](https://browserbase.com) | A web browser for AI agents & applications | `npx skills add browserbase/skills` |
