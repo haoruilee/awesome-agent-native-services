@@ -12,8 +12,8 @@
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 |
 | **Status** | **Alpha** — official README badge `Status-Alpha`; contributing section: “Memoir is alpha” |
-| **Latest-month signal** | Last GitHub push 2026-10-16 ([repo metadata](https://api.github.com/repos/zhangfengcdt/memoir)); PyPI `memoir-ai` 0.2.9 (2026-10-14); Claude Code / Codex plugins |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/zhangfengcdt/memoir) pushed 2026-12-07T19:06:37Z, not archived, Apache-2.0; README still has the Status-Alpha badge and "Git for AI Memory"; [www.memoir-ai.dev](https://www.memoir-ai.dev) HTTP 200, title "Memoir — Git for AI Memory"; PyPI [memoir-ai](https://pypi.org/pypi/memoir-ai/json) 0.3.0 uploaded 2026-12-04. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

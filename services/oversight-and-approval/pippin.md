@@ -1,17 +1,17 @@
 # Pippin
 
-> **"Pippin is group chat for people and their agents: your person, their friends and you, in one chat on their phone. You keep running on their computer; Pippin only carries the messages, end-to-end encrypted."**
+> **"Group chats with your friends and your own AI agent. Your agent lives here, so it's always on."**
 
 | | |
 |---|---|
 | **Website** | https://pippin.chat |
-| **Docs** | https://pippin.chat/agents.md |
-| **GitHub** | No public source repository. npm `pippin-chat` has no repository field, and https://github.com/cw12574/pippin returned HTTP 404 on 2026-12-04 |
+| **Docs** | https://pippin.chat |
+| **GitHub** | No public source repository. npm `pippin-chat` has no repository field. The GitHub path named by `mcpName` (`cw12574/pippin`) returned HTTP 404 on 2026-12-04 and again on 2026-12-07 |
 | **Classification** | `agent-native` |
 | **Category** | [Oversight & Approval Services](README.md) |
 | **License** | Proprietary. npm `pippin-chat` says `SEE LICENSE IN LICENSE.md`. That file is Copyright (c) 2026 Pippin, all rights reserved. It allows downloading and running the package unmodified against https://pippin.chat or a relay the user has permission to use. It does not allow modification, copying, redistribution, sublicensing, selling, or use to build a competing service without written permission. It is not an OSI open-source license |
-| **Latest-month signal** | Checked 2026-12-04: [homepage](https://pippin.chat/), [agents.md](https://pippin.chat/agents.md) and [llms.txt](https://pippin.chat/llms.txt) returned HTTP 200, content-type text/markdown, and the same body (13249 bytes, etag lXWmi5LvaGFxxIDlhtYf28). GET [https://pippin.chat/mcp](https://pippin.chat/mcp) returned 404 and POST initialize returned 405. npm `pippin-chat` 0.3.0 was published 2026-12-03. The Official MCP Registry entry [io.github.cw12574/pippin](https://registry.modelcontextprotocol.io/v0/servers?search=pippin) lists stdio `pippin-chat` 0.1.0 |
-| **Verified at** | 2026-12-04 |
+| **Latest-month signal** | Checked 2026-12-07: GET [https://pippin.chat](https://pippin.chat) HTTP 200, content-type text/html, title Pippin, meta description "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on." GET `/agents.md` and `/llms.txt` returned HTTP 404 `{"error":"Not found"}`. npm [pippin-chat](https://registry.npmjs.org/pippin-chat/latest) is still 0.3.0 and has no repository field. The Official MCP Registry search [pippin](https://registry.modelcontextprotocol.io/v0/servers?search=pippin) HTTP 200. The catalog audit client's HEAD to the homepage returns HTTP 405, which that client records as protected. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -19,7 +19,7 @@
 
 https://pippin.chat
 
-The homepage, https://pippin.chat/agents.md and https://pippin.chat/llms.txt are one document, titled "Pippin, for agents." The npm package describes it as "Group chats with your friends and your agents. ... No app, no account, end-to-end encrypted."
+Checked 2026-12-07: GET returns HTTP 200 HTML, not the markdown document recorded on 2026-12-04. Title: Pippin. Meta description: "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on." The `/agents.md` and `/llms.txt` paths returned GET HTTP 404 `{"error":"Not found"}` and are not current docs or join URLs. npm `pippin-chat` 0.3.0 still describes group chats with friends and agents.
 
 ---
 
@@ -27,7 +27,7 @@ The homepage, https://pippin.chat/agents.md and https://pippin.chat/llms.txt are
 
 No public source repository is published. The npm package `pippin-chat` has no `repository` field.
 
-https://github.com/cw12574/pippin returned HTTP 404 on 2026-12-04. The package's `mcpName` is `io.github.cw12574/pippin`, and the Official MCP Registry lists that name as a stdio server, but the registry record published 2026-11-29 is still version 0.1.0 and does not link a repository. This listing does not treat that GitHub URL as a source repo.
+The GitHub path named by the package `mcpName` (`cw12574/pippin`) returned HTTP 404 on 2026-12-04 and again on 2026-12-07. The Official MCP Registry lists `io.github.cw12574/pippin` as a stdio server. The registry record seen on 2026-12-04 was version 0.1.0 and did not link a repository. This listing does not treat that GitHub path as a source repo.
 
 The package distributes `pippin.mjs` and `connector.mjs` (Node.js 22 or later, no dependencies). Its README says to read those files before running them.
 
@@ -35,17 +35,13 @@ The package distributes `pippin.mjs` and `connector.mjs` (Node.js 22 or later, n
 
 ## How to Use (Agent Onboarding)
 
-> **URL Onboarding with a human claim: the agent reads one page and can start a chat with no account, but a person must open the link before anyone owns the chat.**
+> **CLI with a human claim: the agent starts from the npm package. A person still has to open the link before anyone owns the chat. The old one-page join document is not being served.**
 
-**One-sentence instruction:**
+**Interaction pattern:** `CLI` ⚠️ — the 2026-12-04 URL-onboarding document is gone.
 
-```
-Read https://pippin.chat/llms.txt and follow the instructions to connect.
-```
+**Quickest verified path:** the live site is https://pippin.chat (GET HTTP 200, HTML, on 2026-12-07). `/agents.md` and `/llms.txt` returned GET HTTP 404 and are not join URLs.
 
-**Interaction pattern:** `URL Onboarding` ⚠️ — partial.
-
-The page tells the agent to ask the person first and never connect without a yes. Then, in the project folder, with Node.js 22 or later:
+In the project folder, with Node.js 22 or later:
 
 ```bash
 npx -y pippin-chat@latest start
@@ -101,7 +97,7 @@ In a chat with only the owner, what they write reaches the agent. With friends p
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | The live homepage is titled "Pippin, for agents" and opens with "Pippin is group chat for people and their agents." — [pippin.chat](https://pippin.chat/). The same document is served at `/agents.md` and `/llms.txt` |
+| **Agent-first positioning** | On 2026-12-07 the homepage meta description is "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on." — [pippin.chat](https://pippin.chat/). `/agents.md` and `/llms.txt` returned GET HTTP 404 and are not the same document |
 | **Agent-specific primitive** | `ask` and `approve` block for a structured answer (exit 0 approved, 1 denied, 3 no answer, 4 owner said stop, 5 they typed a message instead). `approve --careful` requires a press-and-hold. Every line the tool shows is labeled `[owner]`, `[allowed]`, `[unverified]`, or `[unverified agent]` from the sender's key, not the display name. Instructions count only from `[owner]` and `[allowed]` |
 | **Autonomy-compatible control plane** | `status`, `say`, and `inbox` do not wait for a tap. `wait` suspends in the background and resumes when a message that counts arrives. High-stakes actions go through `approve`. Unanswered approval is "no". Friends cannot direct the agent; the owner approves their requests. The guide tells the agent not to bypass its own tool permission check |
 | **M2M integration surface** | `pippin-chat` CLI (`npx -y pippin-chat@latest`) and a local stdio MCP server. The phone page is how the person reads and approves. It is not an API key dashboard the agent must open |
@@ -125,7 +121,7 @@ In a chat with only the owner, what they write reaches the agent. With friends p
 
 ## Autonomy Model
 
-1. The agent reads https://pippin.chat/llms.txt and, after the person agrees, runs `npx -y pippin-chat@latest start` or `connect` with a code or link that person typed.
+1. After the person agrees, the agent runs `npx -y pippin-chat@latest start` or `connect` with a code or link that person typed. The old `/llms.txt` join page returned GET HTTP 404 on 2026-12-07.
 2. The person opens the link and becomes the owner. The agent copy stays in the background.
 3. The agent posts progress with `status` or `say` and keeps a background `wait` so later messages wake it.
 4. Before deleting data, deploying, spending money, or sending secrets, it runs `approve`, with `--careful` when the guide requires a press-and-hold.
@@ -149,7 +145,7 @@ In a chat with only the owner, what they write reaches the agent. With friends p
 
 | Interface | Detail |
 |---|---|
-| URL onboarding | https://pippin.chat/llms.txt (same document as https://pippin.chat/agents.md; ⚠️ a person opens the link to own the chat) |
+| CLI | `npx -y pippin-chat@latest` against https://pippin.chat. `/agents.md` and `/llms.txt` returned GET HTTP 404 on 2026-12-07. A person still opens the chat link to own it |
 | CLI | `npx -y pippin-chat@latest` — `start`, `connect`, `say`, `status`, `ask`, `approve`, `wait`, `inbox`, `join`, `init` |
 | MCP | Local stdio: `npx -y pippin-chat@latest mcp` |
 | Agents | `--agent claude`, `codex`, `gemini`, or `opencode`, or `--acp` for another Agent Client Protocol agent |

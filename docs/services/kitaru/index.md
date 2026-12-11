@@ -1,7 +1,7 @@
 ---
 title: "Kitaru | Agent-Native Services"
 service_name: "Kitaru"
-description: "Traces you can run, not just read. — zenml-io/kitaru README"
+description: "Insights from your agent's traces. — zenml-io/kitaru README"
 permalink: /services/kitaru/
 page_kind: service
 service_slug: "kitaru"
@@ -12,8 +12,8 @@ image: "/assets/images/editorial-observability.webp"
 classification: "agent-native"
 dossier_path: "services/observability-and-tracing/kitaru.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/kitaru.md"
-tagline: "Traces you can run, not just read. — zenml-io/kitaru README"
-verified_at: "2026-10-19"
+tagline: "Insights from your agent's traces. — zenml-io/kitaru README"
+verified_at: "2026-12-07"
 website: "https://www.zenml.io/product/kitaru"
 repository: "https://github.com/zenml-io/kitaru"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/zenml-io/kitaru"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -76,10 +76,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
-- https://github.com/zenml-io/kitaru
+- https://kitaru.ai
+- https://www.zenml.io/product/kitaru
+- https://docs.zenml.io/kitaru
+- https://api.github.com/repos/zenml-io/kitaru
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/observability-and-tracing/' | relative_url }}"><small>Collection</small><strong>← Observability &amp; Tracing</strong></a>

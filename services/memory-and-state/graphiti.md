@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-10-19 ([repo metadata](https://api.github.com/repos/getzep/graphiti)); PyPI `graphiti-core` 0.31.1 (2026-10-15); MCP server in-repo |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/getzep/graphiti) pushed 2026-12-07T19:06:28Z, not archived, Apache-2.0, description still "Build Real-Time Knowledge Graphs for AI Agents"; [docs](https://help.getzep.com/graphiti) HTTP 200; PyPI [graphiti-core](https://pypi.org/pypi/graphiti-core/json) 0.32.1 uploaded 2026-11-24. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

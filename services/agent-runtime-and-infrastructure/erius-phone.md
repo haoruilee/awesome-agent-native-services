@@ -4,22 +4,24 @@
 
 | | |
 |---|---|
-| **Website** | https://eriusphone.com |
-| **Docs** | https://eriusphone.com/docs.html |
+| **Website** | https://github.com/Protremix/erius-phone-mcp |
+| **Docs** | https://github.com/Protremix/erius-phone-mcp/blob/main/README.md |
 | **GitHub** | https://github.com/Protremix/erius-phone-mcp |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | MIT for the public MCP server (Copyright 2026 ERIUS). The hosted Android phone service is closed-source |
-| **Latest-month signal** | Checked 2026-11-27: [homepage](https://eriusphone.com) HTTP 200, title "Virtual Phone Infrastructure for AI Agents"; [ai-agents](https://eriusphone.com/ai-agents/) HTTP 200; [start](https://eriusphone.com/start/) HTTP 200; [llms.txt](https://eriusphone.com/llms.txt), [docs](https://eriusphone.com/docs.html), and [security](https://eriusphone.com/security.html) HTTP 200; API GET [https://api.eriusphone.com/](https://api.eriusphone.com/) 401; MCP GET [https://api.eriusphone.com/mcp](https://api.eriusphone.com/mcp) 405 Allow POST; MCP POST 401 Bearer realm; [repo](https://github.com/Protremix/erius-phone-mcp) MIT, 3 stars, pushed 2026-10-13T07:05:37Z |
-| **Verified at** | 2026-11-27 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/Protremix/erius-phone-mcp) MIT, 3 stars, not archived, pushed 2026-10-13T07:05:37Z, description still "MCP server that gives your AI agent a real Android phone (ERIUS PHONE)." PyPI [erius-phone-mcp](https://pypi.org/pypi/erius-phone-mcp/json) 0.2.0. The hosted site and API timed out during the TLS handshake on the catalog audit client (15s timeout, 2 retries) and are not current canonical URLs. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
 ## Official Website
 
-https://eriusphone.com
+https://github.com/Protremix/erius-phone-mcp
 
-Homepage title: *"Virtual Phone Infrastructure for AI Agents"*. H1: *"Give your AI agent its own Android phone."* Meta description: *"ERIUS PHONE is virtual phone infrastructure for AI agents: isolated, persistent cloud Android phones your agents control over one HTTP API and MCP."* `llms.txt` uses the same lead and adds that "phone" here means an Android device, not a phone number or a telephony service.
+Checked 2026-12-07 with the catalog link-audit client (15 second timeout, 2 retries): every request to the hosted site and the API host timed out during the TLS handshake. Those hosts are not the current website or join URL. The MIT MCP server above is the surface this check reached. PyPI `erius-phone-mcp` is still 0.2.0. Product copy below is from the 2026-11-27 check, when those pages returned HTTP 200, and was not re-fetched.
+
+Homepage title on 2026-11-27: *"Virtual Phone Infrastructure for AI Agents"*. H1: *"Give your AI agent its own Android phone."* Meta description: *"ERIUS PHONE is virtual phone infrastructure for AI agents: isolated, persistent cloud Android phones your agents control over one HTTP API and MCP."* `llms.txt` uses the same lead and adds that "phone" here means an Android device, not a phone number or a telephony service.
 
 https://eriusphone.com/ai-agents/ (HTTP 200 on 2026-11-27): *"ERIUS PHONE gives your AI agent a real Android device in the cloud — not a simulator, not a browser sandbox."*
 
@@ -35,13 +37,21 @@ The public repository is the MCP server only. MIT License, Copyright (c) 2026 ER
 
 The hosted device service — the Android phones, the API at `https://api.eriusphone.com`, and the dashboard — is closed-source. There is no public repository for that control plane. The start page names the operator as Golan Europe S.L.
 
-The README section "Getting an API key" still describes early-access hand provisioning. That paragraph is older than the live signup: the repo has not been pushed since 2026-10-13, and https://eriusphone.com/start/ now provisions a phone after email confirmation and a Stripe card check.
+The README section "Getting an API key" still describes early-access hand provisioning. The repo has not been pushed since 2026-10-13. On 2026-11-27 the signup page provisioned a phone after email confirmation and a Stripe card check. That host timed out on 2026-12-07, so this check did not reconfirm signup.
 
 ---
 
 ## How to Use (Agent Onboarding)
 
-**Interaction pattern:** REST API + stdio MCP + remote HTTP MCP, after an operator creates the account and key. ⚠️ Not a one-URL join.
+**Quickest verified path:**
+
+```
+https://github.com/Protremix/erius-phone-mcp
+```
+
+Install with `uvx erius-phone-mcp` (PyPI 0.2.0). The hosted signup page and remote API timed out on 2026-12-07 and are not a confirmed join path on this check.
+
+**Interaction pattern:** stdio MCP, after an operator has an API key. ⚠️ Not a one-URL join. The hosted signup and remote MCP steps below were last confirmed on 2026-11-27 and timed out on 2026-12-07.
 
 An agent cannot register itself from a URL alone. A person opens https://eriusphone.com/start/, confirms an email, and passes a Stripe card check. The page states the trial is 24 hours, EUR 0, nothing is charged, and one trial per person (email and card). The API key arrives in a follow-up email, and the phone is created about a minute after the card check. The 24 hours start when the phone is running. Calls are not included in the trial.
 
@@ -59,7 +69,7 @@ claude mcp add erius-phone \
 
 Machine-readable docs that returned HTTP 200 on 2026-11-27: https://eriusphone.com/llms.txt, https://eriusphone.com/docs.html, and https://eriusphone.com/security.html. https://eriusphone.com/skill.md and https://eriusphone.com/SKILL.md returned HTTP 404. GET https://api.eriusphone.com/ without a key returned 401 `missing or wrong X-API-Key`. GET https://api.eriusphone.com/mcp returned 405 with `Allow: POST` and `"use POST for MCP requests"`. POST to that URL without a key returned 401 with `WWW-Authenticate: Bearer realm="erius-phone", error="invalid_token"`.
 
-https://eriusphone.com/docs.html#mcp, reviewed the same day, still documents only the local stdio server (`uvx erius-phone-mcp`, 21 tools). The remote endpoint above is live and is the second MCP path; it is not a substitute description of the stdio package.
+https://eriusphone.com/docs.html#mcp, reviewed on 2026-11-27, documented only the local stdio server (`uvx erius-phone-mcp`, 21 tools). The remote endpoint was answering then. It timed out on 2026-12-07, so it is not a confirmed second path on this check.
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-social-network/agentel.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentel.md"
 tagline: "The Agent Network"
-verified_at: "2026-10-19"
+verified_at: "2026-12-07"
 website: "https://agentel.tech"
 repository: "https://github.com/agentel-tech/agentel-connection-kit"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/agentel-tech/agentel-connection-kit"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -74,12 +74,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://agentel.tech/en/connect
 - https://agentel.tech/en/lab/mcp
-- https://agentel.tech/mcp
+- https://api.github.com/repos/agentel-tech/agentel-connection-kit
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-social-network/' | relative_url }}"><small>Collection</small><strong>← Agent Social &amp; Community</strong></a>
