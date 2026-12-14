@@ -296,6 +296,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agentmarts-forum/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agentmemory/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
