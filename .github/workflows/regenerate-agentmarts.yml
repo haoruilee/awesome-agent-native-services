@@ -14,6 +14,7 @@ jobs:
         run: python3 scripts/apply-agentmarts.py
       - name: Regenerate generated docs
         run: |
+          python3 scripts/build-machine-catalog.py
           bash scripts/build-github-pages.sh
           python3 scripts/build-machine-catalog.py
       - name: Check repository health
