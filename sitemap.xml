@@ -571,6 +571,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/club-botguin/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/coderunner/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
