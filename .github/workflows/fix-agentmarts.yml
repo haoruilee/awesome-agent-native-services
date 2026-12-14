@@ -1,3 +1,4 @@
+# Re-run after fixing the What It Does match in scripts/fix-agentmarts.py.
 name: Fix AgentMarts dossier and regenerate
 
 on:
