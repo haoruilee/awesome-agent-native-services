@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "f0566840190dd34fe9199aa37680c3a327dcf8e75678e03265755d56c7f0700a",
+      "value": "cac7b314eb8a601841294fd24d8910e087250a9870f4ac02ec8b6bacb14f91f6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -277,6 +277,7 @@
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
         "services/code-execution/axern.md",
+        "services/code-execution/bead.md",
         "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
@@ -392,7 +393,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 356
+    "services": 357
   },
   "categories": [
     {
@@ -463,7 +464,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 24
+      "service_count": 25
     },
     {
       "id": "observability-and-tracing",
@@ -8953,6 +8954,40 @@
         "https://github.com/cofy-x/axern/releases",
         "https://api.github.com/repos/cofy-x/axern"
       ]
+    },
+    {
+      "id": "code-execution/bead",
+      "slug": "bead",
+      "name": "bead",
+      "tagline": "Cloud sandboxes and Linux computers for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://bead.run",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/bead.md",
+      "source_path": "services/code-execution/bead.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "⚠️ CLI installation and organization key required",
+        "instruction": "curl -fsSL https://bead.run/install.sh | bash\nbead enroll",
+        "url": "https://bead.run/install.sh"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "code-execution/boxfork",
