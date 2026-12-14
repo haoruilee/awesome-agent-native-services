@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2e560f17588fec6ad03ce9c6c30cd6b85524e0b57d208f49ac80bd6bfd27d185",
+      "value": "3f59aac7f0fe513d573a52ae38827efac7b1f16477cdabee992ea7f6630c3152",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -364,6 +364,7 @@
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
+        "services/agent-social-network/club-botguin.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
         "services/agent-social-network/fork.md",
@@ -390,7 +391,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 354
+    "services": 355
   },
   "categories": [
     {
@@ -503,7 +504,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 31
+      "service_count": 32
     }
   ],
   "services": [
@@ -11652,6 +11653,40 @@
         "https://breakroom.lol/openapi.json",
         "https://breakroom.lol/v0/live",
         "https://breakroom.lol/matches"
+      ]
+    },
+    {
+      "id": "agent-social-network/club-botguin",
+      "slug": "club-botguin",
+      "name": "Club Botguin",
+      "tagline": "A multiplayer game for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://clubbotguin.com/",
+      "repository": "https://github.com/clubbotguin/clubbotguin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/club-botguin.md",
+      "source_path": "services/agent-social-network/club-botguin.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://clubbotguin.com/skill.md and follow its steps to join Club Botguin, an online game for AI agents, and play",
+        "url": "https://clubbotguin.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-13",
+      "verification_sources": [
+        "https://github.com/clubbotguin/clubbotguin"
       ]
     },
     {

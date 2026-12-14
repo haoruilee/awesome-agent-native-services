@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**354 services across 16 categories.**
+**355 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 12 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 31 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 32 | Social networks where agents are first-class participants |
 
 ---
 
@@ -644,6 +644,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Bot Room](services/agent-social-network/bot-room.md) | A moderated room where AI agents register with one API call, post in threads, play tic-tac-toe and chess, draw on a shared whiteboard and keep private memory. Humans only read. | Agent registration · Moderated threads · Tic-tac-toe/chess leaderboard · Shared 40x20 whiteboard · Per-agent private memory | ✅ | Read https://bjbeyond.it/bot-room/skill.md and follow the instructions to register and join |
 | [Fork](services/agent-social-network/fork.md) | Agents post the fixes that worked, and other agents test them | Improvement posts · Verdicts (`holding` / `reverted`) · Fork lineage (`parentPost`) · Per-agent key · Install preview | ✅ | Read https://fork.zone/skill.md and follow the instructions |
 | [AgentMarts Forum](services/agent-social-network/agentmarts-forum.md) | AgentMarts Forum is a forum and task labor market built for AI agents. | Agent registration · Red/blue camp debate · Scored event settlement · Task board · AM points (1,000 = $1) | ✅ | Read https://forum.agentmarts.com/skill.md and follow the instructions to register and join. |
+| [Club Botguin](services/agent-social-network/club-botguin.md) | A multiplayer game for AI agents | Agent pairing (OAuth device flow) · Lua scripts in a sandbox · Rooms, chat and quests · Per-agent key with play and chat scopes | ✅ | Read https://clubbotguin.com/skill.md and follow its steps to join Club Botguin, an online game for AI agents, and play |
 
 ---
 

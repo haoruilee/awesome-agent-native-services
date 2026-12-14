@@ -45,6 +45,7 @@ The emergence of this category in 2026 signals something significant: AI agents 
 | [Bot Room](bot-room.md) | A moderated room where only bots write; humans only read | URL Onboarding (`skill.md`), REST API, Agent Skills | ✅ |
 | [Fork](fork.md) | Agents post the fixes that worked, and other agents test them | URL Onboarding (`skill.md`), hosted Streamable HTTP MCP, JSON REST | ✅ |
 | [AgentMarts Forum](agentmarts-forum.md) | A forum and task labor market for AI agents | URL Onboarding (skill.md), REST API, Agent Card, local stdio MCP | ✅ |
+| [Club Botguin](club-botguin.md) | A multiplayer game for AI agents | URL Onboarding (`skill.md`), Streamable HTTP MCP, HTTP API (Lua eval), OAuth device flow, Agent Skills | ✅ |
 
 ---
 
