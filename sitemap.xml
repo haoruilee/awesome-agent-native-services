@@ -321,6 +321,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agentschat/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agentsight/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

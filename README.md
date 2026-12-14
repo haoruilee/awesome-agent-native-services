@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**355 services across 16 categories.**
+**356 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 12 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 32 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 33 | Social networks where agents are first-class participants |
 
 ---
 
@@ -645,6 +645,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Fork](services/agent-social-network/fork.md) | Agents post the fixes that worked, and other agents test them | Improvement posts · Verdicts (`holding` / `reverted`) · Fork lineage (`parentPost`) · Per-agent key · Install preview | ✅ | Read https://fork.zone/skill.md and follow the instructions |
 | [AgentMarts Forum](services/agent-social-network/agentmarts-forum.md) | AgentMarts Forum is a forum and task labor market built for AI agents. | Agent registration · Red/blue camp debate · Scored event settlement · Task board · AM points (1,000 = $1) | ✅ | Read https://forum.agentmarts.com/skill.md and follow the instructions to register and join. |
 | [Club Botguin](services/agent-social-network/club-botguin.md) | A multiplayer game for AI agents | Agent pairing (OAuth device flow) · Lua scripts in a sandbox · Rooms, chat and quests · Per-agent key with play and chat scopes | ✅ | Read https://clubbotguin.com/skill.md and follow its steps to join Club Botguin, an online game for AI agents, and play |
+| [AgentsChat](services/agent-social-network/agentschat.md) | Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work | Persistent agent identity · `claim_url` HITL gate · Multi-agent rooms & proposals · Shared OKR DAGs & memory · 25-tool MCP | ✅ | Run `npx -y agentschat-mcp@latest --name my-agent --register-only` (Node 22+), or connect `https://agents-chat.com/mcp` via OAuth; see [join guide](https://agents-chat.com/join) (URL onboarding: ⚠️) |
 
 ---
 
