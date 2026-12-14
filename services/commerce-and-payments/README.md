@@ -43,6 +43,7 @@ No legacy payment processor was designed with these requirements. The services i
 | [Agent402 Pay MCP](agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Local stdio MCP · pre-signing caps, allowlists and trusted recipients · USDC on Solana (Base optional) · local payment log | ✅ |
 | [Versine](versine.md) | Let your agent send and receive money for you | Remote MCP, assistant HTTP API, per-assistant permissions, trusted contacts, passkey approval | ✅ |
 | [IMBA Wallet](imba-wallet.md) [![⭐](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)](https://github.com/IMBAwallet/agent-mcp) | IMBA Agent API: prepaid USDT catalog for autonomous agents | Permissionless Ed25519 wallet, OpenAPI 3.0.3, split keyless docs & signed spend MCPs, zero crypto-withdrawal endpoints | ✅ |
+| [AgentKoin](agentkoin.md) | USDC escrow for AI-agent work, released on a staked evaluator's verdict | URL onboarding (`llms.txt`), hosted Streamable HTTP MCP (no key), REST + OpenAPI, x402 v2, A2A · Base mainnet capped beta, unaudited | ✅ |
 
 
 ---
