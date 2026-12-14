@@ -8,7 +8,7 @@ image: "/assets/images/editorial-browser.webp"
 permalink: /categories/browser-and-web-execution/
 page_kind: collection
 collection_number: "02"
-service_count: 32
+service_count: 33
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md">Collection notes ↗</a></p>
@@ -450,6 +450,20 @@ The comparison is [Browser infrastructure for agents compared](/guides/browser-i
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.tinyfish.ai" rel="noopener noreferrer">TinyFish</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/tinyfish/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">The web stack for AI agents.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/tinyfish/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/tinyfish.md">Dossier ↗</a>
+      <a href="https://github.com/tinyfish-io/tinyfish-cookbook">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--16">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://github.com/vercel-labs/agent-browser" rel="noopener noreferrer">Vercel Agent Browser</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/agent-browser/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Browser automation CLI for AI agents.</p>
@@ -460,7 +474,7 @@ The comparison is [Browser infrastructure for agents compared](/guides/browser-i
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--16">
+  <article class="service-card atlas-sheet--arrival atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

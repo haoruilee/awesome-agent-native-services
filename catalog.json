@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "3be625c7c07d46637bc34425d1613eaeefdb9582adc882f243babfe7155419e6",
+      "value": "fb7f5114873821aa94a9006058661e8f7b0b8a7fea5d69cb6eae49a2a78d1c11",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -67,6 +67,7 @@
         "services/browser-and-web-execution/skyvern.md",
         "services/browser-and-web-execution/stealth-browser-mcp.md",
         "services/browser-and-web-execution/steel.md",
+        "services/browser-and-web-execution/tinyfish.md",
         "services/browser-and-web-execution/vessel-browser.md",
         "services/tool-access-and-integration/README.md",
         "services/tool-access-and-integration/account-access.md",
@@ -394,7 +395,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 358
+    "services": 359
   },
   "categories": [
     {
@@ -409,7 +410,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "tool-access-and-integration",
@@ -2149,6 +2150,43 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/tinyfish",
+      "slug": "tinyfish",
+      "name": "TinyFish",
+      "tagline": "The web stack for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://www.tinyfish.ai",
+      "repository": "https://github.com/tinyfish-io/tinyfish-cookbook",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/tinyfish.md",
+      "source_path": "services/browser-and-web-execution/tinyfish.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "Remote MCP, or REST / SDK with an API key",
+        "instruction": "# MCP (Streamable HTTP, OAuth 2.1):\nhttps://agent.tinyfish.ai/mcp\n\n# Coding-time Skill:\nnpx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish\n\n# SDK / REST:\npip install tinyfish   # or: npm install @tiny-fish/sdk",
+        "url": "https://agent.tinyfish.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://github.com/tinyfish-io/tinyfish-cookbook"
+      ]
     },
     {
       "id": "browser-and-web-execution/vessel-browser",
