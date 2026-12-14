@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**357 services across 16 categories.**
+**358 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 37 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 26 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 53 | Execution, session isolation, secrets, and gateway |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 54 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 19 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 37 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
@@ -353,6 +353,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [three.ws](services/agent-runtime-and-infrastructure/three-ws.md) [![⭐](https://img.shields.io/github/stars/nirholas/three.ws?style=social)](https://github.com/nirholas/three.ws) | The 3D Agent Layer of the Internet | In-repo Grok docs · Apache-2.0 | ✅ | Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md — public host failed TLS on 2026-12-07 |
 | [Lantern Works](services/agent-runtime-and-infrastructure/lantern-works.md) | GPU price comparison for agents, refreshed regularly, with each price's age shown | Cited GPU rental rates · Job-cost receipts · Price changes · Price watches | ✅ | `uvx lantern-works-deals-mcp` or hosted MCP `https://lantern-works-mcp.lantern-works.workers.dev/mcp` — [for agents](https://thelanternworks.com/for-agents/) |
 | [thelastapi](services/agent-runtime-and-infrastructure/thelastapi.md) | One API for everything your business runs on. | Per-agent keys (Full / Limited) · `403 owner_only` + `details.next_step` handoff · development environment and database branch · daily spend cap · remote + local MCP · Skills | ✅ | Read https://thelastapi.dev/get-started.md and follow the instructions to set up thelastapi (⚠️ a person completes OAuth in the browser, or `npx @vibiz/cli login`; some emails may hit `signup_closed` / waitlist) |
+| [Revyl](services/agent-runtime-and-infrastructure/revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Cloud iOS sim / Android emu / browser / macOS sessions · plain-language step + check with screenshots · recordings · saved E2E tests · Atlas | ✅ | Read https://docs.revyl.com/agents/mcp.md and follow it (⚠️ a person signs in with OAuth, or a headless agent needs a personal Revyl API key) — hosted MCP `https://backend.revyl.ai/api/v1/mcp`; skills: `npx skills add RevylAI/revyl-cli#stable -y` |
 
 ---
 

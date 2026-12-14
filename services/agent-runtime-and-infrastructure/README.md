@@ -74,6 +74,7 @@ The services in this category were purpose-built to fill this gap.
 | [three.ws](three-ws.md) [![⭐](https://img.shields.io/github/stars/nirholas/three.ws?style=social)](https://github.com/nirholas/three.ws) | The 3D Agent Layer of the Internet | In-repo Grok docs, Apache-2.0; public host failed TLS 2026-12-07 | ✅ |
 | [Lantern Works](lantern-works.md) | GPU price comparison for agents, refreshed regularly, with each price's age shown | stdio MCP (`lantern-works-deals-mcp`), hosted Streamable HTTP MCP, JSON feeds | ✅ |
 | [thelastapi](thelastapi.md) | One API for everything your business runs on. | Remote MCP (OAuth) · local stdio MCP · `vibiz` CLI · HTTP API · Agent Skills | ✅ |
+| [Revyl](revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Hosted MCP `backend.revyl.ai/api/v1/mcp` · `revyl` CLI + stdio relay · Verify SDKs · Agent Skills | ✅ |
 
 
 

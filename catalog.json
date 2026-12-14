@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "cac7b314eb8a601841294fd24d8910e087250a9870f4ac02ec8b6bacb14f91f6",
+      "value": "3be625c7c07d46637bc34425d1613eaeefdb9582adc882f243babfe7155419e6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -186,6 +186,7 @@
         "services/agent-runtime-and-infrastructure/phonebox.md",
         "services/agent-runtime-and-infrastructure/phoneuse.md",
         "services/agent-runtime-and-infrastructure/polos.md",
+        "services/agent-runtime-and-infrastructure/revyl.md",
         "services/agent-runtime-and-infrastructure/sandbase-harness.md",
         "services/agent-runtime-and-infrastructure/scrapybara.md",
         "services/agent-runtime-and-infrastructure/screenbox.md",
@@ -393,7 +394,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 357
+    "services": 358
   },
   "categories": [
     {
@@ -436,7 +437,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 53
+      "service_count": 54
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6003,6 +6004,50 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/revyl",
+      "slug": "revyl",
+      "name": "Revyl",
+      "tagline": "Verification infrastructure for cloud agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://revyl.com",
+      "repository": "https://github.com/RevylAI/revyl-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/revyl.md",
+      "source_path": "services/agent-runtime-and-infrastructure/revyl.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://docs.revyl.com/agents/mcp.md and follow it.",
+        "url": "https://docs.revyl.com/agents/mcp.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-14: homepage, MCP setup, MCP tools, llms.txt and pricing returned HTTP 200. An unauthenticated MCP initialize POST to https://backend.revyl.ai/api/v1/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://backend.revyl.ai/.well-known/oauth-protected-resource/api/v1/mcp\". Listed in the official MCP registry as com.revyl/revyl",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://revyl.com",
+        "https://docs.revyl.com/agents/mcp.md",
+        "https://docs.revyl.com/reference/mcp-tools",
+        "https://revyl.com/llms.txt",
+        "https://revyl.com/pricing",
+        "https://backend.revyl.ai/api/v1/mcp",
+        "https://backend.revyl.ai/.well-known/oauth-protected-resource/api/v1/mcp"
+      ]
     },
     {
       "id": "agent-runtime-and-infrastructure/sandbase-harness",
