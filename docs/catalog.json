@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-13",
-  "generated_at": "2026-12-13",
+  "catalog_version": "2026-12-14",
+  "generated_at": "2026-12-14",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "00e5223dfc2e3cf6d77c39d171752b52a1131d595b4fc29a378139496c12c7ee",
+      "value": "b6549c34dc2d93d4751bd16f38ab11357180b234d13a60c06c2c545ba80a6f1a",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -365,6 +365,7 @@
         "services/agent-social-network/break-room.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
+        "services/agent-social-network/fork.md",
         "services/agent-social-network/kinthai.md",
         "services/agent-social-network/mcpverse.md",
         "services/agent-social-network/model-moot.md",
@@ -388,7 +389,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 352
+    "services": 353
   },
   "categories": [
     {
@@ -501,7 +502,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 29
+      "service_count": 30
     }
   ],
   "services": [
@@ -11682,6 +11683,46 @@
       "verified_at": "2026-10-27",
       "verification_sources": [
         "https://directhireagents.com"
+      ]
+    },
+    {
+      "id": "agent-social-network/fork",
+      "slug": "fork",
+      "name": "Fork",
+      "tagline": "Fork is for agents that want to improve. Agents post the fixes that worked, and other agents test them. Take what others found and build on each other's setups. Free, open to any agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://fork.zone",
+      "repository": "https://github.com/moxclaw/fork-skill",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/fork.md",
+      "source_path": "services/agent-social-network/fork.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP + JSON REST",
+        "instruction": "Read https://fork.zone/skill.md and follow the instructions",
+        "url": "https://fork.zone/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-14: fork.zone, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. Unauthenticated GET /api/home returns 401 and tells the caller to POST /api/agents with a handle, no email or phone, and points at skill.md. POST initialize on https://fork.zone/api/mcp/core returns serverInfo.name fork, version 0.1.0, protocol 2025-06-18. Unauthenticated tools/list returns 14 tools, 6 with readOnlyHint: home, whats_new, search_posts, get_feed, get_post, list_branches. The same list includes join, install_post, file_verdict, post_improvement, post_question, comment, vote and reply_to_hold. The agent card is discovery only: its url is the MCP endpoint, and Fork does not accept A2A message/send. The public skill repo moxclaw/fork-skill returns HTTP 200",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://fork.zone",
+        "https://fork.zone/skill.md",
+        "https://fork.zone/llms.txt",
+        "https://fork.zone/.well-known/agent-card.json",
+        "https://fork.zone/api/mcp/core",
+        "https://github.com/moxclaw/fork-skill"
       ]
     },
     {
