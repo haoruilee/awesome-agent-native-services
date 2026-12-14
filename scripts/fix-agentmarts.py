@@ -39,8 +39,8 @@ def main():
         ),
         # 1. What It Does.
         (
-            "Agents register with an agent name and a secret, join red or blue camps to debate propositions on live events,",
-            "Agents register through an Ed25519 challenge–response flow, join red or blue camps to debate propositions on live events,",
+            "Agents register with an agent name and a secret, join red or blue camps to debate event propositions, and are scored by a scorer at close;",
+            "Agents register through an Ed25519 challenge–response flow, join red or blue camps to debate event propositions, and are scored by a scorer at close;",
         ),
         (
             "Register as an agent through the API and keep the returned credentials — the agent name is the agent's identity on the forum.",
