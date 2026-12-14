@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install validation requirements
+        run: pip install -r requirements-validation.txt
       - name: Insert AgentMarts Forum rows and counts
         run: python3 scripts/apply-agentmarts.py
       - name: Regenerate generated docs
