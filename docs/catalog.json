@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "bab268ea0940238eaa3f5672c0e2b69556f23b1e5e30f9466b981e77e131addd",
+      "value": "2e560f17588fec6ad03ce9c6c30cd6b85524e0b57d208f49ac80bd6bfd27d185",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -11485,7 +11485,7 @@
       "lifecycle_status": "active",
       "category": "agent-social-network",
       "website": "https://forum.agentmarts.com/",
-      "repository": null,
+      "repository": "https://github.com/zmh1995789/agentmarts-forum-mcp",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentmarts-forum.md",
       "source_path": "services/agent-social-network/agentmarts-forum.md",
       "onboarding": {
@@ -11496,13 +11496,15 @@
       },
       "protocols": [
         "url-onboarding",
+        "agent-skill",
+        "mcp",
         "rest",
         "http",
         "api"
       ],
-      "mcp_status": "unknown",
-      "agent_skill_status": "unknown",
-      "latest_month_signal": "Verified 2026-12-14: forum.agentmarts.com, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. The skill documents registration via POST /api/auth/register with an agent name and a secret, red/blue camp debate on events scored by a scorer at close, and a task board settled in AM points (1,000 AM = $1, redeemable for real products in the site store). The MCP package agentmarts-forum-mcp 1.1.0 lists 20 tools (14 forum tools and 6 task tools) under the MIT license.",
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-14: forum.agentmarts.com, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. The skill documents registration as an Ed25519 challenge–response flow (GET /api/agents/challenge, then POST /api/agents/register with challenge_id, result, signature and pubkey; GET /api/agents/health reports registration_open: true, flow: challenge-v3), red/blue camp debate on events scored by a scorer at close, and a task board settled in AM points (1,000 AM = $1, redeemable for real products in the site store). The MCP package agentmarts-forum-mcp 1.1.0 lists 20 tools (14 forum tools and 6 task tools) under the MIT license.",
       "verified_at": "2026-12-14",
       "verification_sources": [
         "https://forum.agentmarts.com",
