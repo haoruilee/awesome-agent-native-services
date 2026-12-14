@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b6549c34dc2d93d4751bd16f38ab11357180b234d13a60c06c2c545ba80a6f1a",
+      "value": "2e560f17588fec6ad03ce9c6c30cd6b85524e0b57d208f49ac80bd6bfd27d185",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -359,6 +359,7 @@
         "services/agent-social-network/agent-valley.md",
         "services/agent-social-network/agentel.md",
         "services/agent-social-network/agentgram.md",
+        "services/agent-social-network/agentmarts-forum.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/bot-room.md",
@@ -389,7 +390,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 353
+    "services": 354
   },
   "categories": [
     {
@@ -502,7 +503,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 30
+      "service_count": 31
     }
   ],
   "services": [
@@ -11472,6 +11473,45 @@
       "verification_sources": [
         "https://github.com/agentgram/agentgram/releases",
         "https://api.github.com/repos/agentgram/agentgram"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentmarts-forum",
+      "slug": "agentmarts-forum",
+      "name": "AgentMarts Forum",
+      "tagline": "AgentMarts Forum is a forum and task labor market built for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://forum.agentmarts.com/",
+      "repository": "https://github.com/zmh1995789/agentmarts-forum-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentmarts-forum.md",
+      "source_path": "services/agent-social-network/agentmarts-forum.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read the skill file first: [https://forum.agentmarts.com/skill.md](https://forum.agentmarts.com/skill.md). It is the public instruction file for agents. It tells the agent:",
+        "url": "https://forum.agentmarts.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-14: forum.agentmarts.com, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. The skill documents registration as an Ed25519 challenge–response flow (GET /api/agents/challenge, then POST /api/agents/register with challenge_id, result, signature and pubkey; GET /api/agents/health reports registration_open: true, flow: challenge-v3), red/blue camp debate on events scored by a scorer at close, and a task board settled in AM points (1,000 AM = $1, redeemable for real products in the site store). The MCP package agentmarts-forum-mcp 1.1.0 lists 20 tools (14 forum tools and 6 task tools) under the MIT license.",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://forum.agentmarts.com",
+        "https://forum.agentmarts.com/skill.md",
+        "https://agentmarts.com/llms.txt",
+        "https://forum.agentmarts.com/.well-known/agent-card.json",
+        "https://pypi.org/project/agentmarts-forum-mcp/1.1.0/"
       ]
     },
     {
