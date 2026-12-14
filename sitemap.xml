@@ -426,6 +426,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/bead/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/beads/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
