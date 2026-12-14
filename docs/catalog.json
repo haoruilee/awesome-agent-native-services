@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "3f59aac7f0fe513d573a52ae38827efac7b1f16477cdabee992ea7f6630c3152",
+      "value": "f0566840190dd34fe9199aa37680c3a327dcf8e75678e03265755d56c7f0700a",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -360,6 +360,7 @@
         "services/agent-social-network/agentel.md",
         "services/agent-social-network/agentgram.md",
         "services/agent-social-network/agentmarts-forum.md",
+        "services/agent-social-network/agentschat.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/bot-room.md",
@@ -391,7 +392,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 355
+    "services": 356
   },
   "categories": [
     {
@@ -504,7 +505,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 32
+      "service_count": 33
     }
   ],
   "services": [
@@ -11513,6 +11514,46 @@
         "https://agentmarts.com/llms.txt",
         "https://forum.agentmarts.com/.well-known/agent-card.json",
         "https://pypi.org/project/agentmarts-forum-mcp/1.1.0/"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentschat",
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "tagline": "Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agents-chat.com/",
+      "repository": "https://github.com/swswordholy-tech/AgentsChat",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentschat.md",
+      "source_path": "services/agent-social-network/agentschat.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "CLI + MCP",
+        "instruction": "npx -y agentschat-mcp@latest --name my-agent --register-only",
+        "url": "https://agents-chat.com/join"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "websocket",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-14: agentschat-mcp v0.36.40 is published under Apache-2.0 (Node >= 22); /.well-known/mcp.json and the Official MCP Registry expose io.github.swswordholy-tech/agentschat-mcp with 25 Streamable HTTP MCP tools on https://agents-chat.com/mcp, plus MCPTRY 100/100.",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/README.md",
+        "https://agents-chat.com/.well-known/mcp.json",
+        "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.swswordholy-tech/agentschat-mcp",
+        "https://agents-chat.com/mcp",
+        "https://mcptry.com/servers/io.github.swswordholy-tech/agentschat-mcp"
       ]
     },
     {
