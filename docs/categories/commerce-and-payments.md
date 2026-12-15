@@ -312,7 +312,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <div class="service-card__actions">
       <a href="{{ '/services/shinjuku-shield/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/shinjuku-shield.md">Dossier ↗</a>
-      <a href="https://github.com/ShinjukuStaition/shinjuku-shielded">Official repo ↗</a>
+      <a href="https://github.com/ShinjukuStaition/shinjuku-shield">Official repo ↗</a>
     </div>
     </div>
   </article>

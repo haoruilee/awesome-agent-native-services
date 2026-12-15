@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/search-and-web-intelligence/context7.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/context7.md"
 tagline: "Up-to-date Docs for AI Agents"
-verified_at: "2026-10-30"
+verified_at: "2026-12-15"
 website: "https://context7.com"
 repository: "https://github.com/upstash/context7"
 ---
@@ -25,12 +25,12 @@ repository: "https://github.com/upstash/context7"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-30</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://context7.com" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://context7.com/docs" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://context7.com/docs/overview" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/upstash/context7" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/context7.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -73,10 +73,15 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-30**.
+Last verified **2026-12-15**.
 
 Sources:
-- https://api.github.com/repos/upstash/context7
+- https://context7.com
+- https://context7.com/docs
+- https://context7.com/docs/overview
+- https://context7.com/docs/resources/all-clients
+- https://mcp.context7.com/mcp
+- https://github.com/upstash/context7
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/search-and-web-intelligence/' | relative_url }}"><small>Collection</small><strong>← Search &amp; Web Intelligence</strong></a>

@@ -226,7 +226,7 @@ The operator-surface exception is part of [What makes a service agent-native](/g
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://reefinfra.ai" rel="noopener noreferrer">Reef</a></h2>
+    <h2 class="service-card__title"><a href="https://www.reefinfra.ai" rel="noopener noreferrer">Reef</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/reef/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Infrastructure for continually self-improving agents.</p>
     <div class="service-card__actions">

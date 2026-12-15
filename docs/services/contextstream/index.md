@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/contextstream.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/contextstream.md"
 tagline: "Persistent memory. Millisecond code search"
-verified_at: "2026-10-27"
+verified_at: "2026-12-15"
 website: "https://contextstream.io"
 repository: "https://github.com/contextstream/mcp-server"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/contextstream/mcp-server"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-27</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -72,9 +72,17 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-27**.
+Last verified **2026-12-15**.
 
 Sources:
+- https://contextstream.io
+- https://contextstream.io/docs
+- https://contextstream.io/docs/editors/setup
+- https://contextstream.io/llms.txt
+- https://contextstream.io/scripts/mcp.sh
+- https://contextstream.io/scripts/mcp.ps1
+- https://mcp.contextstream.io/mcp
+- https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp
 - https://github.com/contextstream/mcp-server
 
 <nav class="service-page__nav" aria-label="Service placement">
