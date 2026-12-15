@@ -13,9 +13,9 @@ classification: "agent-native"
 dossier_path: "services/browser-and-web-execution/oya-browser.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md"
 tagline: "Oya completes one payer portal case. You keep the steps as code"
-verified_at: "2026-12-06"
+verified_at: "2026-12-15"
 website: "https://oyabrowser.com/"
-repository: "https://github.com/OyadotAI/oya-browser"
+repository: "https://github.com/oya-browser/oya-browser"
 ---
 
 <ul class="service-page__chips">
@@ -25,13 +25,13 @@ repository: "https://github.com/OyadotAI/oya-browser"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-06</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://oyabrowser.com/" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://oyabrowser.com/docs" rel="noopener noreferrer">Docs ↗</a></li>
-<li><a href="https://github.com/OyadotAI/oya-browser" rel="noopener noreferrer">Official repo ↗</a></li>
+<li><a href="https://github.com/oya-browser/oya-browser" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -44,7 +44,7 @@ An agent reserves a browser session, navigates and interacts with pages, and can
 - **Interaction pattern:** Desktop or cloud MCP
 - **Catalog protocols:** Agent Skill, MCP, CLI, SDK, http
 - **MCP:** ✅ Available. The desktop app exposes local HTTP MCP after the person connects a client. Cloud clients such as Codex can connect over HTTP with codex mcp add oya-cloud --url https://oyabrowser.com/mcp/pool --bearer-token-env-var OYA_API_KEY. The cloud endpoint accepts MCP initialization before authentication, but pool operations require authorization. See the official setup.
-- **Agent Skill:** ✅ Available. The Claude Code browser skill ships with the Oya Cloud plugin. In Claude Code, run /plugin marketplace add OyadotAI/oya-browser, then /plugin install oya-browser@oya. The skill guides browsing with the connected tools. Desktop users connect from the app.
+- **Agent Skill:** ✅ Available. The Claude Code browser skill ships with the Oya Cloud plugin. In Claude Code, run /plugin marketplace add oya-browser/oya-browser, then /plugin install oya-browser@oya. The skill guides browsing with the connected tools. Desktop users connect from the app.
 - **Onboarding type:** `mcp`
 
 ## How agents onboard
@@ -58,14 +58,14 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Interface | Purpose |
 |---|---|
 | Local or cloud HTTP MCP | Gives compatible agent clients browser tools. |
-| TypeScript and Python SDKs, CLI | Manage sessions and run workflows. The [SDK example](https://github.com/OyadotAI/oya-browser/blob/main/examples/sdk/05-playbooks.ts) records and replays a task. |
+| TypeScript and Python SDKs, CLI | Manage sessions and run workflows. The [SDK example](https://github.com/oya-browser/oya-browser/blob/main/examples/sdk/05-playbooks.ts) records and replays a task. |
 
 ## Verification
 
-Last verified **2026-12-06**.
+Last verified **2026-12-15**.
 
 Sources:
-- https://github.com/OyadotAI/oya-browser
+- https://github.com/oya-browser/oya-browser
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}"><small>Collection</small><strong>← Browser &amp; Web Execution</strong></a>

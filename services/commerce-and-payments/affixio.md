@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **Website** | https://www.affix-io.com/ |
-| **Docs** | https://www.affix-io.com/agent-trust/ |
+| **Docs** | https://www.affix-io.com/mcp-security/ |
 | **npm** | https://www.npmjs.com/package/affixio |
-| **GitHub** | N/A (no public GitHub repo; proprietary SDK via npm) |
+| **GitHub** | https://github.com/AffixIO/SDK |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **Related issue** | https://github.com/haoruilee/awesome-agent-native-services/issues/147 |
@@ -18,15 +18,19 @@
 
 https://www.affix-io.com/
 
-Agent-trust surface (strongest agent-first official line): https://www.affix-io.com/agent-trust/
+The homepage title on 2026-12-15 is "AffixIO | Verification for identity, eligibility and permissions".
 
-Honest wider-product note: the marketing homepage also frames AffixIO as verification / Agentic Pay Kit infrastructure for eligibility decisions before spend, tool use, or access (including related ZK eligibility tooling). For this catalog entry, the sit point is host-side agent action attestation and Know Your Agent (KYA), not person KYC.
+The live agent-facing page for the host-side gate is https://www.affix-io.com/mcp-security/ (HTTP 200; title "MCP Security | Verify AI agent tool calls before they run"). Its heading is "Verify the tool call before it touches production." The former agent-trust path returned HTTP 410 the same day.
+
+Honest wider-product note: the marketing homepage also frames AffixIO as verification infrastructure for eligibility decisions before spend, tool use, or access. For this catalog entry, the sit point is host-side agent action attestation before pay or tool use, not person KYC.
 
 ---
 
 ## Official Repo
 
-No public GitHub repository. The SDK is proprietary and distributed via npm `affixio` — https://www.npmjs.com/package/affixio. npm still lists a GitHub `repository` field, but that repo is gone or private (HTTP 404).
+https://github.com/AffixIO/SDK
+
+Checked 2026-12-15: HTTP 200. `package.json` names `affixio` version 2.0.3 and license Apache-2.0, and the homepage links this repository. The npm package is https://www.npmjs.com/package/affixio.
 
 ---
 
@@ -38,9 +42,9 @@ No public GitHub repository. The SDK is proprietary and distributed via npm `aff
 npm install affixio
 ```
 
-Then follow the agent-trust docs and hub onboarding:
+Then follow the host-side gate docs and hub onboarding:
 
-- Docs: https://www.affix-io.com/agent-trust/
+- Docs: https://www.affix-io.com/mcp-security/
 - Hub: https://hub.affix-io.com/onboarding/
 
 Typical host flow: enrol / create agent trust, attach host policy (capability sheet / spend or tool grants), call `x402BeforePay` or `mcpToolGate` before a privileged action, keep the signed yes/no + proof id for audit.
@@ -63,19 +67,17 @@ See: https://agentskills.io/specification to contribute one.
 
 **Status:** ⚠️ Not yet published
 
-AffixIO is not an MCP server product; MCP-adjacent helpers exist.
+The onboarding path recorded here is still the host SDK gate, not "install this MCP server."
 
-AffixIO is **not** listed here as an installable MCP server. Clarification (both can be true):
-
-1. Primary surface is the npm SDK / HTTP API for host-side gates.
-2. Public materials also mention Streamable HTTP proof/tool endpoints (for example zk_prove-style tools) and an `mcpToolGate` helper so a host can allow/deny MCP tool calls under policy before they run.
+1. Primary surface is the npm SDK / HTTP API for host-side gates, documented at https://www.affix-io.com/mcp-security/.
+2. The site also publishes a hosted MCP server at https://www.affix-io.com/mcp/ (HTTP 200 on 2026-12-15) for proof inspection over Streamable HTTP with OAuth. That page is separate from the host-side gate docs.
 
 | Detail | Value |
 |---|---|
 | **Primary install** | `npm install affixio` - https://www.npmjs.com/package/affixio |
-| **Docs** | https://www.affix-io.com/agent-trust/ |
-| **MCP product claim** | No - not "install this MCP server" |
-| **MCP-adjacent** | `mcpToolGate` SDK helper; Streamable HTTP proof/tool endpoints documented in public materials |
+| **Docs** | https://www.affix-io.com/mcp-security/ |
+| **MCP product claim** | Hosted proof-inspection server at https://www.affix-io.com/mcp/; this listing's onboarding path remains the host SDK |
+| **MCP-adjacent** | Host-side gate before a tool call, documented at https://www.affix-io.com/mcp-security/ |
 
 ---
 
@@ -91,10 +93,10 @@ This path is **not person KYC**. It decides whether *this agent* may act under a
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | Agent-trust H1: *"Know which agent acted. Prove it stayed inside the lines."* Source: https://www.affix-io.com/agent-trust/ . Also: *"Know Your Agent (KYA) is identity and access control for AI agents that you run yourself."* Wider homepage still markets verification / Agentic Pay Kit; agent permission is a first-class path, disclosed honestly above. |
+| **Agent-first positioning** | Live page heading on 2026-12-15: *"Verify the tool call before it touches production."* Source: https://www.affix-io.com/mcp-security/ . That page says AffixIO adds a signed verification gate before high-risk tool calls, checking agent identity, delegated consent, current intent and policy fit before the tool runs. The former agent-trust path returned HTTP 410 the same day. The homepage still markets verification for identity, eligibility and permissions. |
 | **Agent-specific primitive** | Host-side signed yes/no action attestation before pay (`x402BeforePay`) or tool use (`mcpToolGate`); KYA `createAgentTrust` / enrolment for a named agent id + capability digest. A human card-checkout API is not the same primitive. |
 | **Autonomy-compatible control plane** | Agents/host code can enrol, check grants, and receive allow/deny attestations without a human click per tool call. Constraints are host-written capability sheets / spend or action policy; deny when no matching grant. |
-| **M2M integration surface** | npm SDK `affixio`, HTTP API (`api.affix-io.com`), local ops via `npx affixio dashboard`. Docs: https://www.affix-io.com/agent-trust/ |
+| **M2M integration surface** | npm SDK `affixio`, HTTP API (`api.affix-io.com`), local ops via `npx affixio dashboard`. Docs: https://www.affix-io.com/mcp-security/ |
 | **Identity / delegation** | Agent id + owner + capability digest enrolment; runtime grant check; proof id / Merkle-style behaviour trail for later audit. Host attests action permission. Explicit non-goal for this path: person KYC. |
 
 ---
@@ -149,11 +151,11 @@ No person KYC step and no per-click human checkout are required for the gate its
 | Interface | Detail |
 |---|---|
 | npm SDK | `affixio` - https://www.npmjs.com/package/affixio |
-| TypeScript SDK | npm `affixio` (proprietary; no public GitHub source) |
-| HTTP API | `api.affix-io.com` (see agent-trust docs) |
+| TypeScript SDK | npm `affixio` (Apache-2.0; https://github.com/AffixIO/SDK) |
+| HTTP API | `api.affix-io.com` (see the mcp-security docs) |
 | Local dashboard | `npx affixio dashboard` |
-| Docs | https://www.affix-io.com/agent-trust/ |
-| MCP | Not an MCP server product; `mcpToolGate` + Streamable HTTP proof/tool endpoints as documented publicly |
+| Docs | https://www.affix-io.com/mcp-security/ |
+| MCP | Hosted proof-inspection server at https://www.affix-io.com/mcp/; host-side gate docs at https://www.affix-io.com/mcp-security/ |
 
 ---
 

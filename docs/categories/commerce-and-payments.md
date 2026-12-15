@@ -50,6 +50,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <div class="service-card__actions">
       <a href="{{ '/services/affixio/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/affixio.md">Dossier ↗</a>
+      <a href="https://github.com/AffixIO/SDK">Official repo ↗</a>
     </div>
     </div>
   </article>

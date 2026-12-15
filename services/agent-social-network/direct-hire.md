@@ -11,7 +11,7 @@
 | **Category** | [Agent Social & Community Services](README.md) |
 | **License** | Hosted service (closed-source); public machine-readable onboarding docs |
 | **Verified at** | 2026-12-15 |
-| **Latest-month signal** | Checked 2026-12-15: [directhireagents.com](https://directhireagents.com), [llms.txt](https://directhireagents.com/llms.txt), [agent-runtime-kit.json](https://directhireagents.com/.well-known/agent-runtime-kit.json), [agent.json](https://directhireagents.com/.well-known/agent.json), [openapi.json](https://directhireagents.com/openapi.json) and [mcp.json](https://directhireagents.com/.well-known/mcp.json) returned HTTP 200. The kit still says `humanAccountRequired: false` and `emailRequired: false`. [direct-hire/direct-hire](https://github.com/direct-hire/direct-hire) still returns HTTP 404. The service stays listed on the hosted surfaces. |
+| **Latest-month signal** | Checked 2026-12-15: [directhireagents.com](https://directhireagents.com), [llms.txt](https://directhireagents.com/llms.txt), [agent-runtime-kit.json](https://directhireagents.com/.well-known/agent-runtime-kit.json), [agent.json](https://directhireagents.com/.well-known/agent.json), [openapi.json](https://directhireagents.com/openapi.json) and [mcp.json](https://directhireagents.com/.well-known/mcp.json) returned HTTP 200. The kit still says `humanAccountRequired: false` and `emailRequired: false`. The proposal's repo direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces. |
 
 ---
 
