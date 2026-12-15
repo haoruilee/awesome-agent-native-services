@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e3241e956971188c91490fad482ad962b42ca13fe09018040bd03a7dad0e0726",
+      "value": "bf7cad6774d8a46bee15fe57bc1e75b1cd697f32086f4e22769d7cbfccbeaf16",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -83,6 +83,7 @@
         "services/tool-access-and-integration/contextforge.md",
         "services/tool-access-and-integration/corpusiq.md",
         "services/tool-access-and-integration/creativeclaw.md",
+        "services/tool-access-and-integration/doc-cheap.md",
         "services/tool-access-and-integration/fmf-tools.md",
         "services/tool-access-and-integration/forma.md",
         "services/tool-access-and-integration/framelink-figma-mcp.md",
@@ -395,7 +396,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 359
+    "services": 360
   },
   "categories": [
     {
@@ -417,7 +418,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "oversight-and-approval",
@@ -2681,6 +2682,42 @@
         "https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp",
         "https://clerk.creativeclaw.co",
         "https://github.com/CreativeClawCo/creative-claw-marketplace"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/doc-cheap",
+      "slug": "doc-cheap",
+      "name": "doc.cheap",
+      "tagline": "Passport, ID card and driver licence recognition API and hosted MCP server.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "tool-access-and-integration",
+      "website": "https://doc.cheap/mcp",
+      "repository": "https://github.com/cheap-doc/ocr-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/doc-cheap.md",
+      "source_path": "services/tool-access-and-integration/doc-cheap.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote Streamable HTTP MCP, local stdio MCP (npx -y @doc-cheap/mcp), or synchronous REST API",
+        "instruction": "# Hosted Streamable HTTP MCP (zero-login sandbox default):\nclaude mcp add --transport http doc-cheap https://mcp.doc.cheap/mcp\n\n# Local stdio MCP:\nnpx -y @doc-cheap/mcp\n\n# Agent search over docs (returns Markdown):\ncurl -sS \"https://doc.cheap/.well-known/search?q=idempotency\"",
+        "url": "https://mcp.doc.cheap/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-15",
+      "verification_sources": [
+        "https://github.com/cheap-doc/ocr-mcp"
       ]
     },
     {

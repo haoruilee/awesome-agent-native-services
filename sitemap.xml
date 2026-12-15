@@ -756,6 +756,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/doc-cheap/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/dormice/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

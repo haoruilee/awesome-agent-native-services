@@ -67,3 +67,4 @@ To qualify for this category, a service must:
 2. Handle **delegated authentication** — OAuth and credential lifecycle managed by the service, not the agent's code.
 3. Provide **per-agent or per-user credential isolation**.
 4. Expose a **machine-to-machine interface** as the primary surface.
+| [doc.cheap](doc-cheap.md) [![⭐](https://img.shields.io/github/stars/cheap-doc/ocr-mcp?style=social)](https://github.com/cheap-doc/ocr-mcp) | Passport, ID card and driver licence OCR API & hosted MCP server | Synchronous `scan_document`, ICAO 9303 MRZ validation, `Idempotency-Key`, zero-retention default | ✅ |
