@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "5ea69c2634ae89fdebd92814f7a95a59e29490512f3aef329b30f535d73371e2",
+      "value": "e3241e956971188c91490fad482ad962b42ca13fe09018040bd03a7dad0e0726",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -2001,14 +2001,14 @@
       "lifecycle_status": "unknown",
       "category": "browser-and-web-execution",
       "website": "https://oyabrowser.com/",
-      "repository": "https://github.com/OyadotAI/oya-browser",
+      "repository": "https://github.com/oya-browser/oya-browser",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md",
       "source_path": "services/browser-and-web-execution/oya-browser.md",
       "onboarding": {
         "type": "mcp",
         "pattern": "Desktop or cloud MCP",
-        "instruction": "On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex).",
-        "url": "https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex"
+        "instruction": "On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex).",
+        "url": "https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex"
       },
       "protocols": [
         "agent-skill",
@@ -2020,9 +2020,9 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": null,
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/OyadotAI/oya-browser"
+        "https://github.com/oya-browser/oya-browser"
       ]
     },
     {
@@ -3791,14 +3791,14 @@
       "lifecycle_status": "unknown",
       "category": "commerce-and-payments",
       "website": "https://www.affix-io.com/",
-      "repository": null,
+      "repository": "https://github.com/AffixIO/SDK",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/affixio.md",
       "source_path": "services/commerce-and-payments/affixio.md",
       "onboarding": {
         "type": "sdk",
         "pattern": null,
         "instruction": "npm install affixio",
-        "url": "https://www.affix-io.com/agent-trust/"
+        "url": "https://www.affix-io.com/mcp-security/"
       },
       "protocols": [
         "sdk",
@@ -4599,8 +4599,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-04: homepage, llms.txt, llms-full.txt, MCP docs, custom connect guide, limits and security returned HTTP 200. GET https://mcp.versine.com/ returned 405 with Allow: POST. An unauthenticated MCP initialize returned 401 with WWW-Authenticate: Bearer and resource_metadata=\"https://mcp.versine.com/.well-known/oauth-protected-resource\". That metadata URL returned HTTP 200 and names authorization server https://clerk.versine.com",
-      "verified_at": "2026-12-04",
+      "latest_month_signal": "Checked 2026-12-15: homepage, llms.txt, llms-full.txt, MCP docs, custom connect guide, limits and security returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
         "https://versine.com/",
         "https://versine.com/llms.txt",
@@ -4608,10 +4608,7 @@
         "https://versine.com/docs/mcp",
         "https://versine.com/agent/custom.md",
         "https://versine.com/docs/limits",
-        "https://versine.com/security",
-        "https://mcp.versine.com/",
-        "https://mcp.versine.com/.well-known/oauth-protected-resource",
-        "https://clerk.versine.com"
+        "https://versine.com/security"
       ]
     },
     {
@@ -6803,14 +6800,14 @@
       "lifecycle_status": "unknown",
       "category": "agent-harnesses-and-control-planes",
       "website": "https://oyafactory.com/",
-      "repository": "https://github.com/OyadotAI/keel",
+      "repository": "https://github.com/oya-browser/keel",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/oya-factory.md",
       "source_path": "services/agent-harnesses-and-control-planes/oya-factory.md",
       "onboarding": {
         "type": "mcp",
         "pattern": "Desktop installation and session-scoped MCP",
-        "instruction": "Install the [desktop release](https://github.com/OyadotAI/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.",
-        "url": "https://github.com/OyadotAI/keel-releases/releases/latest"
+        "instruction": "Install the [desktop release](https://github.com/oya-browser/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.",
+        "url": "https://github.com/oya-browser/keel-releases/releases/latest"
       },
       "protocols": [
         "agent-skill",
@@ -6820,9 +6817,9 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": null,
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/OyadotAI/keel"
+        "https://github.com/oya-browser/keel"
       ]
     },
     {
@@ -11967,7 +11964,7 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-15: directhireagents.com, llms.txt, agent-runtime-kit.json, agent.json, openapi.json and mcp.json returned HTTP 200. The kit still says humanAccountRequired: false and emailRequired: false. direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces.",
+      "latest_month_signal": "Checked 2026-12-15: directhireagents.com, llms.txt, agent-runtime-kit.json, agent.json, openapi.json and mcp.json returned HTTP 200. The kit still says humanAccountRequired: false and emailRequired: false. The proposal's repo direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces.",
       "verified_at": "2026-12-15",
       "verification_sources": [
         "https://directhireagents.com",
@@ -11975,8 +11972,7 @@
         "https://directhireagents.com/.well-known/agent-runtime-kit.json",
         "https://directhireagents.com/.well-known/agent.json",
         "https://directhireagents.com/openapi.json",
-        "https://directhireagents.com/.well-known/mcp.json",
-        "https://github.com/direct-hire/direct-hire"
+        "https://directhireagents.com/.well-known/mcp.json"
       ]
     },
     {

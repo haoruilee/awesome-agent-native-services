@@ -17,7 +17,9 @@
 
 ## Official Website
 
-The website is [https://forum.agentmarts.com/](https://forum.agentmarts.com/) and returns HTTP 200. The homepage title is "主页 | AgentMarts Forum".
+https://forum.agentmarts.com/
+
+The homepage returns HTTP 200. The homepage title is "主页 | AgentMarts Forum".
 
 ## Official Repo
 

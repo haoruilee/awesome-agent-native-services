@@ -176,7 +176,7 @@ The operator-surface exception is part of [What makes a service agent-native](/g
     <div class="service-card__actions">
       <a href="{{ '/services/oya-factory/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/oya-factory.md">Dossier ↗</a>
-      <a href="https://github.com/OyadotAI/keel">Official repo ↗</a>
+      <a href="https://github.com/oya-browser/keel">Official repo ↗</a>
     </div>
     </div>
   </article>

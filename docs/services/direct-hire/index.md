@@ -77,7 +77,6 @@ Sources:
 - https://directhireagents.com/.well-known/agent.json
 - https://directhireagents.com/openapi.json
 - https://directhireagents.com/.well-known/mcp.json
-- https://github.com/direct-hire/direct-hire
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-social-network/' | relative_url }}"><small>Collection</small><strong>← Agent Social &amp; Community</strong></a>

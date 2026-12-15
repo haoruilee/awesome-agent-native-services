@@ -6,11 +6,11 @@
 |---|---|
 | **Website** | https://oyabrowser.com/ |
 | **Docs** | https://oyabrowser.com/docs |
-| **GitHub** | https://github.com/OyadotAI/oya-browser |
+| **GitHub** | https://github.com/oya-browser/oya-browser |
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution](README.md) |
 | **License** | Sustainable Use License for the browser platform, MIT for the SDKs and CLI |
-| **Verified at** | 2026-12-06 |
+| **Verified at** | 2026-12-15 |
 | **URL onboarding** | ⚠️ Requires human setup. See onboarding below. |
 | **Disclosure** | [Proposed by a project maintainer](https://github.com/haoruilee/awesome-agent-native-services/issues/416). |
 
@@ -20,21 +20,23 @@ https://oyabrowser.com/
 
 ## Official Repo
 
-https://github.com/OyadotAI/oya-browser
+https://github.com/oya-browser/oya-browser
+
+Checked 2026-12-15: this repository returns HTTP 200, and oyabrowser.com links to it. The previous GitHub organization name OyadotAI returns HTTP 404.
 
 ## How to Use (Agent Onboarding)
 
 **Interaction pattern:** Desktop or cloud MCP
 
-On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex).
+On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex).
 
 ## Agent Skills
 
-**Status:** ✅ Available. The [Claude Code browser skill](https://github.com/OyadotAI/oya-browser/tree/main/plugins/oya-browser/skills/oya-browser) ships with the Oya Cloud plugin. In Claude Code, run `/plugin marketplace add OyadotAI/oya-browser`, then `/plugin install oya-browser@oya`. The skill guides browsing with the connected tools. Desktop users connect from the app.
+**Status:** ✅ Available. The [Claude Code browser skill](https://github.com/oya-browser/oya-browser/tree/main/plugins/oya-browser/skills/oya-browser) ships with the Oya Cloud plugin. In Claude Code, run `/plugin marketplace add oya-browser/oya-browser`, then `/plugin install oya-browser@oya`. The skill guides browsing with the connected tools. Desktop users connect from the app.
 
 ## MCP
 
-**Status:** ✅ Available. The desktop app exposes local HTTP MCP after the person connects a client. Cloud clients such as Codex can connect over HTTP with `codex mcp add oya-cloud --url https://oyabrowser.com/mcp/pool --bearer-token-env-var OYA_API_KEY`. The cloud endpoint accepts MCP initialization before authentication, but pool operations require authorization. See the [official setup](https://github.com/OyadotAI/oya-browser).
+**Status:** ✅ Available. The desktop app exposes local HTTP MCP after the person connects a client. Cloud clients such as Codex can connect over HTTP with `codex mcp add oya-cloud --url https://oyabrowser.com/mcp/pool --bearer-token-env-var OYA_API_KEY`. The cloud endpoint accepts MCP initialization before authentication, but pool operations require authorization. See the [official setup](https://github.com/oya-browser/oya-browser).
 
 ## What It Does
 
@@ -44,11 +46,11 @@ An agent reserves a browser session, navigates and interacts with pages, and can
 
 | Criterion | Evidence |
 |---|---|
-| Agent-first positioning | The [README](https://github.com/OyadotAI/oya-browser) describes “an agentic browser your agents run in the cloud or self-hosted.” |
+| Agent-first positioning | The [README](https://github.com/oya-browser/oya-browser) describes “an agentic browser your agents run in the cloud or self-hosted.” |
 | Agent-specific primitives | Session reservations, recorded playbooks, and takeover leases preserve the relationship between an agent and its browser state. |
 | Autonomy-compatible control | The agent performs permitted steps independently. Project policy can restrict hosts or require a person for designated hosts. |
 | Machine interface | HTTP MCP and the TypeScript and Python SDKs expose browser operations to agent clients. |
-| Identity and delegation | The [control-plane documentation](https://github.com/OyadotAI/oya-browser/blob/main/docs/control-plane.md) describes credential roles, single-use session-bound connection tickets, and caller-bound takeover leases. |
+| Identity and delegation | The [control-plane documentation](https://github.com/oya-browser/oya-browser/blob/main/docs/control-plane.md) describes credential roles, single-use session-bound connection tickets, and caller-bound takeover leases. |
 
 ## Primary Primitives
 
@@ -75,7 +77,7 @@ An agent reserves a browser session, navigates and interacts with pages, and can
 | Interface | Purpose |
 |---|---|
 | Local or cloud HTTP MCP | Gives compatible agent clients browser tools. |
-| TypeScript and Python SDKs, CLI | Manage sessions and run workflows. The [SDK example](https://github.com/OyadotAI/oya-browser/blob/main/examples/sdk/05-playbooks.ts) records and replays a task. |
+| TypeScript and Python SDKs, CLI | Manage sessions and run workflows. The [SDK example](https://github.com/oya-browser/oya-browser/blob/main/examples/sdk/05-playbooks.ts) records and replays a task. |
 
 ## Human-in-the-Loop Support
 

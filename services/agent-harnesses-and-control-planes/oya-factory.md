@@ -5,12 +5,12 @@
 | | |
 |---|---|
 | **Website** | https://oyafactory.com/ |
-| **Docs** | https://github.com/OyadotAI/keel#readme |
-| **GitHub** | https://github.com/OyadotAI/keel |
+| **Docs** | https://github.com/oya-browser/keel#readme |
+| **GitHub** | https://github.com/oya-browser/keel |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | MIT |
-| **Verified at** | 2026-12-06 |
+| **Verified at** | 2026-12-15 |
 | **URL onboarding** | ⚠️ Requires human setup. See onboarding below. |
 | **Disclosure** | [Proposed by a project maintainer](https://github.com/haoruilee/awesome-agent-native-services/issues/415). |
 
@@ -20,21 +20,23 @@ https://oyafactory.com/
 
 ## Official Repo
 
-https://github.com/OyadotAI/keel
+https://github.com/oya-browser/keel
+
+Checked 2026-12-15: this repository returns HTTP 200. oyafactory.com links to it and to https://github.com/oya-browser/keel-releases/releases/latest, which redirects to tag v0.4.145. The previous GitHub organization name OyadotAI returns HTTP 404.
 
 ## How to Use (Agent Onboarding)
 
 **Interaction pattern:** Desktop installation and session-scoped MCP
 
-Install the [desktop release](https://github.com/OyadotAI/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.
+Install the [desktop release](https://github.com/oya-browser/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.
 
 ## Agent Skills
 
-**Status:** ✅ Available. The [project team skills](https://github.com/OyadotAI/keel/tree/main/crates/keel-generator/src/team/skills) ship with Factory’s team tooling. For example, `code-review` guides a review of a change and `handoff` captures the state needed to continue it.
+**Status:** ✅ Available. The [project team skills](https://github.com/oya-browser/keel/tree/main/crates/keel-generator/src/team/skills) ship with Factory’s team tooling. For example, `code-review` guides a review of a change and `handoff` captures the state needed to continue it.
 
 ## MCP
 
-**Status:** ✅ Available. The [MCP component](https://github.com/OyadotAI/keel/tree/main/crates/keel-mcp) serves the running session. The [harness configuration](https://github.com/OyadotAI/keel/blob/main/crates/keel-harness/src/invocation.rs) supplies a loopback HTTP endpoint and per-session bearer token. A developer starts the session with their configured coding provider, such as Claude Code or Codex.
+**Status:** ✅ Available. The [MCP component](https://github.com/oya-browser/keel/tree/main/crates/keel-mcp) serves the running session. The [harness configuration](https://github.com/oya-browser/keel/blob/main/crates/keel-harness/src/invocation.rs) supplies a loopback HTTP endpoint and per-session bearer token. A developer starts the session with their configured coding provider, such as Claude Code or Codex.
 
 ## What It Does
 
@@ -44,10 +46,10 @@ An operator can follow a coding agent’s transcript, tool activity, and diffs w
 
 | Operator-surface criterion | Evidence |
 |---|---|
-| Agent operations | The [README](https://github.com/OyadotAI/keel) describes following live coding-agent sessions, including sessions started outside the app. |
+| Agent operations | The [README](https://github.com/oya-browser/keel) describes following live coding-agent sessions, including sessions started outside the app. |
 | Live agent-specific state | Tool calls, pending approvals, and gate outcomes tell the operator what the agent did and which decision is waiting. |
 | Session attribution | A lane associates a provider session and its worktree with the recorded turns. |
-| Dedicated supervisor | A [per-project Rust daemon](https://github.com/OyadotAI/keel/tree/main/crates/keel) supervises the agent, worktree, and background jobs. |
+| Dedicated supervisor | A [per-project Rust daemon](https://github.com/oya-browser/keel/tree/main/crates/keel) supervises the agent, worktree, and background jobs. |
 | Authority boundary | Local approval rules govern command execution. Provider access comes from the developer's configured credentials. The session token authorizes the local MCP connection. |
 
 ## Primary Primitives

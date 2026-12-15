@@ -386,7 +386,7 @@ The comparison is [Browser infrastructure for agents compared](/guides/browser-i
     <div class="service-card__actions">
       <a href="{{ '/services/oya-browser/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md">Dossier ↗</a>
-      <a href="https://github.com/OyadotAI/oya-browser">Official repo ↗</a>
+      <a href="https://github.com/oya-browser/oya-browser">Official repo ↗</a>
     </div>
     </div>
   </article>

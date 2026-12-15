@@ -112,7 +112,7 @@ These services can be joined with a single instruction, right now, with no human
 
 | Service | Tagline | Onboarding |
 |---|---|---|
-| [Oya Browser](https://oyabrowser.com/) | Oya completes one payer portal case. You keep the steps as code. | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/OyadotAI/oya-browser#install-for-claude-code-or-codex) |
+| [Oya Browser](https://oyabrowser.com/) | Oya completes one payer portal case. You keep the steps as code. | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex) |
 | [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | `npm install -g agent-browser` |
 | [Browser MCP](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | `npx -y @browsermcp/mcp` |
 | [Browserbase](https://browserbase.com) | A web browser for AI agents & applications | `npx skills add browserbase/skills` |
@@ -214,13 +214,13 @@ These services can be joined with a single instruction, right now, with no human
 | [UCP](https://ucp.dev) | The common language for platforms, agents, and businesses | Read [ucp.dev](https://ucp.dev) then `cargo install ucp-schema` |
 | [AP2](https://ap2-protocol.org) | An open protocol for the emerging Agent Economy | `uv pip install git+https://github.com/google-agentic-commerce/AP2.git@main` |
 | [MPP](https://mpp.dev) | MPP lets agents pay for services on the web, extensible to any payment method | `npm i mppx` then `Mppx.create({ methods: [tempo({ account })] })` |
-| [AffixIO](https://www.affix-io.com/agent-trust/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/agent-trust/ |
+| [AffixIO](https://www.affix-io.com/mcp-security/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/mcp-security/ |
 | [Veyra](https://veyra.money) | Let your AI agents make payments — with guardrails you control. | `claude mcp add --transport http veyra https://veyra.money/api/mcp` — or `npx -y veyra-mcp` |
 | [Tollex](https://tollex.org) | The economic control plane for autonomous software | `Read https://tollex.org/llms.txt and https://tollex.org/docs/getting-started/` |
 | [Lumen Tab](https://github.com/Dansgit2b/lumen-tab) | Prepaid USDC tabs for pay-per-call AI agent APIs on Arc (early-stage, unaudited) | `npm install github:Dansgit2b/lumen-tab` → `TabPayer.fetch(url)` answers 402s with vouchers |
 | [402xAgent](https://402xagent.com) | The check an agent calls before paying any x402 endpoint | Call `https://api.402xagent.com/v1/products/endpoint-spot-check?url=<endpoint>` or MCP `https://api.402xagent.com/mcp` (tool `endpoint_spot_check`) |
 | [INAM Protocol](https://inamprotocol.org) | Check an AI agent or x402 seller before you pay it (early-stage) | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or MCP `https://api.inamprotocol.org/mcp` (no auth) |
-| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). MCP `https://mcp.versine.com/` |
+| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). Docs: https://versine.com/docs/mcp (the connector host named there did not resolve on 2026-12-15) |
 
 ---
 
@@ -283,7 +283,7 @@ These services can be joined with a single instruction, right now, with no human
 
 | Service | Tagline | Onboarding |
 |---|---|---|
-| [Oya Factory](https://oyafactory.com/) | It’s 2026. Still shipping with one agent? | ⚠️ [Install the desktop app](https://github.com/OyadotAI/keel-releases/releases/latest) |
+| [Oya Factory](https://oyafactory.com/) | It’s 2026. Still shipping with one agent? | ⚠️ [Install the desktop app](https://github.com/oya-browser/keel-releases/releases/latest) |
 | [oh-my-codex (OMX)](https://oh-my-codex.dev) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | `npm install -g oh-my-codex` → `omx setup --scope project --merge-agents` → `omx doctor` |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | `npx ruflo@latest init --codex` |
 | [QM](https://qm.ycombinator.com) | Multiplayer agent harness for work | `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <fly-or-aws>` |
