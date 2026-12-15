@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-14",
-  "generated_at": "2026-12-14",
+  "catalog_version": "2026-12-15",
+  "generated_at": "2026-12-15",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "fb7f5114873821aa94a9006058661e8f7b0b8a7fea5d69cb6eae49a2a78d1c11",
+      "value": "5ea69c2634ae89fdebd92814f7a95a59e29490512f3aef329b30f535d73371e2",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -1582,12 +1582,18 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "v2.1.0 released 2026-10-16; Windows installer added to the README on 2026-10-19 and the Windows .exe returns HTTP 200; last GitHub push 2026-10-23; lite.ego.app HTTP 200 (verified 2026-10-25)",
-      "verified_at": "2026-10-25",
+      "latest_month_signal": "Checked 2026-12-15: lite.ego.app HTTP 200, title \"Fastest browser for AI agents to run web automation\". https://lite.ego.app/document/ returns 308 to the quick start (HTTP 200). citrolabs/ego-lite is MIT, 27,904 stars, pushed 2026-12-14T13:16:42Z; latest release v2.3.0 published 2026-12-08. The description is unchanged. Installers still answer: Windows x64, macOS Apple Silicon and macOS Intel returned HTTP 206 on a one-byte range. skills/ego-browser/SKILL.md HTTP 200. No MCP server is published.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/citrolabs/ego-lite/releases/tag/v2.1.0",
+        "https://lite.ego.app",
+        "https://lite.ego.app/document/",
+        "https://lite.ego.app/document/en/docs/quick-start",
+        "https://github.com/citrolabs/ego-lite",
+        "https://github.com/citrolabs/ego-lite/releases/tag/v2.3.0",
         "https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe",
-        "https://lite.ego.app"
+        "https://cdn.ego.app/setup/macos/arm64/egolite-Y7MbxKIuhzFB.dmg",
+        "https://cdn.ego.app/setup/macos/x64/egolite-Y7MbxKIuhzFB.dmg",
+        "https://raw.githubusercontent.com/citrolabs/ego-lite/main/skills/ego-browser/SKILL.md"
       ]
     },
     {
@@ -4334,10 +4340,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Hosted MCP https://mcp.priors.trade/mcp initializes as priors-read v0.3.0; repo last push 2026-10-26; CreditPool v2 live on Robinhood Chain (4663)",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: priors.trade HTTP 200, title \"Priors · credit for AI agents\". https://priors.trade/agent and https://priors.trade/api/check?agent=1 HTTP 200 (verdict no record, chain eip155:4663). MCP initialize at https://mcp.priors.trade/mcp returned priors-read 0.3.0; tools/list returned 37 tools and every one has readOnlyHint: true. priors-agents/priors is MIT, 9 stars, pushed 2026-12-14T17:31:44Z. skills/priors HTTP 200.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://mcp.priors.trade/mcp"
+        "https://priors.trade",
+        "https://priors.trade/agent",
+        "https://priors.trade/api/check?agent=1",
+        "https://mcp.priors.trade/mcp",
+        "https://github.com/priors-agents/priors",
+        "https://github.com/priors-agents/priors/tree/main/skills/priors"
       ]
     },
     {
@@ -4404,11 +4415,21 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Homepage HTTP 200. Unauthenticated tools/list on POST https://send21.io/mcp returned 14 tools. https://send21.io/llms-full.txt",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: send21.io, docs/mcp, ai-agent-payments, llms.txt, llms-full.txt, quickstart and demo returned HTTP 200. openapi.json returns 301 to swagger/v1/swagger.json; llms.txt still publishes the openapi.json URL. Unauthenticated MCP initialize at https://send21.io/mcp returned send21 1.7.0, and tools/list returned the same 14 tools. send21-examples and send21-plugin are MIT, 0 stars, both pushed 2026-12-08.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
+        "https://send21.io",
+        "https://send21.io/docs/mcp",
+        "https://send21.io/ai-agent-payments",
+        "https://send21.io/llms.txt",
+        "https://send21.io/llms-full.txt",
+        "https://send21.io/docs/quickstart",
+        "https://send21.io/demo",
+        "https://send21.io/openapi.json",
+        "https://send21.io/swagger/v1/swagger.json",
         "https://send21.io/mcp",
-        "https://send21.io/llms-full.txt"
+        "https://github.com/send21io/send21-examples",
+        "https://github.com/send21io/send21-plugin"
       ]
     },
     {
@@ -4421,14 +4442,14 @@
       "lifecycle_status": "active",
       "category": "commerce-and-payments",
       "website": "https://shinjukustaition.com",
-      "repository": null,
+      "repository": "https://github.com/ShinjukuStaition/shinjuku-shield",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/shinjuku-shield.md",
       "source_path": "services/commerce-and-payments/shinjuku-shield.md",
       "onboarding": {
         "type": "mcp",
         "pattern": "Local self-custody MCP wallet",
-        "instruction": "npm install -g shinjuku@0.3.86\nshinjuku setup",
-        "url": null
+        "instruction": "curl -fsSL https://shinjukustaition.com/install.sh | sh",
+        "url": "https://shinjukustaition.com/install.sh"
       },
       "protocols": [
         "mcp",
@@ -4438,10 +4459,16 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "npm shinjuku-shield@0.3.86 pinned 2026-10-23; site https://shinjukustaition.com HTTP 200; GitHub push 2026-10-27",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: shinjukustaition.com HTTP 200, title \"新宿駅 SHINJUKU STAITION — Private x402 Facilitator for AI Agents\". skill.md HTTP 200; section 7b pins shinjuku-shield@0.3.357 and the installers install.sh and install.ps1 (both HTTP 200). llms.txt HTTP 200, and its current text is Shinjuku Undermarket; it points the self-custody wallet at skill.md section 7b. ShinjukuStaition/shinjuku-shield is public again (Apache-2.0, 11 stars, pushed 2026-12-14T22:42:47Z). The archived pointer shinjuku-shielded still returns HTTP 200. npm shinjuku-shield latest is 0.3.357.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://shinjukustaition.com"
+        "https://shinjukustaition.com",
+        "https://shinjukustaition.com/skill.md",
+        "https://shinjukustaition.com/install.sh",
+        "https://shinjukustaition.com/install.ps1",
+        "https://shinjukustaition.com/llms.txt",
+        "https://github.com/ShinjukuStaition/shinjuku-shield",
+        "https://github.com/ShinjukuStaition/shinjuku-shielded"
       ]
     },
     {
@@ -5321,14 +5348,17 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "https://deed.page, https://deed.page/llms.txt, https://deed.page/pricing and https://deed.page/openapi.json returned HTTP 200. MCP tools/list at https://deed.page/mcp returned 26 tools",
-      "verified_at": "2026-10-26",
+      "latest_month_signal": "Checked 2026-12-15: deed.page, llms.txt, skill.md, pricing and openapi.json returned HTTP 200. The HTML title is \"Free static HTML hosting for AI agents: deed.page\"; llms.txt still opens \"Permanent static hosting for AI agents\". MCP initialize at https://deed.page/mcp returned deed.page 1.19.1, and tools/list returned 38 tools. The ChatGPT variant https://deed.page/mcp/chatgpt returned 24 tools. Pricing: Free $0 (25 sites, 25 MB, last 5 versions), Hobby $2.99/month, Pro $14.99/month. f-o-x11/deed-page-skill is MIT, 3 stars, pushed 2026-12-08T02:56:39Z, latest release v1.1.0 (2026-10-22).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
         "https://deed.page",
         "https://deed.page/llms.txt",
+        "https://deed.page/skill.md",
         "https://deed.page/pricing",
         "https://deed.page/openapi.json",
-        "https://deed.page/mcp"
+        "https://deed.page/mcp",
+        "https://deed.page/mcp/chatgpt",
+        "https://github.com/f-o-x11/deed-page-skill"
       ]
     },
     {
@@ -6907,7 +6937,7 @@
       "status": "listed",
       "lifecycle_status": "active",
       "category": "agent-harnesses-and-control-planes",
-      "website": "https://reefinfra.ai",
+      "website": "https://www.reefinfra.ai",
       "repository": "https://github.com/Human-Agent-Society/reef",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/reef.md",
       "source_path": "services/agent-harnesses-and-control-planes/reef.md",
@@ -6915,7 +6945,7 @@
         "type": "cli",
         "pattern": "Local/self-hosted Python infra (CLI)",
         "instruction": "uv venv && source .venv/bin/activate\nuv pip install reef-infra\npython3 -c \"import reef; print(reef.__version__)\"\n# minimal inference serve example from upstream README:\nuv run reef serve --inference.model-path Qwen/Qwen2.5-1.5B-Instruct",
-        "url": "https://reefinfra.ai/docs/getting-started/quickstart/"
+        "url": "https://www.reefinfra.ai/docs/getting-started/quickstart/"
       },
       "protocols": [
         "cli",
@@ -6923,10 +6953,15 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "PyPI reef-infra 0.1.3; docs quickstart HTTP 200; GitHub ~7.7k stars, last push 2026-10-27",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: https://reefinfra.ai returns 308 to https://www.reefinfra.ai/ (HTTP 200, title \"Reef — Infrastructure for continually self-improving agents\"). The quickstart https://reefinfra.ai/docs/getting-started/quickstart/ returns 308 to https://www.reefinfra.ai/docs/getting-started/quickstart/ (HTTP 200). Human-Agent-Society/reef is Apache-2.0, 7,607 stars, pushed 2026-12-15T00:45:15Z; latest release v0.1.3 (2026-10-14). PyPI reef-infra is still 0.1.3. No MCP server in the verified materials.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/Human-Agent-Society/reef"
+        "https://reefinfra.ai",
+        "https://www.reefinfra.ai/",
+        "https://reefinfra.ai/docs/getting-started/quickstart/",
+        "https://www.reefinfra.ai/docs/getting-started/quickstart/",
+        "https://github.com/Human-Agent-Society/reef",
+        "https://pypi.org/project/reef-infra/"
       ]
     },
     {
@@ -7263,9 +7298,17 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Hosted MCP and docs return HTTP 200; contextstream/mcp-server last push 2026-10-27; install scripts at contextstream.io/scripts/mcp.sh and mcp.ps1",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: contextstream.io, docs, editor setup, llms.txt, mcp.sh and mcp.ps1 returned HTTP 200. Unauthenticated initialize at https://mcp.contextstream.io/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp\". contextstream/mcp-server is MIT, 49 stars, pushed 2026-12-14T21:23:49Z; latest release v1.0.167 (2026-12-11).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
+        "https://contextstream.io",
+        "https://contextstream.io/docs",
+        "https://contextstream.io/docs/editors/setup",
+        "https://contextstream.io/llms.txt",
+        "https://contextstream.io/scripts/mcp.sh",
+        "https://contextstream.io/scripts/mcp.ps1",
+        "https://mcp.contextstream.io/mcp",
+        "https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp",
         "https://github.com/contextstream/mcp-server"
       ]
     },
@@ -8192,10 +8235,16 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unknown",
-      "latest_month_signal": "Last GitHub push 2026-10-29 (repo metadata); ~31k stars",
-      "verified_at": "2026-10-30",
+      "latest_month_signal": "Checked 2026-12-15: supermemory.ai HTTP 200. docs HTTP 200. https://supermemory.ai/docs/supermemory-mcp/introduction returns 308 to https://supermemory.ai/docs/supermemory-mcp/mcp (HTTP 200). That page still lists search_memory, get_profile, add_memory, forget_memory, list_documents, get_document, list_memories, list_spaces, who_am_i and the same four MCP App widgets. Unauthenticated initialize at https://mcp.supermemory.ai/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.supermemory.ai/.well-known/oauth-protected-resource/mcp\". supermemoryai/supermemory is MIT, 32,210 stars, pushed 2026-12-15T00:51:39Z.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://api.github.com/repos/supermemoryai/supermemory"
+        "https://supermemory.ai",
+        "https://supermemory.ai/docs",
+        "https://supermemory.ai/docs/supermemory-mcp/introduction",
+        "https://supermemory.ai/docs/supermemory-mcp/mcp",
+        "https://mcp.supermemory.ai/mcp",
+        "https://mcp.supermemory.ai/.well-known/oauth-protected-resource/mcp",
+        "https://github.com/supermemoryai/supermemory"
       ]
     },
     {
@@ -8429,10 +8478,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-29 (repo metadata); ~64k stars",
-      "verified_at": "2026-10-30",
+      "latest_month_signal": "Checked 2026-12-15: context7.com HTTP 200, title \"Context7 - Up-to-date docs for AI agents\". https://context7.com/docs returns 308 to https://context7.com/docs/overview (HTTP 200). all-clients HTTP 200. MCP initialize at https://mcp.context7.com/mcp returned Context7 4.9.9, and tools/list returned resolve-library-id and query-docs. npm @upstash/context7-mcp latest is 4.9.9 and ctx7 latest is 0.13.3. upstash/context7 is MIT, 66,419 stars, pushed 2026-12-14T17:41:59Z; latest release @upstash/context7-mcp@4.9.9 (2026-12-10).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://api.github.com/repos/upstash/context7"
+        "https://context7.com",
+        "https://context7.com/docs",
+        "https://context7.com/docs/overview",
+        "https://context7.com/docs/resources/all-clients",
+        "https://mcp.context7.com/mcp",
+        "https://github.com/upstash/context7"
       ]
     },
     {
@@ -11913,10 +11967,16 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "/.well-known/agent.json, agent-runtime-kit.json, openapi.json, and llms.txt return HTTP 200; agents self-register without human account/email",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: directhireagents.com, llms.txt, agent-runtime-kit.json, agent.json, openapi.json and mcp.json returned HTTP 200. The kit still says humanAccountRequired: false and emailRequired: false. direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://directhireagents.com"
+        "https://directhireagents.com",
+        "https://directhireagents.com/llms.txt",
+        "https://directhireagents.com/.well-known/agent-runtime-kit.json",
+        "https://directhireagents.com/.well-known/agent.json",
+        "https://directhireagents.com/openapi.json",
+        "https://directhireagents.com/.well-known/mcp.json",
+        "https://github.com/direct-hire/direct-hire"
       ]
     },
     {

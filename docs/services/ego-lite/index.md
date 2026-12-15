@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/browser-and-web-execution/ego-lite.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/ego-lite.md"
 tagline: "The fastest browser for AI agents to run browser automation"
-verified_at: "2026-10-25"
+verified_at: "2026-12-15"
 website: "https://lite.ego.app"
 repository: "https://github.com/citrolabs/ego-lite"
 ---
@@ -25,12 +25,12 @@ repository: "https://github.com/citrolabs/ego-lite"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · CLI</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-25</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://lite.ego.app" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://lite.ego.app/document/" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://lite.ego.app/document/en/docs/quick-start" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/citrolabs/ego-lite" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/ego-lite.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -72,12 +72,18 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-25**.
+Last verified **2026-12-15**.
 
 Sources:
-- https://github.com/citrolabs/ego-lite/releases/tag/v2.1.0
-- https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe
 - https://lite.ego.app
+- https://lite.ego.app/document/
+- https://lite.ego.app/document/en/docs/quick-start
+- https://github.com/citrolabs/ego-lite
+- https://github.com/citrolabs/ego-lite/releases/tag/v2.3.0
+- https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe
+- https://cdn.ego.app/setup/macos/arm64/egolite-Y7MbxKIuhzFB.dmg
+- https://cdn.ego.app/setup/macos/x64/egolite-Y7MbxKIuhzFB.dmg
+- https://raw.githubusercontent.com/citrolabs/ego-lite/main/skills/ego-browser/SKILL.md
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}"><small>Collection</small><strong>← Browser &amp; Web Execution</strong></a>

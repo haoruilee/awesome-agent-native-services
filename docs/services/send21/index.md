@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/send21.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/send21.md"
 tagline: "Payments for AI agents, without giving them your keys"
-verified_at: "2026-10-27"
+verified_at: "2026-12-15"
 website: "https://send21.io"
 repository: "https://github.com/send21io/send21-examples"
 ---
@@ -24,7 +24,7 @@ repository: "https://github.com/send21io/send21-examples"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · webhook · SDK · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-27</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -78,11 +78,21 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-27**.
+Last verified **2026-12-15**.
 
 Sources:
-- https://send21.io/mcp
+- https://send21.io
+- https://send21.io/docs/mcp
+- https://send21.io/ai-agent-payments
+- https://send21.io/llms.txt
 - https://send21.io/llms-full.txt
+- https://send21.io/docs/quickstart
+- https://send21.io/demo
+- https://send21.io/openapi.json
+- https://send21.io/swagger/v1/swagger.json
+- https://send21.io/mcp
+- https://github.com/send21io/send21-examples
+- https://github.com/send21io/send21-plugin
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

@@ -13,8 +13,8 @@ classification: "agent-native"
 dossier_path: "services/agent-harnesses-and-control-planes/reef.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/reef.md"
 tagline: "Infrastructure for continually self-improving agents"
-verified_at: "2026-10-27"
-website: "https://reefinfra.ai"
+verified_at: "2026-12-15"
+website: "https://www.reefinfra.ai"
 repository: "https://github.com/Human-Agent-Society/reef"
 ---
 
@@ -25,12 +25,12 @@ repository: "https://github.com/Human-Agent-Society/reef"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">CLI · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-27</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://reefinfra.ai" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://reefinfra.ai/docs/getting-started/quickstart/" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://www.reefinfra.ai" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://www.reefinfra.ai/docs/getting-started/quickstart/" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/Human-Agent-Society/reef" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/reef.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -69,17 +69,22 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 |---|---|
 | PyPI | `uv pip install reef-infra` |
 | CLI | `reef serve`, training/eval modules under the package |
-| Docs | https://reefinfra.ai/docs/getting-started/quickstart/ |
+| Docs | https://www.reefinfra.ai/docs/getting-started/quickstart/ |
 | Source | https://github.com/Human-Agent-Society/reef |
 
 ---
 
 ## Verification
 
-Last verified **2026-10-27**.
+Last verified **2026-12-15**.
 
 Sources:
+- https://reefinfra.ai
+- https://www.reefinfra.ai/
+- https://reefinfra.ai/docs/getting-started/quickstart/
+- https://www.reefinfra.ai/docs/getting-started/quickstart/
 - https://github.com/Human-Agent-Society/reef
+- https://pypi.org/project/reef-infra/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-harnesses-and-control-planes/' | relative_url }}"><small>Collection</small><strong>← Agent Harnesses &amp; Operator Surfaces</strong></a>

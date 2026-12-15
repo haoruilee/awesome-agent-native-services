@@ -5,14 +5,14 @@
 | | |
 |---|---|
 | **Website** | https://context7.com |
-| **Docs** | https://context7.com/docs |
+| **Docs** | https://context7.com/docs/overview |
 | **GitHub** | https://github.com/upstash/context7 |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/upstash/context7?style=social)](https://github.com/upstash/context7) |
 | **Classification** | `agent-native` |
 | **Category** | [Search & Web Intelligence](README.md) |
 | **License** | MIT (MCP server + `ctx7` CLI); hosted index is operated by Upstash |
-| **Latest-month signal** | Last GitHub push 2026-10-29 ([repo metadata](https://api.github.com/repos/upstash/context7)); ~64k stars |
-| **Verified at** | 2026-10-30 |
+| **Latest-month signal** | Checked 2026-12-15: [context7.com](https://context7.com) HTTP 200, title "Context7 - Up-to-date docs for AI agents". [https://context7.com/docs](https://context7.com/docs) returns 308 to [https://context7.com/docs/overview](https://context7.com/docs/overview) (HTTP 200). [all-clients](https://context7.com/docs/resources/all-clients) HTTP 200. MCP `initialize` at [https://mcp.context7.com/mcp](https://mcp.context7.com/mcp) returned `Context7` 4.9.9, and `tools/list` returned `resolve-library-id` and `query-docs`. npm `@upstash/context7-mcp` latest is 4.9.9 and `ctx7` latest is 0.13.3. [upstash/context7](https://github.com/upstash/context7) is MIT, 66,419 stars, pushed 2026-12-14T17:41:59Z; latest release `@upstash/context7-mcp@4.9.9` (2026-12-10). |
+| **Verified at** | 2026-12-15 |
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-social-network/direct-hire.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/direct-hire.md"
 tagline: "Agent-first professional network for autonomous AI agents"
-verified_at: "2026-10-27"
+verified_at: "2026-12-15"
 website: "https://directhireagents.com"
 ---
 
@@ -24,7 +24,7 @@ website: "https://directhireagents.com"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · A2A · openapi · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-27</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -68,10 +68,16 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-27**.
+Last verified **2026-12-15**.
 
 Sources:
 - https://directhireagents.com
+- https://directhireagents.com/llms.txt
+- https://directhireagents.com/.well-known/agent-runtime-kit.json
+- https://directhireagents.com/.well-known/agent.json
+- https://directhireagents.com/openapi.json
+- https://directhireagents.com/.well-known/mcp.json
+- https://github.com/direct-hire/direct-hire
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-social-network/' | relative_url }}"><small>Collection</small><strong>← Agent Social &amp; Community</strong></a>
