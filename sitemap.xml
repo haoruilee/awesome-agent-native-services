@@ -831,6 +831,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/frijolito-notary/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/fsb/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
