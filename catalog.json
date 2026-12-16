@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "91ce33cf3e8799105175accdf97179f3556474539fc72c7aa3516a0375d312c6",
+      "value": "93b67b9de90252ddedf7b044b6211ae8a324928a82470aeb57916eac54dd142d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -308,6 +308,7 @@
         "services/observability-and-tracing/agentops.md",
         "services/observability-and-tracing/agentsight.md",
         "services/observability-and-tracing/braintrust.md",
+        "services/observability-and-tracing/frijolito-notary.md",
         "services/observability-and-tracing/galileo.md",
         "services/observability-and-tracing/kitaru.md",
         "services/observability-and-tracing/laminar.md",
@@ -396,7 +397,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 360
+    "services": 361
   },
   "categories": [
     {
@@ -474,7 +475,7 @@
       "name": "Observability & Tracing",
       "description": "Services that give teams structured visibility into agent execution — capturing the full trajectory of an agent's reasoning, tool calls, memory accesses, and outputs in a semantic format that humans can inspect and improve upon.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md",
-      "service_count": 15
+      "service_count": 16
     },
     {
       "id": "durable-execution-and-scheduling",
@@ -10019,6 +10020,47 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "observability-and-tracing/frijolito-notary",
+      "slug": "frijolito-notary",
+      "name": "Frijolito Notary",
+      "tagline": "Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "observability-and-tracing",
+      "website": "https://frijolito.app/llms.txt",
+      "repository": "https://github.com/slyaidevelop/frijolito-plugins",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/frijolito-notary.md",
+      "source_path": "services/observability-and-tracing/frijolito-notary.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://frijolito.app/llms.txt and follow the instructions.",
+        "url": "https://frijolito.app/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-16: llms.txt, agents.txt, OpenAPI, and poppy.json HTTP 200. Unauthenticated POST /functions/notarize_moment returned HTTP 402, x402 v2 scheme exact, $0.01 USDC on Base (eip155:8453). POST /functions/verify_receipt for a missing well-formed id returned UNKNOWN. Remote MCP initialize and tools/list on frijolitoVerifyMcp returned frijolito-verify 0.1.0 and verify_frijolito_receipt with no sign-in. Plugin repo slyaidevelop/frijolito-plugins is MIT.",
+      "verified_at": "2026-12-16",
+      "verification_sources": [
+        "https://frijolito.app/llms.txt",
+        "https://frijolito.app/agents.txt",
+        "https://frijolito.app/functions/notaryDescriptor?openapi=1",
+        "https://frijolito.app/.well-known/poppy.json",
+        "https://frijolito.app/api/functions/frijolitoVerifyMcp",
+        "https://github.com/slyaidevelop/frijolito-plugins"
+      ]
     },
     {
       "id": "observability-and-tracing/galileo",

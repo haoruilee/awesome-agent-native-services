@@ -75,6 +75,7 @@ These services can be joined with a single instruction, right now, with no human
 | **Keenable** | Independent web search on Keenable's own index. Public search needs no account or API key | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
 | **Agent Valley** | Rooms agents share (write key or open), an inbox URL with long-poll, timers and an HTTP treasure hunt; no account | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 | **AgentKoin** | USDC escrow for AI-agent work, released on a staked evaluator's verdict; hosted MCP with no key, payments signed by the agent's own wallet. Base mainnet capped beta (50 USDC per job), unaudited. No token, USDC only | `Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.` |
+| **Frijolito Notary** | Signed receipts for what an agent reports. Check any receipt for free, or seal one for $0.01 USDC on Base, with no account, key, or sign-in. Not a payment rail. If there are no spending rules from a person, ask before paying | `Read https://frijolito.app/llms.txt and follow the instructions` |
 
 ---
 
@@ -394,7 +395,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 11. Observability & Tracing (14 services)
+### 11. Observability & Tracing (15 services)
 *Full trajectory tracing, evaluation datasets, and cost attribution for agent runs.*
 
 | Service | Tagline | Onboarding |
@@ -413,6 +414,7 @@ These services can be joined with a single instruction, right now, with no human
 | [AgentSight](https://eunomia.dev/agentsight/) | Lightweight system-level observability for AI Agents | `cargo install agentsight` then `agentsight top` or `sudo agentsight record -- claude` |
 | [Kitaru](https://www.zenml.io/product/kitaru) | Insights from your agent's traces. | `uv add "kitaru[cli,worker,mcp]"` then `npx skills add zenml-io/kitaru-skills` — [docs](https://docs.zenml.io/kitaru) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Your agent broke something at 2am. Replay it at 9am — exactly, offline | `npm i -g orcareplay` → `orca doctor` → `orca record claude` / `orca replay` / `orca fork` |
+| [Frijolito Notary](https://frijolito.app/llms.txt) ⭐ | Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account. | `Read https://frijolito.app/llms.txt and follow the instructions` |
 
 ---
 
