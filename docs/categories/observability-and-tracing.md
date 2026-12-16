@@ -8,7 +8,7 @@ image: "/assets/images/editorial-observability.webp"
 permalink: /categories/observability-and-tracing/
 page_kind: collection
 collection_number: "11"
-service_count: 14
+service_count: 15
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md">Collection notes ↗</a></p>
@@ -217,6 +217,20 @@ A useful record names the tool, the context that was inserted, and the output th
       <a href="{{ '/services/orcareplay/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/orcareplay.md">Dossier ↗</a>
       <a href="https://github.com/Continuum-AI-Corp/OrcaReplay">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--15">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://traceroot.ai" rel="noopener noreferrer">traceroot</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/traceroot/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">the open-source platform that continuously improves your ai agents.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/traceroot/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/traceroot.md">Dossier ↗</a>
+      <a href="https://github.com/traceroot-ai/traceroot">Official repo ↗</a>
     </div>
     </div>
   </article>
