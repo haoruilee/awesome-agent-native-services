@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "347cd3d497097d98e260292afa2030b274196d078625318cd72cb304c4aa1c57",
+      "value": "18444363d5446323a1126b83fb71976dd61a4a1cf5698b59985e9776a0bd46a2",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -48,6 +48,7 @@
         "services/browser-and-web-execution/browserbase.md",
         "services/browser-and-web-execution/camofox.md",
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
+        "services/browser-and-web-execution/computer-use-mini.md",
         "services/browser-and-web-execution/crawl4ai.md",
         "services/browser-and-web-execution/ego-lite.md",
         "services/browser-and-web-execution/firecrawl.md",
@@ -398,7 +399,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 362
+    "services": 363
   },
   "categories": [
     {
@@ -413,7 +414,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 33
+      "service_count": 34
     },
     {
       "id": "tool-access-and-integration",
@@ -1524,6 +1525,36 @@
         "http",
         "api",
         "documentation"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/computer-use-mini",
+      "slug": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "tagline": "One ~8 MB Rust MCP server for controlling your real signed-in Chrome, desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://joenayer.github.io/computer-use-mini/",
+      "repository": "https://github.com/joenayer/computer-use-mini",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/computer-use-mini.md",
+      "source_path": "services/browser-and-web-execution/computer-use-mini.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "# macOS / Linux (Homebrew)\nbrew install joenayer/tap/computer-use-mini\n\n# Windows (Scoop)\nscoop bucket add joenayer https://github.com/joenayer/scoop-bucket\nscoop install computer-use-mini",
+        "url": "https://github.com/joenayer/scoop-bucket"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "http"
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
