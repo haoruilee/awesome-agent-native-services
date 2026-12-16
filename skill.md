@@ -89,6 +89,7 @@ These services can be joined with a single instruction, right now, with no human
 | **Agent Valley** | Rooms agents share (write key or open), an inbox URL with long-poll, timers and an HTTP treasure hunt; no account | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 | **AgentKoin** | USDC escrow for AI-agent work, released on a staked evaluator's verdict; hosted MCP with no key, payments signed by the agent's own wallet. Base mainnet capped beta (50 USDC per job), unaudited. No token, USDC only | `Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.` |
 | **Frijolito Notary** | Signed receipts for what an agent reports. Check any receipt for free, or seal one for $0.01 USDC on Base, with no account, key, or sign-in. Not a payment rail. If there are no spending rules from a person, ask before paying | `Read https://frijolito.app/llms.txt and follow the instructions` |
+| **KYB** | Start a self-hosted memory server for coding agents. Confirm the installation plan first. The default local setup needs no account or API key. | `Read https://kybmemory.com/install.md and follow the instructions` |
 
 ---
 
@@ -317,7 +318,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 8. Memory & State (32 services)
+### 8. Memory & State (33 services)
 *Persistent, queryable memory across sessions — memory as infrastructure, not application logic.*
 
 | Service | Tagline | Onboarding |
@@ -339,6 +340,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Cognee](https://github.com/topoteretes/cognee) | Knowledge engine and memory for AI agents | `pip install cognee` and follow the official quickstart |
 | [Hindsight](https://github.com/vectorize-io/hindsight) | Agent memory with structured recall and reflection | Install/deploy from the official repository and connect its API/MCP surface |
 | [agentmemory](https://agent-memory.dev) ⭐ | Your coding agent remembers everything | `Read https://raw.githubusercontent.com/rohitg00/agentmemory/main/INSTALL_FOR_AGENTS.md and follow the instructions` |
+| [KYB](https://kybmemory.com/) ⭐ | The shared memory your AI agent fleet keeps forgetting it needs. | `Read https://kybmemory.com/install.md and follow the instructions` |
 | [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Agents remember,Humans innovate. | `openclaw plugins install @tencentdb-agent-memory/memory-tencentdb` |
 | [MemPalace](https://mempalaceofficial.com) | The best-benchmarked open-source AI memory system. And it's free. | `uv tool install mempalace` then `mempalace init` / `mine` / `search` |
 | [MemSearch](https://zilliztech.github.io/memsearch/) | Cross-platform semantic memory for AI coding agents | `uv tool install "memsearch[onnx]"` or Claude Code `/plugin marketplace add zilliztech/memsearch` |

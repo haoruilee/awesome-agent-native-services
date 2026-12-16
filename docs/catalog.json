@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "93b67b9de90252ddedf7b044b6211ae8a324928a82470aeb57916eac54dd142d",
+      "value": "347cd3d497097d98e260292afa2030b274196d078625318cd72cb304c4aa1c57",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -231,6 +231,7 @@
         "services/memory-and-state/goodmem.md",
         "services/memory-and-state/graphiti.md",
         "services/memory-and-state/hindsight.md",
+        "services/memory-and-state/kyb.md",
         "services/memory-and-state/llm-wiki.md",
         "services/memory-and-state/loom.md",
         "services/memory-and-state/mcp-memory-service.md",
@@ -397,7 +398,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 361
+    "services": 362
   },
   "categories": [
     {
@@ -454,7 +455,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "search-and-web-intelligence",
@@ -7520,6 +7521,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/kyb",
+      "slug": "kyb",
+      "name": "KYB",
+      "tagline": "The shared memory your AI agent fleet keeps forgetting it needs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://kybmemory.com/",
+      "repository": "https://github.com/alex09x/kyb",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/kyb.md",
+      "source_path": "services/memory-and-state/kyb.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://kybmemory.com/install.md and follow the instructions",
+        "url": "https://kybmemory.com/install.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "KYB 0.4.1 added Qwen Code support on 2026-12-12. The installation guide and agent skill are publicly available.",
+      "verified_at": "2026-12-16",
+      "verification_sources": [
+        "https://github.com/alex09x/kyb/releases/tag/v0.4.1"
+      ]
     },
     {
       "id": "memory-and-state/llm-wiki",
