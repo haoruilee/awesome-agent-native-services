@@ -631,6 +631,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/computer-use-mini/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/context7/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
