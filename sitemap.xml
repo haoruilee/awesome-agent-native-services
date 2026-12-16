@@ -1011,6 +1011,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/kyb/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/laminar/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

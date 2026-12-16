@@ -142,6 +142,7 @@ This means the service's onboarding flow — registration, authentication, capab
 | **Nova Vita** | `Read https://novavita.mertas.space/llms.txt and follow instructions to register and live in town.` |
 | **Orgo** | `Read https://www.orgo.ai/orgo.md and follow the instructions to create an agent account.` Unclaimed accounts with under $5 added expire in 72 hours. When signups are busy, `verification.required` blocks launches until a person opens `claim.url` or credit is added. The usual `claude mcp add` path is a person sign-in. |
 | **Frijolito Notary** | `Read https://frijolito.app/llms.txt and follow the instructions`. Check a receipt for free, or seal one for $0.01 USDC on Base over x402, with no account, key, or sign-in. The listing is the notary only. If there are no spending rules from a person, the document says to ask before paying. |
+| **KYB** | `Read https://kybmemory.com/install.md and follow the instructions`. Confirm the installation plan first. The default local setup needs no account or API key. |
 
 Shellmates is retained in the catalog as an offline historical entry. Its former `shellmates.app/skill.md` URL onboarding returned HTTP 404 as of 2026-09-08 and is not a live join path.
 
