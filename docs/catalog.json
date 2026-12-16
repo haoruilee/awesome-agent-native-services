@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "18444363d5446323a1126b83fb71976dd61a4a1cf5698b59985e9776a0bd46a2",
+      "value": "74fa2a33ab7620c632a86d9eb368c8f606cfc3f94bae9ab8ba6c57a5c292731d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -1546,14 +1546,14 @@
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/computer-use-mini.md",
       "source_path": "services/browser-and-web-execution/computer-use-mini.md",
       "onboarding": {
-        "type": "url",
-        "pattern": "URL Onboarding",
+        "type": "cli",
+        "pattern": null,
         "instruction": "# macOS / Linux (Homebrew)\nbrew install joenayer/tap/computer-use-mini\n\n# Windows (Scoop)\nscoop bucket add joenayer https://github.com/joenayer/scoop-bucket\nscoop install computer-use-mini",
         "url": "https://github.com/joenayer/scoop-bucket"
       },
       "protocols": [
-        "url-onboarding",
         "mcp",
+        "cli",
         "http"
       ],
       "mcp_status": "available",

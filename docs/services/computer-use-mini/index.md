@@ -22,7 +22,7 @@ repository: "https://github.com/joenayer/computer-use-mini"
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · http</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · http</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -39,10 +39,10 @@ Computer Use Mini (`mini-mcpd`) gives AI agents access to a user's real signed-i
 
 ## Agent-facing interfaces
 
-- **Catalog protocols:** URL onboarding, MCP, http
+- **Catalog protocols:** MCP, CLI, http
 - **MCP:** ✅ Streamable HTTP MCP server (2025-06-18) exposing 21 strict-schema tools (< 5,000 estimated schema tokens) across browser, desktop GUI, persistent PTY, shell, filesystem, and compound batch orchestration.
 - **Agent Skill:** ⚠️ No dedicated ClawHub skill verified in this entry. See docs/USE_CASES.md and plugins/ in the upstream repository for Claude Code, Codex, Cursor, and Gemini CLI manifests.
-- **Onboarding type:** `url`
+- **Onboarding type:** `cli`
 
 ## How agents onboard
 

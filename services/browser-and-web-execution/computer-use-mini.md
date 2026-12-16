@@ -26,7 +26,7 @@ https://github.com/joenayer/computer-use-mini
 
 ## How to Use (Agent Onboarding)
 
-**Onboarding type:** Local install (not zero-step URL onboarding). Requires installing the local `mini-mcpd` binary, loading the companion Chrome MV3 extension, and creating a per-agent capability URL in the local Control Center (`/ui`).
+**Setup:** Local install. Requires installing the local `mini-mcpd` binary, loading the companion Chrome MV3 extension, and creating a per-agent capability URL in the local Control Center (`/ui`).
 
 ```bash
 # macOS / Linux (Homebrew)
@@ -37,7 +37,7 @@ scoop bucket add joenayer https://github.com/joenayer/scoop-bucket
 scoop install computer-use-mini
 ```
 
-**URL Onboarding:** ⚠️ Requires local binary install, Chrome MV3 extension setup, and an operator-minted capability URL before connecting an agent.
+**Setup Status:** ⚠️ Requires local binary install, Chrome MV3 extension setup, and an operator-minted capability URL before connecting an agent.
 
 ---
 
