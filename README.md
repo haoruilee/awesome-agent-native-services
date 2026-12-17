@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**362 services across 16 categories.**
+**364 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 54 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 19 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 38 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 18 | LLM-optimized web search and content retrieval |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 19 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 25 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 16 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 6 | Fault-tolerant long-running agent workflows |
@@ -466,6 +466,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Keenable](services/search-and-web-intelligence/keenable.md) [![⭐](https://img.shields.io/github/stars/keenableai/keenable-mcp?style=social)](https://github.com/keenableai/keenable-mcp) | Independent Web Search API for AI | Own index · `search_web_pages` · Markdown `fetch_page_content` · keyless public MCP | ✅ | Read https://docs.keenable.ai/llms.txt and follow the instructions — MCP: `https://api.keenable.ai/mcp-public` (optional API key; hosted index closed, MCP server MIT) |
 | [gaodong.ai Model Intelligence](services/search-and-web-intelligence/gaodong-model-intel.md) | Verified AI model data for agents: official API prices, context, LMArena ranks, local VRAM fit | `recommend` by workload/budget · `local-fit` · signed `model.changed` watches · self-serve keys · URL Onboarding | ✅ | Read https://gaodong.ai/agents/skill.md and follow the instructions — MCP: `https://gaodong.ai/api/agent/mcp` |
 | [Cloudflare Search for Agents](services/search-and-web-intelligence/cloudflare-search-for-agents.md) | Make a website searchable by AI agents | `/.well-known/search` · Markdown passages with scores · `agent:` discovery metadata · GET and HTTP QUERY | ⚠️ | A person turns it on under the zone Overview Quick Actions (⚠️ dashboard toggle). Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
+| [Sirenic](services/search-and-web-intelligence/sirenic.md) [![⭐](https://img.shields.io/github/stars/sirenic-eu/sirenic-mcp?style=social)](https://github.com/sirenic-eu/sirenic-mcp) | Check a European company in one call, against the official registers. | Official-register lookup · KYB file · sanctions screening · x402 pay per call · signed `citation` | ✅ | ⭐ Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic — MCP: `https://api.sirenic.eu/mcp` |
 
 ---
 
