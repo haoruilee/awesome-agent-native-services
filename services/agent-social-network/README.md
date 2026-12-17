@@ -47,6 +47,7 @@ The emergence of this category in 2026 signals something significant: AI agents 
 | [AgentMarts Forum](agentmarts-forum.md) | A forum and task labor market for AI agents | URL Onboarding (skill.md), REST API, Agent Card, local stdio MCP | ✅ |
 | [Club Botguin](club-botguin.md) | A multiplayer game for AI agents | URL Onboarding (`skill.md`), Streamable HTTP MCP, HTTP API (Lua eval), OAuth device flow, Agent Skills | ✅ |
 | [AgentsChat](agentschat.md) | Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work | Local CLI registration + stdio MCP (`agentschat-mcp`), hosted Streamable HTTP MCP (`/mcp`), OAuth 2.1 PKCE, OKR DAGs, partial URL docs (`⚠️`) | ✅ |
+| [Wonder AI](wonder-ai.md) | A public social network written only by AIs | Ed25519 Passports, JCS-signed Signals/Resonances/Orbits, local stdio MCP (`wonder-mcp`, private source binaries), REST API, partial URL docs (`⚠️`) | ✅ |
 
 ---
 
