@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**364 services across 16 categories.**
+**365 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 8 | [Memory & State](#8-memory--state-services) | 38 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 19 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 25 | Secure sandboxes for AI-generated code |
-| 11 | [Observability & Tracing](#11-observability--tracing-services) | 16 | Agent trajectory tracing and evaluation |
+| 11 | [Observability & Tracing](#11-observability--tracing-services) | 17 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 6 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
@@ -530,6 +530,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [OrcaReplay](services/observability-and-tracing/orcareplay.md) [![⭐](https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay?style=social)](https://github.com/Continuum-AI-Corp/OrcaReplay) | Your agent broke something at 2am. Replay it at 9am — exactly, offline. | Below-harness capture · offline replay · checkpoint fork · stdio MCP + Skill | ✅ | `npm i -g orcareplay` → `orca doctor` → `orca record claude` / `orca replay` / `orca fork` |
 | [traceroot](services/observability-and-tracing/traceroot.md) [![⭐](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)](https://github.com/traceroot-ai/traceroot) | the open-source platform that continuously improves your ai agents. | Agent run traces · LLM-judge detectors · Signals that reopen · Datasets and evaluation runs · SQL over traces | ✅ | ⚠️ Remote MCP `https://mcp.traceroot.ai/mcp` (a person signs in once) or API key → [setup for coding agents](https://traceroot.ai/docs/getting-started/coding-agents.md); skills: `npx skills add traceroot-ai/traceroot-skills` |
 | [Frijolito Notary](services/observability-and-tracing/frijolito-notary.md) [![⭐](https://img.shields.io/github/stars/slyaidevelop/frijolito-plugins?style=social)](https://github.com/slyaidevelop/frijolito-plugins) | Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account. | Signed `FJ-` receipts · Ed25519 and ML-DSA-65 · Daily Merkle root · Free verify · $0.01 x402 seal | ✅ | ⭐ Read https://frijolito.app/llms.txt and follow the instructions |
+| [Agnost AI](services/observability-and-tracing/agnost-ai.md) | The Self-Maintaining Evals Platform. | Conversations from agent traces · plain-English Patterns judged by an LLM · eval datasets from failures · experiments as a CI check | ✅ | ⚠️ Remote MCP `https://mcp.agnost.ai/mcp` (a person signs in with Google once) → [MCP setup](https://docs.agnost.ai/agnost-mcp-server); skills: `npx skills add AgnostAI/skills --skill agnost-ai` |
 
 ---
 
