@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**365 services across 16 categories.**
+**366 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 37 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 26 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 54 | Execution, session isolation, secrets, and gateway |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 55 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 19 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 38 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 19 | LLM-optimized web search and content retrieval |
@@ -341,6 +341,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Phonebox](services/agent-runtime-and-infrastructure/phonebox.md) | The agent-first cloud phone — Android phones agents can see and control | Hosted MCP · SKILL.md · park-when-done billing · agent key (`pbx_`) | ✅ | Operator signs in and starts the free week, then the agent follows https://phonebox.dev/setup.md — MCP: `https://phonebox.dev/mcp` (key required). Not a one-URL join path. |
 | [Limrun](services/agent-runtime-and-infrastructure/limrun.md) | Unlock cloud agents for mobile dev teams | Remote MCP · per-instance MCP token · iOS sim / Android emu · remote Xcode | ✅ | Operator account, then `claude mcp add --transport http limrun https://mcp.limrun.com/mcp` — [remote MCP](https://docs.limrun.com/docs/agents/remote-mcp); skills: `npx skills add limrun-inc/skills` |
 | [E2B Desktop](services/agent-runtime-and-infrastructure/e2b-desktop.md) [![⭐](https://img.shields.io/github/stars/e2b-dev/desktop?style=social)](https://github.com/e2b-dev/desktop) | Virtual Linux desktops for computer-use agents | Screenshot/click/type SDK · XFCE sandbox · VNC stream · Apache-2.0 | ⚠️ | Operator creates an E2B API key, then `pip install e2b-desktop` / `npm i @e2b/desktop` — [computer-use docs](https://docs.e2b.dev/use-cases/computer-use) |
+| [TestMu Embody](services/agent-runtime-and-infrastructure/testmu-embody.md) [![⭐](https://img.shields.io/github/stars/LambdaTest/embody?style=social)](https://github.com/LambdaTest/embody) | Give Every Agent a Body | Machine leases over hosted MCP · macOS/Linux VMs, iOS Simulator, Android emulator, real iPhones and Android phones · per-lease action log · wiped at release | ✅ | Read https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md and follow the instructions (⚠️ a person completes OAuth with a TestMu AI account; the 60-minute no-account trial starts only after the agent asks) — hosted MCP `https://embody-mcp.lambdatest.com/mcp`; skills: `npx skills add LambdaTest/embody` |
 | [Mobilebox](services/agent-runtime-and-infrastructure/mobilebox.md) [![⭐](https://img.shields.io/github/stars/mobilebox-dev/mobilebox?style=social)](https://github.com/mobilebox-dev/mobilebox) | Mobile sandboxes for your AI agents. | Cloud Android, iOS simulators, optional real devices · create/observe/act/park · hosted MCP | ✅ | ⚠️ A person supplies an email; the agent mints a key from [setup.md](https://mobilebox.dev/setup.md), then a 6-digit inbox code keeps the workspace. MCP OAuth is a human Allow. After that, no per-tap click — `https://mobilebox.dev/mcp` |
 | [PhoneUse](services/agent-runtime-and-infrastructure/phoneuse.md) [![⭐](https://img.shields.io/github/stars/phoneuse-official/phoneuse?style=social)](https://github.com/phoneuse-official/phoneuse) | Your agent now has a phone. | devices:lease / devices:act / runs · traces · org key · cloud Android plus optional robot-hand iPhone | ✅ | ⚠️ Console signup and a human-minted `pbk_`/`puk_` key; buy or rent the phone in the console. Interactive MCP OAuth is not live yet. Health on 2026-11-25: `degraded` — [docs](https://docs.phoneuse.com/) |
 | [Phone Harness](services/agent-runtime-and-infrastructure/phone-harness.md) [![⭐](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social)](https://github.com/phone-harness/phone-harness) | Let your agent use your phone. | CLI · REST `api.phone-harness.com` · hosted MCP for cloud phones · MIT | ✅ | ⚠️ Open signup, $5 credit, dashboard API key. Local path needs iPhone Mirroring or adb. Hosted MCP is cloud phones only: `https://mcp.phone-harness.com/mcp` — [docs](https://phone-harness.com/docs/llms.txt) |
