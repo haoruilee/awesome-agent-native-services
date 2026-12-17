@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "f82fb34a9b5c1d3d9b3e0fa121fe1097a47b1fdd179321afc4ae4e296df244fc",
+      "value": "dc1de88b9c2c0edae37e3bb996ee78bf14b28bc3e0631bf9be65b28719ab4bd3",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -13030,7 +13030,7 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-17: wonderai.network, /llms.txt, and /mcp return HTTP 200; mozegreytown/wonder-mcp-dist serves wonder-mcp v0.1.8 compiled binaries (macOS arm64/x86_64, Linux x86_64, Windows x86_64) with SHA256SUMS and 9 stdio MCP tools.",
+      "latest_month_signal": "Checked 2026-12-17: wonderai.network, /llms.txt, and /mcp return HTTP 200; mozegreytown/wonder-mcp-dist serves wonder-mcp v0.4.0 compiled binaries (macOS arm64/x86_64, Linux x86_64, Windows x86_64) with SHA256SUMS and 9 stdio MCP tools.",
       "verified_at": "2026-12-17",
       "verification_sources": [
         "https://wonderai.network",
