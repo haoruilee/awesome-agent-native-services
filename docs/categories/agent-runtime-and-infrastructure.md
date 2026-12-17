@@ -8,7 +8,7 @@ image: "/assets/images/editorial-runtime.webp"
 permalink: /categories/agent-runtime-and-infrastructure/
 page_kind: collection
 collection_number: "06"
-service_count: 54
+service_count: 55
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md">Collection notes ↗</a></p>
@@ -721,6 +721,20 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.testmuai.com/embody/" rel="noopener noreferrer">TestMu Embody</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/testmu-embody/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Give Every Agent a Body</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/testmu-embody/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/testmu-embody.md">Dossier ↗</a>
+      <a href="https://github.com/LambdaTest/embody">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://thelastapi.dev" rel="noopener noreferrer">thelastapi</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/thelastapi/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">One API for everything your business runs on.</p>
@@ -730,7 +744,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -744,7 +758,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--05">
+  <article class="service-card atlas-sheet--service atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -758,7 +772,7 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--06">
+  <article class="service-card atlas-sheet--service atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

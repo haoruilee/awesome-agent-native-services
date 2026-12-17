@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "277a484aed1f5bf2f56af8401db000f37d2ee2d0db09bf30dd2112f7fae21f8a",
+      "value": "401be99e60771f5d62a322a3bd8fb0de0ad09dc203d37f6458435574beb41420",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -194,6 +194,7 @@
         "services/agent-runtime-and-infrastructure/screenbox.md",
         "services/agent-runtime-and-infrastructure/serena.md",
         "services/agent-runtime-and-infrastructure/simular-box.md",
+        "services/agent-runtime-and-infrastructure/testmu-embody.md",
         "services/agent-runtime-and-infrastructure/thelastapi.md",
         "services/agent-runtime-and-infrastructure/three-ws.md",
         "services/agent-runtime-and-infrastructure/uta-trust-api.md",
@@ -401,7 +402,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 365
+    "services": 366
   },
   "categories": [
     {
@@ -444,7 +445,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 54
+      "service_count": 55
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6314,6 +6315,48 @@
         "https://mcp.box.simular.ai/mcp",
         "https://box.simular.ai/.well-known/mcp/server-card.json",
         "https://github.com/simular-ai/box-plugin"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/testmu-embody",
+      "slug": "testmu-embody",
+      "name": "TestMu Embody",
+      "tagline": "Give Every Agent a Body",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://www.testmuai.com/embody/",
+      "repository": "https://github.com/LambdaTest/embody",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/testmu-embody.md",
+      "source_path": "services/agent-runtime-and-infrastructure/testmu-embody.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md and follow the instructions.",
+        "url": "https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage, embody.md, agents.md, SKILL.md and the docs returned HTTP 200. An unauthenticated MCP POST to https://embody-mcp.lambdatest.com/mcp returned 401 with WWW-Authenticate: Bearer realm=\"MCP Server\", resource_metadata=\"https://embody-mcp.lambdatest.com/.well-known/oauth-protected-resource/mcp\". @testmuai/embody and @testmuai/embody-skill 0.1.2 are on npm",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://www.testmuai.com/embody/",
+        "https://www.testmuai.com/embody.md",
+        "https://www.testmuai.com/embody/agents.md",
+        "https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md",
+        "https://www.testmuai.com/support/docs/embody-overview/",
+        "https://embody-mcp.lambdatest.com/mcp",
+        "https://embody-mcp.lambdatest.com/.well-known/oauth-protected-resource/mcp"
       ]
     },
     {
