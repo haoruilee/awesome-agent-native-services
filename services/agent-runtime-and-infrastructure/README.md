@@ -76,6 +76,7 @@ The services in this category were purpose-built to fill this gap.
 | [Lantern Works](lantern-works.md) | GPU price comparison for agents, refreshed regularly, with each price's age shown | stdio MCP (`lantern-works-deals-mcp`), hosted Streamable HTTP MCP, JSON feeds | ✅ |
 | [thelastapi](thelastapi.md) | One API for everything your business runs on. | Remote MCP (OAuth) · local stdio MCP · `vibiz` CLI · HTTP API · Agent Skills | ✅ |
 | [Revyl](revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Hosted MCP `backend.revyl.ai/api/v1/mcp` · `revyl` CLI + stdio relay · Verify SDKs · Agent Skills | ✅ |
+| [B3IQ Platform](b3iq.md) [![⭐](https://img.shields.io/github/stars/b3-fun/b3iq-skills?style=social)](https://github.com/b3-fun/b3iq-skills) | Run agents faster. Each in its own VM. (early preview) | Isolated Linux microVM sandboxes with COW forks · Vault egress secret proxy · Managed browsers · Remote MCP (`api.b3iq.org/mcp`) · Agent Skills | ✅ |
 
 
 

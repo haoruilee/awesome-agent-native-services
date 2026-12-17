@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "401be99e60771f5d62a322a3bd8fb0de0ad09dc203d37f6458435574beb41420",
+      "value": "c8c9c518ea47df37ad158634128ec6194ca52097c13d9a09d78ebaa842a46052",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -155,6 +155,7 @@
         "services/agent-runtime-and-infrastructure/aport-agent-guardrails.md",
         "services/agent-runtime-and-infrastructure/atxp.md",
         "services/agent-runtime-and-infrastructure/auten.md",
+        "services/agent-runtime-and-infrastructure/b3iq.md",
         "services/agent-runtime-and-infrastructure/chrome-devtools-mcp.md",
         "services/agent-runtime-and-infrastructure/claude-managed-agents.md",
         "services/agent-runtime-and-infrastructure/claude-peers.md",
@@ -402,7 +403,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 366
+    "services": 367
   },
   "categories": [
     {
@@ -445,7 +446,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 55
+      "service_count": 56
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -5004,6 +5005,51 @@
         "https://github.com/auten-ai/auten-mcp/releases/tag/v0.1.5",
         "https://registry.modelcontextprotocol.io/v0.1/servers/ai.auten%2Fmcp/versions/latest",
         "https://auten.ai"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/b3iq",
+      "slug": "b3iq",
+      "name": "B3IQ Platform",
+      "tagline": "Run agents faster. Each in its own VM.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://b3iq.org/platform",
+      "repository": "https://github.com/b3-fun/b3iq-skills",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/b3iq.md",
+      "source_path": "services/agent-runtime-and-infrastructure/b3iq.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://b3iq.org/skill.md and follow the instructions.",
+        "url": "https://b3iq.org/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: platform page, skill.md, llms-quickstart.txt, sandboxes docs, Vault docs, and early-preview docs returned HTTP 200. b3-fun/b3iq-skills is MIT and synced at v0.3.5. https://api.b3iq.org/.well-known/oauth-protected-resource publishes RFC 9728 OAuth 2.1 metadata; @b3iq/sdk, @b3iq/mcp, and b3iq CLI are on npm and b3iq is on PyPI",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://b3iq.org/platform",
+        "https://b3iq.org/skill.md",
+        "https://b3iq.org/llms-quickstart.txt",
+        "https://docs.b3iq.org/platform/sandboxes",
+        "https://docs.b3iq.org/platform/vault",
+        "https://docs.b3iq.org/concepts/beta",
+        "https://github.com/b3-fun/b3iq-skills",
+        "https://api.b3iq.org/.well-known/oauth-protected-resource"
       ]
     },
     {
