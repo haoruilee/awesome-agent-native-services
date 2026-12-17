@@ -1716,6 +1716,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/sirenic/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/skyfire/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

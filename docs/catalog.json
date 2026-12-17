@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-16",
-  "generated_at": "2026-12-16",
+  "catalog_version": "2026-12-17",
+  "generated_at": "2026-12-17",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9626027e0d3f646206e04fa84e7827136ab6d9b5f5c155e857dada7f8e687659",
+      "value": "7ef2b41ab781a723dfa12635478ce10a90737f5c4a97bed30d3eb08fa9c3bcae",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -275,6 +275,7 @@
         "services/search-and-web-intelligence/prooffetch.md",
         "services/search-and-web-intelligence/releaselog.md",
         "services/search-and-web-intelligence/serpkite.md",
+        "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
         "services/code-execution/README.md",
@@ -399,7 +400,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 363
+    "services": 364
   },
   "categories": [
     {
@@ -463,7 +464,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 18
+      "service_count": 19
     },
     {
       "id": "code-execution",
@@ -8990,6 +8991,52 @@
       "verification_sources": [
         "https://serpkite.com/llms.txt",
         "https://api.serpkite.com/v1/mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/sirenic",
+      "slug": "sirenic",
+      "name": "Sirenic",
+      "tagline": "Check a European company in one call, against the official registers.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://api.sirenic.eu/en",
+      "repository": "https://github.com/sirenic-eu/sirenic-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/sirenic.md",
+      "source_path": "services/search-and-web-intelligence/sirenic.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.",
+        "url": "https://api.sirenic.eu/auth.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage, auth.md, llms.txt, OpenAPI 3.1.0, x402 manifest, Agent Card and Agent Skills index HTTP 200. Free GET /v1/suggestions?q=airbus and GET /v1/reperer?texte=airbus HTTP 200. Unauthenticated GET /v1/entreprise/552032534 HTTP 402, x402 v2 scheme exact, $0.01 in USDC or EURC on Base (eip155:8453), with a PAYMENT-REQUIRED header. Remote MCP POST https://api.sirenic.eu/mcp initialize HTTP 200 as sirenic 1.2.1; tools/list returned 119 tools with no credential. OAuth connector POST /mcp/connecteur HTTP 401 without a token. sirenic-eu/sirenic-mcp is MIT; npm sirenic-mcp 0.2.0.",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://api.sirenic.eu/en",
+        "https://api.sirenic.eu/auth.md",
+        "https://api.sirenic.eu/llms.txt",
+        "https://api.sirenic.eu/openapi.json",
+        "https://api.sirenic.eu/.well-known/x402.json",
+        "https://api.sirenic.eu/.well-known/agent-card.json",
+        "https://api.sirenic.eu/.well-known/agent-skills/index.json",
+        "https://api.sirenic.eu/mcp",
+        "https://github.com/sirenic-eu/sirenic-mcp"
       ]
     },
     {

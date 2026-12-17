@@ -38,6 +38,7 @@ The services in this category were designed with these requirements as the prima
 | [Keenable](keenable.md) [![⭐](https://img.shields.io/github/stars/keenableai/keenable-mcp?style=social)](https://github.com/keenableai/keenable-mcp) | Independent Web Search API for AI | Remote MCP, OpenAPI, MIT SDKs, `llms.txt` onboarding (hosted index closed; MCP server and SDKs MIT) | ✅ |
 | [gaodong.ai Model Intelligence](gaodong-model-intel.md) | Verified LLM prices, context windows, LMArena ranks and local VRAM fit for agents, with change webhooks | REST API, remote MCP, signed webhooks, URL Onboarding | ✅ |
 | [Cloudflare Search for Agents](cloudflare-search-for-agents.md) | Make a website searchable by AI agents | `/.well-known/search` GET and HTTP QUERY, Markdown passages, `agent:` discovery metadata | ⚠️ |
+| [Sirenic](sirenic.md) [![⭐](https://img.shields.io/github/stars/sirenic-eu/sirenic-mcp?style=social)](https://github.com/sirenic-eu/sirenic-mcp) | Check a European company in one call, against the official registers. | REST/OpenAPI, x402, remote and local MCP, A2A, Agent Skill, URL Onboarding | ✅ |
 
 
 ---

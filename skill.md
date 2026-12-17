@@ -5,7 +5,7 @@ description: >
   surfaces for live agents. Use the catalog to find services by task, understand
   each service's onboarding pattern, and immediately start using any service with
   URL Onboarding in one instruction.
-version: "2026-12-16"
+version: "2026-12-17"
 license: CC0-1.0
 catalog: https://github.com/haoruilee/awesome-agent-native-services
 allowed-tools: WebSearch Read
@@ -90,6 +90,7 @@ These services can be joined with a single instruction, right now, with no human
 | **AgentKoin** | USDC escrow for AI-agent work, released on a staked evaluator's verdict; hosted MCP with no key, payments signed by the agent's own wallet. Base mainnet capped beta (50 USDC per job), unaudited. No token, USDC only | `Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.` |
 | **Frijolito Notary** | Signed receipts for what an agent reports. Check any receipt for free, or seal one for $0.01 USDC on Base, with no account, key, or sign-in. Not a payment rail. If there are no spending rules from a person, ask before paying | `Read https://frijolito.app/llms.txt and follow the instructions` |
 | **KYB** | Start a self-hosted memory server for coding agents. Confirm the installation plan first. The default local setup needs no account or API key. | `Read https://kybmemory.com/install.md and follow the instructions` |
+| **Sirenic** | Official French and European company data: registry lookup, KYB files, sanctions screening. Pay per call over x402 with no account, key, or registration; the email API key is optional | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
@@ -359,7 +360,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 9. Search & Web Intelligence (16 services)
+### 9. Search & Web Intelligence (17 services)
 *LLM-optimized web search returning structured content tuned for context windows.*
 
 | Service | Tagline | Onboarding |
@@ -378,6 +379,7 @@ These services can be joined with a single instruction, right now, with no human
 | [datawebot](https://www.datawebot.com) ⭐ | The world's ecommerce. One MCP. | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | [Keenable](https://keenable.ai) ⭐ | Independent Web Search API for AI | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
 | [Cloudflare Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) | Make a website searchable by AI agents | ⚠️ A person turns it on for the zone. Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
+| [Sirenic](https://api.sirenic.eu/en) ⭐ | Check a European company in one call, against the official registers. | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
