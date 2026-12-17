@@ -8,7 +8,7 @@ image: "/assets/images/editorial-oversight.webp"
 permalink: /categories/oversight-and-approval/
 page_kind: collection
 collection_number: "04"
-service_count: 8
+service_count: 9
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md">Collection notes ↗</a></p>
@@ -123,7 +123,21 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://voicehook.ai/en?utm_source=agent-native&amp;utm_campaign=d72-agent-native" rel="noopener noreferrer">voicehook</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/voicehook/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">One board for all your coding agents</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/voicehook/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/voicehook.md">Dossier ↗</a>
+      <a href="https://github.com/voicehook-ai/voicehook-agent">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

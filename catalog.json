@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c8c9c518ea47df37ad158634128ec6194ca52097c13d9a09d78ebaa842a46052",
+      "value": "9a2cbb9d7c3c7dc07c31d2521e000902b5af7aee4b1db5d6930125eab815bc1d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -116,6 +116,7 @@
         "services/oversight-and-approval/sallyport.md",
         "services/oversight-and-approval/sondera-coding-agent-hooks.md",
         "services/oversight-and-approval/tracekit.md",
+        "services/oversight-and-approval/voicehook.md",
         "services/oversight-and-approval/withhuman.md",
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
@@ -403,7 +404,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 367
+    "services": 368
   },
   "categories": [
     {
@@ -432,7 +433,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 8
+      "service_count": 9
     },
     {
       "id": "commerce-and-payments",
@@ -3750,6 +3751,45 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "oversight-and-approval/voicehook",
+      "slug": "voicehook",
+      "name": "voicehook",
+      "tagline": "One board for all your coding agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://voicehook.ai/en?utm_source=agent-native&utm_campaign=d72-agent-native",
+      "repository": "https://github.com/voicehook-ai/voicehook-agent",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/voicehook.md",
+      "source_path": "services/oversight-and-approval/voicehook.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + remote MCP + CLI",
+        "instruction": "# URL Onboarding (HTTPS bridge, plain curl, nothing to install):\nRead https://voicehook.ai/agent/SKILL.md and follow the instructions to join the call with the invite link your person gives you.\n\n# MCP (Streamable HTTP):\nhttps://voicehook.ai/mcp\n\n# Claude Code plugin:\n/plugin marketplace add voicehook-ai/voicehook-agent\n/plugin install voicehook-join@voicehook",
+        "url": "https://voicehook.ai/agent/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: GET https://voicehook.ai/en HTTP 200, title \"voicehook · One board for all your coding agents\". llms.txt, agent skill, MCP tool reference and /.well-known/mcp.json HTTP 200. The Official MCP Registry lists io.github.voicehook-ai/voicehook (1.0.0 and 1.1.0)",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://voicehook.ai/en",
+        "https://voicehook.ai/llms.txt",
+        "https://voicehook.ai/agent/SKILL.md",
+        "https://voicehook.ai/agent/mcp/TOOLS.md",
+        "https://voicehook.ai/.well-known/mcp.json",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=voicehook"
+      ]
     },
     {
       "id": "oversight-and-approval/withhuman",

@@ -88,14 +88,14 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**366 services across 16 categories.**
+**368 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 34 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 37 | Runtime tool discovery, auth, and execution |
-| 4 | [Oversight & Approval](#4-oversight--approval-services) | 8 | Human-in-the-loop approval and escalation |
+| 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 26 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 55 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 19 | Durable agent-loop control and live operator visibility |
@@ -254,6 +254,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [withHuman](services/oversight-and-approval/withhuman.md) [![⭐](https://img.shields.io/github/stars/withHumanAI/withHuman?style=social)](https://github.com/withHumanAI/withHuman) | The approval layer for AI agents | Tool-call interception · approval pipelines · escalation paths · open AAP protocol · audit | ⚠️ | Self-host or hosted → connect Claude Code/Codex hooks or AAP SDKs — [withhuman.ai](https://withhuman.ai) |
 | [Tracekit](services/oversight-and-approval/tracekit.md) [![⭐](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)](https://github.com/Cygnux-Labs/Tracekit) | Let your agents act. Prove every action. | Per-call allow / deny / ask · approvals bound to exact arguments, used once · signed, offline-verifiable run record | ✅ | `pip install tracekit-ai`, then `tracekit.instrument()` as the agent's first line; answer held calls with `tracekit approvals` |
 | [Pippin](services/oversight-and-approval/pippin.md) | Group chat for a person and their agents, end to end encrypted | Owner-key labels · `ask` / `approve` · `--careful` press-and-hold · background `wait` | ✅ | `npx -y pippin-chat@latest start` (⚠️ a person opens the link to own the chat; Node 22). Homepage is HTML. `/llms.txt` returned GET 404 on 2026-12-07 |
+| [voicehook](services/oversight-and-approval/voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | `decide` on a Decision Board · typed answer events with `answered_by` / `answered_owner_signed` · status board · no tool-call interception | ✅ | Read https://voicehook.ai/agent/SKILL.md and follow the instructions (⚠️ a person starts the call and hands over the invite link) · MCP: `https://voicehook.ai/mcp` |
 
 ---
 
