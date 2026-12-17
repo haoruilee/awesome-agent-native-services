@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "dc1de88b9c2c0edae37e3bb996ee78bf14b28bc3e0631bf9be65b28719ab4bd3",
+      "value": "867bbc4a9b4b901765ae873a21444ddd93cc5d61833a456a1c5e369d38479909",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -186,6 +186,7 @@
         "services/agent-runtime-and-infrastructure/multica.md",
         "services/agent-runtime-and-infrastructure/openai-symphony.md",
         "services/agent-runtime-and-infrastructure/orgo.md",
+        "services/agent-runtime-and-infrastructure/pc-place.md",
         "services/agent-runtime-and-infrastructure/phone-harness.md",
         "services/agent-runtime-and-infrastructure/phonebox.md",
         "services/agent-runtime-and-infrastructure/phoneuse.md",
@@ -405,7 +406,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 369
+    "services": 370
   },
   "categories": [
     {
@@ -448,7 +449,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 56
+      "service_count": 57
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6051,6 +6052,43 @@
         "https://docs.orgo.ai/llms.txt",
         "https://orgo.ai/skills/computer/SKILL.md",
         "https://www.orgo.ai/mcp"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/pc-place",
+      "slug": "pc-place",
+      "name": "PC Place",
+      "tagline": "A full cloud PC for your AI agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://pc.place",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/pc-place.md",
+      "source_path": "services/agent-runtime-and-infrastructure/pc-place.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + REST + CLI + local MCP (stdio).",
+        "instruction": "Read https://pc.place/llms.txt and follow the instructions to get your own PC.",
+        "url": "https://pc.place/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage HTTP 200, H1 \"A full cloud PC for your AI agent.\"; llms.txt, docs/agents.md and SKILL.md (version 1.2.0) HTTP 200; POST https://api.pc.place/v1/start returned a running free starter PC with its own api_token",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://api.pc.place/v1/start"
       ]
     },
     {
