@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "7ef2b41ab781a723dfa12635478ce10a90737f5c4a97bed30d3eb08fa9c3bcae",
+      "value": "277a484aed1f5bf2f56af8401db000f37d2ee2d0db09bf30dd2112f7fae21f8a",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -310,6 +310,7 @@
         "services/observability-and-tracing/agentevals.md",
         "services/observability-and-tracing/agentops.md",
         "services/observability-and-tracing/agentsight.md",
+        "services/observability-and-tracing/agnost-ai.md",
         "services/observability-and-tracing/braintrust.md",
         "services/observability-and-tracing/frijolito-notary.md",
         "services/observability-and-tracing/galileo.md",
@@ -400,7 +401,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 364
+    "services": 365
   },
   "categories": [
     {
@@ -478,7 +479,7 @@
       "name": "Observability & Tracing",
       "description": "Services that give teams structured visibility into agent execution — capturing the full trajectory of an agent's reasoning, tool calls, memory accesses, and outputs in a semantic format that humans can inspect and improve upon.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md",
-      "service_count": 16
+      "service_count": 17
     },
     {
       "id": "durable-execution-and-scheduling",
@@ -10101,6 +10102,40 @@
         "https://api.github.com/repos/eunomia-bpf/agentsight",
         "https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.36",
         "https://eunomia.dev/agentsight/"
+      ]
+    },
+    {
+      "id": "observability-and-tracing/agnost-ai",
+      "slug": "agnost-ai",
+      "name": "Agnost AI",
+      "tagline": "The Self-Maintaining Evals Platform.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "observability-and-tracing",
+      "website": "https://agnost.ai",
+      "repository": "https://github.com/AgnostAI",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/agnost-ai.md",
+      "source_path": "services/observability-and-tracing/agnost-ai.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "remote MCP with OAuth, coding-time Skill, or OpenTelemetry export",
+        "instruction": "# Remote MCP (Streamable HTTP, OAuth 2.1 with dynamic client registration):\nclaude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp\n\n# Coding-time Skills:\nnpx skills add AgnostAI/skills --skill agnost-ai\n\n# OpenTelemetry export from an instrumented agent:\nOTEL_EXPORTER_OTLP_ENDPOINT=https://otel.agnost.ai\nOTEL_EXPORTER_OTLP_HEADERS=\"X-Agnost-Project-ID=<your-project-id>\"",
+        "url": "https://mcp.agnost.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://github.com/AgnostAI"
       ]
     },
     {
