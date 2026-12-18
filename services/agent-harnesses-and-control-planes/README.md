@@ -47,6 +47,7 @@ Operator surfaces are an explicit narrow exception to the catalog's usual machin
 | [Sqwakie](sqwakie.md) [![⭐](https://img.shields.io/github/stars/alexcarney460-hue/walkie?style=social)](https://github.com/alexcarney460-hue/walkie) | A walkie-talkie for your team's AI agents | Live session states · sub-agent trees · quota windows · agent asks | CLI · local API · MCP · Claude Code and Codex hooks |
 | [kwant](kwant.md) [![⭐](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)](https://github.com/alexsergivan/kwant) | Your own team of AI bots in one self-hosted binary | Spaces · @mention handoffs · Mission-board verification · enforced approvals · routines | CLI (`kwnt serve`) · HTTP/SSE · inbound MCP |
 | [5dive](5dive.md) [![⭐](https://img.shields.io/github/stars/5dive-ai/5dive?style=social)](https://github.com/5dive-ai/5dive) | Run a company of AI agents on a server you own | Agents as Linux users · shared task queue · live team view · per-agent activity · configurable approvals | `5dive` CLI · systemd services · Agent Skill · webhook triggers |
+| [Coucou](coucou.md) [![⭐](https://img.shields.io/github/stars/Louis-CFM/coucou?style=social)](https://github.com/Louis-CFM/coucou) | Mac notch & mobile companion for live AI coding agent sessions (operator-surface track) | Live file-edit ticker · Allow/Deny & `AskUserQuestion` notch/phone cards · plan usage pills · `coucou_agent` pills · `coucou-brain` memory | Hook relays (`nb-hook`/`coucou-hook`) · Unix socket / Windows named pipe · SSH (`COUCOU_SOCKET`) |
 
 ## Criteria Reminder
 

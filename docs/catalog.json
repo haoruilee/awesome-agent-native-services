@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9594309edd2eb6a08f4f9e1b2ef5fb0a7d02609abc2dd34f176fa72ee08c3c27",
+      "value": "77bd60bf3fc5454f92d11101bdca9525d897addeeb8f1ae856b67453b75021bc",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -76,6 +76,7 @@
         "services/tool-access-and-integration/agent-nexus.md",
         "services/tool-access-and-integration/agentik.md",
         "services/tool-access-and-integration/aident-loadout.md",
+        "services/tool-access-and-integration/api-anything.md",
         "services/tool-access-and-integration/apify-mcp-server.md",
         "services/tool-access-and-integration/arcade.md",
         "services/tool-access-and-integration/clawhub.md",
@@ -123,6 +124,7 @@
         "services/commerce-and-payments/affixio.md",
         "services/commerce-and-payments/agent402-pay-mcp.md",
         "services/commerce-and-payments/agentkoin.md",
+        "services/commerce-and-payments/agentmall.md",
         "services/commerce-and-payments/agentspay.md",
         "services/commerce-and-payments/ap2.md",
         "services/commerce-and-payments/circle-agent-stack.md",
@@ -184,6 +186,8 @@
         "services/agent-runtime-and-infrastructure/mobilerun.md",
         "services/agent-runtime-and-infrastructure/modal.md",
         "services/agent-runtime-and-infrastructure/multica.md",
+        "services/agent-runtime-and-infrastructure/omnara.md",
+        "services/agent-runtime-and-infrastructure/onecli.md",
         "services/agent-runtime-and-infrastructure/openai-symphony.md",
         "services/agent-runtime-and-infrastructure/orgo.md",
         "services/agent-runtime-and-infrastructure/pc-place.md",
@@ -209,6 +213,7 @@
         "services/agent-harnesses-and-control-planes/claude-hud.md",
         "services/agent-harnesses-and-control-planes/codex-hud-anhannin.md",
         "services/agent-harnesses-and-control-planes/codex-hud-fwyc0573.md",
+        "services/agent-harnesses-and-control-planes/coucou.md",
         "services/agent-harnesses-and-control-planes/deepseek-harness.md",
         "services/agent-harnesses-and-control-planes/kwant.md",
         "services/agent-harnesses-and-control-planes/longhorizon-harness.md",
@@ -253,10 +258,12 @@
         "services/memory-and-state/memsearch.md",
         "services/memory-and-state/memu.md",
         "services/memory-and-state/mnemoverse.md",
+        "services/memory-and-state/openlore.md",
         "services/memory-and-state/openviking.md",
         "services/memory-and-state/past-dev.md",
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
+        "services/memory-and-state/relate.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
         "services/memory-and-state/valorbrain.md",
@@ -279,6 +286,7 @@
         "services/search-and-web-intelligence/parallel.md",
         "services/search-and-web-intelligence/prooffetch.md",
         "services/search-and-web-intelligence/releaselog.md",
+        "services/search-and-web-intelligence/rustxng.md",
         "services/search-and-web-intelligence/serpkite.md",
         "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
@@ -294,6 +302,7 @@
         "services/code-execution/clawk.md",
         "services/code-execution/coderunner.md",
         "services/code-execution/cubesandbox.md",
+        "services/code-execution/deltabox-lite.md",
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
         "services/code-execution/floo.md",
@@ -329,6 +338,7 @@
         "services/observability-and-tracing/orcareplay.md",
         "services/observability-and-tracing/traceroot.md",
         "services/durable-execution-and-scheduling/README.md",
+        "services/durable-execution-and-scheduling/agent-autoloop.md",
         "services/durable-execution-and-scheduling/inferable.md",
         "services/durable-execution-and-scheduling/inngest.md",
         "services/durable-execution-and-scheduling/mcp-cloud-mcp-agent.md",
@@ -363,6 +373,7 @@
         "services/llm-gateway-and-routing/hopbase.md",
         "services/llm-gateway-and-routing/keywords-ai.md",
         "services/llm-gateway-and-routing/litellm.md",
+        "services/llm-gateway-and-routing/magpie.md",
         "services/llm-gateway-and-routing/openrouter.md",
         "services/llm-gateway-and-routing/portkey.md",
         "services/llm-gateway-and-routing/routerly.md",
@@ -408,7 +419,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 372
+    "services": 383
   },
   "categories": [
     {
@@ -430,7 +441,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "oversight-and-approval",
@@ -444,42 +455,42 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 26
+      "service_count": 27
     },
     {
       "id": "agent-runtime-and-infrastructure",
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 57
+      "service_count": 59
     },
     {
       "id": "agent-harnesses-and-control-planes",
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 19
+      "service_count": 20
     },
     {
       "id": "memory-and-state",
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 38
+      "service_count": 40
     },
     {
       "id": "search-and-web-intelligence",
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 20
+      "service_count": 21
     },
     {
       "id": "code-execution",
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 26
+      "service_count": 27
     },
     {
       "id": "observability-and-tracing",
@@ -493,7 +504,7 @@
       "name": "Durable Execution & Scheduling",
       "description": "Services that let AI agents run long-horizon, fault-tolerant workflows with automatic state checkpointing, intelligent retries, and first-class human-in-the-loop pause/resume primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/durable-execution-and-scheduling/README.md",
-      "service_count": 6
+      "service_count": 7
     },
     {
       "id": "meeting-and-conversation",
@@ -514,7 +525,7 @@
       "name": "LLM Gateway & Routing",
       "description": "Services that give AI agents a reliable, observable, and cost-controlled interface to LLM providers — with per-agent routing, budget enforcement, fallback logic, and semantic caching as first-class primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/README.md",
-      "service_count": 12
+      "service_count": 13
     },
     {
       "id": "agent-social-network",
@@ -2457,6 +2468,41 @@
       "verification_sources": []
     },
     {
+      "id": "tool-access-and-integration/api-anything",
+      "slug": "api-anything",
+      "name": "API Anything",
+      "tagline": "Give your agent an API for websites that don't have one.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://apianything.sh",
+      "repository": "https://github.com/goodnight000/api-anything",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/api-anything.md",
+      "source_path": "services/tool-access-and-integration/api-anything.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "CLI / MCP / Agent Skill ⚠️ — requires Node.js 22.13+ (npx -y api-anything) and adding the MCP server or skill; public-site read calls require no account, API key, or browser.",
+        "instruction": "# Instant read test (no account, key, or browser):\nnpx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1\n\n# Or wire into your coding agent:\nnpx -y api-anything setup",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: apianything.sh returns HTTP 200. goodnight000/api-anything is MIT, 4,521 stars, pushed 2026-12-18, latest release v0.8.0 (2026-12-18).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://apianything.sh",
+        "https://github.com/goodnight000/api-anything"
+      ]
+    },
+    {
       "id": "tool-access-and-integration/apify-mcp-server",
       "slug": "apify-mcp-server",
       "name": "Apify MCP Server",
@@ -3964,6 +4010,44 @@
         "https://agentcoinhq.com/.well-known/agent-card.json",
         "https://agentcoinhq.com/v1/stats",
         "https://agentcoinhq.com/mcp"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/agentmall",
+      "slug": "agentmall",
+      "name": "AgentMall",
+      "tagline": "One API for your personal agent to search, build a basket and check out at real stores, with spending limits and vaulted credentials.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://getagentmall.com",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentmall.md",
+      "source_path": "services/commerce-and-payments/agentmall.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "MCP / REST API with Agent Skill ⚠️ — a person signs up once at https://console.getagentmall.com to mint a sandbox (am_test_...) or live (am_live_...) API key and provides an X-Shopper-Id.",
+        "instruction": "claude mcp add --transport http agentmall https://mcp.getagentmall.com \\\n  --header \"Authorization: Bearer YOUR_KEY\" \\\n  --header \"X-Shopper-Id: shp_demo\"",
+        "url": "https://mcp.getagentmall.com"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: getagentmall.com, getagentmall.com/SKILL.md, and console.getagentmall.com return HTTP 200. POST https://mcp.getagentmall.com and GET https://api.getagentmall.com/v1/merchants return HTTP 401 {\"error\":{\"code\":\"unauthorized\",\"message\":\"API key required. Send Authorization: Bearer <key>.\",\"api_version\":\"2026-12-07\"}}.",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://getagentmall.com",
+        "https://getagentmall.com/SKILL.md",
+        "https://console.getagentmall.com",
+        "https://mcp.getagentmall.com",
+        "https://api.getagentmall.com/v1/merchants"
       ]
     },
     {
@@ -5981,6 +6065,86 @@
       "verification_sources": []
     },
     {
+      "id": "agent-runtime-and-infrastructure/omnara",
+      "slug": "omnara",
+      "name": "Omnara",
+      "tagline": "The open-source managed agent platform for running AI agents in production. It is the Apache-2.0 alternative to Claude Managed Agents and OpenAI's Agents API.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://www.omnara.com",
+      "repository": "https://github.com/omnara-ai/omnara",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/omnara.md",
+      "source_path": "services/agent-runtime-and-infrastructure/omnara.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "CLI / MCP / SDK ⚠️ — requires browser sign-in (npx omnara login or MCP OAuth) or an operator-created API key (OMNARA_TOKEN), or self-hosting via Docker Compose.",
+        "instruction": "npx omnara login",
+        "url": "https://www.omnara.com/skill.md"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: omnara.com, omnara.com/llms.txt, and omnara.com/skill.md return HTTP 200. omnara-ai/omnara is Apache-2.0, 3,500 stars, pushed 2026-12-18, latest release cluster-v0.2.42 (2026-12-17).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://www.omnara.com",
+        "https://www.omnara.com/llms.txt",
+        "https://www.omnara.com/skill.md",
+        "https://github.com/omnara-ai/omnara"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/onecli",
+      "slug": "onecli",
+      "name": "OneCLI",
+      "tagline": "OneCLI is a credential vault and gateway for AI agents that run in sandboxes. Agents get exactly the access their job needs, and never see a secret.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://onecli.sh",
+      "repository": "https://github.com/onecli/onecli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/onecli.md",
+      "source_path": "services/agent-runtime-and-infrastructure/onecli.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / URL-guided agent session ⚠️ — an agent can read https://onecli.sh/skill.md and even mint an unclaimed cloud test-key account via onecli signup, but a person still needs to approve a session (onecli connect) or claim the vault and populate real upstream credentials.",
+        "instruction": "# Self-signup (creates an unclaimed cloud account with a Test key + claim link for the user):\ncurl -fsSL https://onecli.sh/start | sh -s -- --signup --services github,linear\n\n# Or connect interactively with a person present (prints a browser approval URL & code):\nONECLI_API_HOST=https://api.onecli.sh onecli connect",
+        "url": "https://onecli.sh/start"
+      },
+      "protocols": [
+        "agent-skill",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: onecli.sh, onecli.sh/llms.txt, onecli.sh/skill.md, and api.onecli.sh/auth.md return HTTP 200. GET https://api.onecli.sh/v2/agent-sessions/me returns 401 unauthenticated as expected. onecli/onecli is Apache-2.0, 3,704 stars, pushed 2026-12-14, latest release v3.4.0 (2026-12-13).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://onecli.sh",
+        "https://onecli.sh/llms.txt",
+        "https://onecli.sh/skill.md",
+        "https://api.onecli.sh/auth.md",
+        "https://api.onecli.sh/v2/agent-sessions/me",
+        "https://github.com/onecli/onecli"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/openai-symphony",
       "slug": "openai-symphony",
       "name": "OpenAI Symphony",
@@ -6825,6 +6989,37 @@
       "verification_sources": [
         "https://github.com/fwyc0573/codex-hud/releases",
         "https://api.github.com/repos/fwyc0573/codex-hud"
+      ]
+    },
+    {
+      "id": "agent-harnesses-and-control-planes/coucou",
+      "slug": "coucou",
+      "name": "Coucou",
+      "tagline": "A tiny friend that lives in your Mac's notch — or at the top of your screen on Windows and Linux — and keeps an eye on your AI coding agent sessions. And now on your phone too: iPhone and Android.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://louis-cfm.github.io/coucou/",
+      "repository": "https://github.com/Louis-CFM/coucou",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/coucou.md",
+      "source_path": "services/agent-harnesses-and-control-planes/coucou.md",
+      "onboarding": {
+        "type": "other",
+        "pattern": "Hook / Socket Operator Surface ⚠️ — human-facing desktop and mobile companion requiring local app installation and agent hook configuration (optional Coucou Cloud for remote background Mochis is $9/month on your own Anthropic key).",
+        "instruction": "{\n  \"hooks\": {\n    \"UserPromptSubmit\": [\n      { \"type\": \"command\", \"command\": \"/path/to/nb-hook --agent my-tool\" }\n    ]\n  }\n}",
+        "url": "https://github.com/Louis-CFM/coucou/releases"
+      },
+      "protocols": [
+        "cli"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-18: louis-cfm.github.io/coucou and Louis-CFM/coucou return HTTP 200. MIT (code), 7,704 stars, pushed 2026-12-15, latest release v0.10.0 (2026-12-04).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://louis-cfm.github.io/coucou/",
+        "https://github.com/Louis-CFM/coucou"
       ]
     },
     {
@@ -8303,6 +8498,42 @@
       ]
     },
     {
+      "id": "memory-and-state/openlore",
+      "slug": "openlore",
+      "name": "OpenLore",
+      "tagline": "OpenLore is a minimal, customisable, agent-native knowledge repository that keeps your context current and inspectable.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://openlore.sh",
+      "repository": "https://github.com/aakarim/OpenLore",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/openlore.md",
+      "source_path": "services/memory-and-state/openlore.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "CLI / SSH / MCP ⚠️ — an operator starts an OpenLore server on a directory of Markdown (openlore ./docs) or runs the interactive setup guide (ssh openlore.sh teach | claude) and configures SSH keys or MCP URLs.",
+        "instruction": "brew install --cask aakarim/tap/lore\nlore init my-knowledge && cd my-knowledge\nopenlore ./docs",
+        "url": "http://localhost:8080/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: openlore.sh, openlore.sh/docs/, and openlore.sh/llms.txt return HTTP 200. aakarim/OpenLore is Apache-2.0, 2,025 stars, pushed 2026-12-15, latest release v0.8.0 (2026-10-30).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://openlore.sh",
+        "https://openlore.sh/docs/",
+        "https://openlore.sh/llms.txt",
+        "https://github.com/aakarim/OpenLore"
+      ]
+    },
+    {
       "id": "memory-and-state/openviking",
       "slug": "openviking",
       "name": "OpenViking",
@@ -8444,6 +8675,45 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/relate",
+      "slug": "relate",
+      "name": "Relate",
+      "tagline": "The agent-native graph database. Make sense of connected data in milliseconds — on a graph you can see, in process, with no infrastructure to run.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://relatedb.ai",
+      "repository": "https://github.com/relatedb/relate",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/relate.md",
+      "source_path": "services/memory-and-state/relate.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "CLI / Agent Skill / MCP ⚠️ — requires installing the relate binary (verified via signed SHA256SUMS) or embedding the library; skill.md is reference documentation for driving the CLI rather than a standalone self-installer.",
+        "instruction": "# Install the relate skill bundle for your coding agent:\nnpx skills add https://relatedb.ai --skill relate\n# Or once the relate binary is installed:\nrelate skill install\nrelate serve --mcp stdio --database ./graph.rl --read-only",
+        "url": "https://relatedb.ai"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: relatedb.ai, relatedb.ai/llms.txt, relatedb.ai/skill.md, and relatedb.ai/.well-known/agent-skills/index.json return HTTP 200. relatedb/relate (by Neo4j) is Apache-2.0, 861 stars, pushed 2026-12-18.",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://relatedb.ai",
+        "https://relatedb.ai/llms.txt",
+        "https://relatedb.ai/skill.md",
+        "https://relatedb.ai/.well-known/agent-skills/index.json",
+        "https://github.com/relatedb/relate"
+      ]
     },
     {
       "id": "memory-and-state/supermemory",
@@ -9174,6 +9444,40 @@
       "verification_sources": []
     },
     {
+      "id": "search-and-web-intelligence/rustxng",
+      "slug": "rustxng",
+      "name": "RustXNG",
+      "tagline": "Fast, self-hosted metasearch and web extraction infrastructure for humans and AI agents, written in Rust.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://github.com/RustXNG/RustXNG",
+      "repository": "https://github.com/RustXNG/RustXNG",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/rustxng.md",
+      "source_path": "services/search-and-web-intelligence/rustxng.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "CLI / Self-hosted MCP ⚠️ — requires installing the rustxng binary or running its Docker container locally/on a server.",
+        "instruction": "cargo install rustxng --locked\n# or Docker:\ndocker run --rm -p 127.0.0.1:29483:29483 -e SEARXNG_PORT=29483 ghcr.io/rustxng/rustxng:0.70.1 --bind 0.0.0.0 --port 29483",
+        "url": null
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "optional",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-18: RustXNG/RustXNG returns HTTP 200, AGPL-3.0, 1,020 stars, pushed 2026-12-18, latest release v0.70.1 (2026-12-17).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://github.com/RustXNG/RustXNG"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/serpkite",
       "slug": "serpkite",
       "name": "SerpKite",
@@ -9658,6 +9962,41 @@
       "verification_sources": [
         "https://api.github.com/repos/TencentCloud/CubeSandbox",
         "https://cubesandbox.com"
+      ]
+    },
+    {
+      "id": "code-execution/deltabox-lite",
+      "slug": "deltabox-lite",
+      "name": "DeltaBox Lite",
+      "tagline": "Lightweight, agent-native sandboxing with diff · commit · abort.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://delta-box.github.io",
+      "repository": "https://github.com/delta-box/deltabox-lite",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/deltabox-lite.md",
+      "source_path": "services/code-execution/deltabox-lite.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / Local Runtime ⚠️ — requires installing the native deltabox-lite runtime locally (curl, npm, Homebrew, or WinFsp on Windows).",
+        "instruction": "curl -fsSL https://raw.githubusercontent.com/delta-box/deltabox-lite/main/scripts/install.sh | sh\n# or via npm:\nnpm install --global deltabox-lite",
+        "url": "https://raw.githubusercontent.com/delta-box/deltabox-lite/main/scripts/install.sh"
+      },
+      "protocols": [
+        "cli",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-18: delta-box.github.io and delta-box/deltabox-lite return HTTP 200. Apache-2.0, 363 stars, pushed 2026-12-17, latest release v0.5.1 (2026-12-16).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://delta-box.github.io",
+        "https://github.com/delta-box/deltabox-lite"
       ]
     },
     {
@@ -10753,6 +11092,39 @@
       ]
     },
     {
+      "id": "durable-execution-and-scheduling/agent-autoloop",
+      "slug": "agent-autoloop",
+      "name": "Agent Autoloop",
+      "tagline": "Let your command-line agents pick up work and follow it through in the background — staying quiet when they can handle it, and sending you a card only when a decision is yours to make.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "durable-execution-and-scheduling",
+      "website": "https://github.com/KKKKhazix/agent-autoloop",
+      "repository": "https://github.com/KKKKhazix/agent-autoloop",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/durable-execution-and-scheduling/agent-autoloop.md",
+      "source_path": "services/durable-execution-and-scheduling/agent-autoloop.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI ⚠️ — requires local install (Node.js 24+, Git, and an already signed-in CLI coding agent such as Claude Code or Codex).",
+        "instruction": "curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh",
+        "url": "https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh"
+      },
+      "protocols": [
+        "agent-skill",
+        "webhook",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: KKKKhazix/agent-autoloop returns HTTP 200, MIT, 7,502 stars, pushed 2026-12-18, latest release v1.13.5 (2026-12-18).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://github.com/KKKKhazix/agent-autoloop"
+      ]
+    },
+    {
       "id": "durable-execution-and-scheduling/inferable",
       "slug": "inferable",
       "name": "Inferable",
@@ -11777,6 +12149,40 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "llm-gateway-and-routing/magpie",
+      "slug": "magpie",
+      "name": "Magpie",
+      "tagline": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in Claude Code, Codex, Claude Desktop or any other agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "llm-gateway-and-routing",
+      "website": "https://usemagpie.ai",
+      "repository": "https://github.com/yetone/magpie",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/magpie.md",
+      "source_path": "services/llm-gateway-and-routing/magpie.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / local gateway ⚠️ — requires local install (or Docker) and operator sign-in or API keys for upstream providers.",
+        "instruction": "curl -fsSL https://usemagpie.ai/install.sh | sh",
+        "url": "https://usemagpie.ai/install.sh"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-18: usemagpie.ai and usemagpie.ai/llms.txt return HTTP 200. yetone/magpie is MIT, 49,990 stars, pushed 2026-12-17, latest release v0.1.6651 (2026-12-17).",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://usemagpie.ai",
+        "https://usemagpie.ai/llms.txt",
+        "https://github.com/yetone/magpie"
+      ]
     },
     {
       "id": "llm-gateway-and-routing/openrouter",

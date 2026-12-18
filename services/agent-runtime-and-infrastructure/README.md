@@ -78,6 +78,8 @@ The services in this category were purpose-built to fill this gap.
 | [thelastapi](thelastapi.md) | One API for everything your business runs on. | Remote MCP (OAuth) · local stdio MCP · `vibiz` CLI · HTTP API · Agent Skills | ✅ |
 | [Revyl](revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Hosted MCP `backend.revyl.ai/api/v1/mcp` · `revyl` CLI + stdio relay · Verify SDKs · Agent Skills | ✅ |
 | [B3IQ Platform](b3iq.md) [![⭐](https://img.shields.io/github/stars/b3-fun/b3iq-skills?style=social)](https://github.com/b3-fun/b3iq-skills) | Run agents faster. Each in its own VM. (early preview) | Isolated Linux microVM sandboxes with COW forks · Vault egress secret proxy · Managed browsers · Remote MCP (`api.b3iq.org/mcp`) · Agent Skills | ✅ |
+| [OneCLI](onecli.md) [![⭐](https://img.shields.io/github/stars/onecli/onecli?style=social)](https://github.com/onecli/onecli) | Credential vault and egress gateway for sandboxed AI agents | Out-of-band credential injection · `onecli` CLI · REST API · `skill.md` · `auth.md` · 1Password/Bitwarden bridges | ⚠️ |
+| [Omnara](omnara.md) [![⭐](https://img.shields.io/github/stars/omnara-ai/omnara?style=social)](https://github.com/omnara-ai/omnara) | Open-source managed agent platform (Apache-2.0 alternative to Claude Managed Agents) | Postgres durable step log · `@omnara/sdk` · REST API · `omnara` CLI · MCP · `skill.md` · multi-machine daemon | ✅ |
 
 
 

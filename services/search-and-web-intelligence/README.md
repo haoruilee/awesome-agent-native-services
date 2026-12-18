@@ -40,6 +40,7 @@ The services in this category were designed with these requirements as the prima
 | [Cloudflare Search for Agents](cloudflare-search-for-agents.md) | Make a website searchable by AI agents | `/.well-known/search` GET and HTTP QUERY, Markdown passages, `agent:` discovery metadata | ⚠️ |
 | [Sirenic](sirenic.md) [![⭐](https://img.shields.io/github/stars/sirenic-eu/sirenic-mcp?style=social)](https://github.com/sirenic-eu/sirenic-mcp) | Check a European company in one call, against the official registers. | REST/OpenAPI, x402, remote and local MCP, A2A, Agent Skill, URL Onboarding | ✅ |
 | [Bowmark](bowmark.md) [![⭐](https://img.shields.io/github/stars/bowmark-ai/skill?style=social)](https://github.com/bowmark-ai/skill) | Give your AI agent every website as an API | Remote MCP, HTTP API/OpenAPI, Node and Python libraries, Agent Skill (hosted service closed-source; skill MIT) | ✅ |
+| [RustXNG](rustxng.md) [![⭐](https://img.shields.io/github/stars/RustXNG/RustXNG?style=social)](https://github.com/RustXNG/RustXNG) | Self-hosted Rust metasearch and grounding engine for AI agents | Stdio & Streamable HTTP MCP (`search`, `read_page`, `scrape_page`) with `max_payload_tokens`, REST `/search`/`/scrape`/`/crawl`/`/map`/`/extract`, Tantivy index | ✅ |
 
 
 ---

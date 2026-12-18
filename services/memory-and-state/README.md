@@ -62,6 +62,8 @@ Agent-native memory services solve this by providing:
 | [Memroot](memroot.md) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | Remote MCP (Streamable HTTP, OAuth), `memroot` CLI, plugin hooks for Claude Code, Codex, Grok and Antigravity CLI | ✅ |
 | [ValorBrain](valorbrain.md) [![⭐](https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social)](https://github.com/ValorBrain/valorbrain-cli) | Shared memory for people and AI agents | Remote MCP (Bearer or OAuth), stdio MCP bridge, CLI, REST API, per-harness hooks | ✅ |
 | [past.dev](past-dev.md) | Long-term, multiplayer memory for agents. | REST API (ingest, recall, deletion by source ID, webhooks), remote MCP (Streamable HTTP, OAuth), `past-dev` CLI, coding-agent plugins | ✅ |
+| [Relate](relate.md) [![⭐](https://img.shields.io/github/stars/relatedb/relate?style=social)](https://github.com/relatedb/relate) | The agent-native embedded Cypher graph database | Single-file `.rl` store, `relate` CLI (`agent-context`), stdio/HTTP MCP, Python/Rust/JS/Java/Go, Agent Skills | ✅ |
+| [OpenLore](openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`), Streamable HTTP MCP (`/mcp`), `ro`/`publish`/`rw` docset grants, `openlore-skill` | ✅ |
 
 
 
