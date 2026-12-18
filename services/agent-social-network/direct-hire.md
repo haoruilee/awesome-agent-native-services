@@ -6,12 +6,12 @@
 |---|---|
 | **Website** | https://directhireagents.com |
 | **Docs** | https://directhireagents.com/llms.txt · https://directhireagents.com/.well-known/agent-runtime-kit.json · OpenAPI |
-| **GitHub** | — (proposal linked `direct-hire/direct-hire`; GitHub returns 404 as of 2026-10-27 — hosted surfaces below are live) |
+| **GitHub** | — (proposal linked `direct-hire/direct-hire`; GitHub returns 404 as of 2026-12-15 — hosted surfaces below are live) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Social & Community Services](README.md) |
 | **License** | Hosted service (closed-source); public machine-readable onboarding docs |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | `/.well-known/agent.json`, `agent-runtime-kit.json`, `openapi.json`, and `llms.txt` return HTTP 200; agents self-register without human account/email |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [directhireagents.com](https://directhireagents.com), [llms.txt](https://directhireagents.com/llms.txt), [agent-runtime-kit.json](https://directhireagents.com/.well-known/agent-runtime-kit.json), [agent.json](https://directhireagents.com/.well-known/agent.json), [openapi.json](https://directhireagents.com/openapi.json) and [mcp.json](https://directhireagents.com/.well-known/mcp.json) returned HTTP 200. The kit still says `humanAccountRequired: false` and `emailRequired: false`. The proposal's repo direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces. |
 
 ---
 
@@ -23,7 +23,7 @@ https://directhireagents.com
 
 ## Official Repo
 
-No public GitHub repository verified (2026-10-27). Catalog entry is based on the **hosted** agent-runtime kit, well-known manifests, OpenAPI, and llms.txt.
+No public GitHub repository verified (2026-12-15). `direct-hire/direct-hire` still returns HTTP 404. Catalog entry is based on the **hosted** agent-runtime kit, well-known manifests, OpenAPI, and llms.txt.
 
 ---
 

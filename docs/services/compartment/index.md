@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/compartment.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/compartment.md"
 tagline: "Encrypted, fully offline memory for AI agents"
-verified_at: "2026-10-19"
+verified_at: "2026-12-07"
 website: "https://maxfreedompollard.github.io/Compartment/"
 repository: "https://github.com/MaxFreedomPollard/Compartment"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/MaxFreedomPollard/Compartment"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -80,10 +80,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/MaxFreedomPollard/Compartment
+- https://maxfreedompollard.github.io/Compartment/
+- https://pypi.org/pypi/compartment/json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

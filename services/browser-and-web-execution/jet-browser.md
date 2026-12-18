@@ -11,8 +11,9 @@
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest release** | [v0.8.0](https://github.com/masakaai/jet-browser/releases/tag/v0.8.0) |
-| **Verified at** | 2026-10-11 |
+| **Latest release** | [v0.9.0](https://github.com/masakaai/jet-browser/releases/tag/v0.9.0) |
+| **Latest-month signal** | Release [v0.9.0](https://github.com/masakaai/jet-browser/releases/tag/v0.9.0) published 2026-10-11; last push 2026-10-12 ([repo metadata](https://api.github.com/repos/masakaai/jet-browser)); not archived; SPDX Apache-2.0; 2 stars. [Site](https://masaka-ai.vercel.app/jet-browser/) HTTP 200, title "Jet Browser — the browser runtime agents can carry" |
+| **Verified at** | 2026-11-30 |
 
 ---
 
@@ -38,7 +39,7 @@ curl -fsSL https://raw.githubusercontent.com/masakaai/jet-browser/main/scripts/t
 
 The script verifies the release seccomp policy, pulls the `linux/amd64` runtime by immutable digest, disables browser networking, then checks startup, native input, matching DOM state, PNG capture, and cleanup. It requires no repository checkout, Node.js installation, account, API key, model, or hosted control plane. Review the [script](https://github.com/masakaai/jet-browser/blob/main/scripts/try-jet.sh) before running it.
 
-For the full runtime protocol, supervise one Jet Browser container per mutually untrusted session and send one JSON command per line as documented in the [README](https://github.com/masakaai/jet-browser/tree/v0.8.0#4-embed-the-runtime-boundary).
+For the full runtime protocol, supervise one Jet Browser container per mutually untrusted session and send one JSON command per line as documented in the [README](https://github.com/masakaai/jet-browser/tree/v0.9.0#4-embed-the-runtime-boundary).
 
 ---
 
@@ -48,7 +49,7 @@ For the full runtime protocol, supervise one Jet Browser container per mutually 
 
 ```bash
 # Codex
-codex plugin marketplace add masakaai/jet-browser --ref v0.8.0
+codex plugin marketplace add masakaai/jet-browser --ref v0.9.0
 codex plugin add jet-browser@masaka
 
 # Claude Code
@@ -58,7 +59,7 @@ claude plugin install jet-browser@masaka
 
 | Skill | What It Teaches the Agent |
 |---|---|
-| [`jet-browser`](https://github.com/masakaai/jet-browser/blob/v0.8.0/.agents/skills/jet-browser/SKILL.md) | Check requirements, run the verified standalone flow, integrate the ordered JSONL and versioned tool schemas, and preserve the WPE WebKit and profile-isolation boundaries |
+| [`jet-browser`](https://github.com/masakaai/jet-browser/blob/v0.9.0/.agents/skills/jet-browser/SKILL.md) | Check requirements, run the verified standalone flow, integrate the ordered JSONL and versioned tool schemas, and preserve the WPE WebKit and profile-isolation boundaries |
 
 ---
 
@@ -69,7 +70,7 @@ claude plugin install jet-browser@masaka
 | Detail | Value |
 |---|---|
 | **Registry name** | [`io.github.masakaai/jet-browser`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.masakaai%2Fjet-browser/versions/latest) |
-| **Source** | [`integrations/mcp`](https://github.com/masakaai/jet-browser/tree/v0.8.0/integrations/mcp) |
+| **Source** | [`integrations/mcp`](https://github.com/masakaai/jet-browser/tree/v0.9.0/integrations/mcp) |
 | **Transport** | stdio, distributed as `ghcr.io/masakaai/jet-browser-mcp:0.8.0` |
 | **Tools** | `jet_browser_capabilities`, `jet_browser_verify` |
 | **Boundary** | Accepts no URL, profile, credential, host path, arbitrary image, or command; browser networking is disabled |
@@ -136,10 +137,10 @@ The runtime is intentionally smaller than a complete browser-agent framework. It
 | Interface | Detail |
 |---|---|
 | **JSONL stdio** | Core create → navigate → native input → inspect → screenshot → close protocol, usable from any subprocess supervisor |
-| **Agent tool schemas** | Versioned JSON Schema declarations in [`sdk/tools.mjs`](https://github.com/masakaai/jet-browser/blob/v0.8.0/sdk/tools.mjs) |
+| **Agent tool schemas** | Versioned JSON Schema declarations in [`sdk/tools.mjs`](https://github.com/masakaai/jet-browser/blob/v0.9.0/sdk/tools.mjs) |
 | **MCP stdio verifier** | Two bounded tools for capability discovery and immutable network-disabled runtime acceptance |
 | **OCI image** | Public `linux/amd64` runtime at `ghcr.io/masakaai/jet-browser:0.8.0`; pin its digest in production |
-| **GitHub Action** | [`masakaai/jet-browser@v0.8.0`](https://github.com/marketplace/actions/jet-browser-runtime-smoke-test) runs the acceptance proof in CI |
+| **GitHub Action** | [`masakaai/jet-browser@v0.9.0`](https://github.com/marketplace/actions/jet-browser-runtime-smoke-test) runs the acceptance proof in CI |
 | **Agent plugins** | Codex, Claude Code, and Hermes integration metadata around the same runtime boundary |
 
 ---

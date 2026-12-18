@@ -1,6 +1,6 @@
 # Kitaru
 
-> **"Traces you can run, not just read."** — [zenml-io/kitaru README](https://github.com/zenml-io/kitaru)
+> **"Insights from your agent's traces."** — [zenml-io/kitaru README](https://github.com/zenml-io/kitaru)
 
 | | |
 |---|---|
@@ -11,7 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Observability & Tracing Services](README.md) |
 | **License** | Apache 2.0 (open-source) |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: README H3 is "Insights from your agent's traces." [kitaru.ai](https://kitaru.ai) redirects to [the ZenML product page](https://www.zenml.io/product/kitaru) HTTP 200; [docs](https://docs.zenml.io/kitaru) HTTP 200; [repo metadata](https://api.github.com/repos/zenml-io/kitaru) pushed 2026-12-07T14:48:58Z, default branch `develop`, Apache-2.0, not archived. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -19,7 +20,7 @@
 
 https://www.zenml.io/product/kitaru
 
-`https://kitaru.ai` redirects here. The product page titles Kitaru *"replay-based evals for AI agents"*.
+`https://kitaru.ai` redirects here (HTTP 200 on 2026-12-07). The product page title is "Kitaru: insights and evals from your agent's traces". The README H3 on the same day is "Insights from your agent's traces." The README still describes importing traces, recording runs, turning findings into checks, and replaying a fix.
 
 ---
 

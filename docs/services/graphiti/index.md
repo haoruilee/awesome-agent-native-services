@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/graphiti.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/graphiti.md"
 tagline: "Build Real-Time Knowledge Graphs for AI Agents"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://help.getzep.com/graphiti"
 repository: "https://github.com/getzep/graphiti"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/getzep/graphiti"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · SDK · STDIO</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -103,10 +103,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/getzep/graphiti
+- https://help.getzep.com/graphiti
+- https://pypi.org/pypi/graphiti-core/json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

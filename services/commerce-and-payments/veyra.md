@@ -13,8 +13,8 @@
 | **License** | MIT (`veyra-mcp` and `veyra-examples`) |
 | **Custody** | Non-custodial. USDC on Base. The owner signs, or grants a capped ERC-20 allowance to a relayer. Veyra states it never asks for a seed phrase |
 | **Publisher** | Zapx Labs. The proposal author disclosed that they work on Veyra there |
-| **Verified at** | 2026-10-09 |
-| **Latest-month signal** | Homepage HTTP 200. `POST https://veyra.money/api/mcp` `initialize` returned server name `veyra`. Pricing page and `llms.txt` agree on Free £0, Pro £19/month, Team £79/month. https://veyra.money |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | [Homepage](https://veyra.money) HTTP 200. `POST https://veyra.money/api/mcp` `initialize` returned server name `veyra`, version `0.1.0`. `GET https://veyra.money/api/mcp` HTTP 200. [llms.txt](https://veyra.money/llms.txt) and the [pricing page](https://veyra.money/pricing) still agree on Free £0, Pro £19/month, Team £79/month. Release [v0.1.1](https://github.com/zapxlabs/veyra-mcp/releases/tag/v0.1.1) published 2026-11-15; npm `veyra-mcp` 0.1.1; SPDX MIT |
 
 ---
 
@@ -61,7 +61,7 @@ Hosts that cannot send a bearer header use the stdio bridge, which holds the cre
 }
 ```
 
-`npx -y veyra-mcp` matches npm `latest` 0.1.1 on 2026-10-09. The registry name in `server.json` is `io.github.zapxlabs/veyra`.
+`npx -y veyra-mcp` matches npm `latest` 0.1.1 on 2026-11-30. The registry name in `server.json` is `io.github.zapxlabs/veyra`.
 
 ---
 
@@ -86,7 +86,7 @@ See the [AgentSkills specification](https://agentskills.io/specification) to con
 | Detail | Value |
 |---|---|
 | **Endpoint** | `POST https://veyra.money/api/mcp` |
-| **Transport** | Streamable HTTP / JSON-RPC, bearer auth. Unauthenticated `initialize` on 2026-10-09 returned `serverInfo.name` `veyra`, version `0.1.0`. `GET /api/mcp` lists the same tool names and `auth: Bearer <agent_mcp_credential>` |
+| **Transport** | Streamable HTTP / JSON-RPC, bearer auth. Unauthenticated `initialize` on 2026-11-30 returned `serverInfo.name` `veyra`, version `0.1.0`. `GET /api/mcp` lists the same tool names and `auth: Bearer <agent_mcp_credential>` |
 | **Bridge** | `npx -y veyra-mcp` (stdio). The README says no policy lives in the bridge |
 | **Tools** | `get_capabilities`, `get_budget`, `list_payment_sources`, `create_payment`, `get_payment`, `list_payments`, `cancel_payment` |
 | **Compatible clients** | Claude Code, Cursor, Codex, Claude Desktop, and any client that can call the remote URL |
@@ -103,7 +103,7 @@ Under the auto-approve limit, with auto-pay enabled, the owner has granted a cap
 
 The simulated source settles as `confirmed_simulated` and moves no money. The docs say plain `confirmed` means value moved on-chain. Assets in production are USDC on Base only.
 
-On 2026-10-09 the [pricing page](https://veyra.money/pricing) and [llms.txt](https://veyra.money/llms.txt) both list Free at £0 (1 endpoint, 2 sources, manual approval on every payment, 7-day audit log), Pro at £19/month (up to 10 endpoints and sources, 90-day audit log, auto-pay up to 500 on-chain payments a month), and Team at £79/month (up to 50 endpoints and sources, 1-year audit log with CSV export, auto-pay up to 2,000 on-chain payments a month). Those plan limits are separate from the dollar caps on an endpoint.
+On 2026-11-30 the [pricing page](https://veyra.money/pricing) and [llms.txt](https://veyra.money/llms.txt) both list Free at £0 (1 endpoint, 2 sources, manual approval on every payment, 7-day audit log), Pro at £19/month (up to 10 endpoints and sources, 90-day audit log, auto-pay up to 500 on-chain payments a month), and Team at £79/month (up to 50 endpoints and sources, 1-year audit log with CSV export, auto-pay up to 2,000 on-chain payments a month). Those plan limits are separate from the dollar caps on an endpoint.
 
 ---
 

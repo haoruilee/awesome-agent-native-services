@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/browser-and-web-execution/jet-browser.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/jet-browser.md"
 tagline: "Jet Browser — the browser runtime agents can carry"
-verified_at: "2026-10-11"
+verified_at: "2026-11-30"
 website: "https://masaka-ai.vercel.app/jet-browser/"
 repository: "https://github.com/masakaai/jet-browser"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/masakaai/jet-browser"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-11</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -66,20 +66,22 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Interface | Detail |
 |---|---|
 | **JSONL stdio** | Core create → navigate → native input → inspect → screenshot → close protocol, usable from any subprocess supervisor |
-| **Agent tool schemas** | Versioned JSON Schema declarations in [`sdk/tools.mjs`](https://github.com/masakaai/jet-browser/blob/v0.8.0/sdk/tools.mjs) |
+| **Agent tool schemas** | Versioned JSON Schema declarations in [`sdk/tools.mjs`](https://github.com/masakaai/jet-browser/blob/v0.9.0/sdk/tools.mjs) |
 | **MCP stdio verifier** | Two bounded tools for capability discovery and immutable network-disabled runtime acceptance |
 | **OCI image** | Public `linux/amd64` runtime at `ghcr.io/masakaai/jet-browser:0.8.0`; pin its digest in production |
-| **GitHub Action** | [`masakaai/jet-browser@v0.8.0`](https://github.com/marketplace/actions/jet-browser-runtime-smoke-test) runs the acceptance proof in CI |
+| **GitHub Action** | [`masakaai/jet-browser@v0.9.0`](https://github.com/marketplace/actions/jet-browser-runtime-smoke-test) runs the acceptance proof in CI |
 | **Agent plugins** | Codex, Claude Code, and Hermes integration metadata around the same runtime boundary |
 
 ---
 
 ## Verification
 
-Last verified **2026-10-11**.
+Last verified **2026-11-30**.
 
 Sources:
-- https://github.com/masakaai/jet-browser
+- https://github.com/masakaai/jet-browser/releases/tag/v0.9.0
+- https://api.github.com/repos/masakaai/jet-browser
+- https://masaka-ai.vercel.app/jet-browser/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}"><small>Collection</small><strong>← Browser &amp; Web Execution</strong></a>

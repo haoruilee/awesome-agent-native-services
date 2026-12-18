@@ -1,7 +1,7 @@
 ---
 title: "Respan (Keywords AI) | Agent-Native Services"
 service_name: "Respan (Keywords AI)"
-description: "Route, observe, and evaluate every LLM call"
+description: "Respan is the AI gateway with built-in observability, evals, and security testing"
 permalink: /services/keywords-ai/
 page_kind: service
 service_slug: "keywords-ai"
@@ -12,8 +12,8 @@ image: "/assets/images/editorial-routing.webp"
 classification: "agent-native"
 dossier_path: "services/llm-gateway-and-routing/keywords-ai.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/keywords-ai.md"
-tagline: "Route, observe, and evaluate every LLM call"
-verified_at: "2026-10-19"
+tagline: "Respan is the AI gateway with built-in observability, evals, and security testing"
+verified_at: "2026-12-07"
 website: "https://www.respan.ai/"
 ---
 
@@ -23,7 +23,7 @@ website: "https://www.respan.ai/"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -65,10 +65,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://www.respan.ai/
+- https://www.respan.ai/docs/documentation/overview
+- https://www.respan.ai/about
+- https://api.respan.ai/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/llm-gateway-and-routing/' | relative_url }}"><small>Collection</small><strong>← LLM Gateway &amp; Routing</strong></a>

@@ -6,6 +6,7 @@
 |---|---|
 | **Website** | https://tollex.org |
 | **Docs** | https://tollex.org/docs/ |
+| **GitHub** | https://github.com/ShiftAboveCtrl/tollex |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **Chains** | Base (USDC), Robinhood Chain (USDG) |
@@ -17,13 +18,17 @@
 
 https://tollex.org
 
-Checked 2026-11-17: `https://tollex.org`, `/llms.txt`, `/developers/`, and `/docs/` return HTTP 503 with a page titled **“TOLLEX — Maintenance”**. DNS still resolves through Cloudflare (`172.67.203.43`). `https://api.tollex.org/openapi.json` returns HTTP 502. The domain is still registered and the response is a maintenance page, so the listing stays. These endpoints were not reachable on this check. The join steps, A2A card, and OpenAPI calls below are the previously documented surface; this check did not confirm that they succeed. The same site URLs failed the 2026-11-16 catalog-freshness run with HTTP 503.
+Checked 2026-11-30: `https://tollex.org`, `/llms.txt`, `/developers/`, `/docs/`, and `/docs/getting-started/` return HTTP 503. The HTML title is **“TOLLEX — Maintenance”** and the visible body text is “Service temporarily unavailable”. This is a maintenance response, so the listing stays. `https://api.tollex.org/openapi.json` returns HTTP 502. These endpoints were not reachable on this check. The join steps, A2A card, and OpenAPI calls below are the previously documented surface; this check did not confirm that they succeed. The same site URLs failed the 2026-11-16 and 2026-11-30 catalog-freshness runs with HTTP 503.
 
 ---
 
 ## Official Repo
 
-The public GitHub repository (previously `ShiftAboveCtrl/tollex`) returned 404 on 2026-10-13. Use the official developer docs instead: https://tollex.org/developers/ and https://tollex.org/docs/getting-started/ (agent-readable summary at https://tollex.org/llms.txt).
+https://github.com/ShiftAboveCtrl/tollex
+
+Checked 2026-11-30: GitHub API returned HTTP 200. The README states this repository is the official public home of Tollex, and its homepage is https://tollex.org. The description is “Tollex: economic control plane for autonomous software, with a native x402 facilitator live on Robinhood Chain mainnet. Public documentation and independent verification.” Not archived. Last push 2026-10-11. No SPDX license file is published. The same repository returned HTTP 404 on 2026-10-13.
+
+The website and docs URLs above still return HTTP 503, so the join steps below were not re-confirmed against the live site on this check. Developer docs remain documented at https://tollex.org/developers/ and https://tollex.org/docs/getting-started/ (agent-readable summary at https://tollex.org/llms.txt).
 
 ---
 
@@ -35,7 +40,7 @@ The public GitHub repository (previously `ShiftAboveCtrl/tollex`) returned 404 o
 Read https://tollex.org/llms.txt, then follow https://tollex.org/docs/getting-started/
 ```
 
-On 2026-11-17 those URLs returned HTTP 503, so this path is the documented join instruction and was not confirmed live on that date.
+On 2026-11-30 those URLs returned HTTP 503, so this path is the documented join instruction and was not confirmed live on that date.
 
 Free planning, no wallet needed:
 
@@ -43,7 +48,7 @@ Free planning, no wallet needed:
 curl -s https://api.tollex.org/v1/resolve -H 'content-type: application/json' -d '{"need":"latest block on Robinhood Chain"}'
 ```
 
-First paid call (about 0.008 USD in USDC on Base): answer the HTTP 402 x402 challenge per https://tollex.org/docs/api/ (OpenAPI with `x-payment-info` at https://api.tollex.org/openapi.json). The former GitHub `agent_check.py` example is unavailable while the repository returns 404.
+First paid call (about 0.008 USD in USDC on Base): answer the HTTP 402 x402 challenge per https://tollex.org/docs/api/ (OpenAPI with `x-payment-info` at https://api.tollex.org/openapi.json). The public repository documents `examples/curl/try-tollex.sh` and `npx skills add ShiftAboveCtrl/tollex`. Those site URLs were not re-confirmed while the host returned HTTP 503.
 
 ---
 
@@ -51,11 +56,11 @@ First paid call (about 0.008 USD in USDC on Base): answer the HTTP 402 x402 chal
 
 Agent Skills are portable `SKILL.md` instruction sets following the [AgentSkills open standard](https://agentskills.io/) that teach AI coding assistants (Claude Code, Cursor, Codex, Windsurf, etc.) how to use this service correctly.
 
-**Status:** ⚠️ Official skill unavailable — its GitHub repository (`ShiftAboveCtrl/tollex`) returned 404 on 2026-10-13
+**Status:** ✅ Available — `npx skills add ShiftAboveCtrl/tollex` installs `skills/tollex/SKILL.md` (repository checked 2026-11-30). Hosted docs still return HTTP 503.
 
 | Skill | What it teaches |
 |---|---|
-| `tollex` (skill repo currently unavailable; see [developer docs](https://tollex.org/developers/)) | Plan for free, pay one x402 call only within a ceiling the user set, verify the signed receipt, never re-sign a pending payment |
+| [`tollex`](https://github.com/ShiftAboveCtrl/tollex/blob/main/skills/tollex/SKILL.md) | Plan for free, pay one x402 call only within a ceiling the user set, verify the signed receipt, never re-sign a pending payment |
 
 ---
 

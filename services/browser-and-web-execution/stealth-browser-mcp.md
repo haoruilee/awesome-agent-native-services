@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-07-24 ([repo metadata](https://api.github.com/repos/vibheksoni/stealth-browser-mcp)). Quieter than neighboring browser rows — verify `master` before depending on a weekly release cadence |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/vibheksoni/stealth-browser-mcp)); release [v0.3.4](https://github.com/vibheksoni/stealth-browser-mcp/releases/tag/v0.3.4) published 2026-11-20; not archived; SPDX MIT; default branch `master`. [Repository](https://github.com/vibheksoni/stealth-browser-mcp) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 
@@ -85,7 +85,7 @@ Features the README actually claims: anti-bot resistance that has passed Cloudfl
 
 **Distinctness vs catalog browsers:** [Browser MCP](browser-mcp.md) is a Puppeteer accessibility-tree server. [Playwright MCP](playwright-mcp.md) is Microsoft's Playwright tool surface (the README's own comparison table). [Browserbase](browserbase.md) / [Browser Use Cloud](browser-use-cloud.md) are hosted remote browsers. This project is a local stealth/anti-detect MCP with nodriver + CDP hooks.
 
-**Freshness:** last push 2026-07-24 at verification.
+**Freshness:** rechecked 2026-11-30. Last push 2026-11-30; release v0.3.4 published 2026-11-20.
 
 ---
 

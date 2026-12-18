@@ -13,8 +13,8 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/memorix.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memorix.md"
 tagline: "Local-first shared memory layer for AI coding agents"
-verified_at: "2026-10-19"
-website: "https://github.com/AVIDS2/memorix"
+verified_at: "2026-12-07"
+website: "https://mem.rglens.com"
 repository: "https://github.com/AVIDS2/memorix"
 ---
 
@@ -25,11 +25,11 @@ repository: "https://github.com/AVIDS2/memorix"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Optional</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://github.com/AVIDS2/memorix" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://mem.rglens.com" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://github.com/AVIDS2/memorix#readme" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/AVIDS2/memorix" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memorix.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
@@ -80,10 +80,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/AVIDS2/memorix
+- https://mem.rglens.com
+- https://registry.npmjs.org/memorix/latest
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

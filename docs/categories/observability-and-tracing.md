@@ -8,7 +8,7 @@ image: "/assets/images/editorial-observability.webp"
 permalink: /categories/observability-and-tracing/
 page_kind: collection
 collection_number: "11"
-service_count: 14
+service_count: 17
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md">Collection notes ↗</a></p>
@@ -98,6 +98,20 @@ A useful record names the tool, the context that was inserted, and the output th
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://agnost.ai" rel="noopener noreferrer">Agnost AI</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/agnost-ai/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">The Self-Maintaining Evals Platform.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/agnost-ai/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/agnost-ai.md">Dossier ↗</a>
+      <a href="https://github.com/AgnostAI">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--07">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://www.braintrust.dev" rel="noopener noreferrer">Braintrust</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/braintrust/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Ship quality AI at scale&quot; — AI observability and evaluation.</p>
@@ -108,7 +122,21 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--07">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--08">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://frijolito.app/llms.txt" rel="noopener noreferrer">Frijolito Notary</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/frijolito-notary/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/frijolito-notary/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/frijolito-notary.md">Dossier ↗</a>
+      <a href="https://github.com/slyaidevelop/frijolito-plugins">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -122,13 +150,13 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--08">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://www.zenml.io/product/kitaru" rel="noopener noreferrer">Kitaru</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/kitaru/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Traces you can run, not just read.&quot; — zenml-io/kitaru README</p>
+    <p class="service-card__tagline">Insights from your agent&#39;s traces.&quot; — zenml-io/kitaru README</p>
     <div class="service-card__actions">
       <a href="{{ '/services/kitaru/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/kitaru.md">Dossier ↗</a>
@@ -136,7 +164,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--09">
+  <article class="service-card atlas-sheet--service atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -150,7 +178,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--10">
+  <article class="service-card atlas-sheet--service atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -164,7 +192,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--11">
+  <article class="service-card atlas-sheet--service atlas-visual--13">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -178,7 +206,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--12">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -192,7 +220,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--13">
+  <article class="service-card atlas-sheet--service atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -206,7 +234,7 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--14">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -217,6 +245,20 @@ A useful record names the tool, the context that was inserted, and the output th
       <a href="{{ '/services/orcareplay/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/orcareplay.md">Dossier ↗</a>
       <a href="https://github.com/Continuum-AI-Corp/OrcaReplay">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--01">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://traceroot.ai" rel="noopener noreferrer">traceroot</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/traceroot/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">the open-source platform that continuously improves your ai agents.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/traceroot/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/traceroot.md">Dossier ↗</a>
+      <a href="https://github.com/traceroot-ai/traceroot">Official repo ↗</a>
     </div>
     </div>
   </article>

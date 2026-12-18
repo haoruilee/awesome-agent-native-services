@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | MIT |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | Hosted MCP `https://mcp.priors.trade/mcp` initializes as `priors-read` v0.3.0; repo last push 2026-10-26; CreditPool v2 live on Robinhood Chain (4663) |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [priors.trade](https://priors.trade) HTTP 200, title "Priors · credit for AI agents". [https://priors.trade/agent](https://priors.trade/agent) and [https://priors.trade/api/check?agent=1](https://priors.trade/api/check?agent=1) HTTP 200 (`verdict` `no record`, chain `eip155:4663`). MCP `initialize` at [https://mcp.priors.trade/mcp](https://mcp.priors.trade/mcp) returned `priors-read` 0.3.0; `tools/list` returned 37 tools and every one has `readOnlyHint: true`. [priors-agents/priors](https://github.com/priors-agents/priors) is MIT, 9 stars, pushed 2026-12-14T17:31:44Z. [skills/priors](https://github.com/priors-agents/priors/tree/main/skills/priors) HTTP 200. |
 
 ---
 
@@ -55,11 +55,11 @@ Or add `https://mcp.priors.trade/mcp` to any MCP client. npm packages: `@priors/
 | Detail | Value |
 |---|---|
 | **URL** | https://mcp.priors.trade/mcp |
-| **Server** | `priors-read` (verified initialize → v0.3.0) |
+| **Server** | `priors-read` (verified initialize → v0.3.0 on 2026-12-15) |
 | **Auth** | None for read-only credit/score queries |
-| **Scope** | Agent credit records, scores, pool figures, recent borrows/repays on Robinhood Chain |
+| **Scope** | Agent credit records, scores, pool figures, recent borrows/repays on Robinhood Chain. `tools/list` returned 37 tools on 2026-12-15; every tool has `readOnlyHint: true` |
 
-Write paths (borrow/repay/backing) use the SDK/CLI and an agent wallet — not the read-only MCP.
+`request_borrow`, `request_repay`, and the PT tools return owner links or unsigned calls. They do not sign or broadcast. Signing stays with the agent wallet via the SDK/CLI.
 
 ---
 

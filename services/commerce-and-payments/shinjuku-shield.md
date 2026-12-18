@@ -5,13 +5,14 @@
 | | |
 |---|---|
 | **Website** | https://shinjukustaition.com |
-| **Docs** | https://shinjukustaition.com/llms.txt · https://shinjukustaition.com |
-| **GitHub** | Public docs repo no longer reachable (checked 2026-11-02); old pointer repo: https://github.com/ShinjukuStaition/shinjuku-shielded |
+| **Docs** | https://shinjukustaition.com/skill.md · https://github.com/ShinjukuStaition/shinjuku-shield |
+| **GitHub** | https://github.com/ShinjukuStaition/shinjuku-shield |
+| **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/ShinjukuStaition/shinjuku-shield?style=social)](https://github.com/ShinjukuStaition/shinjuku-shield) |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
-| **License** | Proprietary wallet/binary distribution (`SEE LICENSE IN LICENSE.txt` on npm `shinjuku-shield` / `shinjuku-shielded`); docs/setup repo is public |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | npm `shinjuku-shield@0.3.86` pinned 2026-10-23; site https://shinjukustaition.com HTTP 200; GitHub push 2026-10-27 |
+| **License** | Apache-2.0 on the public repo (https://github.com/ShinjukuStaition/shinjuku-shield/blob/main/LICENSE). npm `shinjuku-shield@0.3.357` still reports `SEE LICENSE IN LICENSE.txt` |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [shinjukustaition.com](https://shinjukustaition.com) HTTP 200, title "新宿駅 SHINJUKU STAITION — Private x402 Facilitator for AI Agents". [skill.md](https://shinjukustaition.com/skill.md) HTTP 200; section 7b pins `shinjuku-shield@0.3.357` and the installers [install.sh](https://shinjukustaition.com/install.sh) and [install.ps1](https://shinjukustaition.com/install.ps1) (both HTTP 200). [llms.txt](https://shinjukustaition.com/llms.txt) HTTP 200, and its current text is Shinjuku Undermarket; it points the self-custody wallet at skill.md section 7b. [ShinjukuStaition/shinjuku-shield](https://github.com/ShinjukuStaition/shinjuku-shield) is public again (Apache-2.0, 11 stars, pushed 2026-12-14T22:42:47Z). The archived pointer [shinjuku-shielded](https://github.com/ShinjukuStaition/shinjuku-shielded) still returns HTTP 200. npm `shinjuku-shield` latest is 0.3.357. |
 
 ---
 
@@ -23,7 +24,7 @@ https://shinjukustaition.com
 
 ## Official Repo
 
-The former public repo `ShinjukuStaition/shinjuku-shield` (setup guide, docs, changelog, and SHA-256 hashes for wallet releases) returned 404 on 2026-11-02; the old `shinjuku-shielded` repo still points to it. Setup and docs now live on https://shinjukustaition.com and its llms.txt. Wallet/source binaries ship via npm (`shinjuku-shield` / older name `shinjuku-shielded`); no server, circuit, or wallet source was ever public.
+https://github.com/ShinjukuStaition/shinjuku-shield — public again on 2026-12-15 (Apache-2.0, pushed 2026-12-14). It returned 404 on 2026-11-02. The archived pointer https://github.com/ShinjukuStaition/shinjuku-shielded still says the docs and setup moved here. Wallet setup for agents is https://shinjukustaition.com/skill.md section 7b. https://shinjukustaition.com/llms.txt is live, and on this check its text is Shinjuku Undermarket, which links the self-custody wallet back to that section.
 
 ---
 
@@ -32,17 +33,22 @@ The former public repo `ShinjukuStaition/shinjuku-shield` (setup guide, docs, ch
 **Interaction pattern:** Local self-custody MCP wallet
 
 ```bash
-npm install -g shinjuku@0.3.86
-shinjuku setup
+curl -fsSL https://shinjukustaition.com/install.sh | sh
 ```
 
-Setup creates the wallet, passphrase file, and proof tools, and prints the MCP add line for the agent host. Pin `0.3.86` (or current pinned release in upstream README).
+Windows PowerShell: `irm https://shinjukustaition.com/install.ps1 | iex`. The line installs the `shinjuku` command for the user and starts setup. The MCP host command in skill.md section 7b, which needs Node.js, is:
+
+```bash
+npx -y --prefer-offline --no-audit --no-fund shinjuku-shield@0.3.357 mcp
+```
+
+Pin `shinjuku-shield@0.3.357`, the version skill.md and the GitHub README pin on 2026-12-15. The older `npm install -g shinjuku@0.3.86` line is not the current install.
 
 ---
 
 ## Agent Skills
 
-**Status:** ⚠️ No official AgentSkills bundle located; primary path is the local MCP wallet via `shinjuku setup`.
+**Status:** ⚠️ No official AgentSkills bundle located; primary path is the local MCP wallet from https://shinjukustaition.com/skill.md section 7b.
 
 ---
 
@@ -54,7 +60,7 @@ Setup creates the wallet, passphrase file, and proof tools, and prints the MCP a
 
 | Detail | Value |
 |---|---|
-| **Install** | `npm install -g shinjuku@0.3.86` then `shinjuku setup` |
+| **Install** | `curl -fsSL https://shinjukustaition.com/install.sh | sh` (Windows: `irm https://shinjukustaition.com/install.ps1 | iex`), or the host command `npx -y --prefer-offline --no-audit --no-fund shinjuku-shield@0.3.357 mcp` |
 | **Transport** | stdio on the agent machine |
 | **Custody** | Keys never leave the machine; Shinjuku does not hold funds |
 | **Example tools** | `wallet_add_funds`, `wallet_shield`, `x402_discover`, `x402_preview`, pay flows with `request_id` idempotency |
@@ -114,7 +120,7 @@ Private settle via Shinjuku facilitator; seller sees standard x402 settle from S
 
 | Interface | Detail |
 |---|---|
-| npm | `shinjuku-shield@0.3.86` / `shinjuku-shielded@0.3.86` / `shinjuku` CLI |
+| npm | `shinjuku-shield@0.3.357` (latest on 2026-12-15) / `shinjuku` CLI |
 | MCP | stdio after `shinjuku setup` |
 | Network | Solana mainnet, USDC |
 | Site | https://shinjukustaition.com |
@@ -147,7 +153,7 @@ Humans run setup and optional caps. Paying, shielding, and discovery run in the 
 
 ## Verification Sources
 
-- https://shinjukustaition.com (HTTP 200)
-- https://shinjukustaition.com/llms.txt (HTTP 200, 2026-11-02)
-- npm `shinjuku-shield` latest 0.3.131 (registry, 2026-11-02)
-- npm `shinjuku-shield@0.3.86`
+- https://shinjukustaition.com (HTTP 200, 2026-12-15)
+- https://shinjukustaition.com/skill.md (HTTP 200, section 7b, 2026-12-15)
+- https://github.com/ShinjukuStaition/shinjuku-shield (Apache-2.0, 2026-12-15)
+- npm `shinjuku-shield` latest 0.3.357 (registry, 2026-12-15)

@@ -12,8 +12,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | [fsb-mcp-server v0.11.2](https://github.com/fullselfbrowsing/FSB/releases/tag/mcp-v0.11.2) released 2026-10-14 and served as `latest` by the [npm registry](https://registry.npmjs.org/fsb-mcp-server/latest); last GitHub push 2026-10-20; [full-selfbrowsing.com](https://full-selfbrowsing.com), the [MCP README](https://github.com/fullselfbrowsing/FSB/blob/main/mcp/README.md) and the [ClawHub listing](https://clawhub.ai/lakshmanturlapati/full-selfbrowsing) HTTP 200 (verified 2026-10-20) |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/fullselfbrowsing/FSB) pushed 2026-12-07T07:02:04Z, not archived, MIT, 206 stars, description still "DOM-first AI browser automation for Chrome and MCP clients."; npm [fsb-mcp-server](https://registry.npmjs.org/fsb-mcp-server/latest) 0.95.0; [full-selfbrowsing.com](https://full-selfbrowsing.com), the [MCP README](https://github.com/fullselfbrowsing/FSB/blob/main/mcp/README.md) and the [ClawHub listing](https://clawhub.ai/lakshmanturlapati/full-selfbrowsing) HTTP 200. Latest GitHub release tag is extension-v0.9.99 (2026-12-07). |
+| **Verified at** | 2026-12-07 |
 
 ---
 

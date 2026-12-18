@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-10-19 ([repo metadata](https://api.github.com/repos/doobidoo/mcp-memory-service)); PyPI `mcp-memory-service` 12.1.1 (2026-10-16); homepage showed v12.1.0 on 2026-10-20 |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/doobidoo/mcp-memory-service) pushed 2026-12-06T20:02:18Z, not archived, Apache-2.0; [mcpmemory.services](https://mcpmemory.services) HTTP 200, title includes v13.2.0; PyPI [mcp-memory-service](https://pypi.org/pypi/mcp-memory-service/json) 13.2.2 uploaded 2026-12-04. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

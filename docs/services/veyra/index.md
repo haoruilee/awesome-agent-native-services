@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/veyra.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/veyra.md"
 tagline: "Let your AI agents make payments — with guardrails you control"
-verified_at: "2026-10-09"
+verified_at: "2026-11-30"
 website: "https://veyra.money"
 repository: "https://github.com/zapxlabs/veyra-mcp"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/zapxlabs/veyra-mcp"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · SDK · STDIO · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-09</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -43,7 +43,7 @@ Under the auto-approve limit, with auto-pay enabled, the owner has granted a cap
 
 The simulated source settles as `confirmed_simulated` and moves no money. The docs say plain `confirmed` means value moved on-chain. Assets in production are USDC on Base only.
 
-On 2026-10-09 the [pricing page](https://veyra.money/pricing) and [llms.txt](https://veyra.money/llms.txt) both list Free at £0 (1 endpoint, 2 sources, manual approval on every payment, 7-day audit log), Pro at £19/month (up to 10 endpoints and sources, 90-day audit log, auto-pay up to 500 on-chain payments a month), and Team at £79/month (up to 50 endpoints and sources, 1-year audit log with CSV export, auto-pay up to 2,000 on-chain payments a month). Those plan limits are separate from the dollar caps on an endpoint.
+On 2026-11-30 the [pricing page](https://veyra.money/pricing) and [llms.txt](https://veyra.money/llms.txt) both list Free at £0 (1 endpoint, 2 sources, manual approval on every payment, 7-day audit log), Pro at £19/month (up to 10 endpoints and sources, 90-day audit log, auto-pay up to 500 on-chain payments a month), and Team at £79/month (up to 50 endpoints and sources, 1-year audit log with CSV export, auto-pay up to 2,000 on-chain payments a month). Those plan limits are separate from the dollar caps on an endpoint.
 
 ---
 
@@ -80,11 +80,14 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-09**.
+Last verified **2026-11-30**.
 
 Sources:
-- https://veyra.money/api/mcp
 - https://veyra.money
+- https://veyra.money/api/mcp
+- https://veyra.money/llms.txt
+- https://veyra.money/pricing
+- https://github.com/zapxlabs/veyra-mcp/releases/tag/v0.1.1
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

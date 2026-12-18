@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/mpp.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/mpp.md"
 tagline: "MPP lets agents pay for services on the web, extensible to any payment method"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://mpp.dev"
 repository: "https://github.com/wevm/mppx"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/wevm/mppx"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -79,10 +79,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/wevm/mppx
+- https://github.com/wevm/mppx/releases/tag/mppx@0.22.3
+- https://mpp.dev
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

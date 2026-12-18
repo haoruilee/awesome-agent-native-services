@@ -1,7 +1,7 @@
 ---
 title: "forkd | Agent-Native Services"
 service_name: "forkd"
-description: "A microVM sandbox runtime for AI agent fan-out"
+description: "One machine, thousands of sandboxes"
 permalink: /services/forkd/
 page_kind: service
 service_slug: "forkd"
@@ -12,8 +12,8 @@ image: "/assets/images/editorial-sandbox.webp"
 classification: "agent-native"
 dossier_path: "services/code-execution/forkd.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/forkd.md"
-tagline: "A microVM sandbox runtime for AI agent fan-out"
-verified_at: "2026-10-20"
+tagline: "One machine, thousands of sandboxes"
+verified_at: "2026-12-07"
 website: "https://github.com/deeplethe/sandstorm"
 repository: "https://github.com/deeplethe/sandstorm"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/deeplethe/sandstorm"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · CLI · SDK</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -55,20 +55,21 @@ forkd is a **Firecracker copy-on-write sandbox runtime** for AI-agent fan-out. A
 
 ## Agent-facing interfaces
 
-- **Interaction pattern:** CLI + REST / SDK / MCP
+- **Interaction pattern:** CLI + REST
 - **Catalog protocols:** MCP, REST, CLI, SDK
 - **MCP:** ✅ Available — forkd-mcp
 - **Agent Skill:** ⚠️ No official npx skills add package published yet.
-- **Onboarding type:** `mcp`
+- **Onboarding type:** `cli`
 
 ## How agents onboard
 
-**Interaction pattern:** CLI + REST / SDK / MCP
+**Interaction pattern:** CLI + REST
 
 ```bash
-curl -sSL https://github.com/deeplethe/sandstorm/releases/download/v0.5.3/forkd-v0.5.3-x86_64-linux.tar.gz \
-  | sudo tar -xz -C /usr/local/bin/
-sudo -E forkd quickstart
+git clone https://github.com/deeplethe/sandstorm.git && cd sandstorm
+npm --prefix web/console ci && npm --prefix web/console run build
+cargo build --release -p sandstorm-core
+sudo ./target/release/sandstormd serve --master --node
 ```
 
 See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/forkd.md#how-to-use-agent-onboarding).
@@ -88,7 +89,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/deeplethe/sandstorm

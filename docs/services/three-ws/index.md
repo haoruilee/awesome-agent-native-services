@@ -13,8 +13,8 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/three-ws.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/three-ws.md"
 tagline: "The 3D Agent Layer of the Internet"
-verified_at: "2026-11-07"
-website: "https://three.ws"
+verified_at: "2026-12-07"
+website: "https://github.com/nirholas/three.ws"
 repository: "https://github.com/nirholas/three.ws"
 ---
 
@@ -22,15 +22,15 @@ repository: "https://github.com/nirholas/three.ws"
 <li><span class="service-page__chip-label">Collection</span><span class="service-page__chip-value">Agent Runtime &amp; Infrastructure</span></li>
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
 <li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Apache-2.0 (public repository)</span></li>
-<li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
-<li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-07</span></li>
+<li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unknown</span></li>
+<li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unknown</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">http · API · documentation</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://three.ws" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://three.ws/grok · https://three.ws/grok-skill.md · https://three.ws/connect · https://three.ws/docs/grok-bot.md" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://github.com/nirholas/three.ws" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://github.com/nirholas/three.ws/blob/main/docs/grok.md" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/nirholas/three.ws" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/three-ws.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
@@ -43,18 +43,18 @@ three.ws gives agents a 3D studio and optional body: generate a textured GLB + v
 
 ## Agent-facing interfaces
 
-- **Interaction pattern:** Remote MCP (+ Grok skill URL)
-- **Catalog protocols:** Agent Skill, MCP, http, API
-- **MCP:** ✅ Available — Grok-dedicated remote endpoint
-- **Agent Skill:** ✅ Hosted skill document for Grok / Grok Bot
-- **Onboarding type:** `mcp`
+- **Interaction pattern:** repository docs. The public host failed TLS on 2026-12-07, so the hosted connector and skill paths are not a confirmed join path on this check. docs/grok.md still documents a Streamable HTTP Grok connector on that host, with no auth for catalog search and a free account for making or rigging a model.
+- **Catalog protocols:** http, API, documentation
+- **MCP:** ⚠️ Documented in docs/grok.md. The public host failed TLS on 2026-12-07, so this check could not confirm the remote endpoint.
+- **Agent Skill:** ⚠️ The hosted skill path failed TLS on 2026-12-07. The in-repo guide is the confirmed document.
+- **Onboarding type:** `documentation`
 
 ## How agents onboard
 
-**Interaction pattern:** Remote MCP (+ Grok skill URL)
+**Interaction pattern:** repository docs. The public host failed TLS on 2026-12-07, so the hosted connector and skill paths are not a confirmed join path on this check. docs/grok.md still documents a Streamable HTTP Grok connector on that host, with no auth for catalog search and a free account for making or rigging a model.
 
 ```
-https://three.ws/api/mcp-grok
+Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md and follow the in-repo instructions.
 ```
 
 See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/three-ws.md#how-to-use-agent-onboarding).
@@ -72,11 +72,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-07**.
+Last verified **2026-12-07**.
 
 Sources:
-- https://three.ws/grok-skill.md
-- https://three.ws/api/mcp-grok
+- https://api.github.com/repos/nirholas/three.ws
+- https://github.com/nirholas/three.ws/blob/main/docs/grok.md
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-10-19 ([repo metadata](https://api.github.com/repos/ruvnet/ruflo)); README tagline still “An agent meta-harness for Claude Code and Codex.” |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: README still contains "An agent meta-harness for Claude Code and Codex."; [repo metadata](https://api.github.com/repos/ruvnet/ruflo) pushed 2026-12-07T18:12:37Z, not archived, MIT, 83086 stars; npm [ruflo](https://registry.npmjs.org/ruflo/latest) 3.85.0. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/auten.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/auten.md"
 tagline: "Give your AI agent hands. It clicks, types and sees your screen"
-verified_at: "2026-10-11"
+verified_at: "2026-11-30"
 website: "https://auten.ai"
 repository: "https://github.com/auten-ai/auten-mcp"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/auten-ai/auten-mcp"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-11</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -77,10 +77,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-11**.
+Last verified **2026-11-30**.
 
 Sources:
-- https://github.com/auten-ai/auten-mcp
+- https://github.com/auten-ai/auten-mcp/releases/tag/v0.1.5
+- https://registry.modelcontextprotocol.io/v0.1/servers/ai.auten%2Fmcp/versions/latest
+- https://auten.ai
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

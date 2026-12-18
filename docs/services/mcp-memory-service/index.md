@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/mcp-memory-service.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/mcp-memory-service.md"
 tagline: "Memory for AI Agents — REST, MCP, OAuth, CLI"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://mcpmemory.services"
 repository: "https://github.com/doobidoo/mcp-memory-service"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/doobidoo/mcp-memory-service"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -83,10 +83,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/doobidoo/mcp-memory-service
+- https://mcpmemory.services
+- https://pypi.org/pypi/mcp-memory-service/json
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

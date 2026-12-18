@@ -4,21 +4,21 @@
 
 | | |
 |---|---|
-| **Website** | https://reefinfra.ai |
-| **Docs** | https://reefinfra.ai/docs/getting-started/quickstart/ |
+| **Website** | https://www.reefinfra.ai |
+| **Docs** | https://www.reefinfra.ai/docs/getting-started/quickstart/ |
 | **GitHub** | https://github.com/Human-Agent-Society/reef |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/Human-Agent-Society/reef?style=social)](https://github.com/Human-Agent-Society/reef) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | Apache-2.0 |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | PyPI `reef-infra` 0.1.3; docs quickstart HTTP 200; GitHub ~7.7k stars, last push 2026-10-27 |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [https://reefinfra.ai](https://reefinfra.ai) returns 308 to [https://www.reefinfra.ai/](https://www.reefinfra.ai/) (HTTP 200, title "Reef — Infrastructure for continually self-improving agents"). The quickstart [https://reefinfra.ai/docs/getting-started/quickstart/](https://reefinfra.ai/docs/getting-started/quickstart/) returns 308 to [https://www.reefinfra.ai/docs/getting-started/quickstart/](https://www.reefinfra.ai/docs/getting-started/quickstart/) (HTTP 200). [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef) is Apache-2.0, 7,607 stars, pushed 2026-12-15T00:45:15Z; latest release v0.1.3 (2026-10-14). PyPI [reef-infra](https://pypi.org/project/reef-infra/) is still 0.1.3. No MCP server in the verified materials. |
 
 ---
 
 ## Official Website
 
-https://reefinfra.ai
+https://www.reefinfra.ai
 
 ---
 
@@ -40,7 +40,7 @@ python3 -c "import reef; print(reef.__version__)"
 uv run reef serve --inference.model-path Qwen/Qwen2.5-1.5B-Instruct
 ```
 
-Quickstart: https://reefinfra.ai/docs/getting-started/quickstart/
+Quickstart: https://www.reefinfra.ai/docs/getting-started/quickstart/
 
 Requires `git-lfs` for artifact/checkpoint flows. Source checkout recommended for training examples.
 
@@ -116,7 +116,7 @@ Commit — evaluate, accept/reject, publish versioned artifact while service sta
 |---|---|
 | PyPI | `uv pip install reef-infra` |
 | CLI | `reef serve`, training/eval modules under the package |
-| Docs | https://reefinfra.ai/docs/getting-started/quickstart/ |
+| Docs | https://www.reefinfra.ai/docs/getting-started/quickstart/ |
 | Source | https://github.com/Human-Agent-Society/reef |
 
 ---
@@ -149,4 +149,4 @@ Operators choose models, recipes, and evaluation/selection policy. Learning cycl
 
 - https://github.com/Human-Agent-Society/reef (Apache-2.0)
 - https://pypi.org/project/reef-infra/ (0.1.3)
-- https://reefinfra.ai/docs/getting-started/quickstart/ (HTTP 200)
+- https://www.reefinfra.ai/docs/getting-started/quickstart/ (HTTP 200)

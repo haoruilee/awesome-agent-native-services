@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-10-19 ([repo metadata](https://api.github.com/repos/samanhappy/mcphub)); Docker `samanhappy/mcphub`; demo https://demo.mcphub.app/ (HTTP 200 on 2026-10-19) |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/samanhappy/mcphub) pushed 2026-12-07T14:04:46Z, not archived, Apache-2.0, 2838 stars; [www.mcphub.app](https://www.mcphub.app), [docs.mcphub.app](https://docs.mcphub.app/) and [demo.mcphub.app](https://demo.mcphub.app/) HTTP 200. |
+| **Verified at** | 2026-12-07 |
 
 ---
 

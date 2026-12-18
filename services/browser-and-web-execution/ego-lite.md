@@ -5,14 +5,14 @@
 | | |
 |---|---|
 | **Website** | https://lite.ego.app |
-| **Docs** | https://lite.ego.app/document/ |
+| **Docs** | https://lite.ego.app/document/en/docs/quick-start |
 | **GitHub** | https://github.com/citrolabs/ego-lite |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite) |
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution Services](README.md) |
 | **License** | MIT (skill, `ego-browser` CLI package and docs in the repo; the desktop browser itself ships as a free binary) |
-| **Latest-month signal** | [v2.1.0](https://github.com/citrolabs/ego-lite/releases/tag/v2.1.0) released 2026-10-16; Windows installer added to the README on 2026-10-19 and the [Windows .exe](https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe) returns HTTP 200; last GitHub push 2026-10-23; [lite.ego.app](https://lite.ego.app) HTTP 200 (verified 2026-10-25) |
-| **Verified at** | 2026-10-25 |
+| **Latest-month signal** | Checked 2026-12-15: [lite.ego.app](https://lite.ego.app) HTTP 200, title "Fastest browser for AI agents to run web automation". [https://lite.ego.app/document/](https://lite.ego.app/document/) returns 308 to [the quick start](https://lite.ego.app/document/en/docs/quick-start) (HTTP 200). [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) is MIT, 27,904 stars, pushed 2026-12-14T13:16:42Z; latest release [v2.3.0](https://github.com/citrolabs/ego-lite/releases/tag/v2.3.0) published 2026-12-08. The description is unchanged. Installers still answer: [Windows x64](https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe), [macOS Apple Silicon](https://cdn.ego.app/setup/macos/arm64/egolite-Y7MbxKIuhzFB.dmg) and [macOS Intel](https://cdn.ego.app/setup/macos/x64/egolite-Y7MbxKIuhzFB.dmg) returned HTTP 206 on a one-byte range. [skills/ego-browser/SKILL.md](https://raw.githubusercontent.com/citrolabs/ego-lite/main/skills/ego-browser/SKILL.md) HTTP 200. No MCP server is published. |
+| **Verified at** | 2026-12-15 |
 
 ---
 

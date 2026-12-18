@@ -11,8 +11,8 @@
 | **Category** | [Commerce & Payment Services](README.md) |
 | **Custody** | Non-custodial. send21 never holds private keys or funds, never signs and never broadcasts. The payer signs and sends from their own wallet |
 | **Publisher** | send21. The proposal and this PR come from the send21 team (vendor submission, disclosed in [#255](https://github.com/haoruilee/awesome-agent-native-services/issues/255)) |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | Homepage HTTP 200. Unauthenticated `tools/list` on `POST https://send21.io/mcp` returned 14 tools. https://send21.io/llms-full.txt |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [send21.io](https://send21.io), [docs/mcp](https://send21.io/docs/mcp), [ai-agent-payments](https://send21.io/ai-agent-payments), [llms.txt](https://send21.io/llms.txt), [llms-full.txt](https://send21.io/llms-full.txt), [quickstart](https://send21.io/docs/quickstart) and [demo](https://send21.io/demo) returned HTTP 200. [openapi.json](https://send21.io/openapi.json) returns 301 to [swagger/v1/swagger.json](https://send21.io/swagger/v1/swagger.json); llms.txt still publishes the openapi.json URL. Unauthenticated MCP `initialize` at [https://send21.io/mcp](https://send21.io/mcp) returned `send21` 1.7.0, and `tools/list` returned the same 14 tools. [send21-examples](https://github.com/send21io/send21-examples) and [send21-plugin](https://github.com/send21io/send21-plugin) are MIT, 0 stars, both pushed 2026-12-08. |
 
 ---
 

@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/Universal-Commerce-Protocol/ucp)); spec + docs repo |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/Universal-Commerce-Protocol/ucp)); not archived; SPDX Apache-2.0; latest release tag v2026-08-25. [ucp.dev](https://ucp.dev) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

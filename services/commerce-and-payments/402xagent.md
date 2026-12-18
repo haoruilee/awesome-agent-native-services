@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **Publisher** | withgrokbot. The proposal author disclosed that withgrokbot builds and operates 402xAgent ([issue #205](https://github.com/haoruilee/awesome-agent-native-services/issues/205#issuecomment-6127256522)) |
-| **Verified at** | 2026-10-13 |
-| **Latest-month signal** | `GET https://api.402xagent.com/health` returned `{"ok":true,"version":"0.26.1"}`. Free check example `GET https://api.402xagent.com/v1/products/endpoint-spot-check?url=https://api.402rates.com/v1/ping` returned `verdict: pay` with receipt `https://402xagent.com/v1/receipts/sc-1373dc485641b938`. MCP `initialize` on `POST https://api.402xagent.com/mcp` returned server name `402xagent`, version `0.26.1`. |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | `GET https://api.402xagent.com/health` returned `{"ok":true,"version":"0.80.0"}`. Free check example `GET https://api.402xagent.com/v1/products/endpoint-spot-check?url=https://api.402rates.com/v1/ping` returned `verdict: pay` with receipt `https://402xagent.com/v1/receipts/sc-1373dc485641b938`. MCP `initialize` on `POST https://api.402xagent.com/mcp` returned server name `402xagent`, version `0.80.0`. [Site](https://402xagent.com) HTTP 200. Repo last push 2026-10-22; release [v1.6.0](https://github.com/withgrokbot/x402-spotcheck/releases/tag/v1.6.0); SPDX MIT |
 
 ---
 
@@ -84,7 +84,7 @@ See the [AgentSkills specification](https://agentskills.io/specification) to con
 | Detail | Value |
 |---|---|
 | **Endpoint** | `POST https://api.402xagent.com/mcp` |
-| **Transport** | Streamable HTTP / JSON-RPC. Unauthenticated `initialize` on 2026-10-13 returned `serverInfo.name` `402xagent`, version `0.26.1` |
+| **Transport** | Streamable HTTP / JSON-RPC. Unauthenticated `initialize` on 2026-11-30 returned `serverInfo.name` `402xagent`, version `0.80.0` |
 | **Tools** | `endpoint_spot_check`, `search_catalog`, `get_service`, and related catalog/lookup tools exposed on the same MCP server |
 | **Compatible clients** | Any client that can call a remote MCP URL (Cursor, Claude, Codex, and similar) |
 

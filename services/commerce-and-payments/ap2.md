@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last *code* push 2026-06-17 ([repo metadata](https://api.github.com/repos/google-agentic-commerce/AP2)); docs/site still served. Quieter than neighboring commerce repos — disclose before treating samples as weekly-fresh |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last code push still 2026-06-17 ([repo metadata](https://api.github.com/repos/google-agentic-commerce/AP2)); not archived; SPDX Apache-2.0; release v0.2.0. [ap2-protocol.org](https://ap2-protocol.org) HTTP 200. Quieter than neighboring commerce repos |
+| **Verified at** | 2026-11-30 |
 
 ---
 
@@ -81,7 +81,7 @@ Mandates chain into a non-repudiable audit trail for human-present and human-not
 
 This is the **mandate layer next to catalog x402**: x402 is HTTP 402 settlement; AP2 is proof of user intent the merchant and networks can verify. UCP documents AP2 as its secure-payment path.
 
-**Freshness:** `pushed_at` on the GitHub repo was 2026-06-17 at verification. Treat the spec and samples as the source of truth; do not infer weekly release cadence.
+**Freshness:** rechecked 2026-11-30. `pushed_at` is still 2026-06-17. Treat the spec and samples as the source of truth; do not infer weekly release cadence.
 
 ---
 

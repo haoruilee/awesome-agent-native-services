@@ -12,8 +12,8 @@
 | **Category** | [Code Execution Services](README.md) |
 | **License** | Apache-2.0 |
 | **Maturity** | ⚠️ Pre-1.0 — official README: expect breaking changes ([Status](https://github.com/clawkwork/clawk/blob/main/README.md#status)) |
-| **Latest-month signal** | Last GitHub push 2026-08-13 ([repo metadata](https://api.github.com/repos/clawkwork/clawk)); Homebrew tap `clawkwork/tap/clawk` |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push still 2026-08-13 ([repo metadata](https://api.github.com/repos/clawkwork/clawk)); release v0.4.0 published 2026-08-13; SPDX Apache-2.0. [Repository](https://github.com/clawkwork/clawk) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

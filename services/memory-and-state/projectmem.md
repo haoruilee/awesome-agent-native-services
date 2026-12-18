@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-10-03 ([repo metadata](https://api.github.com/repos/riponcm/projectmem)); PyPI `projectmem` v0.3.4 (2026-10-02) — one MCP server for every project |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/riponcm/projectmem) pushed 2026-11-28T08:12:13Z, not archived, MIT, 889 stars; [www.projectmem.dev](https://www.projectmem.dev) HTTP 200; PyPI [projectmem](https://pypi.org/pypi/projectmem/json) 0.3.7 uploaded 2026-11-28. README still prints "We don't make AI smarter. We make it experienced." |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -20,7 +20,7 @@
 
 https://www.projectmem.dev
 
-Homepage H1 (live 2026-09-03): **"We don't make AI smarter. We make it experienced."** Supporting line: **"Local-first, open-source coding agent memory for Claude Code, Cursor, Codex, Antigravity and every MCP agent"**
+Checked 2026-12-07: the homepage HTML title is "Open-source coding agent memory for Claude Code, Cursor & Codex — projectmem" and that fetch did not include the older homepage H1. The README still prints **"We don't make AI smarter. We make it experienced."** under "projectmem: memory for AI coding agents".
 
 ---
 
@@ -28,7 +28,7 @@ Homepage H1 (live 2026-09-03): **"We don't make AI smarter. We make it experienc
 
 https://github.com/riponcm/projectmem
 
-README repeats the same H1. GitHub description: open-source coding-agent memory that records issues, attempts, fixes, and decisions, then warns before the agent repeats a failed approach.
+README H1 on 2026-12-07 is "projectmem: memory for AI coding agents", with the line **"We don't make AI smarter. We make it experienced."** GitHub description: open-source coding-agent memory that records issues, attempts, fixes, and decisions, then warns before the agent repeats a failed approach.
 
 ---
 

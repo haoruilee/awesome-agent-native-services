@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-08-23 ([repo metadata](https://api.github.com/repos/zilliztech/memsearch)); DeepSeek Harness plugin documented |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/zilliztech/memsearch)); release [v0.4.27](https://github.com/zilliztech/memsearch/releases/tag/v0.4.27) published 2026-11-30; SPDX MIT. [Docs](https://zilliztech.github.io/memsearch/) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

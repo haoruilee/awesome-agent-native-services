@@ -8,7 +8,7 @@ image: "/assets/images/editorial-memory.webp"
 permalink: /categories/memory-and-state/
 page_kind: collection
 collection_number: "08"
-service_count: 34
+service_count: 38
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md">Collection notes ↗</a></p>
@@ -194,7 +194,21 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--13">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://kybmemory.com/" rel="noopener noreferrer">KYB</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/kyb/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">The shared memory your AI agent fleet keeps forgetting it needs.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/kyb/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/kyb.md">Dossier ↗</a>
+      <a href="https://github.com/alex09x/kyb">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -208,7 +222,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--14">
+  <article class="service-card atlas-sheet--arrival atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -222,7 +236,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--15">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -236,7 +250,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--16">
+  <article class="service-card atlas-sheet--service atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -250,7 +264,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--01">
+  <article class="service-card atlas-sheet--service atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -264,7 +278,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--02">
+  <article class="service-card atlas-sheet--service atlas-visual--03">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -278,7 +292,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--03">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -292,7 +306,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -306,7 +320,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--05">
+  <article class="service-card atlas-sheet--service atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -320,11 +334,11 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--06">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://github.com/AVIDS2/memorix" rel="noopener noreferrer">Memorix</a></h2>
+    <h2 class="service-card__title"><a href="https://mem.rglens.com" rel="noopener noreferrer">Memorix</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/memorix/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Local-first shared memory layer for AI coding agents.</p>
     <div class="service-card__actions">
@@ -334,7 +348,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--07">
+  <article class="service-card atlas-sheet--service atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -348,7 +362,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--08">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -362,7 +376,21 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--09">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--10">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://memroot.dev" rel="noopener noreferrer">Memroot</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/memroot/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. Agents check it before they work, save lessons as they go, and get back only what matters for the task.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/memroot/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memroot.md">Dossier ↗</a>
+      <a href="https://github.com/memroot/plugins">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -376,7 +404,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--10">
+  <article class="service-card atlas-sheet--service atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -390,7 +418,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--11">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--13">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -404,7 +432,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--12">
+  <article class="service-card atlas-sheet--service atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -418,7 +446,21 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--13">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--15">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://past.dev" rel="noopener noreferrer">past.dev</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/past-dev/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Long-term, multiplayer memory for agents.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/past-dev/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/past-dev.md">Dossier ↗</a>
+      <a href="https://github.com/pastdotdev/mcp">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -432,7 +474,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--14">
+  <article class="service-card atlas-sheet--arrival atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -446,7 +488,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--15">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -460,7 +502,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--16">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--03">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -474,7 +516,21 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--01">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://valorbrain.si" rel="noopener noreferrer">ValorBrain</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/valorbrain/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Shared memory for people and AI agents</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/valorbrain/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/valorbrain.md">Dossier ↗</a>
+      <a href="https://github.com/ValorBrain/valorbrain-cli">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -488,7 +544,7 @@ The approaches are compared in [Memory layers for agents](/guides/memory-layers-
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--02">
+  <article class="service-card atlas-sheet--arrival atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/contextforge.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/contextforge.md"
 tagline: "An open source registry and proxy that federates MCP, A2A, and REST/gRPC APIs with centralized governance, discovery, and observability. Optimizes Agent & Tool calling, and supports plugins"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://ibm.github.io/mcp-context-forge/"
 repository: "https://github.com/IBM/mcp-context-forge"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/IBM/mcp-context-forge"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · GRPC · websocket · CLI · A2A · json rpc · STDIO · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -87,10 +87,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/IBM/mcp-context-forge
+- https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.2
+- https://ibm.github.io/mcp-context-forge/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}"><small>Collection</small><strong>← Tool Access &amp; Integration</strong></a>

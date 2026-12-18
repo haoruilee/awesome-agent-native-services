@@ -1,6 +1,6 @@
 # forkd
 
-> **"A microVM sandbox runtime for AI agent fan-out."**
+> **"One machine, thousands of sandboxes."**
 
 | | |
 |---|---|
@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Code Execution Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Repo renamed `deeplethe/forkd` → `deeplethe/sandstorm` (project now branded Sandstorm); last push 2026-11-01, latest release v0.6.0 ([repo metadata](https://api.github.com/repos/deeplethe/sandstorm)); default branch `dev`. Install commands below are from the forkd-era v0.5.3 docs |
-| **Verified at** | 2026-10-20 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/deeplethe/sandstorm) pushed 2026-12-03T21:52:46Z, default branch `dev`, Apache-2.0, not archived, 6095 stars, description "Run thousands of AI agent sandboxes on the cheapest machines." Latest release v0.6.0 was published 2026-11-01. README quick start is a source build of `sandstormd` with gVisor as the default backend. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
@@ -28,33 +28,24 @@ GitHub-only. Repo `homepage` is empty in GitHub metadata.
 
 https://github.com/deeplethe/sandstorm
 
-README H1 (live 2026-09-04): **“Fork 100 microVMs in 101 ms. BRANCH a live VM in 56 ms (v0.4 live mode).”**
-
-README lead (catalog tagline): **“A microVM sandbox runtime for AI agent fan-out.”**
-
-GitHub description: **“Fork() for AI agent microVMs. Spawn 100 children in ~100ms from a warm parent; BRANCH a live VM in ~150ms. KVM-isolated, snapshot CoW.”**
+Checked 2026-12-07: the README lead is **“One machine, thousands of sandboxes.”** GitHub description: **“Run thousands of AI agent sandboxes on the cheapest machines.”** v0.6 is the current release (published 2026-11-01). gVisor is the default backend, so a node needs no KVM; Firecracker stays as a second backend. The v0.5.3 tag is the previous Firecracker fork runtime. The 2026-09-04 quotes about “Fork 100 microVMs” are not the current README.
 
 ---
 
 ## How to Use (Agent Onboarding)
 
-**Interaction pattern:** `CLI` + REST / SDK / MCP
+**Interaction pattern:** `CLI` + REST
 
-x86_64 Linux with KVM (official README quick start):
-
-```bash
-curl -sSL https://github.com/deeplethe/sandstorm/releases/download/v0.5.3/forkd-v0.5.3-x86_64-linux.tar.gz \
-  | sudo tar -xz -C /usr/local/bin/
-sudo -E forkd quickstart
-```
-
-Language clients:
+Current README quick start (checked 2026-12-07). Linux with cgroup v2, `runsc` on `PATH`, Rust, and Node 22.12 or later:
 
 ```bash
-pip install forkd
-npm install @deeplethe/sandstorm
-pip install forkd-mcp
+git clone https://github.com/deeplethe/sandstorm.git && cd sandstorm
+npm --prefix web/console ci && npm --prefix web/console run build
+cargo build --release -p sandstorm-core
+sudo ./target/release/sandstormd serve --master --node
 ```
+
+That runs a master and a node in one process. The README says to open `https://127.0.0.1:8080`, sign in with the token in `/var/lib/sandstorm/pki/api-token`, and start a sandbox from a template. The v0.5.3 `forkd` tarball quickstart is the previous release, not the current README. The Python calls below are that older client. They were not re-run on 2026-12-07.
 
 ```python
 from forkd import Controller
@@ -63,7 +54,7 @@ parent = c.spawn_sandboxes("pyagent", n=1, live_fork=True)[0]
 branch = c.branch_sandbox(parent["id"], mode="live", wait=False)
 ```
 
-`forkd doctor` probes KVM, Firecracker, guest kernel, and the live-BRANCH (`uffd_wp`) path. There is no URL-onboarding document.
+There is no URL-onboarding document.
 
 ---
 

@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-08-25 ([repo metadata](https://api.github.com/repos/agentic-community/mcp-gateway-registry)) |
-| **Verified at** | 2026-10-13 |
+| **Latest-month signal** | Last push 2026-11-30 ([repo metadata](https://api.github.com/repos/agentic-community/mcp-gateway-registry)); release [1.39.0](https://github.com/agentic-community/mcp-gateway-registry/releases/tag/1.39.0) published 2026-11-23; not archived; SPDX Apache-2.0. [Docs](https://agentic-community.github.io/mcp-gateway-registry/) HTTP 200 |
+| **Verified at** | 2026-11-30 |
 
 ---
 

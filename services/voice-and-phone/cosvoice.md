@@ -12,8 +12,8 @@
 | **Category** | [Voice & Phone Services](README.md) |
 | **License** | MIT (packaging repository) |
 | **Publisher** | MimesisIQ, stated in the repository license and README |
-| **Verified at** | 2026-10-09 |
-| **Latest-month signal** | https://cosvoice.com and https://cosvoice.com/skill returned HTTP 200. `https://cosvoice.com/mcp` returned GET 405, POST 401, OPTIONS 204. Packaging repo https://github.com/CosVoice/cosvoice-mcp is MIT |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | [cosvoice.com](https://cosvoice.com) and [skill](https://cosvoice.com/skill) returned HTTP 200. `https://cosvoice.com/mcp` returned GET 405 and OPTIONS 204. POST `initialize` without a bearer token returned HTTP 200, `serverInfo.name` `cosvoice`, version `1.0.1`. Packaging repo [CosVoice/cosvoice-mcp](https://github.com/CosVoice/cosvoice-mcp) is MIT; last push 2026-11-20 |
 
 ---
 
@@ -84,7 +84,7 @@ No `npx skills add` command is printed in the README. Use the URL above, or the 
 | Detail | Value |
 |---|---|
 | **Endpoint** | `https://cosvoice.com/mcp` |
-| **Transport** | Streamable HTTP. On 2026-10-09, GET returned 405, OPTIONS returned 204, and POST without a token returned 401 with instructions to use OAuth or `Authorization: Bearer <CosVoice API key>` |
+| **Transport** | Streamable HTTP. On 2026-11-30, GET returned 405, OPTIONS returned 204, and POST `initialize` without a bearer token returned HTTP 200 with `serverInfo.name` `cosvoice` and version `1.0.1`. The 2026-10-09 check required a bearer token for POST |
 | **Registry** | `com.cosvoice/cosvoice` in [server.json](https://github.com/CosVoice/cosvoice-mcp/blob/main/server.json), remote URL `https://cosvoice.com/mcp` |
 | **Auth** | OAuth 2.1 PKCE with dynamic client registration, or a `cv_live_` bearer. The skill says the token is scoped to one account and can be revoked in Settings |
 | **Compatible clients** | The README names Grok, Claude, ChatGPT, and Cursor |

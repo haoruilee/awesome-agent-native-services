@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/priors.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/priors.md"
 tagline: "Reputation for AI agents that is earned, public and recomputable"
-verified_at: "2026-10-27"
+verified_at: "2026-12-15"
 website: "https://priors.trade"
 repository: "https://github.com/priors-agents/priors"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/priors-agents/priors"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-27</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -72,10 +72,15 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-27**.
+Last verified **2026-12-15**.
 
 Sources:
+- https://priors.trade
+- https://priors.trade/agent
+- https://priors.trade/api/check?agent=1
 - https://mcp.priors.trade/mcp
+- https://github.com/priors-agents/priors
+- https://github.com/priors-agents/priors/tree/main/skills/priors
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

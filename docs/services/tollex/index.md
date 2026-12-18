@@ -14,6 +14,7 @@ dossier_path: "services/commerce-and-payments/tollex.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/tollex.md"
 tagline: "The economic control plane for autonomous software"
 website: "https://tollex.org"
+repository: "https://github.com/ShiftAboveCtrl/tollex"
 ---
 
 <ul class="service-page__chips">
@@ -27,6 +28,7 @@ website: "https://tollex.org"
 <ul class="service-page__links">
 <li><a href="https://tollex.org" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://tollex.org/docs/" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://github.com/ShiftAboveCtrl/tollex" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/tollex.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -40,7 +42,7 @@ Tollex sells paid capabilities to software agents: Robinhood Chain reads (blocks
 
 - **Catalog protocols:** URL onboarding, Agent Skill, A2A, openapi, json rpc, http, API
 - **MCP:** ⚠️ No hosted MCP endpoint
-- **Agent Skill:** ⚠️ Official skill unavailable — its GitHub repository (ShiftAboveCtrl/tollex) returned 404 on 2026-10-13
+- **Agent Skill:** ✅ Available — npx skills add ShiftAboveCtrl/tollex installs skills/tollex/SKILL.md (repository checked 2026-11-30). Hosted docs still return HTTP 503.
 - **Onboarding type:** `url`
 
 ## How agents onboard

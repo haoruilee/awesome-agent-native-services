@@ -18,6 +18,8 @@
 
 https://runloop.ai
 
+Checked 2026-11-30: this page returned HTTP 200 and the title is still "Runloop - Your AI Agent Accelerator". https://docs.runloop.ai, https://docs.runloop.ai/llms.txt, and https://docs.runloop.ai/docs/transitions/overview returned HTTP 200. https://platform.runloop.ai and https://platform.runloop.ai/login returned HTTP 503. The body says "The deployment is currently unavailable" and includes `DEPLOYMENT_PAUSED`. The transition guide says Runloop is winding down its services and that transition support for existing customers continued through November 13, 2026 at 11:59 PM PT. The marketing site, docs, llms.txt, and the GitHub API clients still respond, so this listing stays. The platform host is paused.
+
 ---
 
 ## Official Repo
@@ -34,7 +36,7 @@ https://github.com/runloopai/rl-cli — Runloop CLI (`rli`) including MCP server
 
 **Interaction pattern:** `SDK / REST` + **CLI** + **MCP**
 
-1. Register at [platform.runloop.ai](https://platform.runloop.ai) and create an API key ([settings](https://runloop.ai/settings)).
+1. Start from the docs at [https://docs.runloop.ai](https://docs.runloop.ai). On 2026-11-30 the platform host returned HTTP 503 with `DEPLOYMENT_PAUSED`, and the former settings path on runloop.ai returned HTTP 404.
 2. Create isolated **Devboxes** (micro-VM sandboxes) and run commands, snapshots, and blueprints — [Devboxes overview](https://docs.runloop.ai/docs/devboxes/overview).
 
 ```bash

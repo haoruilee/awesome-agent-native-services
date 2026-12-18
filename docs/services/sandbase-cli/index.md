@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/sandbase-cli.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/sandbase-cli.md"
 tagline: "Give your AI agent superpowers. One command. 2,000+ AI models"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://www.sandbase.ai"
 repository: "https://github.com/sandbaseai/cli"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/sandbaseai/cli"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -58,7 +58,7 @@ This is a **tool-access bridge**, not an LLM gateway and not the SandBase Store.
 **Interaction pattern:** local MCP bridge (stdio) after one browser approval
 
 ```sh
-npx -y https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz connect
+npx -y @sandbaseai/cli@latest connect
 ```
 
 See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/sandbase-cli.md#how-to-use-agent-onboarding).
@@ -72,16 +72,18 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Agent Skill | `npx skills add sandbaseai/cli --skill sandbase` |
 | Installer notes | [llms-install.md](https://github.com/sandbaseai/cli/blob/main/llms-install.md) |
 | Parent platform API | Separate HTTP API on sandbase.ai — not this catalog entry |
-| npm package | `@sandbaseai/cli` exists; `latest` is v0.1.14 as of 2026-08-25 |
+| npm package | `@sandbaseai/cli` latest is 0.3.11 as of 2026-11-30 |
 
 ---
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
-- https://github.com/sandbaseai/cli/releases/tag/v0.1.17
+- https://api.github.com/repos/sandbaseai/cli
+- https://github.com/sandbaseai/cli/releases/tag/v0.3.11
+- https://www.sandbase.ai
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}"><small>Collection</small><strong>← Tool Access &amp; Integration</strong></a>

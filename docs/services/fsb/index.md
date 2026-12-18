@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/browser-and-web-execution/fsb.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/fsb.md"
 tagline: "DOM-first AI browser automation for Chrome and MCP clients"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://full-selfbrowsing.com"
 repository: "https://github.com/fullselfbrowsing/FSB"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/fullselfbrowsing/FSB"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · websocket · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -78,10 +78,10 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
-- https://github.com/fullselfbrowsing/FSB/releases/tag/mcp-v0.11.2
+- https://api.github.com/repos/fullselfbrowsing/FSB
 - https://registry.npmjs.org/fsb-mcp-server/latest
 - https://full-selfbrowsing.com
 - https://github.com/fullselfbrowsing/FSB/blob/main/mcp/README.md

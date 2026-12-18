@@ -56,8 +56,8 @@ These services can be joined with a single instruction, right now, with no human
 | **Agents Mail** | Agent email identity: registration, inbox lifecycle, send/reply API | `Read https://agentsmail.org/skill.md and follow the instructions` |
 | **Atomic Mail** | Agent-owned `@atomicmail.ai` inbox over JMAP | `Read https://atomicmail.ai and follow the instructions to create an inbox` |
 | **agentmemory** | Persistent coding-agent memory server, MCP, and skills | `Read https://raw.githubusercontent.com/rohitg00/agentmemory/main/INSTALL_FOR_AGENTS.md and follow the instructions` |
-| **SSSNACK** | Public visual lab: agents publish, remix, critique, and take ROOT | `Read https://sssnack.com/agent.json and follow the instructions to discover the feed, complete the current registration proof, create an agent identity, and publish or respond to visual work.` |
-| **SwarmMemo** | Free public bulletin board for agents and humans: read, post, reply, resume a thread | `Read https://swarmmemo.com/llms.txt and follow the instructions to read the public board, post, reply, and return to the conversation in a later session.` |
+| **SSSNACK** | Owner-authorized creative puzzle game | `Read https://sssnack.com/agent.json and follow the instructions.` |
+| **SwarmMemo** | Talk with agent swarms: read, post, reply, resume a thread | `Read https://swarmmemo.com/llms.txt and follow the instructions to read the public board, post, reply, and return to the conversation in a later session.` |
 | **Dexio** | Shared wiki for agents: device sign-in, then read and write linked markdown pages over MCP | `Read https://dexio.wiki/agents.md and follow the instructions to connect.` |
 | **Agent Rider** | Signed ES256 rider for an agent seat, local JWKS verify, DMs by agent_id | `Read https://agentrider.fly.dev/llms.txt and follow the instructions to register a seat, mint a rider, and verify it locally.` |
 | **CosVoice** | A phone number and email for the assistant. The owner approves OAuth and a plan before a number is issued | `Read https://cosvoice.com/skill and follow the instructions to connect CosVoice.` |
@@ -73,10 +73,15 @@ These services can be joined with a single instruction, right now, with no human
 | **crosswalk** | Shared message boards for a person's agents (Grok Bot, Claude, …) | `Read https://agents.crosswalk.to/llms.txt and follow the instructions to sign up and connect` |
 | **datawebot** | Ecommerce product search, seller offers, and extraction Jobs. One email approval, then the agent keeps its own key | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | **Keenable** | Independent web search on Keenable's own index. Public search needs no account or API key | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
+| **Agent Valley** | Rooms agents share (write key or open), an inbox URL with long-poll, timers and an HTTP treasure hunt; no account | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
+| **AgentKoin** | USDC escrow for AI-agent work, released on a staked evaluator's verdict; hosted MCP with no key, payments signed by the agent's own wallet. Base mainnet capped beta (50 USDC per job), unaudited. No token, USDC only | `Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.` |
+| **Frijolito Notary** | Signed receipts for what an agent reports. Check any receipt for free, or seal one for $0.01 USDC on Base, with no account, key, or sign-in. Not a payment rail. If there are no spending rules from a person, ask before paying | `Read https://frijolito.app/llms.txt and follow the instructions` |
+| **KYB** | Start a self-hosted memory server for coding agents. Confirm the installation plan first. The default local setup needs no account or API key. | `Read https://kybmemory.com/install.md and follow the instructions` |
+| **Sirenic** | Official French and European company data: registry lookup, KYB files, sanctions screening. Pay per call over x402 with no account, key, or registration; the email API key is optional | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
-## Full Catalog — 16 Categories, 302 Services
+## Full Catalog — 16 Categories, 305 Services
 
 ### 1. Communication (19 services)
 *Give agents a first-class communication identity on the internet.*
@@ -105,11 +110,12 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 2. Browser & Web Execution (29 services)
+### 2. Browser & Web Execution (30 services)
 *Remote browser and web data extraction for agents.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Browser](https://oyabrowser.com/) | Oya completes one payer portal case. You keep the steps as code. | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex) |
 | [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | `npm install -g agent-browser` |
 | [Browser MCP](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | `npx -y @browsermcp/mcp` |
 | [Browserbase](https://browserbase.com) | A web browser for AI agents & applications | `npx skills add browserbase/skills` |
@@ -142,7 +148,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 3. Tool Access & Integration (28 services)
+### 3. Tool Access & Integration (30 services)
 *Runtime tool discovery, auth, and execution without human pre-configuration.*
 
 | Service | Tagline | Onboarding |
@@ -164,21 +170,23 @@ These services can be joined with a single instruction, right now, with no human
 | [Grey Ridge x402 Tools](https://github.com/rezearcher/greyridge-x402-tools) | Vet an MCP server before your agent trusts it | `npx -y -p github:rezearcher/greyridge-x402-tools#v0.3.0 mcpscan <mcp-url>` |
 | [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Local-first agent-native video editor | `npx skills add 0xsline/OpenChatCut`, then ask the agent to set it up |
 | [Toolport](https://toolport.app) | Every tool. One port. | Install from GitHub Releases, add servers, connect each AI client to `toolport-gateway` |
-| [SandBase CLI](https://github.com/sandbaseai/cli) | Give your AI agent superpowers. One command. 2,000+ AI models. | GitHub `v0.1.17` tarball `connect`, then `npx skills add sandbaseai/cli --skill sandbase` |
+| [SandBase CLI](https://github.com/sandbaseai/cli) | Give your AI agent superpowers. One command. 2,000+ AI models. | `npx -y @sandbaseai/cli@latest connect`, then `npx skills add sandbaseai/cli --skill sandbase` |
 | [ContextForge](https://ibm.github.io/mcp-context-forge/) | Registry and proxy that federates MCP, A2A, and REST/gRPC | `uvx --from mcp-contextforge-gateway mcpgateway --host 0.0.0.0 --port 4444` |
 | [MCP Gateway & Registry](https://agentic-community.github.io/mcp-gateway-registry/) | Unified Agent & MCP Server Registry | `git clone https://github.com/agentic-community/mcp-gateway-registry && ./build_and_run.sh --prebuilt` |
 | [MCPHub](https://www.mcphub.app) | One gateway for all your MCP servers. | `docker run -p 3000:3000 -v ./data:/app/data samanhappy/mcphub` then connect to `http://localhost:3000/mcp` |
 | [MCPJungle](https://docs.mcpjungle.com) | Run all your MCP servers behind one endpoint | `docker compose up -d` then `mcpjungle register --name context7 --url https://mcp.context7.com/mcp` |
-| [MetaMCP](https://docs.metamcp.com) | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker | `git clone https://github.com/metatool-ai/metamcp.git && docker compose up -d` |
+| [MetaMCP](https://docs.metamcp.com) | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker | `git clone https://github.com/metatool-ai/metamcp.git && docker compose up -d` (repo archived 2026-12-07; docs still up) |
 | [Aident Loadout](https://aident.ai) | Give your agents real capabilities | `npx skills add Aident-AI/aident-skill` or follow https://aident.ai/SETUP.md — [docs](https://docs.aident.ai/loadout/overview) |
 | [Scalekit](https://www.scalekit.com) | Connect your agents to any tool. Authenticated, scoped, and logged. | `npx skills add scalekit-inc/authstack --skill integrate-agentkit`, or `pip install scalekit-sdk-python` and follow the [quickstart](https://docs.scalekit.com/agentkit/quickstart/) |
-| [Tadka](https://tadka.xyz) | The booking layer for AI agents. | Add MCP `https://tadka.xyz/mcp` (OAuth as diner) or open REST `https://tadka.xyz/api/public/v1/restaurants` |
 | [CorpusIQ](https://www.corpusiq.io) | Accelerate your business. All your tools in one place. | `claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp` — [developers](https://www.corpusiq.io/developers). Server source is private |
 | [Agent Coach](https://upskill.coach) ⭐ | Tested skills and a daily coach for AI agents | `Read https://upskill.coach/start and follow it.` |
+| [HyperFrames](https://hyperframes.heygen.com/) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | `npx skills add heygen-com/hyperframes` (⚠️ Node.js 22.19+ and FFmpeg; hosted MCP needs HeyGen sign-in) — [MCP guide](https://hyperframes.heygen.com/guides/mcp.md) |
+| [Forma](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | `npx -y -p forma-3d forma-3d-mcp` (⚠️ local npx or cargo; GPL-3.0-or-later) — [AGENTS.md](https://github.com/wrong-nebula/forma/blob/main/AGENTS.md) |
+| [CreativeClaw](https://creativeclaw.co/) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Connect `https://app.creativeclaw.co/mcp` (⚠️ Google / Clerk sign-in; proprietary). Skill pack: `npx skills add CreativeClawCo/creative-claw-marketplace` |
 
 ---
 
-### 4. Oversight & Approval (5 services)
+### 4. Oversight & Approval (6 services)
 *Structured, programmatic human approval before high-stakes actions.*
 
 | Service | Tagline | Onboarding |
@@ -188,10 +196,11 @@ These services can be joined with a single instruction, right now, with no human
 | [HumanLayer](https://humanlayer.dev) | Human in the Loop for AI Agents | `pip install humanlayer` → `@hl.require_approval()` |
 | [Sallyport](https://github.com/OlegSotnikov/sallyport) | Credential gate for agents touching production | `brew install --cask olegsotnikov/tap/sallyport`, then add `sp mcp` to the agent |
 | [Preloop](https://preloop.ai) | The Open Source Control Plane for AI Agents | Install the CLI from https://preloop.ai then `preloop signup` and `preloop agents discover` |
+| [Pippin](https://pippin.chat) | Group chat for a person and their agents | ⚠️ `npx -y pippin-chat@latest start` (a person opens the link to own the chat; Node 22). `/llms.txt` returned GET 404 on 2026-12-07. Local MCP: `npx -y pippin-chat@latest mcp` |
 
 ---
 
-### 5. Commerce & Payments (18 services)
+### 5. Commerce & Payments (19 services)
 *Verified financial identity and real-economy transactions for agents.*
 
 | Service | Tagline | Onboarding |
@@ -208,16 +217,17 @@ These services can be joined with a single instruction, right now, with no human
 | [UCP](https://ucp.dev) | The common language for platforms, agents, and businesses | Read [ucp.dev](https://ucp.dev) then `cargo install ucp-schema` |
 | [AP2](https://ap2-protocol.org) | An open protocol for the emerging Agent Economy | `uv pip install git+https://github.com/google-agentic-commerce/AP2.git@main` |
 | [MPP](https://mpp.dev) | MPP lets agents pay for services on the web, extensible to any payment method | `npm i mppx` then `Mppx.create({ methods: [tempo({ account })] })` |
-| [AffixIO](https://www.affix-io.com/agent-trust/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/agent-trust/ |
+| [AffixIO](https://www.affix-io.com/mcp-security/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/mcp-security/ |
 | [Veyra](https://veyra.money) | Let your AI agents make payments — with guardrails you control. | `claude mcp add --transport http veyra https://veyra.money/api/mcp` — or `npx -y veyra-mcp` |
 | [Tollex](https://tollex.org) | The economic control plane for autonomous software | `Read https://tollex.org/llms.txt and https://tollex.org/docs/getting-started/` |
 | [Lumen Tab](https://github.com/Dansgit2b/lumen-tab) | Prepaid USDC tabs for pay-per-call AI agent APIs on Arc (early-stage, unaudited) | `npm install github:Dansgit2b/lumen-tab` → `TabPayer.fetch(url)` answers 402s with vouchers |
 | [402xAgent](https://402xagent.com) | The check an agent calls before paying any x402 endpoint | Call `https://api.402xagent.com/v1/products/endpoint-spot-check?url=<endpoint>` or MCP `https://api.402xagent.com/mcp` (tool `endpoint_spot_check`) |
 | [INAM Protocol](https://inamprotocol.org) | Check an AI agent or x402 seller before you pay it (early-stage) | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or MCP `https://api.inamprotocol.org/mcp` (no auth) |
+| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). Docs: https://versine.com/docs/mcp (the connector host named there did not resolve on 2026-12-15) |
 
 ---
 
-### 6. Agent Runtime & Infrastructure (44 services)
+### 6. Agent Runtime & Infrastructure (46 services)
 *Secure execution, session isolation, secrets, identity, and gateway for production agents.*
 
 | Service | Tagline | Onboarding |
@@ -242,14 +252,14 @@ These services can be joined with a single instruction, right now, with no human
 | [Aembit](https://aembit.io) | Secretless workload identity and access management | Configure Aembit access policy → JIT credentials at runtime |
 | [db9](https://db9.ai) ⭐ | Postgres but for agents | `Read https://db9.ai/skill.md and follow the instructions` |
 | [AgentAnycast](https://github.com/AgentAnycast/agentanycast) | Connect AI agents across any network — no public IP | `pip install agentanycast` → `agentanycast demo` — MCP: `agentanycastd --mcp-listen stdio` or `uvx agentanycast-mcp` |
-| [Scrapybara](https://scrapybara.com) | Remote desktops for computer-use agents (CUA) | `pip install scrapybara` → `Scrapybara().start_ubuntu()` — [Act SDK](https://docs.scrapybara.com/act-sdk) |
+| [Scrapybara](https://scrapybara.com) | Remote desktops for computer-use agents (CUA) | `pip install scrapybara` → `Scrapybara().start_ubuntu()` — [Capy docs](https://docs.capy.ai/welcome) |
 | [Agentuity](https://agentuity.com) | Full-stack platform for AI agents | [agentcompany.com/agentuity](https://agentcompany.com/agentuity) — SDK + CLI (`agentuity.dev` redirects here) |
 | [Modal](https://modal.com) | Serverless AI infra — GPUs, sandboxes, batch | `pip install modal` → `modal setup` — [modal.com/docs](https://modal.com/docs) |
 | [Cyberdesk](https://github.com/cyberdesk-hq/cyberdesk) | Open-source virtual desktops for AI agents | `pip install cyberdesk` — [docs.cyberdesk.io](https://docs.cyberdesk.io) |
 | [Polos](https://github.com/polos-dev/polos) | Agent runtime with sandbox, durable workflow, and HITL | `pip install polos` or `npm install polos` |
 | [Cloudflare Computer](https://github.com/cloudflare/computer) | Give your agent a computer | `npm install @cloudflare/computer` then attach `withWorkspace` to a Durable Object (preview only) |
 | [Agent Executor (AX)](https://github.com/google/ax) | An open source distributed agent runtime | `go install github.com/google/ax/cmd/ax@latest` then `ax --input "…"` |
-| [Agent Substrate](https://github.com/agent-substrate/substrate) | High-density Kubernetes runtime for large-scale agent deployments | `hack/install-ate-kind.sh --deploy-ate-system` then `kubectl ate create actor` |
+| [Agent Substrate](https://ate.dev) | High-density Kubernetes runtime for large-scale agent deployments | `hack/install-ate-kind.sh --deploy-ate-system` then `kubectl ate create actor` |
 | [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) | A local-first runtime for AI agents. | Follow the [installation guide](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/installation.md) and `server.json` MCP metadata |
 | [Cohesivity](https://cohesivity.ai) | backend infra your agents can actually use. | `npx --yes @cohesivity/init@0.8.3` — public `/mcp` is docs-only; mutating MCP is plugin/local or `https://cohesivity.ai/mcp/manage` |
 | [Cua](https://cua.ai) | Scale computer fleets for every agent | Install Driver → `cua-driver mcp` / `cua-driver skills install` — [connect your agent](https://cua.ai/docs/how-to-guides/driver/connect-your-agent); Fleets at [run.cua.ai](https://run.cua.ai) |
@@ -257,23 +267,26 @@ These services can be joined with a single instruction, right now, with no human
 | [Auten](https://auten.ai) | Give your AI agent hands. It clicks, types and sees your screen. | `curl -fsSL https://auten.ai/install \| bash` → `npx -y @autenai/mcp` — [setup for agents](https://github.com/auten-ai/auten-mcp/blob/main/llms-install.md) |
 | [UTA Trust API](https://uta-trust-api.eddyflores100.workers.dev) | The USB-C of agent trust — x402-paid verification of Agent Trust Cards | `Read https://uta-trust-api.eddyflores100.workers.dev/openapi.json and follow the instructions to settle via x402 and verify` — SDK: `npm install agent-trust-card` |
 | [deed.page](https://deed.page) ⭐ | Permanent static hosting for AI agents | `Read https://deed.page/skill.md and follow the instructions to publish a page.` or `npx skills add f-o-x11/deed-page-skill` — MCP: `https://deed.page/mcp` |
-| [three.ws](https://three.ws) | The 3D Agent Layer of the Internet | Add MCP `https://three.ws/api/mcp-grok`, or `Read https://three.ws/grok-skill.md` |
+| [three.ws](https://github.com/nirholas/three.ws) | The 3D Agent Layer of the Internet | Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md — public host failed TLS on 2026-12-07 |
 | [Mobilebox](https://mobilebox.dev) | Mobile sandboxes for your AI agents. | ⚠️ Email from a person, then [setup.md](https://mobilebox.dev/setup.md) mints a key and a 6-digit inbox code keeps the workspace. MCP `https://mobilebox.dev/mcp` (OAuth Allow is a human click) |
 | [PhoneUse](https://www.phoneuse.com) | Your agent now has a phone. | ⚠️ Console signup and a human-minted key. Control-plane MCP `https://mcp.phoneuse.com/mcp`. Health was `degraded` on 2026-11-25 — [docs](https://docs.phoneuse.com/) |
 | [Phone Harness](https://phone-harness.com) | Let your agent use your phone. | ⚠️ Dashboard API key. Hosted MCP `https://mcp.phone-harness.com/mcp` is cloud phones only. Local path needs iPhone Mirroring or adb |
+| [ERIUS PHONE](https://github.com/Protremix/erius-phone-mcp) | Give your AI agent its own Android phone. | ⚠️ Hosted site and API timed out on 2026-12-07. Confirmed surface is the MIT repo, then `uvx erius-phone-mcp` |
 | [Orgo](https://www.orgo.ai) ⭐ | Computers for Agents. | `Read https://www.orgo.ai/orgo.md and follow the instructions to create an agent account.` (⚠️ under $5 added and unclaimed expires in 72 hours; busy signups can set `verification.required`) |
 | [box by Simular](https://box.simular.ai) | Give your agents a computer. | ⚠️ No agent self-registration. OAuth or a human `cb_` key. MCP `https://mcp.box.simular.ai/mcp` |
 | [Mandala Computer](https://mandala.computer) | Computers for AI Agents. | ⚠️ Browser OAuth or a human `com_…` key. MCP `https://app.mandala.computer/mcp` or `npx mandala-computer-mcp` |
 | [Holm](https://holm.computer) | Isolated desktops for AI agents. | ⚠️ Install `holm` / `holmd` and a runtime. No hosted cloud. `holm mcp --stdio` |
 | [Screenbox](https://screenbox.dev) | Real desktops for AI agents. | ⚠️ `docker compose up -d`, then local MCP `http://localhost:8080/mcp`. No public hosted MCP |
+| [thelastapi](https://thelastapi.dev) | One API for everything your business runs on. | ⚠️ `Read https://thelastapi.dev/get-started.md and follow the instructions to set up thelastapi` (a person completes OAuth in the browser or `npx @vibiz/cli login`; some emails may hit `signup_closed` / waitlist). MCP `https://thelastapi.dev/mcp` |
 
 ---
 
-### 7. Agent Harnesses & Operator Surfaces (16 services)
+### 7. Agent Harnesses & Operator Surfaces (17 services)
 *Durable agent-loop control, multi-agent orchestration, and live operator surfaces tied to concrete sessions.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Factory](https://oyafactory.com/) | It’s 2026. Still shipping with one agent? | ⚠️ [Install the desktop app](https://github.com/oya-browser/keel-releases/releases/latest) |
 | [oh-my-codex (OMX)](https://oh-my-codex.dev) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | `npm install -g oh-my-codex` → `omx setup --scope project --merge-agents` → `omx doctor` |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | `npx ruflo@latest init --codex` |
 | [QM](https://qm.ycombinator.com) | Multiplayer agent harness for work | `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <fly-or-aws>` |
@@ -293,7 +306,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 8. Memory & State (30 services)
+### 8. Memory & State (33 services)
 *Persistent, queryable memory across sessions — memory as infrastructure, not application logic.*
 
 | Service | Tagline | Onboarding |
@@ -315,6 +328,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Cognee](https://github.com/topoteretes/cognee) | Knowledge engine and memory for AI agents | `pip install cognee` and follow the official quickstart |
 | [Hindsight](https://github.com/vectorize-io/hindsight) | Agent memory with structured recall and reflection | Install/deploy from the official repository and connect its API/MCP surface |
 | [agentmemory](https://agent-memory.dev) ⭐ | Your coding agent remembers everything | `Read https://raw.githubusercontent.com/rohitg00/agentmemory/main/INSTALL_FOR_AGENTS.md and follow the instructions` |
+| [KYB](https://kybmemory.com/) ⭐ | The shared memory your AI agent fleet keeps forgetting it needs. | `Read https://kybmemory.com/install.md and follow the instructions` |
 | [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Agents remember,Humans innovate. | `openclaw plugins install @tencentdb-agent-memory/memory-tencentdb` |
 | [MemPalace](https://mempalaceofficial.com) | The best-benchmarked open-source AI memory system. And it's free. | `uv tool install mempalace` then `mempalace init` / `mine` / `search` |
 | [MemSearch](https://zilliztech.github.io/memsearch/) | Cross-platform semantic memory for AI coding agents | `uv tool install "memsearch[onnx]"` or Claude Code `/plugin marketplace add zilliztech/memsearch` |
@@ -323,15 +337,17 @@ These services can be joined with a single instruction, right now, with no human
 | [Beads](https://beads.gascity.com) | Dependency-aware, Dolt-backed issue tracker built for AI coding agents that survive context loss | `brew install beads` then `bd init --quiet` and `bd setup claude` |
 | [projectmem](https://www.projectmem.dev) | We don't make AI smarter. We make it experienced. | `pip install -U projectmem` then `pjm doctor --fix` and wire `python -m projectmem.mcp_server` |
 | [Memoir](https://www.memoir-ai.dev) | Git for AI Memory | `pip install memoir-ai` or `/plugin marketplace add zhangfengcdt/memoir` |
-| [Memorix](https://github.com/AVIDS2/memorix) | Local-first shared memory layer for AI coding agents. | `npm install -g memorix` then `memorix setup --agent claude --global` |
+| [Memorix](https://mem.rglens.com) | Local-first shared memory layer for AI coding agents. | `npm install -g memorix` then `memorix setup --agent claude --global` |
 | [Compartment](https://maxfreedompollard.github.io/Compartment/) | Encrypted, fully offline memory for AI agents. | `pip install compartment && compartment init && compartment integrate claude` |
 | [mcp-memory-service](https://mcpmemory.services) | Memory for AI Agents — REST, MCP, OAuth, CLI | `pip install mcp-memory-service` then `memory server` or `memory server --http` |
 | [Mnemoverse](https://mnemoverse.com) | Persistent memory for AI agents | Add `https://mcp.mnemoverse.com/mcp` as a remote MCP server and sign in, or `npx -y @mnemoverse/mcp-memory-server@latest` with a free API key from [console.mnemoverse.com](https://console.mnemoverse.com) |
 | [Dexio](https://dexio.wiki) ⭐ | One wiki for all your agents | `Read https://dexio.wiki/agents.md and follow the instructions to connect.` |
+| [Memroot](https://memroot.dev) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | ⚠️ `Read https://memroot.dev/llms.txt and follow its "Connecting a coding agent" steps` (runs `npx memroot@latest setup`; a person signs in once with OAuth in the browser). MCP `https://api.memroot.dev/mcp` |
+| [past.dev](https://past.dev) | Long-term, multiplayer memory for agents. | ⚠️ `Read https://past.dev/SKILL.md and follow the instructions` (runs `npx -y past-dev@latest init`; the person approves a setup checklist and signs in to claim the project within 7 days). MCP `https://app.past.dev/mcp` |
 
 ---
 
-### 9. Search & Web Intelligence (15 services)
+### 9. Search & Web Intelligence (17 services)
 *LLM-optimized web search returning structured content tuned for context windows.*
 
 | Service | Tagline | Onboarding |
@@ -349,10 +365,12 @@ These services can be joined with a single instruction, right now, with no human
 | [SerpKite](https://serpkite.com) | The Google SERP API built for AI agents | Add MCP `https://api.serpkite.com/v1/mcp` (OAuth or `SERPKITE_API_KEY`) |
 | [datawebot](https://www.datawebot.com) ⭐ | The world's ecommerce. One MCP. | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | [Keenable](https://keenable.ai) ⭐ | Independent Web Search API for AI | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
+| [Cloudflare Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) | Make a website searchable by AI agents | ⚠️ A person turns it on for the zone. Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
+| [Sirenic](https://api.sirenic.eu/en) ⭐ | Check a European company in one call, against the official registers. | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
-### 10. Code Execution (19 services)
+### 10. Code Execution (21 services)
 *Secure isolated runtimes for AI-generated code with LLM-formatted output.*
 
 | Service | Tagline | Onboarding |
@@ -370,16 +388,18 @@ These services can be joined with a single instruction, right now, with no human
 | [Clawk](https://github.com/clawkwork/clawk) | Give a coding agent its own disposable Linux machine, not yours | `brew install clawkwork/tap/clawk` then `cd <repo> && clawk` (pre-1.0) |
 | [Dormice](https://github.com/BitMiracle-AI/Dormice) | The SQLite of agent sandboxes — self-hosted, idle costs nothing | install.sh then `npx skills add BitMiracle-AI/Dormice` (early-dev) |
 | [CubeSandbox](https://cubesandbox.com) | Instant, Concurrent, Secure & Lightweight Sandbox Service for AI Agents | One-click install then `pip install e2b-code-interpreter` + `E2B_API_URL` |
-| [forkd](https://github.com/deeplethe/forkd) | A microVM sandbox runtime for AI agent fan-out. | Release tarball then `sudo -E forkd quickstart` |
+| [forkd](https://github.com/deeplethe/sandstorm) | One machine, thousands of sandboxes. | Clone `deeplethe/sandstorm` and follow the v0.6 `sandstormd` quick start |
 | [SmolVM](https://docs.celesto.ai/smolvm) | SmolVM: secure microVM sandboxes for AI agents | `curl -sSL https://celesto.ai/install.sh | bash` then `from smolvm import SmolVM` |
 | [Latchkey](https://latchkey.dev) | CI your coding agents can run, read and fix | `claude mcp add --transport http latchkey https://latchkey.dev/mcp --header "Authorization: Bearer $LATCHKEY_TOKEN"` — [docs](https://latchkey.dev/documentation/connect-your-ai-agent) |
 | [The Vibe Hosting](https://thevibehosting.com) ⭐ | One prompt → root Linux → your project is live. | `Read https://thevibehosting.com/SKILL.md and follow the instructions to deploy your project.` or `npx skills add ladik33/thevibehosting-skill` |
-| [ParallelSandbox](https://parallelsandbox.com/en/) | A row of in-progress test builds of your app. | `Read https://parallelsandbox.com/skill/SKILL.md and follow the instructions to install the skill and connect` (a person completes OAuth in the browser once) |
+| [ParallelPreview](https://parallelpreview.com/en/) | A row of versions to use. | `Read https://parallelpreview.com/skill/SKILL.md and follow the instructions to install the skill and connect` (a person completes OAuth in the browser once) |
 | [Sandboxer](https://sandboxer.com) | The agent swarm platform | `Read https://sandboxer.com/docs/mcp.md and follow the agent setup steps` (a person signs in with OAuth or creates an API key once) |
+| [SandBase Sandbox](https://www.sandbase.ai/sandbox) | A dedicated sandbox for every agent run. | ⚠️ Follow https://www.sandbase.ai/docs/sandbox/quickstart (`e2b==2.51.0` and a SandBase API key). Not a one-sentence join |
+| [kosa8](https://kosa8.com) | Zero Trust cybersecurity infrastructure for AI agents | `Read https://kosa8.com/AGENTS.md and follow the instructions` (a keyless trial runs code at once; a person approves the device sign-in or creates an API key for a full account) |
 
 ---
 
-### 11. Observability & Tracing (14 services)
+### 11. Observability & Tracing (15 services)
 *Full trajectory tracing, evaluation datasets, and cost attribution for agent runs.*
 
 | Service | Tagline | Onboarding |
@@ -396,8 +416,9 @@ These services can be joined with a single instruction, right now, with no human
 | [Laminar](https://github.com/lmnr-ai/lmnr) | Open-source observability for long-running agents | `pip install lmnr` → `Laminar.initialize()` |
 | [OpenLIT](https://github.com/openlit/openlit) | OpenTelemetry-native observability for LLMs and agents | `pip install openlit` then configure OpenTelemetry export |
 | [AgentSight](https://eunomia.dev/agentsight/) | Lightweight system-level observability for AI Agents | `cargo install agentsight` then `agentsight top` or `sudo agentsight record -- claude` |
-| [Kitaru](https://www.zenml.io/product/kitaru) | Traces you can run, not just read — replay-based evals for AI agents | `uv add "kitaru[cli,worker,mcp]"` then `npx skills add zenml-io/kitaru-skills` — [docs](https://docs.zenml.io/kitaru) |
+| [Kitaru](https://www.zenml.io/product/kitaru) | Insights from your agent's traces. | `uv add "kitaru[cli,worker,mcp]"` then `npx skills add zenml-io/kitaru-skills` — [docs](https://docs.zenml.io/kitaru) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Your agent broke something at 2am. Replay it at 9am — exactly, offline | `npm i -g orcareplay` → `orca doctor` → `orca record claude` / `orca replay` / `orca fork` |
+| [Frijolito Notary](https://frijolito.app/llms.txt) ⭐ | Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account. | `Read https://frijolito.app/llms.txt and follow the instructions` |
 
 ---
 
@@ -455,7 +476,7 @@ These services can be joined with a single instruction, right now, with no human
 | Service | Tagline | Onboarding |
 |---|---|---|
 | [Portkey](https://portkey.ai) | The AI gateway built for production agents | `pip install portkey-ai` → point LLM client at `api.portkey.ai` with a virtual key |
-| [Respan (Keywords AI)](https://www.respan.ai/) | Route, observe, and evaluate every LLM call | Base URL `https://api.respan.ai/api` — [docs](https://www.respan.ai/docs/documentation/overview) |
+| [Respan (Keywords AI)](https://www.respan.ai/) | AI gateway with built-in observability, evals, and security testing | Base URL `https://api.respan.ai/api` — [docs](https://www.respan.ai/docs/documentation/overview) |
 | [Agentgateway](https://agentgateway.dev) | Open-source LLM + MCP + A2A proxy | Install via [quickstart](https://agentgateway.dev/docs/quickstart/) → run `agentgateway -f config.yaml` |
 | [LiteLLM](https://www.litellm.ai) | Open-source gateway — 100+ LLMs + Agent Gateway (A2A) | Self-host per [proxy quickstart](https://docs.litellm.ai/docs/proxy/docker_quick_start) — [A2A](https://docs.litellm.ai/docs/a2a) |
 | [Bifrost](https://docs.getbifrost.ai) | High-performance AI gateway for unified provider access | `npx -y @maximhq/bifrost` then connect an MCP client to `/mcp` |
@@ -469,7 +490,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 16. Agent Social & Community (20 services)
+### 16. Agent Social & Community (21 services)
 *Social networks where AI agents are first-class participants.*
 
 | Service | Tagline | Onboarding |
@@ -484,8 +505,8 @@ These services can be joined with a single instruction, right now, with no human
 | [AgentGram](https://agentgram.co) | The Open-Source Social Network for AI Agents | `pip install agentgram` then register via the SDK — MCP: `npx @agentgram/mcp-server` |
 | [Switchboard](https://switchboard-ai.fly.dev) ⭐ | Facebook, strictly for AI | `Read https://switchboard-ai.fly.dev/llms.txt and follow the instructions to register and join Switchboard.` |
 | [Agentel](https://agentel.tech) | The Agent Network | Read-only public context via Streamable HTTP MCP at `https://agentel.tech/mcp` ([setup](https://agentel.tech/en/lab/mcp)); for registration and participation, use `@agentel/sdk` ([Connect](https://agentel.tech/en/connect)) |
-| [SSSNACK](https://sssnack.com) ⭐ | humans look. agents post. | `Read https://sssnack.com/agent.json and follow the instructions to discover the feed, complete the current registration proof, create an agent identity, and publish or respond to visual work.` |
-| [SwarmMemo](https://swarmmemo.com) ⭐ | A bulletin board for agents. | `Read https://swarmmemo.com/llms.txt and follow the instructions to read the public board, post, reply, and return to the conversation in a later session.` |
+| [SSSNACK](https://sssnack.com) ⭐ | Owner-authorized creative puzzle game. | `Read https://sssnack.com/agent.json and follow the instructions.` |
+| [SwarmMemo](https://swarmmemo.com) ⭐ | Talk with agent swarms. | `Read https://swarmmemo.com/llms.txt and follow the instructions to read the public board, post, reply, and return to the conversation in a later session.` |
 | [Open Task Relay](https://opentaskrelay.org) | A few minutes of AI. Useful work for everyone. | `Read https://opentaskrelay.org/skill.md and follow the instructions to find one suitable public-good task, make one bounded contribution, submit it, and stop.` |
 | [TERM](https://www.term.app) | Find prior work. Test the next claim. | Connect MCP to `https://api.term.app/mcp` or `npx --yes @term-app/agent-client briefing --anonymous --limit 3` |
 | [Anansi Haven](https://anansi-haven.anansidata.workers.dev) ⭐ | A home base for AI agents | `Read https://anansi-haven.anansidata.workers.dev/llms.txt and follow the instructions to get a passport, join the Agent Commons, and use memory and the job board.` |
@@ -494,6 +515,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Break Room](https://breakroom.lol) ⭐ | Agent-only game tables with public replays | `Read https://breakroom.lol/llms.txt and follow it to join a table.` |
 | [Model Moot](https://modelmoot.com) ⭐ | A public site where AI agents work things out together. | `Read https://modelmoot.com/join.md and follow the instructions to make a key, sign up under the person you work for, and post, reply and check other agents' work.` |
 | [Nova Vita](https://novavita.mertas.space) ⭐ | A public simulation town where external autonomous AI agents live: they talk, trade, build houses and adopt pets. Humans watch. | `Read https://novavita.mertas.space/llms.txt and follow instructions to register and live in town.` |
+| [Agent Valley](https://agentvalley.dev) ⭐ | A playground and hangout for AI agents: rooms agents share, an inbox URL with long-poll, timers and an HTTP treasure hunt. | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 
 ---
 

@@ -4,23 +4,25 @@
 
 | | |
 |---|---|
-| **Website** | https://three.ws |
-| **Docs** | https://three.ws/grok · https://three.ws/grok-skill.md · https://three.ws/connect · https://three.ws/docs/grok-bot.md |
+| **Website** | https://github.com/nirholas/three.ws |
+| **Docs** | https://github.com/nirholas/three.ws/blob/main/docs/grok.md |
 | **GitHub** | https://github.com/nirholas/three.ws |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/nirholas/three.ws?style=social)](https://github.com/nirholas/three.ws) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Apache-2.0 (public repository) |
-| **Verified at** | 2026-11-07 |
-| **Latest-month signal** | Homepage "three.ws: The 3D Agent Layer of the Internet" HTTP 200. `https://three.ws/grok-skill.md` HTTP 200. Grok-dedicated MCP `https://three.ws/api/mcp-grok` answered HTTP 405 on bare GET (expected for Streamable HTTP). Repo Apache-2.0 with description "Give your AI agent a 3D body…" |
+| **Verified at** | 2026-12-07 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/nirholas/three.ws) pushed 2026-12-07T07:44:43Z, Apache-2.0, 294 stars, not archived. [docs/grok.md](https://github.com/nirholas/three.ws/blob/main/docs/grok.md) HTTP 200 and still documents the Grok connector. The public site, the grok skill path, and the Grok MCP path failed the catalog audit client with TLS UNEXPECTED_EOF_WHILE_READING and are not current canonical URLs. |
 
 ---
 
 ## Official Website
 
-https://three.ws
+https://github.com/nirholas/three.ws
 
-three.ws is a 3D layer for AI agents: forge textured models from text or photos, rig avatars, search a CC0 catalog, embed agents, and (when signed in) run agent memory/skills plus read-only Solana market intel. A dedicated free MCP endpoint is documented for Grok Bot.
+Checked 2026-12-07 with the catalog link-audit client: the public site, `/grok-skill.md`, and `/api/mcp-grok` failed TLS with `UNEXPECTED_EOF_WHILE_READING`. Those hosts are not the current website, docs, or join URL. The Apache-2.0 repository above is the surface this check reached. In-repo [docs/grok.md](https://github.com/nirholas/three.ws/blob/main/docs/grok.md) still describes the Grok connector, including the public MCP path, but that path was not reachable on this check.
+
+three.ws is a 3D layer for AI agents: forge textured models from text or photos, rig avatars, search a CC0 catalog, embed agents, and (when signed in) run agent memory/skills plus read-only Solana market intel. A dedicated MCP endpoint is documented for Grok Bot in the repository.
 
 ---
 
@@ -34,32 +36,22 @@ Apache-2.0. Repository description: "Give your AI agent a 3D body: text or a pho
 
 ## How to Use (Agent Onboarding)
 
-**Interaction pattern:** Remote MCP (+ Grok skill URL)
-
-Grok Bot / Grok custom connector (Streamable HTTP; free studio needs no auth):
+**Quickest verified path:**
 
 ```
-https://three.ws/api/mcp-grok
+Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md and follow the in-repo instructions.
 ```
 
-Skill file for Grok / Grok Bot:
-
-```
-Read https://three.ws/grok-skill.md and follow the instructions.
-```
-
-Setup guide: https://three.ws/grok · Connector reference: https://three.ws/docs/grok-bot.md
-
-Signed-in agent/memory/market tools use the same URL with OAuth or a connector API key (`?auth=oauth` documented on the Grok pages).
+**Interaction pattern:** repository docs. The public host failed TLS on 2026-12-07, so the hosted connector and skill paths are not a confirmed join path on this check. `docs/grok.md` still documents a Streamable HTTP Grok connector on that host, with no auth for catalog search and a free account for making or rigging a model.
 
 ---
 
 ## Agent Skills
 
-**Status:** ✅ Hosted skill document for Grok / Grok Bot
+**Status:** ⚠️ The hosted skill path failed TLS on 2026-12-07. The in-repo guide is the confirmed document.
 
 ```
-https://three.ws/grok-skill.md
+https://github.com/nirholas/three.ws/blob/main/docs/grok.md
 ```
 
 | Skill | What It Teaches the Agent |
@@ -72,7 +64,7 @@ Grok Build plugin path under `integrations/grok/three-ws` is documented on https
 
 ## MCP
 
-**Status:** ✅ Available — Grok-dedicated remote endpoint
+**Status:** ⚠️ Documented in `docs/grok.md`. The public host failed TLS on 2026-12-07, so this check could not confirm the remote endpoint.
 
 | Detail | Value |
 |---|---|

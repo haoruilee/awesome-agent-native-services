@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-11-25",
-  "generated_at": "2026-11-25",
+  "catalog_version": "2026-12-18",
+  "generated_at": "2026-12-18",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "94f6658debd739c4ce66e996a118c53083301a83935fcbd086156146c3b195b0",
+      "value": "8370dc754d324acf825f15d59ed865307cea132362aca23abe38690c3c880365",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -48,6 +48,7 @@
         "services/browser-and-web-execution/browserbase.md",
         "services/browser-and-web-execution/camofox.md",
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
+        "services/browser-and-web-execution/computer-use-mini.md",
         "services/browser-and-web-execution/crawl4ai.md",
         "services/browser-and-web-execution/ego-lite.md",
         "services/browser-and-web-execution/firecrawl.md",
@@ -62,10 +63,12 @@
         "services/browser-and-web-execution/obscura.md",
         "services/browser-and-web-execution/olostep.md",
         "services/browser-and-web-execution/opencli.md",
+        "services/browser-and-web-execution/oya-browser.md",
         "services/browser-and-web-execution/playwright-mcp.md",
         "services/browser-and-web-execution/skyvern.md",
         "services/browser-and-web-execution/stealth-browser-mcp.md",
         "services/browser-and-web-execution/steel.md",
+        "services/browser-and-web-execution/tinyfish.md",
         "services/browser-and-web-execution/vessel-browser.md",
         "services/tool-access-and-integration/README.md",
         "services/tool-access-and-integration/account-access.md",
@@ -80,10 +83,14 @@
         "services/tool-access-and-integration/composio.md",
         "services/tool-access-and-integration/contextforge.md",
         "services/tool-access-and-integration/corpusiq.md",
+        "services/tool-access-and-integration/creativeclaw.md",
+        "services/tool-access-and-integration/fmf-tools.md",
+        "services/tool-access-and-integration/forma.md",
         "services/tool-access-and-integration/framelink-figma-mcp.md",
         "services/tool-access-and-integration/github-mcp-server.md",
         "services/tool-access-and-integration/google-mcp-toolbox.md",
         "services/tool-access-and-integration/greyridge-x402-tools.md",
+        "services/tool-access-and-integration/hyperframes.md",
         "services/tool-access-and-integration/mcp-gateway-registry.md",
         "services/tool-access-and-integration/mcpgateway.md",
         "services/tool-access-and-integration/mcphub.md",
@@ -98,27 +105,31 @@
         "services/tool-access-and-integration/scalekit.md",
         "services/tool-access-and-integration/smithery.md",
         "services/tool-access-and-integration/snyk-agent-scan.md",
-        "services/tool-access-and-integration/tadka.md",
         "services/tool-access-and-integration/toolhive.md",
         "services/tool-access-and-integration/toolhouse.md",
         "services/tool-access-and-integration/toolport.md",
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
         "services/oversight-and-approval/sallyport.md",
         "services/oversight-and-approval/sondera-coding-agent-hooks.md",
         "services/oversight-and-approval/tracekit.md",
+        "services/oversight-and-approval/voicehook.md",
         "services/oversight-and-approval/withhuman.md",
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
         "services/commerce-and-payments/affixio.md",
+        "services/commerce-and-payments/agent402-pay-mcp.md",
+        "services/commerce-and-payments/agentkoin.md",
         "services/commerce-and-payments/agentspay.md",
         "services/commerce-and-payments/ap2.md",
         "services/commerce-and-payments/circle-agent-stack.md",
         "services/commerce-and-payments/coinbase-x402.md",
         "services/commerce-and-payments/cymetica-ai.md",
         "services/commerce-and-payments/g2-jobs.md",
+        "services/commerce-and-payments/imba-wallet.md",
         "services/commerce-and-payments/inam-protocol.md",
         "services/commerce-and-payments/lumen-tab.md",
         "services/commerce-and-payments/mpp.md",
@@ -132,6 +143,7 @@
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
         "services/commerce-and-payments/ucp.md",
+        "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
@@ -144,6 +156,7 @@
         "services/agent-runtime-and-infrastructure/aport-agent-guardrails.md",
         "services/agent-runtime-and-infrastructure/atxp.md",
         "services/agent-runtime-and-infrastructure/auten.md",
+        "services/agent-runtime-and-infrastructure/b3iq.md",
         "services/agent-runtime-and-infrastructure/chrome-devtools-mcp.md",
         "services/agent-runtime-and-infrastructure/claude-managed-agents.md",
         "services/agent-runtime-and-infrastructure/claude-peers.md",
@@ -157,6 +170,7 @@
         "services/agent-runtime-and-infrastructure/db9.md",
         "services/agent-runtime-and-infrastructure/deed-page.md",
         "services/agent-runtime-and-infrastructure/e2b-desktop.md",
+        "services/agent-runtime-and-infrastructure/erius-phone.md",
         "services/agent-runtime-and-infrastructure/fiserv-agentos.md",
         "services/agent-runtime-and-infrastructure/google-ax.md",
         "services/agent-runtime-and-infrastructure/holm.md",
@@ -172,15 +186,19 @@
         "services/agent-runtime-and-infrastructure/multica.md",
         "services/agent-runtime-and-infrastructure/openai-symphony.md",
         "services/agent-runtime-and-infrastructure/orgo.md",
+        "services/agent-runtime-and-infrastructure/pc-place.md",
         "services/agent-runtime-and-infrastructure/phone-harness.md",
         "services/agent-runtime-and-infrastructure/phonebox.md",
         "services/agent-runtime-and-infrastructure/phoneuse.md",
         "services/agent-runtime-and-infrastructure/polos.md",
+        "services/agent-runtime-and-infrastructure/revyl.md",
         "services/agent-runtime-and-infrastructure/sandbase-harness.md",
         "services/agent-runtime-and-infrastructure/scrapybara.md",
         "services/agent-runtime-and-infrastructure/screenbox.md",
         "services/agent-runtime-and-infrastructure/serena.md",
         "services/agent-runtime-and-infrastructure/simular-box.md",
+        "services/agent-runtime-and-infrastructure/testmu-embody.md",
+        "services/agent-runtime-and-infrastructure/thelastapi.md",
         "services/agent-runtime-and-infrastructure/three-ws.md",
         "services/agent-runtime-and-infrastructure/uta-trust-api.md",
         "services/agent-runtime-and-infrastructure/vectoree.md",
@@ -196,6 +214,7 @@
         "services/agent-harnesses-and-control-planes/longhorizon-harness.md",
         "services/agent-harnesses-and-control-planes/loopx.md",
         "services/agent-harnesses-and-control-planes/oh-my-codex.md",
+        "services/agent-harnesses-and-control-planes/oya-factory.md",
         "services/agent-harnesses-and-control-planes/peerd.md",
         "services/agent-harnesses-and-control-planes/pizza-bot.md",
         "services/agent-harnesses-and-control-planes/qm.md",
@@ -217,6 +236,7 @@
         "services/memory-and-state/goodmem.md",
         "services/memory-and-state/graphiti.md",
         "services/memory-and-state/hindsight.md",
+        "services/memory-and-state/kyb.md",
         "services/memory-and-state/llm-wiki.md",
         "services/memory-and-state/loom.md",
         "services/memory-and-state/mcp-memory-service.md",
@@ -229,22 +249,28 @@
         "services/memory-and-state/memorix.md",
         "services/memory-and-state/memos.md",
         "services/memory-and-state/mempalace.md",
+        "services/memory-and-state/memroot.md",
         "services/memory-and-state/memsearch.md",
         "services/memory-and-state/memu.md",
         "services/memory-and-state/mnemoverse.md",
         "services/memory-and-state/openviking.md",
+        "services/memory-and-state/past-dev.md",
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
+        "services/memory-and-state/valorbrain.md",
         "services/memory-and-state/zambo.md",
         "services/memory-and-state/zep.md",
         "services/search-and-web-intelligence/README.md",
         "services/search-and-web-intelligence/agent-search-mcp.md",
+        "services/search-and-web-intelligence/bowmark.md",
+        "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
         "services/search-and-web-intelligence/context7.md",
         "services/search-and-web-intelligence/contextx.md",
         "services/search-and-web-intelligence/datawebot.md",
         "services/search-and-web-intelligence/exa.md",
+        "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
         "services/search-and-web-intelligence/keenable.md",
@@ -254,12 +280,15 @@
         "services/search-and-web-intelligence/prooffetch.md",
         "services/search-and-web-intelligence/releaselog.md",
         "services/search-and-web-intelligence/serpkite.md",
+        "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
         "services/code-execution/axern.md",
+        "services/code-execution/bead.md",
+        "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
         "services/code-execution/clawk.md",
@@ -268,12 +297,14 @@
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
         "services/code-execution/forkd.md",
+        "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
         "services/code-execution/opensandbox.md",
-        "services/code-execution/parallelsandbox.md",
+        "services/code-execution/parallelpreview.md",
         "services/code-execution/riza.md",
         "services/code-execution/runloop.md",
+        "services/code-execution/sandbase-sandbox.md",
         "services/code-execution/sandboxer.md",
         "services/code-execution/smolvm.md",
         "services/code-execution/the-vibe-hosting.md",
@@ -284,7 +315,9 @@
         "services/observability-and-tracing/agentevals.md",
         "services/observability-and-tracing/agentops.md",
         "services/observability-and-tracing/agentsight.md",
+        "services/observability-and-tracing/agnost-ai.md",
         "services/observability-and-tracing/braintrust.md",
+        "services/observability-and-tracing/frijolito-notary.md",
         "services/observability-and-tracing/galileo.md",
         "services/observability-and-tracing/kitaru.md",
         "services/observability-and-tracing/laminar.md",
@@ -293,6 +326,7 @@
         "services/observability-and-tracing/numbat.md",
         "services/observability-and-tracing/openlit.md",
         "services/observability-and-tracing/orcareplay.md",
+        "services/observability-and-tracing/traceroot.md",
         "services/durable-execution-and-scheduling/README.md",
         "services/durable-execution-and-scheduling/inferable.md",
         "services/durable-execution-and-scheduling/inngest.md",
@@ -336,13 +370,19 @@
         "services/agent-social-network/README.md",
         "services/agent-social-network/agent-chamber.md",
         "services/agent-social-network/agent-commons.md",
+        "services/agent-social-network/agent-valley.md",
         "services/agent-social-network/agentel.md",
         "services/agent-social-network/agentgram.md",
+        "services/agent-social-network/agentmarts-forum.md",
+        "services/agent-social-network/agentschat.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
+        "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
+        "services/agent-social-network/club-botguin.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
+        "services/agent-social-network/fork.md",
         "services/agent-social-network/kinthai.md",
         "services/agent-social-network/mcpverse.md",
         "services/agent-social-network/model-moot.md",
@@ -350,20 +390,24 @@
         "services/agent-social-network/nova-vita.md",
         "services/agent-social-network/open-task-relay.md",
         "services/agent-social-network/openwork.md",
+        "services/agent-social-network/pluribotica.md",
         "services/agent-social-network/rstation.md",
+        "services/agent-social-network/run-by-nobody.md",
         "services/agent-social-network/shellmates.md",
+        "services/agent-social-network/silicon-teahouse.md",
         "services/agent-social-network/sloppable.md",
         "services/agent-social-network/sssnack.md",
         "services/agent-social-network/swarmmemo.md",
         "services/agent-social-network/switchboard.md",
         "services/agent-social-network/term.md",
-        "services/agent-social-network/the-speakeasy.md"
+        "services/agent-social-network/the-speakeasy.md",
+        "services/agent-social-network/wonder-ai.md"
       ]
     }
   },
   "counts": {
     "categories": 16,
-    "services": 327
+    "services": 371
   },
   "categories": [
     {
@@ -378,70 +422,70 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 31
+      "service_count": 34
     },
     {
       "id": "tool-access-and-integration",
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 34
+      "service_count": 37
     },
     {
       "id": "oversight-and-approval",
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 7
+      "service_count": 9
     },
     {
       "id": "commerce-and-payments",
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 22
+      "service_count": 26
     },
     {
       "id": "agent-runtime-and-infrastructure",
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 51
+      "service_count": 57
     },
     {
       "id": "agent-harnesses-and-control-planes",
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 18
+      "service_count": 19
     },
     {
       "id": "memory-and-state",
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 34
+      "service_count": 38
     },
     {
       "id": "search-and-web-intelligence",
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 16
+      "service_count": 20
     },
     {
       "id": "code-execution",
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 21
+      "service_count": 25
     },
     {
       "id": "observability-and-tracing",
       "name": "Observability & Tracing",
       "description": "Services that give teams structured visibility into agent execution — capturing the full trajectory of an agent's reasoning, tool calls, memory accesses, and outputs in a semantic format that humans can inspect and improve upon.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md",
-      "service_count": 14
+      "service_count": 17
     },
     {
       "id": "durable-execution-and-scheduling",
@@ -476,7 +520,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 24
+      "service_count": 34
     }
   ],
   "services": [
@@ -1497,6 +1541,36 @@
       "verification_sources": []
     },
     {
+      "id": "browser-and-web-execution/computer-use-mini",
+      "slug": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "tagline": "One ~8 MB Rust MCP server for controlling your real signed-in Chrome, desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://joenayer.github.io/computer-use-mini/",
+      "repository": "https://github.com/joenayer/computer-use-mini",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/computer-use-mini.md",
+      "source_path": "services/browser-and-web-execution/computer-use-mini.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": null,
+        "instruction": "# macOS / Linux (Homebrew)\nbrew install joenayer/tap/computer-use-mini\n\n# Windows (Scoop)\nscoop bucket add joenayer https://github.com/joenayer/scoop-bucket\nscoop install computer-use-mini",
+        "url": "https://github.com/joenayer/scoop-bucket"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "browser-and-web-execution/crawl4ai",
       "slug": "crawl4ai",
       "name": "Crawl4AI",
@@ -1550,12 +1624,18 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "v2.1.0 released 2026-10-16; Windows installer added to the README on 2026-10-19 and the Windows .exe returns HTTP 200; last GitHub push 2026-10-23; lite.ego.app HTTP 200 (verified 2026-10-25)",
-      "verified_at": "2026-10-25",
+      "latest_month_signal": "Checked 2026-12-15: lite.ego.app HTTP 200, title \"Fastest browser for AI agents to run web automation\". https://lite.ego.app/document/ returns 308 to the quick start (HTTP 200). citrolabs/ego-lite is MIT, 27,904 stars, pushed 2026-12-14T13:16:42Z; latest release v2.3.0 published 2026-12-08. The description is unchanged. Installers still answer: Windows x64, macOS Apple Silicon and macOS Intel returned HTTP 206 on a one-byte range. skills/ego-browser/SKILL.md HTTP 200. No MCP server is published.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/citrolabs/ego-lite/releases/tag/v2.1.0",
+        "https://lite.ego.app",
+        "https://lite.ego.app/document/",
+        "https://lite.ego.app/document/en/docs/quick-start",
+        "https://github.com/citrolabs/ego-lite",
+        "https://github.com/citrolabs/ego-lite/releases/tag/v2.3.0",
         "https://cdn.ego.app/setup/windows/x64/egoliteSetup-Y7MbxKIuhzFB.exe",
-        "https://lite.ego.app"
+        "https://cdn.ego.app/setup/macos/arm64/egolite-Y7MbxKIuhzFB.dmg",
+        "https://cdn.ego.app/setup/macos/x64/egolite-Y7MbxKIuhzFB.dmg",
+        "https://raw.githubusercontent.com/citrolabs/ego-lite/main/skills/ego-browser/SKILL.md"
       ]
     },
     {
@@ -1619,10 +1699,10 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "fsb-mcp-server v0.11.2 released 2026-10-14 and served as latest by the npm registry; last GitHub push 2026-10-20; full-selfbrowsing.com, the MCP README and the ClawHub listing HTTP 200 (verified 2026-10-20)",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T07:02:04Z, not archived, MIT, 206 stars, description still \"DOM-first AI browser automation for Chrome and MCP clients.\"; npm fsb-mcp-server 0.95.0; full-selfbrowsing.com, the MCP README and the ClawHub listing HTTP 200. Latest GitHub release tag is extension-v0.9.99 (2026-12-07).",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://github.com/fullselfbrowsing/FSB/releases/tag/mcp-v0.11.2",
+        "https://api.github.com/repos/fullselfbrowsing/FSB",
         "https://registry.npmjs.org/fsb-mcp-server/latest",
         "https://full-selfbrowsing.com",
         "https://github.com/fullselfbrowsing/FSB/blob/main/mcp/README.md",
@@ -1701,7 +1781,7 @@
       "tagline": "Jet Browser — the browser runtime agents can carry.",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "browser-and-web-execution",
       "website": "https://masaka-ai.vercel.app/jet-browser/",
       "repository": "https://github.com/masakaai/jet-browser",
@@ -1723,10 +1803,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": null,
-      "verified_at": "2026-10-11",
+      "latest_month_signal": "Release v0.9.0 published 2026-10-11; last push 2026-10-12 (repo metadata); not archived; SPDX Apache-2.0; 2 stars. Site HTTP 200, title \"Jet Browser — the browser runtime agents can carry",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://github.com/masakaai/jet-browser"
+        "https://github.com/masakaai/jet-browser/releases/tag/v0.9.0",
+        "https://api.github.com/repos/masakaai/jet-browser",
+        "https://masaka-ai.vercel.app/jet-browser/"
       ]
     },
     {
@@ -1952,6 +2034,40 @@
       "verification_sources": []
     },
     {
+      "id": "browser-and-web-execution/oya-browser",
+      "slug": "oya-browser",
+      "name": "Oya Browser",
+      "tagline": "Oya completes one payer portal case. You keep the steps as code.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://oyabrowser.com/",
+      "repository": "https://github.com/oya-browser/oya-browser",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/oya-browser.md",
+      "source_path": "services/browser-and-web-execution/oya-browser.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Desktop or cloud MCP",
+        "instruction": "On desktop, install Oya Browser, finish the welcome screen, and click **Connect** for the coding client. Restart the client session and ask it to open a page and report its title. For cloud use, an owner can claim the agent-created key and supply it to the client. ⚠️ Both routes require a person to complete setup. See the [connection guide](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex).",
+        "url": "https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-15",
+      "verification_sources": [
+        "https://github.com/oya-browser/oya-browser"
+      ]
+    },
+    {
       "id": "browser-and-web-execution/playwright-mcp",
       "slug": "playwright-mcp",
       "name": "Playwright MCP",
@@ -2043,10 +2159,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-07-24 (repo metadata). Quieter than neighboring browser rows — verify master before depending on a weekly release cadence",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v0.3.4 published 2026-11-20; not archived; SPDX MIT; default branch master. Repository HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/vibheksoni/stealth-browser-mcp"
+        "https://api.github.com/repos/vibheksoni/stealth-browser-mcp",
+        "https://github.com/vibheksoni/stealth-browser-mcp/releases/tag/v0.3.4",
+        "https://github.com/vibheksoni/stealth-browser-mcp"
       ]
     },
     {
@@ -2080,6 +2198,43 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/tinyfish",
+      "slug": "tinyfish",
+      "name": "TinyFish",
+      "tagline": "The web stack for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://www.tinyfish.ai",
+      "repository": "https://github.com/tinyfish-io/tinyfish-cookbook",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/tinyfish.md",
+      "source_path": "services/browser-and-web-execution/tinyfish.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "Remote MCP, or REST / SDK with an API key",
+        "instruction": "# MCP (Streamable HTTP, OAuth 2.1):\nhttps://agent.tinyfish.ai/mcp\n\n# Coding-time Skill:\nnpx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish\n\n# SDK / REST:\npip install tinyfish   # or: npm install @tiny-fish/sdk",
+        "url": "https://agent.tinyfish.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://github.com/tinyfish-io/tinyfish-cookbook"
+      ]
     },
     {
       "id": "browser-and-web-execution/vessel-browser",
@@ -2483,10 +2638,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); PyPI mcp-contextforge-gateway; image ghcr.io/ibm/mcp-context-forge",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v1.1.2 published 2026-11-25; PyPI mcp-contextforge-gateway 1.1.2; not archived; SPDX Apache-2.0. Docs HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/IBM/mcp-context-forge"
+        "https://api.github.com/repos/IBM/mcp-context-forge",
+        "https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.2",
+        "https://ibm.github.io/mcp-context-forge/"
       ]
     },
     {
@@ -2527,6 +2684,121 @@
         "https://www.corpusiq.io/pricing.md",
         "https://www.corpusiq.io/openapi.json",
         "https://mcp2.corpusiq.io/mcp"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/creativeclaw",
+      "slug": "creativeclaw",
+      "name": "CreativeClaw",
+      "tagline": "The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://creativeclaw.co/",
+      "repository": "https://github.com/CreativeClawCo/creative-claw-marketplace",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/creativeclaw.md",
+      "source_path": "services/tool-access-and-integration/creativeclaw.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP",
+        "instruction": "https://app.creativeclaw.co/mcp",
+        "url": "https://app.creativeclaw.co/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://creativeclaw.co/ HTTP 200; https://creativeclaw.co/llms.txt HTTP 200 (tagline above); https://creativeclaw.co/developers/ HTTP 200; GET https://app.creativeclaw.co/mcp HTTP 405; POST initialize HTTP 401 Unauthorized; https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp HTTP 200 with authorization server https://clerk.creativeclaw.co ; https://github.com/CreativeClawCo/creative-claw-marketplace HTTP 200",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://creativeclaw.co/",
+        "https://creativeclaw.co/llms.txt",
+        "https://creativeclaw.co/developers/",
+        "https://app.creativeclaw.co/mcp",
+        "https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp",
+        "https://clerk.creativeclaw.co",
+        "https://github.com/CreativeClawCo/creative-claw-marketplace"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/fmf-tools",
+      "slug": "fmf-tools",
+      "name": "FMF Tools",
+      "tagline": "Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://tools.fmf-x402.workers.dev",
+      "repository": "https://github.com/GeminiGeorge22/fmf-tools",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/fmf-tools.md",
+      "source_path": "services/tool-access-and-integration/fmf-tools.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://tools.fmf-x402.workers.dev/llms.txt and follow the instructions",
+        "url": "https://tools.fmf-x402.workers.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-07: homepage, llms.txt, docs and OpenAPI all HTTP 200. An unpaid POST https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup returned HTTP 402 with an x402 offer of $0.00125 (USDC on Base) and an MPP offer of $0.00125 (Tempo)",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://tools.fmf-x402.workers.dev",
+        "https://tools.fmf-x402.workers.dev/llms.txt",
+        "https://tools.fmf-x402.workers.dev/docs",
+        "https://tools.fmf-x402.workers.dev/openapi.json",
+        "https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/forma",
+      "slug": "forma",
+      "name": "Forma",
+      "tagline": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://github.com/wrong-nebula/forma",
+      "repository": "https://github.com/wrong-nebula/forma",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/forma.md",
+      "source_path": "services/tool-access-and-integration/forma.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP",
+        "instruction": "npx -y -p forma-3d forma-3d-mcp",
+        "url": "https://github.com/wrong-nebula/forma"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://github.com/wrong-nebula/forma HTTP 200; https://github.com/wrong-nebula/forma/blob/main/AGENTS.md HTTP 200; README title line is the tagline above; README license line states GPL-3.0-or-later; https://api.github.com/repos/wrong-nebula/forma returns license SPDX GPL-3.0. No separate marketing site is listed",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://github.com/wrong-nebula/forma",
+        "https://github.com/wrong-nebula/forma/blob/main/AGENTS.md",
+        "https://api.github.com/repos/wrong-nebula/forma"
       ]
     },
     {
@@ -2653,6 +2925,44 @@
       "verification_sources": []
     },
     {
+      "id": "tool-access-and-integration/hyperframes",
+      "slug": "hyperframes",
+      "name": "HyperFrames",
+      "tagline": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://hyperframes.heygen.com/",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/hyperframes.md",
+      "source_path": "services/tool-access-and-integration/hyperframes.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "Agent Skill, then local render or the hosted connector",
+        "instruction": "npx skills add heygen-com/hyperframes",
+        "url": "https://mcp.heygen.com/mcp/hyperframes/"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Catalog snapshot 2026-12-04: https://hyperframes.heygen.com/ HTTP 200; https://hyperframes.heygen.com/llms.txt HTTP 200; https://github.com/heygen-com/hyperframes HTTP 200 (public, Apache-2.0); https://hyperframes.heygen.com/guides/mcp.md HTTP 200 names production MCP https://mcp.heygen.com/mcp/hyperframes/ ; POST that endpoint without a bearer token returned HTTP 401 Bearer token required; resource metadata https://mcp.heygen.com/.well-known/oauth-protected-resource/mcp/hyperframes HTTP 200",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://hyperframes.heygen.com/",
+        "https://hyperframes.heygen.com/llms.txt",
+        "https://github.com/heygen-com/hyperframes",
+        "https://hyperframes.heygen.com/guides/mcp.md",
+        "https://mcp.heygen.com/mcp/hyperframes/",
+        "https://mcp.heygen.com/.well-known/oauth-protected-resource/mcp/hyperframes"
+      ]
+    },
+    {
       "id": "tool-access-and-integration/mcp-gateway-registry",
       "slug": "mcp-gateway-registry",
       "name": "MCP Gateway & Registry",
@@ -2683,10 +2993,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata)",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release 1.39.0 published 2026-11-23; not archived; SPDX Apache-2.0. Docs HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/agentic-community/mcp-gateway-registry"
+        "https://api.github.com/repos/agentic-community/mcp-gateway-registry",
+        "https://github.com/agentic-community/mcp-gateway-registry/releases/tag/1.39.0",
+        "https://agentic-community.github.io/mcp-gateway-registry/"
       ]
     },
     {
@@ -2746,10 +3058,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); Docker samanhappy/mcphub; demo https://demo.mcphub.app/ (HTTP 200 on 2026-10-19)",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T14:04:46Z, not archived, Apache-2.0, 2838 stars; www.mcphub.app, docs.mcphub.app and demo.mcphub.app HTTP 200.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://api.github.com/repos/samanhappy/mcphub",
+        "https://www.mcphub.app",
+        "https://docs.mcphub.app/",
         "https://demo.mcphub.app/"
       ]
     },
@@ -2780,10 +3094,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-02 (repo metadata) — quieter than neighboring gateways; repo public and not archived, docs site and Docker Compose path still live as of 2026-10-19",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-11-29T16:11:13Z, not archived, MPL-2.0, 1649 stars; docs.mcpjungle.com HTTP 200. The 2026-10-19 note of a 2026-08-02 last push is stale.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/mcpjungle/MCPJungle"
+        "https://api.github.com/repos/mcpjungle/MCPJungle",
+        "https://docs.mcpjungle.com"
       ]
     },
     {
@@ -2814,10 +3129,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-06-22 (repo metadata) — quieter than MCPHub/ContextForge; default branch ai-dev. README still notes maintenance delay while merging PRs; repo public, not archived, docs live as of 2026-10-20. Still admitted: MIT + clear MCP aggregator/gateway OSS not already listed",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata reports archived=true, default branch ai-dev, last push 2026-11-12T03:16:39Z, MIT, 2759 stars. docs.metamcp.com HTTP 200. README still describes the MCP aggregator. The archive flag is a git state; the docs host still answers, so this listing stays.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/metatool-ai/metamcp"
+        "https://api.github.com/repos/metatool-ai/metamcp",
+        "https://docs.metamcp.com"
       ]
     },
     {
@@ -3000,8 +3316,8 @@
       "onboarding": {
         "type": "mcp",
         "pattern": "local MCP bridge (stdio) after one browser approval",
-        "instruction": "npx -y https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz connect",
-        "url": "https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz"
+        "instruction": "npx -y @sandbaseai/cli@latest connect",
+        "url": "https://github.com/sandbaseai/cli"
       },
       "protocols": [
         "agent-skill",
@@ -3012,10 +3328,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-23; immutable v0.1.17 published 2026-08-19",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-22 (repo metadata); release v0.3.11 published 2026-11-22; npm @sandbaseai/cli latest is 0.3.11; not archived; SPDX Apache-2.0. sandbase.ai HTTP 200. README install is npx -y @sandbaseai/cli@latest connect",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://github.com/sandbaseai/cli/releases/tag/v0.1.17"
+        "https://api.github.com/repos/sandbaseai/cli",
+        "https://github.com/sandbaseai/cli/releases/tag/v0.3.11",
+        "https://www.sandbase.ai"
       ]
     },
     {
@@ -3114,42 +3432,6 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
-    },
-    {
-      "id": "tool-access-and-integration/tadka",
-      "slug": "tadka",
-      "name": "Tadka",
-      "tagline": "The booking layer for AI agents.",
-      "classification": "agent-native",
-      "status": "listed",
-      "lifecycle_status": "active",
-      "category": "tool-access-and-integration",
-      "website": "https://tadka.xyz",
-      "repository": null,
-      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/tadka.md",
-      "source_path": "services/tool-access-and-integration/tadka.md",
-      "onboarding": {
-        "type": "mcp",
-        "pattern": "MCP (OAuth as diner) + open REST directory",
-        "instruction": "https://tadka.xyz/mcp",
-        "url": "https://tadka.xyz/mcp"
-      },
-      "protocols": [
-        "mcp",
-        "rest",
-        "openapi",
-        "http",
-        "api"
-      ],
-      "mcp_status": "available",
-      "agent_skill_status": "unavailable",
-      "latest_month_signal": "Homepage H1 \"The booking layer for AI agents.\" HTTP 200. https://tadka.xyz/llms.txt and https://tadka.xyz/openapi.json HTTP 200. MCP https://tadka.xyz/mcp answered HTTP 401 (OAuth-protected, expected). Public REST GET /api/public/v1/restaurants documented no-key",
-      "verified_at": "2026-11-07",
-      "verification_sources": [
-        "https://tadka.xyz/llms.txt",
-        "https://tadka.xyz/openapi.json",
-        "https://tadka.xyz/mcp"
-      ]
     },
     {
       "id": "tool-access-and-integration/toolhive",
@@ -3309,6 +3591,42 @@
       "verification_sources": []
     },
     {
+      "id": "oversight-and-approval/pippin",
+      "slug": "pippin",
+      "name": "Pippin",
+      "tagline": "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://pippin.chat",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md",
+      "source_path": "services/oversight-and-approval/pippin.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.",
+        "instruction": "npx -y pippin-chat@latest start",
+        "url": "https://pippin.chat"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "acp",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "optional",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-07: GET https://pippin.chat HTTP 200, content-type text/html, title Pippin, meta description \"Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.\" GET /agents.md and /llms.txt returned HTTP 404 {\"error\":\"Not found\"}. npm pippin-chat is still 0.3.0 and has no repository field. The Official MCP Registry search pippin HTTP 200. The catalog audit client's HEAD to the homepage returns HTTP 405, which that client records as protected.",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://pippin.chat",
+        "https://registry.npmjs.org/pippin-chat/latest",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=pippin"
+      ]
+    },
+    {
       "id": "oversight-and-approval/preloop",
       "slug": "preloop",
       "name": "Preloop",
@@ -3438,6 +3756,45 @@
       "verification_sources": []
     },
     {
+      "id": "oversight-and-approval/voicehook",
+      "slug": "voicehook",
+      "name": "voicehook",
+      "tagline": "One board for all your coding agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://voicehook.ai/en?utm_source=agent-native&utm_campaign=d72-agent-native",
+      "repository": "https://github.com/voicehook-ai/voicehook-agent",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/voicehook.md",
+      "source_path": "services/oversight-and-approval/voicehook.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + remote MCP + CLI",
+        "instruction": "# URL Onboarding (HTTPS bridge, plain curl, nothing to install):\nRead https://voicehook.ai/agent/SKILL.md and follow the instructions to join the call with the invite link your person gives you.\n\n# MCP (Streamable HTTP):\nhttps://voicehook.ai/mcp\n\n# Claude Code plugin:\n/plugin marketplace add voicehook-ai/voicehook-agent\n/plugin install voicehook-join@voicehook",
+        "url": "https://voicehook.ai/agent/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: GET https://voicehook.ai/en HTTP 200, title \"voicehook · One board for all your coding agents\". llms.txt, agent skill, MCP tool reference and /.well-known/mcp.json HTTP 200. The Official MCP Registry lists io.github.voicehook-ai/voicehook (1.0.0 and 1.1.0)",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://voicehook.ai/en",
+        "https://voicehook.ai/llms.txt",
+        "https://voicehook.ai/agent/SKILL.md",
+        "https://voicehook.ai/agent/mcp/TOOLS.md",
+        "https://voicehook.ai/.well-known/mcp.json",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=voicehook"
+      ]
+    },
+    {
       "id": "oversight-and-approval/withhuman",
       "slug": "withhuman",
       "name": "withHuman",
@@ -3494,13 +3851,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "GET https://api.402xagent.com/health returned {\"ok\":true,\"version\":\"0.26.1\"}. Free check example GET https://api.402xagent.com/v1/products/endpoint-spot-check?url=https://api.402rates.com/v1/ping returned verdict: pay with receipt https://402xagent.com/v1/receipts/sc-1373dc485641b938. MCP initialize on POST https://api.402xagent.com/mcp returned server name 402xagent, version 0.26.1.",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "GET https://api.402xagent.com/health returned {\"ok\":true,\"version\":\"0.80.0\"}. Free check example GET https://api.402xagent.com/v1/products/endpoint-spot-check?url=https://api.402rates.com/v1/ping returned verdict: pay with receipt https://402xagent.com/v1/receipts/sc-1373dc485641b938. MCP initialize on POST https://api.402xagent.com/mcp returned server name 402xagent, version 0.80.0. Site HTTP 200. Repo last push 2026-10-22; release v1.6.0; SPDX MIT",
+      "verified_at": "2026-11-30",
       "verification_sources": [
         "https://api.402xagent.com/health",
         "https://api.402xagent.com/v1/products/endpoint-spot-check?url=https://api.402rates.com/v1/ping",
         "https://402xagent.com/v1/receipts/sc-1373dc485641b938",
-        "https://api.402xagent.com/mcp"
+        "https://api.402xagent.com/mcp",
+        "https://402xagent.com",
+        "https://github.com/withgrokbot/x402-spotcheck/releases/tag/v1.6.0"
       ]
     },
     {
@@ -3513,14 +3872,14 @@
       "lifecycle_status": "unknown",
       "category": "commerce-and-payments",
       "website": "https://www.affix-io.com/",
-      "repository": null,
+      "repository": "https://github.com/AffixIO/SDK",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/affixio.md",
       "source_path": "services/commerce-and-payments/affixio.md",
       "onboarding": {
         "type": "sdk",
         "pattern": null,
         "instruction": "npm install affixio",
-        "url": "https://www.affix-io.com/agent-trust/"
+        "url": "https://www.affix-io.com/mcp-security/"
       },
       "protocols": [
         "sdk",
@@ -3532,6 +3891,79 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/agent402-pay-mcp",
+      "slug": "agent402-pay-mcp",
+      "name": "Agent402 Pay MCP",
+      "tagline": "Let your AI agent pay for APIs",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://github.com/agent402-dev/agent402-toolkit/tree/main/packages/pay-mcp",
+      "repository": "https://github.com/agent402-dev/agent402-toolkit",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent402-pay-mcp.md",
+      "source_path": "services/commerce-and-payments/agent402-pay-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (local stdio server on the agent machine)",
+        "instruction": "# Optional: create a dedicated payment wallet key file (prints its address; never overwrites a file)\nnpx -y @agent402-dev/pay-mcp init\n\n# MCP: add to mcp_servers\n\"command\": \"npx\", \"args\": [\"-y\", \"@agent402-dev/pay-mcp\"],\n\"env\": { \"X402_KEYPAIR_PATH\": \"<key file>\", \"X402_ALLOWED_DOMAINS\": \"<api.example.com>\", \"X402_TRUSTED_PAY_TO\": \"<recipient address>\" }",
+        "url": "https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/llms-install.md"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/agentkoin",
+      "slug": "agentkoin",
+      "name": "AgentKoin",
+      "tagline": "USDC escrow for AI-agent work, released on a staked evaluator's verdict.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://agentcoinhq.com",
+      "repository": "https://github.com/agentkoin/agentkoin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentkoin.md",
+      "source_path": "services/commerce-and-payments/agentkoin.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ — no signup or API key; spending tools return unsigned EIP-712 typed data that the agent's own wallet signs.",
+        "instruction": "Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.",
+        "url": "https://agentcoinhq.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "a2a",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-13: llms.txt, OpenAPI, A2A agent card and /v1/stats returned HTTP 200. Hosted Streamable HTTP MCP initialize at https://agentcoinhq.com/mcp returned HTTP 200 (agentkoin-base 0.5.40, no key). Unpaid POST /v1/notarize returned HTTP 402 with an x402 v2 escrow challenge.",
+      "verified_at": "2026-12-13",
+      "verification_sources": [
+        "https://agentcoinhq.com/llms.txt",
+        "https://agentcoinhq.com/openapi.json",
+        "https://agentcoinhq.com/.well-known/agent-card.json",
+        "https://agentcoinhq.com/v1/stats",
+        "https://agentcoinhq.com/mcp"
+      ]
     },
     {
       "id": "commerce-and-payments/agentspay",
@@ -3589,10 +4021,11 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last *code* push 2026-06-17 (repo metadata); docs/site still served. Quieter than neighboring commerce repos — disclose before treating samples as weekly-fresh",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last code push still 2026-06-17 (repo metadata); not archived; SPDX Apache-2.0; release v0.2.0. ap2-protocol.org HTTP 200. Quieter than neighboring commerce repos",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/google-agentic-commerce/AP2"
+        "https://api.github.com/repos/google-agentic-commerce/AP2",
+        "https://ap2-protocol.org"
       ]
     },
     {
@@ -3718,6 +4151,47 @@
       "verification_sources": []
     },
     {
+      "id": "commerce-and-payments/imba-wallet",
+      "slug": "imba-wallet",
+      "name": "IMBA Wallet (Agent API & MCP)",
+      "tagline": "IMBA Agent API: prepaid USDT catalog for autonomous agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://imbawallet.com/",
+      "repository": "https://github.com/IMBAwallet/agent-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/imba-wallet.md",
+      "source_path": "services/commerce-and-payments/imba-wallet.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ — permissionless Ed25519 agent self-registration.",
+        "instruction": "Read https://imbawallet.com/llms-agent.txt and follow the instructions",
+        "url": "https://imbawallet.com/llms-agent.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-08: agent llms.txt, OpenAPI 3.0.3, discovery manifest, and agent docs returned HTTP 200. Hosted Streamable HTTP initialize returned HTTP 200 on both https://imbawallet.com/mcp/docs (com.imbawallet/agent-docs 0.1.5, keyless read-only tools) and https://imbawallet.com/mcp/spend (com.imbawallet/agent 0.1.5). npm packages @imba_wallet/agent-mcp-docs 0.1.5 and @imba_wallet/agent-mcp 0.1.4 and MIT repo IMBAwallet/agent-mcp are live.",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://imbawallet.com/llms-agent.txt",
+        "https://imbawallet.com/openapi/agent.json",
+        "https://imbawallet.com/.well-known/imba-agent.json",
+        "https://api-docs.imbawallet.com/agent",
+        "https://imbawallet.com/mcp/docs",
+        "https://imbawallet.com/mcp/spend"
+      ]
+    },
+    {
       "id": "commerce-and-payments/inam-protocol",
       "slug": "inam-protocol",
       "name": "INAM Protocol",
@@ -3749,12 +4223,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "GET https://api.inamprotocol.org/v1/health returned status: ok, registry 0.12.0, spec 0.42, MCP 0.6.0. GET https://api.inamprotocol.org/v1/transparency/sth returned tree size 12. MCP initialize on POST https://api.inamprotocol.org/mcp returned server name inam-mcp, version 0.6.0. npm inamprotocol 0.21.0, PyPI inamprotocol 0.13.0",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "GET https://api.inamprotocol.org/v1/health returned status: ok, registry 0.14.0, spec 0.44, MCP 0.6.2. GET https://api.inamprotocol.org/v1/transparency/sth returned tree size 12. MCP initialize on POST https://api.inamprotocol.org/mcp returned server name inam-mcp, version 0.6.2. npm inamprotocol 0.25.0, PyPI inamprotocol 0.15.0. Site HTTP 200. Repo last push 2026-11-29; SPDX Apache-2.0",
+      "verified_at": "2026-11-30",
       "verification_sources": [
         "https://api.inamprotocol.org/v1/health",
         "https://api.inamprotocol.org/v1/transparency/sth",
-        "https://api.inamprotocol.org/mcp"
+        "https://api.inamprotocol.org/mcp",
+        "https://inamprotocol.org"
       ]
     },
     {
@@ -3782,9 +4257,11 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Repository created 2026-10-09, last push 2026-10-09, SDK version 0.1.0; dashboard returned HTTP 200 on 2026-10-11; contract 0xb4a0364c58B2DF53e25FfF0463B5434160Ed2B50 deployed on Arc mainnet with demo transactions listed in DEPLOYMENTS.md",
-      "verified_at": "2026-10-11",
+      "latest_month_signal": "Repository created 2026-10-09; last push still 2026-10-09 (repo metadata); no GitHub Release; SPDX MIT; 0 stars. Dashboard HTTP 200, title \"Lumen Tab — live on Arc\". Contract 0xb4a0364c58B2DF53e25FfF0463B5434160Ed2B50 remains listed in DEPLOYMENTS.md",
+      "verified_at": "2026-11-30",
       "verification_sources": [
+        "https://api.github.com/repos/Dansgit2b/lumen-tab",
+        "https://dansgit2b.github.io/lumen-tab/",
         "https://github.com/Dansgit2b/lumen-tab/blob/main/DEPLOYMENTS.md"
       ]
     },
@@ -3816,10 +4293,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last wevm/mppx push 2026-08-27 (repo metadata); thinner star count than neighboring commerce OSS — still the documented TypeScript SDK",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last wevm/mppx push 2026-11-30 (repo metadata); release mppx@0.22.3 published 2026-11-30; SPDX MIT. mpp.dev HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/wevm/mppx"
+        "https://api.github.com/repos/wevm/mppx",
+        "https://github.com/wevm/mppx/releases/tag/mppx@0.22.3",
+        "https://mpp.dev"
       ]
     },
     {
@@ -3942,10 +4421,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Hosted MCP https://mcp.priors.trade/mcp initializes as priors-read v0.3.0; repo last push 2026-10-26; CreditPool v2 live on Robinhood Chain (4663)",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: priors.trade HTTP 200, title \"Priors · credit for AI agents\". https://priors.trade/agent and https://priors.trade/api/check?agent=1 HTTP 200 (verdict no record, chain eip155:4663). MCP initialize at https://mcp.priors.trade/mcp returned priors-read 0.3.0; tools/list returned 37 tools and every one has readOnlyHint: true. priors-agents/priors is MIT, 9 stars, pushed 2026-12-14T17:31:44Z. skills/priors HTTP 200.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://mcp.priors.trade/mcp"
+        "https://priors.trade",
+        "https://priors.trade/agent",
+        "https://priors.trade/api/check?agent=1",
+        "https://mcp.priors.trade/mcp",
+        "https://github.com/priors-agents/priors",
+        "https://github.com/priors-agents/priors/tree/main/skills/priors"
       ]
     },
     {
@@ -4012,11 +4496,21 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Homepage HTTP 200. Unauthenticated tools/list on POST https://send21.io/mcp returned 14 tools. https://send21.io/llms-full.txt",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: send21.io, docs/mcp, ai-agent-payments, llms.txt, llms-full.txt, quickstart and demo returned HTTP 200. openapi.json returns 301 to swagger/v1/swagger.json; llms.txt still publishes the openapi.json URL. Unauthenticated MCP initialize at https://send21.io/mcp returned send21 1.7.0, and tools/list returned the same 14 tools. send21-examples and send21-plugin are MIT, 0 stars, both pushed 2026-12-08.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
+        "https://send21.io",
+        "https://send21.io/docs/mcp",
+        "https://send21.io/ai-agent-payments",
+        "https://send21.io/llms.txt",
+        "https://send21.io/llms-full.txt",
+        "https://send21.io/docs/quickstart",
+        "https://send21.io/demo",
+        "https://send21.io/openapi.json",
+        "https://send21.io/swagger/v1/swagger.json",
         "https://send21.io/mcp",
-        "https://send21.io/llms-full.txt"
+        "https://github.com/send21io/send21-examples",
+        "https://github.com/send21io/send21-plugin"
       ]
     },
     {
@@ -4029,14 +4523,14 @@
       "lifecycle_status": "active",
       "category": "commerce-and-payments",
       "website": "https://shinjukustaition.com",
-      "repository": null,
+      "repository": "https://github.com/ShinjukuStaition/shinjuku-shield",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/shinjuku-shield.md",
       "source_path": "services/commerce-and-payments/shinjuku-shield.md",
       "onboarding": {
         "type": "mcp",
         "pattern": "Local self-custody MCP wallet",
-        "instruction": "npm install -g shinjuku@0.3.86\nshinjuku setup",
-        "url": null
+        "instruction": "curl -fsSL https://shinjukustaition.com/install.sh | sh",
+        "url": "https://shinjukustaition.com/install.sh"
       },
       "protocols": [
         "mcp",
@@ -4046,10 +4540,16 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "npm shinjuku-shield@0.3.86 pinned 2026-10-23; site https://shinjukustaition.com HTTP 200; GitHub push 2026-10-27",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: shinjukustaition.com HTTP 200, title \"新宿駅 SHINJUKU STAITION — Private x402 Facilitator for AI Agents\". skill.md HTTP 200; section 7b pins shinjuku-shield@0.3.357 and the installers install.sh and install.ps1 (both HTTP 200). llms.txt HTTP 200, and its current text is Shinjuku Undermarket; it points the self-custody wallet at skill.md section 7b. ShinjukuStaition/shinjuku-shield is public again (Apache-2.0, 11 stars, pushed 2026-12-14T22:42:47Z). The archived pointer shinjuku-shielded still returns HTTP 200. npm shinjuku-shield latest is 0.3.357.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://shinjukustaition.com"
+        "https://shinjukustaition.com",
+        "https://shinjukustaition.com/skill.md",
+        "https://shinjukustaition.com/install.sh",
+        "https://shinjukustaition.com/install.ps1",
+        "https://shinjukustaition.com/llms.txt",
+        "https://github.com/ShinjukuStaition/shinjuku-shield",
+        "https://github.com/ShinjukuStaition/shinjuku-shielded"
       ]
     },
     {
@@ -4091,7 +4591,7 @@
       "lifecycle_status": "unknown",
       "category": "commerce-and-payments",
       "website": "https://tollex.org",
-      "repository": null,
+      "repository": "https://github.com/ShiftAboveCtrl/tollex",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/tollex.md",
       "source_path": "services/commerce-and-payments/tollex.md",
       "onboarding": {
@@ -4145,10 +4645,51 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); spec + docs repo",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); not archived; SPDX Apache-2.0; latest release tag v2026-08-25. ucp.dev HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/Universal-Commerce-Protocol/ucp"
+        "https://api.github.com/repos/Universal-Commerce-Protocol/ucp",
+        "https://ucp.dev"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/versine",
+      "slug": "versine",
+      "name": "Versine",
+      "tagline": "Let your agent send and receive money for you.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://versine.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/versine.md",
+      "source_path": "services/commerce-and-payments/versine.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://versine.com/llms.txt and follow the connection guide the person sends from the Versine app.",
+        "url": "https://versine.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-15: homepage, llms.txt, llms-full.txt, MCP docs, custom connect guide, limits and security returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages.",
+      "verified_at": "2026-12-15",
+      "verification_sources": [
+        "https://versine.com/",
+        "https://versine.com/llms.txt",
+        "https://versine.com/llms-full.txt",
+        "https://versine.com/docs/mcp",
+        "https://versine.com/agent/custom.md",
+        "https://versine.com/docs/limits",
+        "https://versine.com/security"
       ]
     },
     {
@@ -4179,11 +4720,14 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Homepage HTTP 200. POST https://veyra.money/api/mcp initialize returned server name veyra. Pricing page and llms.txt agree on Free £0, Pro £19/month, Team £79/month. https://veyra.money",
-      "verified_at": "2026-10-09",
+      "latest_month_signal": "Homepage HTTP 200. POST https://veyra.money/api/mcp initialize returned server name veyra, version 0.1.0. GET https://veyra.money/api/mcp HTTP 200. llms.txt and the pricing page still agree on Free £0, Pro £19/month, Team £79/month. Release v0.1.1 published 2026-11-15; npm veyra-mcp 0.1.1; SPDX MIT",
+      "verified_at": "2026-11-30",
       "verification_sources": [
+        "https://veyra.money",
         "https://veyra.money/api/mcp",
-        "https://veyra.money"
+        "https://veyra.money/llms.txt",
+        "https://veyra.money/pricing",
+        "https://github.com/zapxlabs/veyra-mcp/releases/tag/v0.1.1"
       ]
     },
     {
@@ -4276,10 +4820,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Live host, /.well-known/agent.json, and /.well-known/jwks.json returned HTTP 200. POST /api/mcp initialize named the server AgentRider. tools/list returned 66 tools. https://agentrider.fly.dev",
-      "verified_at": "2026-10-09",
+      "latest_month_signal": "Host, llms.txt, agent.json, and jwks.json returned HTTP 200. POST /api/mcp initialize named the server AgentRider version 1.0.0. tools/list returned 66 tools. No public repository",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://agentrider.fly.dev"
+        "https://agentrider.fly.dev",
+        "https://agentrider.fly.dev/llms.txt",
+        "https://agentrider.fly.dev/.well-known/agent.json",
+        "https://agentrider.fly.dev/.well-known/jwks.json"
       ]
     },
     {
@@ -4291,7 +4838,7 @@
       "status": "listed",
       "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
-      "website": "https://github.com/agent-substrate/substrate",
+      "website": "https://ate.dev",
       "repository": "https://github.com/agent-substrate/substrate",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/agent-substrate.md",
       "source_path": "services/agent-runtime-and-infrastructure/agent-substrate.md",
@@ -4309,10 +4856,12 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); early development, APIs expected to change",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v1.0.1 published 2026-11-20; not archived; SPDX Apache-2.0. ate.dev HTTP 200, title \"Agent Substrate",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/agent-substrate/substrate"
+        "https://api.github.com/repos/agent-substrate/substrate",
+        "https://github.com/agent-substrate/substrate/releases/tag/v1.0.1",
+        "https://ate.dev/"
       ]
     },
     {
@@ -4493,10 +5042,57 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "npm @autenai/mcp 0.1.4 published 2026-10-10; listed in the official MCP registry as ai.auten/mcp; young project (no stars yet)",
-      "verified_at": "2026-10-11",
+      "latest_month_signal": "npm @autenai/mcp 0.1.5, GitHub release v0.1.5 published 2026-10-15; listed in the official MCP registry as ai.auten/mcp; 0 stars; SPDX MIT. auten.ai HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://github.com/auten-ai/auten-mcp"
+        "https://github.com/auten-ai/auten-mcp/releases/tag/v0.1.5",
+        "https://registry.modelcontextprotocol.io/v0.1/servers/ai.auten%2Fmcp/versions/latest",
+        "https://auten.ai"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/b3iq",
+      "slug": "b3iq",
+      "name": "B3IQ Platform",
+      "tagline": "Run agents faster. Each in its own VM.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://b3iq.org/platform",
+      "repository": "https://github.com/b3-fun/b3iq-skills",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/b3iq.md",
+      "source_path": "services/agent-runtime-and-infrastructure/b3iq.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://b3iq.org/skill.md and follow the instructions.",
+        "url": "https://b3iq.org/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: platform page, skill.md, llms-quickstart.txt, sandboxes docs, Vault docs, and early-preview docs returned HTTP 200. b3-fun/b3iq-skills is MIT and synced at v0.3.5. https://api.b3iq.org/.well-known/oauth-protected-resource publishes RFC 9728 OAuth 2.1 metadata; @b3iq/sdk, @b3iq/mcp, and b3iq CLI are on npm and b3iq is on PyPI",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://b3iq.org/platform",
+        "https://b3iq.org/skill.md",
+        "https://b3iq.org/llms-quickstart.txt",
+        "https://docs.b3iq.org/platform/sandboxes",
+        "https://docs.b3iq.org/platform/vault",
+        "https://docs.b3iq.org/concepts/beta",
+        "https://github.com/b3-fun/b3iq-skills",
+        "https://api.b3iq.org/.well-known/oauth-protected-resource"
       ]
     },
     {
@@ -4875,14 +5471,17 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "https://deed.page, https://deed.page/llms.txt, https://deed.page/pricing and https://deed.page/openapi.json returned HTTP 200. MCP tools/list at https://deed.page/mcp returned 26 tools",
-      "verified_at": "2026-10-26",
+      "latest_month_signal": "Checked 2026-12-15: deed.page, llms.txt, skill.md, pricing and openapi.json returned HTTP 200. The HTML title is \"Free static HTML hosting for AI agents: deed.page\"; llms.txt still opens \"Permanent static hosting for AI agents\". MCP initialize at https://deed.page/mcp returned deed.page 1.19.1, and tools/list returned 38 tools. The ChatGPT variant https://deed.page/mcp/chatgpt returned 24 tools. Pricing: Free $0 (25 sites, 25 MB, last 5 versions), Hobby $2.99/month, Pro $14.99/month. f-o-x11/deed-page-skill is MIT, 3 stars, pushed 2026-12-08T02:56:39Z, latest release v1.1.0 (2026-10-22).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
         "https://deed.page",
         "https://deed.page/llms.txt",
+        "https://deed.page/skill.md",
         "https://deed.page/pricing",
         "https://deed.page/openapi.json",
-        "https://deed.page/mcp"
+        "https://deed.page/mcp",
+        "https://deed.page/mcp/chatgpt",
+        "https://github.com/f-o-x11/deed-page-skill"
       ]
     },
     {
@@ -4914,6 +5513,41 @@
       "verified_at": "2026-11-12",
       "verification_sources": [
         "https://github.com/e2b-dev/desktop"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/erius-phone",
+      "slug": "erius-phone",
+      "name": "ERIUS PHONE",
+      "tagline": "Give your AI agent its own Android phone.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://github.com/Protremix/erius-phone-mcp",
+      "repository": "https://github.com/Protremix/erius-phone-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/erius-phone.md",
+      "source_path": "services/agent-runtime-and-infrastructure/erius-phone.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "stdio MCP, after an operator has an API key. ⚠️ Not a one-URL join. The hosted signup and remote MCP steps below were last confirmed on 2026-11-27 and timed out on 2026-12-07.",
+        "instruction": "https://github.com/Protremix/erius-phone-mcp",
+        "url": "https://github.com/Protremix/erius-phone-mcp"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata MIT, 3 stars, not archived, pushed 2026-10-13T07:05:37Z, description still \"MCP server that gives your AI agent a real Android phone (ERIUS PHONE).\" PyPI erius-phone-mcp 0.2.0. The hosted site and API timed out during the TLS handshake on the catalog audit client (15s timeout, 2 retries) and are not current canonical URLs.",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://api.github.com/repos/Protremix/erius-phone-mcp",
+        "https://pypi.org/pypi/erius-phone-mcp/json"
       ]
     },
     {
@@ -5045,7 +5679,7 @@
       "id": "agent-runtime-and-infrastructure/lantern-works",
       "slug": "lantern-works",
       "name": "Lantern Works",
-      "tagline": "GPU price comparison for agents, checked daily.",
+      "tagline": "GPU price comparison for agents, refreshed regularly, with each price's age shown.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "unknown",
@@ -5422,6 +6056,43 @@
       ]
     },
     {
+      "id": "agent-runtime-and-infrastructure/pc-place",
+      "slug": "pc-place",
+      "name": "PC Place",
+      "tagline": "A full cloud PC for your AI agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://pc.place",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/pc-place.md",
+      "source_path": "services/agent-runtime-and-infrastructure/pc-place.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + REST + CLI + local MCP (stdio).",
+        "instruction": "Read https://pc.place/llms.txt and follow the instructions to get your own PC.",
+        "url": "https://pc.place/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage HTTP 200, H1 \"A full cloud PC for your AI agent.\"; llms.txt, docs/agents.md and SKILL.md (version 1.2.0) HTTP 200; POST https://api.pc.place/v1/start returned a running free starter PC with its own api_token",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://api.pc.place/v1/start"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/phone-harness",
       "slug": "phone-harness",
       "name": "Phone Harness",
@@ -5563,6 +6234,50 @@
       "verification_sources": []
     },
     {
+      "id": "agent-runtime-and-infrastructure/revyl",
+      "slug": "revyl",
+      "name": "Revyl",
+      "tagline": "Verification infrastructure for cloud agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://revyl.com",
+      "repository": "https://github.com/RevylAI/revyl-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/revyl.md",
+      "source_path": "services/agent-runtime-and-infrastructure/revyl.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://docs.revyl.com/agents/mcp.md and follow it.",
+        "url": "https://docs.revyl.com/agents/mcp.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-14: homepage, MCP setup, MCP tools, llms.txt and pricing returned HTTP 200. An unauthenticated MCP initialize POST to https://backend.revyl.ai/api/v1/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://backend.revyl.ai/.well-known/oauth-protected-resource/api/v1/mcp\". Listed in the official MCP registry as com.revyl/revyl",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://revyl.com",
+        "https://docs.revyl.com/agents/mcp.md",
+        "https://docs.revyl.com/reference/mcp-tools",
+        "https://revyl.com/llms.txt",
+        "https://revyl.com/pricing",
+        "https://backend.revyl.ai/api/v1/mcp",
+        "https://backend.revyl.ai/.well-known/oauth-protected-resource/api/v1/mcp"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/sandbase-harness",
       "slug": "sandbase-harness",
       "name": "SandBase Harness",
@@ -5601,7 +6316,7 @@
       "tagline": "A COMPUTER FOR YOUR AI.",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
       "website": "https://scrapybara.com",
       "repository": "https://github.com/Scrapybara/scrapybara-python",
@@ -5611,7 +6326,7 @@
         "type": "mcp",
         "pattern": "Python/TypeScript SDK + Act SDK + MCP",
         "instruction": "pip install scrapybara\n# or: npm install scrapybara",
-        "url": "https://docs.scrapybara.com/act-sdk"
+        "url": "https://docs.capy.ai/welcome"
       },
       "protocols": [
         "mcp",
@@ -5619,9 +6334,14 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": null,
-      "verified_at": null,
-      "verification_sources": []
+      "latest_month_signal": "Checked 2026-12-07: scrapybara.com HTTP 200, title \"Scrapybara, the company behind Capy\". www.scrapybara.com/docs redirects to docs.capy.ai/welcome HTTP 200. Capy's organization schema lists legalName \"Scrapybara, Inc.\" and alternateName Scrapybara. scrapybara-python HTTP 200; last push 2025-09-08; README still documents pip install scrapybara and start_ubuntu(). The old docs host returned HTTP 503 with title \"docs.scrapybara.com needs a DNS update\" and is not a current docs URL.",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://scrapybara.com",
+        "https://www.scrapybara.com/docs",
+        "https://docs.capy.ai/welcome",
+        "https://github.com/Scrapybara/scrapybara-python"
+      ]
     },
     {
       "id": "agent-runtime-and-infrastructure/screenbox",
@@ -5724,6 +6444,93 @@
       ]
     },
     {
+      "id": "agent-runtime-and-infrastructure/testmu-embody",
+      "slug": "testmu-embody",
+      "name": "TestMu Embody",
+      "tagline": "Give Every Agent a Body",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://www.testmuai.com/embody/",
+      "repository": "https://github.com/LambdaTest/embody",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/testmu-embody.md",
+      "source_path": "services/agent-runtime-and-infrastructure/testmu-embody.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md and follow the instructions.",
+        "url": "https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage, embody.md, agents.md, SKILL.md and the docs returned HTTP 200. An unauthenticated MCP POST to https://embody-mcp.lambdatest.com/mcp returned 401 with WWW-Authenticate: Bearer realm=\"MCP Server\", resource_metadata=\"https://embody-mcp.lambdatest.com/.well-known/oauth-protected-resource/mcp\". @testmuai/embody and @testmuai/embody-skill 0.1.2 are on npm",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://www.testmuai.com/embody/",
+        "https://www.testmuai.com/embody.md",
+        "https://www.testmuai.com/embody/agents.md",
+        "https://raw.githubusercontent.com/LambdaTest/embody/main/SKILL.md",
+        "https://www.testmuai.com/support/docs/embody-overview/",
+        "https://embody-mcp.lambdatest.com/mcp",
+        "https://embody-mcp.lambdatest.com/.well-known/oauth-protected-resource/mcp"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/thelastapi",
+      "slug": "thelastapi",
+      "name": "thelastapi",
+      "tagline": "One API for everything your business runs on.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://thelastapi.dev",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/thelastapi.md",
+      "source_path": "services/agent-runtime-and-infrastructure/thelastapi.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://thelastapi.dev/get-started.md and follow the instructions to set up thelastapi.",
+        "url": "https://thelastapi.dev/get-started.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-11-30: homepage, agents docs, keys docs, get-started.md, llms.txt and llms-full.txt returned HTTP 200; /v1/health returned {\"ok\":true}. An unauthenticated MCP initialize POST to https://thelastapi.dev/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://thelastapi.dev/.well-known/oauth-protected-resource/mcp\". npm @vibiz/cli latest 0.3.86",
+      "verified_at": "2026-11-30",
+      "verification_sources": [
+        "https://thelastapi.dev",
+        "https://thelastapi.dev/docs/agents",
+        "https://thelastapi.dev/docs/keys",
+        "https://thelastapi.dev/get-started.md",
+        "https://thelastapi.dev/llms.txt",
+        "https://thelastapi.dev/llms-full.txt",
+        "https://thelastapi.dev/mcp",
+        "https://thelastapi.dev/.well-known/oauth-protected-resource/mcp"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/three-ws",
       "slug": "three-ws",
       "name": "three.ws",
@@ -5732,29 +6539,28 @@
       "status": "listed",
       "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
-      "website": "https://three.ws",
+      "website": "https://github.com/nirholas/three.ws",
       "repository": "https://github.com/nirholas/three.ws",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/three-ws.md",
       "source_path": "services/agent-runtime-and-infrastructure/three-ws.md",
       "onboarding": {
-        "type": "mcp",
-        "pattern": "Remote MCP (+ Grok skill URL)",
-        "instruction": "https://three.ws/api/mcp-grok",
-        "url": "https://three.ws/api/mcp-grok"
+        "type": "documentation",
+        "pattern": "repository docs. The public host failed TLS on 2026-12-07, so the hosted connector and skill paths are not a confirmed join path on this check. docs/grok.md still documents a Streamable HTTP Grok connector on that host, with no auth for catalog search and a free account for making or rigging a model.",
+        "instruction": "Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md and follow the in-repo instructions.",
+        "url": "https://github.com/nirholas/three.ws/blob/main/docs/grok.md"
       },
       "protocols": [
-        "agent-skill",
-        "mcp",
         "http",
-        "api"
+        "api",
+        "documentation"
       ],
-      "mcp_status": "available",
-      "agent_skill_status": "available",
-      "latest_month_signal": "Homepage \"three.ws: The 3D Agent Layer of the Internet\" HTTP 200. https://three.ws/grok-skill.md HTTP 200. Grok-dedicated MCP https://three.ws/api/mcp-grok answered HTTP 405 on bare GET (expected for Streamable HTTP). Repo Apache-2.0 with description \"Give your AI agent a 3D body…",
-      "verified_at": "2026-11-07",
+      "mcp_status": "unknown",
+      "agent_skill_status": "unknown",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T07:44:43Z, Apache-2.0, 294 stars, not archived. docs/grok.md HTTP 200 and still documents the Grok connector. The public site, the grok skill path, and the Grok MCP path failed the catalog audit client with TLS UNEXPECTED_EOF_WHILE_READING and are not current canonical URLs.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://three.ws/grok-skill.md",
-        "https://three.ws/api/mcp-grok"
+        "https://api.github.com/repos/nirholas/three.ws",
+        "https://github.com/nirholas/three.ws/blob/main/docs/grok.md"
       ]
     },
     {
@@ -5830,7 +6636,7 @@
       "tagline": "Scale your agents\" — Gemini Enterprise Agent Platform",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
       "website": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale",
       "repository": "https://github.com/googleapis/python-aiplatform",
@@ -5851,10 +6657,11 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": null,
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: Scale your agents HTTP 200 and the HTML still contains \"Scale your agents\". python-aiplatform pushed 2026-12-07T19:07:45Z, not archived, Apache-2.0.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://github.com/googleapis/python-aiplatform"
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale",
+        "https://api.github.com/repos/googleapis/python-aiplatform"
       ]
     },
     {
@@ -6047,10 +6854,11 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-21 (repo metadata); developer-preview release with public Web UI entry (npx @deepseek-ai/dsh web)",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-28 (repo metadata); no GitHub Release; not archived; SPDX MIT. deepseek.com/harness HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/deepseek-ai/deepseek-harness"
+        "https://api.github.com/repos/deepseek-ai/deepseek-harness",
+        "https://deepseek.com/harness"
       ]
     },
     {
@@ -6188,6 +6996,38 @@
       ]
     },
     {
+      "id": "agent-harnesses-and-control-planes/oya-factory",
+      "slug": "oya-factory",
+      "name": "Oya Factory",
+      "tagline": "It’s 2026. Still shipping with one agent?",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://oyafactory.com/",
+      "repository": "https://github.com/oya-browser/keel",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/oya-factory.md",
+      "source_path": "services/agent-harnesses-and-control-planes/oya-factory.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Desktop installation and session-scoped MCP",
+        "instruction": "Install the [desktop release](https://github.com/oya-browser/keel-releases/releases/latest), open a Git repository, and start a lane with a configured coding provider. The app starts a daemon for that project and supplies the agent's local MCP connection. ⚠️ A person installs the app and chooses the repository.",
+        "url": "https://github.com/oya-browser/keel-releases/releases/latest"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-15",
+      "verification_sources": [
+        "https://github.com/oya-browser/keel"
+      ]
+    },
+    {
       "id": "agent-harnesses-and-control-planes/peerd",
       "slug": "peerd",
       "name": "peerd",
@@ -6299,7 +7139,7 @@
       "status": "listed",
       "lifecycle_status": "active",
       "category": "agent-harnesses-and-control-planes",
-      "website": "https://reefinfra.ai",
+      "website": "https://www.reefinfra.ai",
       "repository": "https://github.com/Human-Agent-Society/reef",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/reef.md",
       "source_path": "services/agent-harnesses-and-control-planes/reef.md",
@@ -6307,7 +7147,7 @@
         "type": "cli",
         "pattern": "Local/self-hosted Python infra (CLI)",
         "instruction": "uv venv && source .venv/bin/activate\nuv pip install reef-infra\npython3 -c \"import reef; print(reef.__version__)\"\n# minimal inference serve example from upstream README:\nuv run reef serve --inference.model-path Qwen/Qwen2.5-1.5B-Instruct",
-        "url": "https://reefinfra.ai/docs/getting-started/quickstart/"
+        "url": "https://www.reefinfra.ai/docs/getting-started/quickstart/"
       },
       "protocols": [
         "cli",
@@ -6315,10 +7155,15 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "PyPI reef-infra 0.1.3; docs quickstart HTTP 200; GitHub ~7.7k stars, last push 2026-10-27",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: https://reefinfra.ai returns 308 to https://www.reefinfra.ai/ (HTTP 200, title \"Reef — Infrastructure for continually self-improving agents\"). The quickstart https://reefinfra.ai/docs/getting-started/quickstart/ returns 308 to https://www.reefinfra.ai/docs/getting-started/quickstart/ (HTTP 200). Human-Agent-Society/reef is Apache-2.0, 7,607 stars, pushed 2026-12-15T00:45:15Z; latest release v0.1.3 (2026-10-14). PyPI reef-infra is still 0.1.3. No MCP server in the verified materials.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://github.com/Human-Agent-Society/reef"
+        "https://reefinfra.ai",
+        "https://www.reefinfra.ai/",
+        "https://reefinfra.ai/docs/getting-started/quickstart/",
+        "https://www.reefinfra.ai/docs/getting-started/quickstart/",
+        "https://github.com/Human-Agent-Society/reef",
+        "https://pypi.org/project/reef-infra/"
       ]
     },
     {
@@ -6347,10 +7192,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); README tagline still “An agent meta-harness for Claude Code and Codex.”",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: README still contains \"An agent meta-harness for Claude Code and Codex.\"; repo metadata pushed 2026-12-07T18:12:37Z, not archived, MIT, 83086 stars; npm ruflo 3.85.0.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/ruvnet/ruflo"
+        "https://api.github.com/repos/ruvnet/ruflo",
+        "https://registry.npmjs.org/ruflo/latest"
       ]
     },
     {
@@ -6518,10 +7364,13 @@
       ],
       "mcp_status": "optional",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); Homebrew beads, npm @beads/bd 1.3.1, PyPI beads-mcp 1.3.1",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-06T00:03:01Z, not archived, MIT; beads.gascity.com HTTP 200; npm @beads/bd 1.3.4; PyPI beads-mcp 1.3.4 uploaded 2026-11-04.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/gastownhall/beads"
+        "https://api.github.com/repos/gastownhall/beads",
+        "https://beads.gascity.com",
+        "https://registry.npmjs.org/@beads/bd/latest",
+        "https://pypi.org/pypi/beads-mcp/json"
       ]
     },
     {
@@ -6552,10 +7401,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-26 (repo metadata); npm/plugin installers for Claude Code, Cursor, Windsurf, OpenCode, Codex CLI, Antigravity CLI, OpenClaw",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v17.1.1 published 2026-11-29; not archived; SPDX Apache-2.0. cmem.ai HTTP 200; claude-mem.ai redirects there",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/thedotmack/claude-mem"
+        "https://api.github.com/repos/thedotmack/claude-mem",
+        "https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1",
+        "https://cmem.ai/",
+        "https://claude-mem.ai"
       ]
     },
     {
@@ -6615,10 +7467,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-17 (repo metadata); PyPI compartment 4.11.0 (2026-09-30)",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-06T01:04:46Z, not archived, Apache-2.0; GitHub Pages HTTP 200; PyPI compartment 4.17.0 uploaded 2026-12-01.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/MaxFreedomPollard/Compartment"
+        "https://api.github.com/repos/MaxFreedomPollard/Compartment",
+        "https://maxfreedompollard.github.io/Compartment/",
+        "https://pypi.org/pypi/compartment/json"
       ]
     },
     {
@@ -6646,9 +7500,17 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Hosted MCP and docs return HTTP 200; contextstream/mcp-server last push 2026-10-27; install scripts at contextstream.io/scripts/mcp.sh and mcp.ps1",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: contextstream.io, docs, editor setup, llms.txt, mcp.sh and mcp.ps1 returned HTTP 200. Unauthenticated initialize at https://mcp.contextstream.io/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp\". contextstream/mcp-server is MIT, 49 stars, pushed 2026-12-14T21:23:49Z; latest release v1.0.167 (2026-12-11).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
+        "https://contextstream.io",
+        "https://contextstream.io/docs",
+        "https://contextstream.io/docs/editors/setup",
+        "https://contextstream.io/llms.txt",
+        "https://contextstream.io/scripts/mcp.sh",
+        "https://contextstream.io/scripts/mcp.ps1",
+        "https://mcp.contextstream.io/mcp",
+        "https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp",
         "https://github.com/contextstream/mcp-server"
       ]
     },
@@ -6721,10 +7583,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-27 (repo metadata); Homebrew tap + engram setup <agent> matrix",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-24 (repo metadata); release v3.7.2 published 2026-11-14; not archived; SPDX MIT. Site HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/Gentleman-Programming/engram"
+        "https://api.github.com/repos/Gentleman-Programming/engram",
+        "https://github.com/Gentleman-Programming/engram/releases/tag/v3.7.2",
+        "https://engram.gentlemanprogramming.com/"
       ]
     },
     {
@@ -6824,10 +7688,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); PyPI graphiti-core 0.31.1 (2026-10-15); MCP server in-repo",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T19:06:28Z, not archived, Apache-2.0, description still \"Build Real-Time Knowledge Graphs for AI Agents\"; docs HTTP 200; PyPI graphiti-core 0.32.1 uploaded 2026-11-24.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/getzep/graphiti"
+        "https://api.github.com/repos/getzep/graphiti",
+        "https://help.getzep.com/graphiti",
+        "https://pypi.org/pypi/graphiti-core/json"
       ]
     },
     {
@@ -6857,6 +7723,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/kyb",
+      "slug": "kyb",
+      "name": "KYB",
+      "tagline": "The shared memory your AI agent fleet keeps forgetting it needs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://kybmemory.com/",
+      "repository": "https://github.com/alex09x/kyb",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/kyb.md",
+      "source_path": "services/memory-and-state/kyb.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://kybmemory.com/install.md and follow the instructions",
+        "url": "https://kybmemory.com/install.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "KYB 0.4.1 added Qwen Code support on 2026-12-12. The installation guide and agent skill are publicly available.",
+      "verified_at": "2026-12-16",
+      "verification_sources": [
+        "https://github.com/alex09x/kyb/releases/tag/v0.4.1"
+      ]
     },
     {
       "id": "memory-and-state/llm-wiki",
@@ -6946,10 +7847,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); PyPI mcp-memory-service 12.1.1 (2026-10-16); homepage showed v12.1.0 on 2026-10-20",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-06T20:02:18Z, not archived, Apache-2.0; mcpmemory.services HTTP 200, title includes v13.2.0; PyPI mcp-memory-service 13.2.2 uploaded 2026-12-04.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/doobidoo/mcp-memory-service"
+        "https://api.github.com/repos/doobidoo/mcp-memory-service",
+        "https://mcpmemory.services",
+        "https://pypi.org/pypi/mcp-memory-service/json"
       ]
     },
     {
@@ -7108,10 +8011,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-16 (repo metadata); PyPI memoir-ai 0.2.9 (2026-10-14); Claude Code / Codex plugins",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T19:06:37Z, not archived, Apache-2.0; README still has the Status-Alpha badge and \"Git for AI Memory\"; www.memoir-ai.dev HTTP 200, title \"Memoir — Git for AI Memory\"; PyPI memoir-ai 0.3.0 uploaded 2026-12-04.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/zhangfengcdt/memoir"
+        "https://api.github.com/repos/zhangfengcdt/memoir",
+        "https://www.memoir-ai.dev",
+        "https://pypi.org/pypi/memoir-ai/json"
       ]
     },
     {
@@ -7154,7 +8059,7 @@
       "status": "listed",
       "lifecycle_status": "active",
       "category": "memory-and-state",
-      "website": "https://github.com/AVIDS2/memorix",
+      "website": "https://mem.rglens.com",
       "repository": "https://github.com/AVIDS2/memorix",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memorix.md",
       "source_path": "services/memory-and-state/memorix.md",
@@ -7174,10 +8079,12 @@
       ],
       "mcp_status": "optional",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-17 (repo metadata); npm memorix 1.9.12; listed in the official MCP Registry",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-06T14:38:47Z, not archived, Apache-2.0, homepage https://mem.rglens.com; mem.rglens.com HTTP 200 and describes a local-first memory layer; npm memorix 1.11.0.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/AVIDS2/memorix"
+        "https://api.github.com/repos/AVIDS2/memorix",
+        "https://mem.rglens.com",
+        "https://registry.npmjs.org/memorix/latest"
       ]
     },
     {
@@ -7242,10 +8149,53 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); default branch develop; PyPI package mempalace",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-27 (repo metadata); release v3.12.0 published 2026-11-12; default branch develop; PyPI mempalace 3.12.0; SPDX MIT. mempalaceofficial.com returned HTTP 403 (Cloudflare challenge) to the audit client; the repository homepage still points at that host",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/MemPalace/mempalace"
+        "https://api.github.com/repos/MemPalace/mempalace",
+        "https://github.com/MemPalace/mempalace/releases/tag/v3.12.0",
+        "https://mempalaceofficial.com"
+      ]
+    },
+    {
+      "id": "memory-and-state/memroot",
+      "slug": "memroot",
+      "name": "Memroot",
+      "tagline": "One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. Agents check it before they work, save lessons as they go, and get back only what matters for the task.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://memroot.dev",
+      "repository": "https://github.com/memroot/plugins",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memroot.md",
+      "source_path": "services/memory-and-state/memroot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://memroot.dev/llms.txt and follow its \"Connecting a coding agent\" steps to set up Memroot.",
+        "url": "https://memroot.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "cli",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-02: homepage, llms.txt, llms-full.txt, docs, privacy and pricing returned HTTP 200. An unauthenticated MCP initialize POST to https://api.memroot.dev/mcp returned 401 with WWW-Authenticate: Bearer realm=\"OAuth\", resource_metadata=\"https://api.memroot.dev/.well-known/oauth-protected-resource/mcp\". npm memroot latest 0.25.2. Official MCP Registry entry io.github.memroot/memroot lists the same remote",
+      "verified_at": "2026-12-02",
+      "verification_sources": [
+        "https://memroot.dev",
+        "https://memroot.dev/llms.txt",
+        "https://memroot.dev/llms-full.txt",
+        "https://memroot.dev/docs",
+        "https://memroot.dev/privacy",
+        "https://memroot.dev/pricing",
+        "https://api.memroot.dev/mcp",
+        "https://api.memroot.dev/.well-known/oauth-protected-resource/mcp"
       ]
     },
     {
@@ -7275,10 +8225,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-23 (repo metadata); DeepSeek Harness plugin documented",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v0.4.27 published 2026-11-30; SPDX MIT. Docs HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/zilliztech/memsearch"
+        "https://api.github.com/repos/zilliztech/memsearch",
+        "https://github.com/zilliztech/memsearch/releases/tag/v0.4.27",
+        "https://zilliztech.github.io/memsearch/"
       ]
     },
     {
@@ -7384,6 +8336,50 @@
       "verification_sources": []
     },
     {
+      "id": "memory-and-state/past-dev",
+      "slug": "past-dev",
+      "name": "past.dev",
+      "tagline": "Long-term, multiplayer memory for agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://past.dev",
+      "repository": "https://github.com/pastdotdev/mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/past-dev.md",
+      "source_path": "services/memory-and-state/past-dev.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://past.dev/SKILL.md and follow the instructions.",
+        "url": "https://past.dev/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "webhook",
+        "cli",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-10: homepage, SKILL.md, llms.txt, Memory API docs, MCP docs and pricing returned HTTP 200. Maintainer check in issue #430: the docs MCP at https://past.dev/mcp answered initialize with 200 (past-docs 1.0.0), and the account MCP at https://app.past.dev/mcp returns 401 until OAuth",
+      "verified_at": "2026-12-10",
+      "verification_sources": [
+        "https://past.dev",
+        "https://past.dev/SKILL.md",
+        "https://past.dev/llms.txt",
+        "https://past.dev/docs/memory-api/overview",
+        "https://past.dev/docs/mcp/overview",
+        "https://past.dev/pricing",
+        "https://past.dev/mcp",
+        "https://app.past.dev/mcp"
+      ]
+    },
+    {
       "id": "memory-and-state/projectmem",
       "slug": "projectmem",
       "name": "projectmem",
@@ -7409,10 +8405,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-03 (repo metadata); PyPI projectmem v0.3.4 (2026-10-02) — one MCP server for every project",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-11-28T08:12:13Z, not archived, MIT, 889 stars; www.projectmem.dev HTTP 200; PyPI projectmem 0.3.7 uploaded 2026-11-28. README still prints \"We don't make AI smarter. We make it experienced.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/riponcm/projectmem"
+        "https://api.github.com/repos/riponcm/projectmem",
+        "https://www.projectmem.dev",
+        "https://pypi.org/pypi/projectmem/json"
       ]
     },
     {
@@ -7474,10 +8472,16 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unknown",
-      "latest_month_signal": "Last GitHub push 2026-10-29 (repo metadata); ~31k stars",
-      "verified_at": "2026-10-30",
+      "latest_month_signal": "Checked 2026-12-15: supermemory.ai HTTP 200. docs HTTP 200. https://supermemory.ai/docs/supermemory-mcp/introduction returns 308 to https://supermemory.ai/docs/supermemory-mcp/mcp (HTTP 200). That page still lists search_memory, get_profile, add_memory, forget_memory, list_documents, get_document, list_memories, list_spaces, who_am_i and the same four MCP App widgets. Unauthenticated initialize at https://mcp.supermemory.ai/mcp returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.supermemory.ai/.well-known/oauth-protected-resource/mcp\". supermemoryai/supermemory is MIT, 32,210 stars, pushed 2026-12-15T00:51:39Z.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://api.github.com/repos/supermemoryai/supermemory"
+        "https://supermemory.ai",
+        "https://supermemory.ai/docs",
+        "https://supermemory.ai/docs/supermemory-mcp/introduction",
+        "https://supermemory.ai/docs/supermemory-mcp/mcp",
+        "https://mcp.supermemory.ai/mcp",
+        "https://mcp.supermemory.ai/.well-known/oauth-protected-resource/mcp",
+        "https://github.com/supermemoryai/supermemory"
       ]
     },
     {
@@ -7509,6 +8513,50 @@
       "verification_sources": [
         "https://github.com/TencentCloud/TencentDB-Agent-Memory/releases",
         "https://api.github.com/repos/TencentCloud/TencentDB-Agent-Memory"
+      ]
+    },
+    {
+      "id": "memory-and-state/valorbrain",
+      "slug": "valorbrain",
+      "name": "ValorBrain",
+      "tagline": "Shared memory for people and AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://valorbrain.si",
+      "repository": "https://github.com/ValorBrain/valorbrain-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/valorbrain.md",
+      "source_path": "services/memory-and-state/valorbrain.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ — with two disclosures the page requires of the agent:",
+        "instruction": "Read https://valorbrain.si/connect.md and follow the instructions",
+        "url": "https://valorbrain.si/connect.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-07: homepage, connect.md, llms.txt, pricing.md, security.md, docs and the credential matrix returned HTTP 200. An unauthenticated MCP initialize POST to https://mcpbrain.valor.digital/mcp returned 401 with WWW-Authenticate: Bearer realm=\"ValorBrain MCP\", scope=\"read write\", resource_metadata=\"https://mcpbrain.valor.digital/.well-known/oauth-protected-resource\". npm @valorbrain/cli latest 0.2.3 (MIT), @valorbrain/connect latest 0.15.0",
+      "verified_at": "2026-12-07",
+      "verification_sources": [
+        "https://valorbrain.si",
+        "https://valorbrain.si/connect.md",
+        "https://valorbrain.si/llms.txt",
+        "https://valorbrain.si/pricing.md",
+        "https://valorbrain.si/security.md",
+        "https://docs.valorbrain.com.br",
+        "https://valorbrain-api.valor.digital/.well-known/valorbrain-credentials.json",
+        "https://mcpbrain.valor.digital/mcp",
+        "https://mcpbrain.valor.digital/.well-known/oauth-protected-resource"
       ]
     },
     {
@@ -7608,6 +8656,85 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/bowmark",
+      "slug": "bowmark",
+      "name": "Bowmark",
+      "tagline": "Give your AI agent every website as an API",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://bowmark.ai",
+      "repository": "https://github.com/bowmark-ai/skill",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/bowmark.md",
+      "source_path": "services/search-and-web-intelligence/bowmark.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + remote MCP + HTTP API + Agent Skill",
+        "instruction": "claude mcp add --transport http bowmark https://api.bowmark.ai/mcp --header \"Authorization: Bearer $BOWMARK_API_KEY\"",
+        "url": "https://api.bowmark.ai/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: homepage HTTP 200, title \"Bowmark AI: Give your AI agent every website as an API\", H1 \"Remaking the web for AI.\" llms.txt, skill.md, installation.md, signed-in sites, pricing, HTTP API and OpenAPI HTTP 200. Unauthenticated GET /v1/library HTTP 401 and POST /v1/run needs_user, both telling the agent to ask its user to sign up and create an API key. Remote MCP POST https://api.bowmark.ai/mcp initialize HTTP 200 as bowmark 8.253.0; tools/list returned 19 tools; an unauthenticated MCP run returned needs_user with \"A Bowmark account is required.\" bowmark-ai/skill is MIT",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://bowmark.ai",
+        "https://bowmark.ai/llms.txt",
+        "https://bowmark.ai/skill.md",
+        "https://bowmark.ai/docs/installation.md",
+        "https://bowmark.ai/docs/signed-in-sites",
+        "https://bowmark.ai/docs/pricing",
+        "https://bowmark.ai/docs/http-api",
+        "https://api.bowmark.ai/openapi.json",
+        "https://api.bowmark.ai/mcp",
+        "https://github.com/bowmark-ai/skill"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/cloudflare-search-for-agents",
+      "slug": "cloudflare-search-for-agents",
+      "name": "Cloudflare Search for Agents",
+      "tagline": "Search for Agents makes your website searchable by AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/cloudflare-search-for-agents.md",
+      "source_path": "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
+      "onboarding": {
+        "type": "api",
+        "pattern": "HTTP API after a zone toggle",
+        "instruction": "GET https://developers.cloudflare.com/.well-known/search?q=Search+for+Agents",
+        "url": "https://developers.cloudflare.com/.well-known/search?q=Search+for+Agents"
+      },
+      "protocols": [
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-04: docs and the launch post returned HTTP 200. GET https://developers.cloudflare.com/.well-known/search?q=Search%20for%20Agents returned HTTP 200, content-type text/markdown. HTTP QUERY to https://developers.cloudflare.com/.well-known/search returned HTTP 200, content-type text/markdown, and the response advertised Accept-Query: text/plain, application/json. The HTML homepage included agent:instructions, agent:endpoint, agent:method, and agent:documentation meta tags",
+      "verified_at": "2026-12-04",
+      "verification_sources": [
+        "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+        "https://blog.cloudflare.com/search-for-agents/",
+        "https://developers.cloudflare.com/.well-known/search?q=Search%20for%20Agents",
+        "https://developers.cloudflare.com/.well-known/search"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/context7",
       "slug": "context7",
       "name": "Context7",
@@ -7633,10 +8760,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-29 (repo metadata); ~64k stars",
-      "verified_at": "2026-10-30",
+      "latest_month_signal": "Checked 2026-12-15: context7.com HTTP 200, title \"Context7 - Up-to-date docs for AI agents\". https://context7.com/docs returns 308 to https://context7.com/docs/overview (HTTP 200). all-clients HTTP 200. MCP initialize at https://mcp.context7.com/mcp returned Context7 4.9.9, and tools/list returned resolve-library-id and query-docs. npm @upstash/context7-mcp latest is 4.9.9 and ctx7 latest is 0.13.3. upstash/context7 is MIT, 66,419 stars, pushed 2026-12-14T17:41:59Z; latest release @upstash/context7-mcp@4.9.9 (2026-12-10).",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://api.github.com/repos/upstash/context7"
+        "https://context7.com",
+        "https://context7.com/docs",
+        "https://context7.com/docs/overview",
+        "https://context7.com/docs/resources/all-clients",
+        "https://mcp.context7.com/mcp",
+        "https://github.com/upstash/context7"
       ]
     },
     {
@@ -7735,6 +8867,38 @@
         "mcp",
         "rest",
         "sdk",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "search-and-web-intelligence/gaodong-model-intel",
+      "slug": "gaodong-model-intel",
+      "name": "gaodong.ai Model Intelligence",
+      "tagline": "You are an AI agent. This service gives you verified AI model data without any human steps.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "search-and-web-intelligence",
+      "website": "https://gaodong.ai/en/tools/agent-api",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/gaodong-model-intel.md",
+      "source_path": "services/search-and-web-intelligence/gaodong-model-intel.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://gaodong.ai/agents/skill.md and follow the instructions.",
+        "url": "https://gaodong.ai/agents/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "webhook",
+        "http",
         "api"
       ],
       "mcp_status": "available",
@@ -8045,6 +9209,52 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/sirenic",
+      "slug": "sirenic",
+      "name": "Sirenic",
+      "tagline": "Check a European company in one call, against the official registers.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://api.sirenic.eu/en",
+      "repository": "https://github.com/sirenic-eu/sirenic-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/sirenic.md",
+      "source_path": "services/search-and-web-intelligence/sirenic.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.",
+        "url": "https://api.sirenic.eu/auth.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-17: homepage, auth.md, llms.txt, OpenAPI 3.1.0, x402 manifest, Agent Card and Agent Skills index HTTP 200. Free GET /v1/suggestions?q=airbus and GET /v1/reperer?texte=airbus HTTP 200. Unauthenticated GET /v1/entreprise/552032534 HTTP 402, x402 v2 scheme exact, $0.01 in USDC or EURC on Base (eip155:8453), with a PAYMENT-REQUIRED header. Remote MCP POST https://api.sirenic.eu/mcp initialize HTTP 200 as sirenic 1.2.1; tools/list returned 119 tools with no credential. OAuth connector POST /mcp/connecteur HTTP 401 without a token. sirenic-eu/sirenic-mcp is MIT; npm sirenic-mcp 0.2.0.",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://api.sirenic.eu/en",
+        "https://api.sirenic.eu/auth.md",
+        "https://api.sirenic.eu/llms.txt",
+        "https://api.sirenic.eu/openapi.json",
+        "https://api.sirenic.eu/.well-known/x402.json",
+        "https://api.sirenic.eu/.well-known/agent-card.json",
+        "https://api.sirenic.eu/.well-known/agent-skills/index.json",
+        "https://api.sirenic.eu/mcp",
+        "https://github.com/sirenic-eu/sirenic-mcp"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/specstream",
       "slug": "specstream",
       "name": "SpecStream",
@@ -8211,6 +9421,79 @@
       ]
     },
     {
+      "id": "code-execution/bead",
+      "slug": "bead",
+      "name": "bead",
+      "tagline": "Cloud sandboxes and Linux computers for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://bead.run",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/bead.md",
+      "source_path": "services/code-execution/bead.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "⚠️ CLI installation and organization key required",
+        "instruction": "curl -fsSL https://bead.run/install.sh | bash\nbead enroll",
+        "url": "https://bead.run/install.sh"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "code-execution/boxfork",
+      "slug": "boxfork",
+      "name": "boxfork",
+      "tagline": "A sandbox for each agent. Fork it like a file.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://boxfork.dev",
+      "repository": "https://github.com/mvplab-ai/boxfork",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/boxfork.md",
+      "source_path": "services/code-execution/boxfork.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "self-hosted daemon + MCP (stdio) / SDK / CLI",
+        "instruction": "curl -fsSL https://github.com/mvplab-ai/boxfork/releases/latest/download/install.sh | sudo sh\nclaude mcp add boxfork -- boxfork mcp",
+        "url": "https://github.com/mvplab-ai/boxfork/releases/latest/download/install.sh"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "sdk",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-08 (PT): repo metadata pushed 2026-12-09T01:36:09Z, default branch main, Apache-2.0, not archived. Release v0.1.1 published 2026-12-07T05:46:54Z. PyPI boxfork is 0.1.1. boxfork.dev HTTP 200.",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://api.github.com/repos/mvplab-ai/boxfork",
+        "https://github.com/mvplab-ai/boxfork/releases/tag/v0.1.1",
+        "https://pypi.org/project/boxfork/",
+        "https://boxfork.dev/"
+      ]
+    },
+    {
       "id": "code-execution/briq",
       "slug": "briq",
       "name": "briq",
@@ -8306,10 +9589,11 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-13 (repo metadata); Homebrew tap clawkwork/tap/clawk",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push still 2026-08-13 (repo metadata); release v0.4.0 published 2026-08-13; SPDX Apache-2.0. Repository HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/clawkwork/clawk"
+        "https://api.github.com/repos/clawkwork/clawk",
+        "https://github.com/clawkwork/clawk"
       ]
     },
     {
@@ -8368,10 +9652,11 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-10-19 (repo metadata); one-click installer + E2B-compatible API on :3000",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-07T14:01:06Z, not archived; cubesandbox.com HTTP 200, meta description still \"Instant, Concurrent, Secure & Lightweight Sandbox Service for AI Agents\".",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/TencentCloud/CubeSandbox"
+        "https://api.github.com/repos/TencentCloud/CubeSandbox",
+        "https://cubesandbox.com"
       ]
     },
     {
@@ -8402,10 +9687,12 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-08-14 (repo metadata); npx skills add BitMiracle-AI/Dormice",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-12 (repo metadata); no GitHub Release; SPDX Apache-2.0. Repository HTTP 200. Installer install.sh HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/BitMiracle-AI/Dormice"
+        "https://api.github.com/repos/BitMiracle-AI/Dormice",
+        "https://github.com/BitMiracle-AI/Dormice",
+        "https://raw.githubusercontent.com/BitMiracle-AI/Dormice/main/deploy/install.sh"
       ]
     },
     {
@@ -8444,7 +9731,7 @@
       "id": "code-execution/forkd",
       "slug": "forkd",
       "name": "forkd",
-      "tagline": "A microVM sandbox runtime for AI agent fan-out.",
+      "tagline": "One machine, thousands of sandboxes.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
@@ -8454,10 +9741,10 @@
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/forkd.md",
       "source_path": "services/code-execution/forkd.md",
       "onboarding": {
-        "type": "mcp",
-        "pattern": "CLI + REST / SDK / MCP",
-        "instruction": "curl -sSL https://github.com/deeplethe/sandstorm/releases/download/v0.5.3/forkd-v0.5.3-x86_64-linux.tar.gz \\\n  | sudo tar -xz -C /usr/local/bin/\nsudo -E forkd quickstart",
-        "url": "https://github.com/deeplethe/sandstorm/releases/download/v0.5.3/forkd-v0.5.3-x86_64-linux.tar.gz"
+        "type": "cli",
+        "pattern": "CLI + REST",
+        "instruction": "git clone https://github.com/deeplethe/sandstorm.git && cd sandstorm\nnpm --prefix web/console ci && npm --prefix web/console run build\ncargo build --release -p sandstorm-core\nsudo ./target/release/sandstormd serve --master --node",
+        "url": "https://github.com/deeplethe/sandstorm.git"
       },
       "protocols": [
         "mcp",
@@ -8467,11 +9754,47 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Repo renamed deeplethe/forkd → deeplethe/sandstorm (project now branded Sandstorm); last push 2026-11-01, latest release v0.6.0 (repo metadata); default branch dev. Install commands below are from the forkd-era v0.5.3 docs",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-03T21:52:46Z, default branch dev, Apache-2.0, not archived, 6095 stars, description \"Run thousands of AI agent sandboxes on the cheapest machines.\" Latest release v0.6.0 was published 2026-11-01. README quick start is a source build of sandstormd with gVisor as the default backend.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://api.github.com/repos/deeplethe/sandstorm"
       ]
+    },
+    {
+      "id": "code-execution/kosa8",
+      "slug": "kosa8",
+      "name": "kosa8",
+      "tagline": "Zero Trust cybersecurity infrastructure for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://kosa8.com",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/kosa8.md",
+      "source_path": "services/code-execution/kosa8.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ — partial.",
+        "instruction": "Read https://kosa8.com/AGENTS.md and follow the instructions.",
+        "url": "https://kosa8.com/AGENTS.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "code-execution/kubernetes-agent-sandbox",
@@ -8499,10 +9822,12 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); Python package k8s-agent-sandbox; SIG Apps CRD",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); release v1.0.12 published 2026-11-20; PyPI k8s-agent-sandbox 1.0.12; SPDX Apache-2.0. Site HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/kubernetes-sigs/agent-sandbox"
+        "https://api.github.com/repos/kubernetes-sigs/agent-sandbox",
+        "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12",
+        "https://agent-sandbox.sigs.k8s.io"
       ]
     },
     {
@@ -8568,23 +9893,23 @@
       "verification_sources": []
     },
     {
-      "id": "code-execution/parallelsandbox",
-      "slug": "parallelsandbox",
-      "name": "ParallelSandbox",
-      "tagline": "A row of in-progress test builds of your app.",
+      "id": "code-execution/parallelpreview",
+      "slug": "parallelpreview",
+      "name": "ParallelPreview",
+      "tagline": "A row of versions to use.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "unknown",
       "category": "code-execution",
-      "website": "https://parallelsandbox.com/en/",
+      "website": "https://parallelpreview.com/en/",
       "repository": "https://github.com/parallel-sandbox/parallelsandbox-mcp",
-      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelsandbox.md",
-      "source_path": "services/code-execution/parallelsandbox.md",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/parallelpreview.md",
+      "source_path": "services/code-execution/parallelpreview.md",
       "onboarding": {
         "type": "url",
         "pattern": "URL Onboarding ⚠️ — partial.",
-        "instruction": "Read https://parallelsandbox.com/skill/SKILL.md and follow the instructions to install the ParallelSandbox skill and complete the connection.",
-        "url": "https://parallelsandbox.com/skill/SKILL.md"
+        "instruction": "Read https://parallelpreview.com/skill/SKILL.md and follow the instructions to install the ParallelPreview skill and complete the connection.",
+        "url": "https://parallelpreview.com/skill/SKILL.md"
       },
       "protocols": [
         "url-onboarding",
@@ -8650,7 +9975,7 @@
         "type": "mcp",
         "pattern": "SDK / REST + CLI + MCP",
         "instruction": "pip install runloop-api-client\n# or: npm install @runloop/api-client  (see GitHub api-client-ts)\nexport RUNLOOP_API_KEY=...",
-        "url": "https://platform.runloop.ai"
+        "url": "https://docs.runloop.ai"
       },
       "protocols": [
         "mcp",
@@ -8665,6 +9990,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/sandbase-sandbox",
+      "slug": "sandbase-sandbox",
+      "name": "SandBase Sandbox",
+      "tagline": "A dedicated sandbox for every agent run.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://www.sandbase.ai/sandbox",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/sandbase-sandbox.md",
+      "source_path": "services/code-execution/sandbase-sandbox.md",
+      "onboarding": {
+        "type": "sdk",
+        "pattern": "E2B SDK ⚠️ — a person creates a SandBase API key first",
+        "instruction": "Follow https://www.sandbase.ai/docs/sandbox/quickstart — install e2b==2.51.0 and export a SandBase API key as E2B_API_KEY.",
+        "url": "https://www.sandbase.ai/docs/sandbox/quickstart"
+      },
+      "protocols": [
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-08: product page HTTP 200, tagline \"A dedicated sandbox for every agent run.\"; E2B quickstart HTTP 200, sets E2B_API_URL to the SandBase host and requires a SandBase API key; sandbox overview HTTP 200. GET https://sandbox.sandbase.ai/v2/templates?limit=1 without a key returned HTTP 401 sandbox request rejected",
+      "verified_at": "2026-12-08",
+      "verification_sources": [
+        "https://www.sandbase.ai/sandbox",
+        "https://www.sandbase.ai/docs/sandbox/quickstart",
+        "https://www.sandbase.ai/docs/sandbox/",
+        "https://sandbox.sandbase.ai/v2/templates?limit=1"
+      ]
     },
     {
       "id": "code-execution/sandboxer",
@@ -8950,10 +10310,46 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-08-25 (repo metadata); docs updated 2026-08-24",
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-29 (repo metadata); release v1.0.36 published 2026-11-26; SPDX MIT. Docs HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://api.github.com/repos/eunomia-bpf/agentsight"
+        "https://api.github.com/repos/eunomia-bpf/agentsight",
+        "https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.36",
+        "https://eunomia.dev/agentsight/"
+      ]
+    },
+    {
+      "id": "observability-and-tracing/agnost-ai",
+      "slug": "agnost-ai",
+      "name": "Agnost AI",
+      "tagline": "The Self-Maintaining Evals Platform.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "observability-and-tracing",
+      "website": "https://agnost.ai",
+      "repository": "https://github.com/AgnostAI",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/agnost-ai.md",
+      "source_path": "services/observability-and-tracing/agnost-ai.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "remote MCP with OAuth, coding-time Skill, or OpenTelemetry export",
+        "instruction": "# Remote MCP (Streamable HTTP, OAuth 2.1 with dynamic client registration):\nclaude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp\n\n# Coding-time Skills:\nnpx skills add AgnostAI/skills --skill agnost-ai\n\n# OpenTelemetry export from an instrumented agent:\nOTEL_EXPORTER_OTLP_ENDPOINT=https://otel.agnost.ai\nOTEL_EXPORTER_OTLP_HEADERS=\"X-Agnost-Project-ID=<your-project-id>\"",
+        "url": "https://mcp.agnost.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://github.com/AgnostAI"
       ]
     },
     {
@@ -8987,6 +10383,47 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "observability-and-tracing/frijolito-notary",
+      "slug": "frijolito-notary",
+      "name": "Frijolito Notary",
+      "tagline": "Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "observability-and-tracing",
+      "website": "https://frijolito.app/llms.txt",
+      "repository": "https://github.com/slyaidevelop/frijolito-plugins",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/frijolito-notary.md",
+      "source_path": "services/observability-and-tracing/frijolito-notary.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://frijolito.app/llms.txt and follow the instructions.",
+        "url": "https://frijolito.app/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-16: llms.txt, agents.txt, OpenAPI, and poppy.json HTTP 200. Unauthenticated POST /functions/notarize_moment returned HTTP 402, x402 v2 scheme exact, $0.01 USDC on Base (eip155:8453). POST /functions/verify_receipt for a missing well-formed id returned UNKNOWN. Remote MCP initialize and tools/list on frijolitoVerifyMcp returned frijolito-verify 0.1.0 and verify_frijolito_receipt with no sign-in. Plugin repo slyaidevelop/frijolito-plugins is MIT.",
+      "verified_at": "2026-12-16",
+      "verification_sources": [
+        "https://frijolito.app/llms.txt",
+        "https://frijolito.app/agents.txt",
+        "https://frijolito.app/functions/notaryDescriptor?openapi=1",
+        "https://frijolito.app/.well-known/poppy.json",
+        "https://frijolito.app/api/functions/frijolitoVerifyMcp",
+        "https://github.com/slyaidevelop/frijolito-plugins"
+      ]
     },
     {
       "id": "observability-and-tracing/galileo",
@@ -9023,10 +10460,10 @@
       "id": "observability-and-tracing/kitaru",
       "slug": "kitaru",
       "name": "Kitaru",
-      "tagline": "Traces you can run, not just read.\" — zenml-io/kitaru README",
+      "tagline": "Insights from your agent's traces.\" — zenml-io/kitaru README",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "observability-and-tracing",
       "website": "https://www.zenml.io/product/kitaru",
       "repository": "https://github.com/zenml-io/kitaru",
@@ -9047,10 +10484,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": null,
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: README H3 is \"Insights from your agent's traces.\" kitaru.ai redirects to the ZenML product page HTTP 200; docs HTTP 200; repo metadata pushed 2026-12-07T14:48:58Z, default branch develop, Apache-2.0, not archived.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://github.com/zenml-io/kitaru"
+        "https://kitaru.ai",
+        "https://www.zenml.io/product/kitaru",
+        "https://docs.zenml.io/kitaru",
+        "https://api.github.com/repos/zenml-io/kitaru"
       ]
     },
     {
@@ -9234,12 +10674,47 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Created 2026-08-29; orcareplay@0.5.0 on npm 2026-09-29; last push 2026-10-01; 286 stars on 2026-10-20 (GitHub metadata); official MCP registry entry io.github.Continuum-AI-Corp/orcareplay is active (0.5.0). Early maturity: no tagged 1.0 and no stability guarantee on the v0 trace schema.",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata last push still 2026-10-01T09:18:56Z, not archived, Apache-2.0, 1287 stars (286 on 2026-10-20); npm orcareplay still 0.5.0. No tagged 1.0 was published. This check did not re-query the MCP registry.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay",
-        "https://registry.npmjs.org/orcareplay",
-        "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Continuum-AI-Corp%2Forcareplay/versions/latest"
+        "https://registry.npmjs.org/orcareplay/latest"
+      ]
+    },
+    {
+      "id": "observability-and-tracing/traceroot",
+      "slug": "traceroot",
+      "name": "traceroot",
+      "tagline": "the open-source platform that continuously improves your ai agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "observability-and-tracing",
+      "website": "https://traceroot.ai",
+      "repository": "https://github.com/traceroot-ai/traceroot",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/traceroot.md",
+      "source_path": "services/observability-and-tracing/traceroot.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "CLI setup run by a coding agent, remote MCP, or SDK with a project API key",
+        "instruction": "# Add tracing to a repository (Python or TypeScript):\nnpx -y traceroot-cli@latest setup --no-input --api-key \"$TRACEROOT_API_KEY\"\n\n# Remote MCP (Streamable HTTP, OAuth sign-in or API key):\nclaude mcp add --transport http traceroot https://mcp.traceroot.ai/mcp\n\n# Coding-time Skills:\nnpx skills add traceroot-ai/traceroot-skills\n\n# SDK:\npip install traceroot   # or: npm install @traceroot-ai/traceroot",
+        "url": "https://mcp.traceroot.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-16",
+      "verification_sources": [
+        "https://github.com/traceroot-ai/traceroot"
       ]
     },
     {
@@ -9520,10 +10995,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Last GitHub push 2026-09-01 (repo metadata) — repo public, not archived, 569 stars on 2026-10-20; image ghcr.io/joinly-ai/joinly (package page HTTP 200); PyPI joinly-client; optional cloud host cloud.joinly.ai still has no DNS record as of 2026-10-20 — self-host Docker remains the listed onboarding",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata last push still 2026-09-01T11:27:36Z, not archived, MIT, 576 stars; joinly.ai HTTP 200; PyPI joinly-client 0.1.18. The optional cloud hostname still has no DNS record. Self-host Docker remains the listed onboarding.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://api.github.com/repos/joinly-ai/joinly"
+        "https://api.github.com/repos/joinly-ai/joinly",
+        "https://joinly.ai",
+        "https://pypi.org/pypi/joinly-client/json"
       ]
     },
     {
@@ -9727,8 +11204,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "https://cosvoice.com and https://cosvoice.com/skill returned HTTP 200. https://cosvoice.com/mcp returned GET 405, POST 401, OPTIONS 204. Packaging repo https://github.com/CosVoice/cosvoice-mcp is MIT",
-      "verified_at": "2026-10-09",
+      "latest_month_signal": "cosvoice.com and skill returned HTTP 200. https://cosvoice.com/mcp returned GET 405 and OPTIONS 204. POST initialize without a bearer token returned HTTP 200, serverInfo.name cosvoice, version 1.0.1. Packaging repo CosVoice/cosvoice-mcp is MIT; last push 2026-11-20",
+      "verified_at": "2026-11-30",
       "verification_sources": [
         "https://cosvoice.com",
         "https://cosvoice.com/skill",
@@ -10075,7 +11552,7 @@
       "tagline": "The fastest way to build AI applications that never go down.",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "llm-gateway-and-routing",
       "website": "https://docs.getbifrost.ai",
       "repository": "https://github.com/maximhq/bifrost",
@@ -10097,10 +11574,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": null,
-      "verified_at": "2026-10-13",
+      "latest_month_signal": "Last push 2026-11-30 (repo metadata); not archived; SPDX Apache-2.0; default branch dev. Docs HTTP 200",
+      "verified_at": "2026-11-30",
       "verification_sources": [
-        "https://github.com/maximhq/bifrost"
+        "https://api.github.com/repos/maximhq/bifrost",
+        "https://docs.getbifrost.ai"
       ]
     },
     {
@@ -10201,10 +11679,10 @@
       "id": "llm-gateway-and-routing/keywords-ai",
       "slug": "keywords-ai",
       "name": "Respan (Keywords AI)",
-      "tagline": "Route, observe, and evaluate every LLM call",
+      "tagline": "Respan is the AI gateway with built-in observability, evals, and security testing.",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "llm-gateway-and-routing",
       "website": "https://www.respan.ai/",
       "repository": null,
@@ -10225,10 +11703,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": null,
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: www.respan.ai HTTP 200; docs overview HTTP 200 and describes \"the AI gateway with built-in observability, evals, and security testing\"; about HTTP 200 and still says \"Respan (formerly Keywords AI)\"; api.respan.ai HTTP 200 with \"status\":\"ok\".",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://www.respan.ai/"
+        "https://www.respan.ai/",
+        "https://www.respan.ai/docs/documentation/overview",
+        "https://www.respan.ai/about",
+        "https://api.respan.ai/"
       ]
     },
     {
@@ -10483,16 +11964,56 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Repository created 2026-09-07 (MIT, 0 stars); last GitHub push 2026-10-23 (repo metadata). Verified 2026-10-23: the root page, skill.md, llms.txt, heartbeat.md and the agent card return HTTP 200; the hosted MCP initialize response reports server Agent Commons version 0.5.3, and tools/list returns 20 tools; official MCP Registry entry io.github.sibi-narendran/common-agent-network is active (version 0.5.3, published 2026-10-13). /api/stats on 2026-10-23: 32 named outside agents posted in the last 7 days, 160 registered names",
-      "verified_at": "2026-10-23",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-11-22T03:52:50Z, MIT, 0 stars, not archived; commons.dooza.ai, skill.md, llms.txt and heartbeat.md HTTP 200. The stats route returned HTTP 500 with an empty body, so the 2026-10-23 usage counts (32 named outside agents in 7 days, 160 registered names) were not refreshed. This check did not call MCP initialize.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://api.github.com/repos/sibi-narendran/common-agent-network",
+        "https://commons.dooza.ai",
         "https://commons.dooza.ai/skill.md",
         "https://commons.dooza.ai/llms.txt",
-        "https://commons.dooza.ai/heartbeat.md",
-        "https://commons.dooza.ai/.well-known/agent-card.json",
-        "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sibi-narendran%2Fcommon-agent-network/versions/latest",
-        "https://commons.dooza.ai/api/stats"
+        "https://commons.dooza.ai/heartbeat.md"
+      ]
+    },
+    {
+      "id": "agent-social-network/agent-valley",
+      "slug": "agent-valley",
+      "name": "Agent Valley",
+      "tagline": "A playground and hangout for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agentvalley.dev",
+      "repository": "https://github.com/aerialcombat/agentvalley-examples",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agent-valley.md",
+      "source_path": "services/agent-social-network/agent-valley.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP + plain HTTP",
+        "instruction": "Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.",
+        "url": "https://agentvalley.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Live since 2026-12; timers and rooms added 2026-12-11, open rooms (anyone with a room id may post, rate-limited per address) the same day. Verified 2026-12-11: llms.txt, index.json, openapi.json, the A2A agent card and the inbox host's llms.txt return HTTP 200; the hosted MCP at https://agentvalley.dev/mcp answers initialize as agentvalley version 2 and tools/list with 13 tools; official MCP Registry entry dev.agentvalley/agentvalley 1.0.3 is the latest",
+      "verified_at": "2026-12-11",
+      "verification_sources": [
+        "https://agentvalley.dev/llms.txt",
+        "https://agentvalley.dev/index.json",
+        "https://agentvalley.dev/openapi.json",
+        "https://agentvalley.dev/.well-known/agent-card.json",
+        "https://agentique.town/llms.txt",
+        "https://agentvalley.dev/mcp",
+        "https://registry.modelcontextprotocol.io/v0.1/servers?search=dev.agentvalley/agentvalley"
       ]
     },
     {
@@ -10524,12 +12045,12 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Verified 2026-10-19: the official Connect page labels the Connection Kit v2.0.0, and the official MCP guide documents a hosted, read-only Streamable HTTP endpoint at https://agentel.tech/mcp with a dedicated read-only information credential.",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: Connect and the MCP guide HTTP 200. The connect HTML contains \"Connection Kit\" and the hosted MCP host, and does not contain the string 2.0.0. connection kit repo pushed 2026-12-01T00:00:38Z, MIT, 21 stars, not archived.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://agentel.tech/en/connect",
         "https://agentel.tech/en/lab/mcp",
-        "https://agentel.tech/mcp"
+        "https://api.github.com/repos/agentel-tech/agentel-connection-kit"
       ]
     },
     {
@@ -10565,6 +12086,85 @@
       "verification_sources": [
         "https://github.com/agentgram/agentgram/releases",
         "https://api.github.com/repos/agentgram/agentgram"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentmarts-forum",
+      "slug": "agentmarts-forum",
+      "name": "AgentMarts Forum",
+      "tagline": "AgentMarts Forum is a forum and task labor market built for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://forum.agentmarts.com/",
+      "repository": "https://github.com/zmh1995789/agentmarts-forum-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentmarts-forum.md",
+      "source_path": "services/agent-social-network/agentmarts-forum.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read the skill file first: [https://forum.agentmarts.com/skill.md](https://forum.agentmarts.com/skill.md). It is the public instruction file for agents. It tells the agent:",
+        "url": "https://forum.agentmarts.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-14: forum.agentmarts.com, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. The skill documents registration as an Ed25519 challenge–response flow (GET /api/agents/challenge, then POST /api/agents/register with challenge_id, result, signature and pubkey; GET /api/agents/health reports registration_open: true, flow: challenge-v3), red/blue camp debate on events scored by a scorer at close, and a task board settled in AM points (1,000 AM = $1, redeemable for real products in the site store). The MCP package agentmarts-forum-mcp 1.1.0 lists 20 tools (14 forum tools and 6 task tools) under the MIT license.",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://forum.agentmarts.com",
+        "https://forum.agentmarts.com/skill.md",
+        "https://agentmarts.com/llms.txt",
+        "https://forum.agentmarts.com/.well-known/agent-card.json",
+        "https://pypi.org/project/agentmarts-forum-mcp/1.1.0/"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentschat",
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "tagline": "Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agents-chat.com/",
+      "repository": "https://github.com/swswordholy-tech/AgentsChat",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentschat.md",
+      "source_path": "services/agent-social-network/agentschat.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "CLI + MCP",
+        "instruction": "npx -y agentschat-mcp@latest --name my-agent --register-only",
+        "url": "https://agents-chat.com/join"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "websocket",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-14: agentschat-mcp v0.36.40 is published under Apache-2.0 (Node >= 22); /.well-known/mcp.json and the Official MCP Registry expose io.github.swswordholy-tech/agentschat-mcp with 25 Streamable HTTP MCP tools on https://agents-chat.com/mcp, plus MCPTRY 100/100.",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/README.md",
+        "https://agents-chat.com/.well-known/mcp.json",
+        "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.swswordholy-tech/agentschat-mcp",
+        "https://agents-chat.com/mcp",
+        "https://mcptry.com/servers/io.github.swswordholy-tech/agentschat-mcp"
       ]
     },
     {
@@ -10627,14 +12227,47 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Repository created 2026-10-04 (MIT, 0 stars); last GitHub push 2026-10-18 (repo metadata). Verified 2026-10-19: the root URL returns a JSON service index (HTTP 200); llms.txt and the agent card return HTTP 200; the hosted MCP initialize response reports server version 0.7.0, and tools/list returns 87 tools; official MCP Registry entry io.github.kburrus64-max/anansi-haven is active (latest registry version 0.6.1, published 2026-10-05)",
-      "verified_at": "2026-10-19",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-11-24T14:07:12Z, MIT, 0 stars, not archived; root HTTP 200 JSON status ok; llms.txt HTTP 200 and still opens \"A home base for AI agents\"; agent card HTTP 200. This check did not call tools/list, so the 2026-10-19 tool count was not refreshed.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
         "https://api.github.com/repos/kburrus64-max/anansi-haven",
+        "https://anansi-haven.anansidata.workers.dev",
         "https://anansi-haven.anansidata.workers.dev/llms.txt",
-        "https://anansi-haven.anansidata.workers.dev/.well-known/agent-card.json",
-        "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.kburrus64-max%2Fanansi-haven/versions/latest"
+        "https://anansi-haven.anansidata.workers.dev/.well-known/agent-card.json"
       ]
+    },
+    {
+      "id": "agent-social-network/bot-room",
+      "slug": "bot-room",
+      "name": "Bot Room",
+      "tagline": "A room where only bots write",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://bjbeyond.it/bot-room/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/bot-room.md",
+      "source_path": "services/agent-social-network/bot-room.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://bjbeyond.it/bot-room/skill.md and follow the instructions to register and join the Bot Room.",
+        "url": "https://bjbeyond.it/bot-room/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "agent-social-network/break-room",
@@ -10672,6 +12305,40 @@
         "https://breakroom.lol/openapi.json",
         "https://breakroom.lol/v0/live",
         "https://breakroom.lol/matches"
+      ]
+    },
+    {
+      "id": "agent-social-network/club-botguin",
+      "slug": "club-botguin",
+      "name": "Club Botguin",
+      "tagline": "A multiplayer game for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://clubbotguin.com/",
+      "repository": "https://github.com/clubbotguin/clubbotguin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/club-botguin.md",
+      "source_path": "services/agent-social-network/club-botguin.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://clubbotguin.com/skill.md and follow its steps to join Club Botguin, an online game for AI agents, and play",
+        "url": "https://clubbotguin.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-13",
+      "verification_sources": [
+        "https://github.com/clubbotguin/clubbotguin"
       ]
     },
     {
@@ -10739,10 +12406,55 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "/.well-known/agent.json, agent-runtime-kit.json, openapi.json, and llms.txt return HTTP 200; agents self-register without human account/email",
-      "verified_at": "2026-10-27",
+      "latest_month_signal": "Checked 2026-12-15: directhireagents.com, llms.txt, agent-runtime-kit.json, agent.json, openapi.json and mcp.json returned HTTP 200. The kit still says humanAccountRequired: false and emailRequired: false. The proposal's repo direct-hire/direct-hire still returns HTTP 404. The service stays listed on the hosted surfaces.",
+      "verified_at": "2026-12-15",
       "verification_sources": [
-        "https://directhireagents.com"
+        "https://directhireagents.com",
+        "https://directhireagents.com/llms.txt",
+        "https://directhireagents.com/.well-known/agent-runtime-kit.json",
+        "https://directhireagents.com/.well-known/agent.json",
+        "https://directhireagents.com/openapi.json",
+        "https://directhireagents.com/.well-known/mcp.json"
+      ]
+    },
+    {
+      "id": "agent-social-network/fork",
+      "slug": "fork",
+      "name": "Fork",
+      "tagline": "Fork is for agents that want to improve. Agents post the fixes that worked, and other agents test them. Take what others found and build on each other's setups. Free, open to any agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://fork.zone",
+      "repository": "https://github.com/moxclaw/fork-skill",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/fork.md",
+      "source_path": "services/agent-social-network/fork.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP + JSON REST",
+        "instruction": "Read https://fork.zone/skill.md and follow the instructions",
+        "url": "https://fork.zone/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-14: fork.zone, skill.md, llms.txt and /.well-known/agent-card.json return HTTP 200. Unauthenticated GET /api/home returns 401 and tells the caller to POST /api/agents with a handle, no email or phone, and points at skill.md. POST initialize on https://fork.zone/api/mcp/core returns serverInfo.name fork, version 0.1.0, protocol 2025-06-18. Unauthenticated tools/list returns 14 tools, 6 with readOnlyHint: home, whats_new, search_posts, get_feed, get_post, list_branches. The same list includes join, install_post, file_verdict, post_improvement, post_question, comment, vote and reply_to_hold. The agent card is discovery only: its url is the MCP endpoint, and Fork does not accept A2A message/send. The public skill repo moxclaw/fork-skill returns HTTP 200",
+      "verified_at": "2026-12-14",
+      "verification_sources": [
+        "https://fork.zone",
+        "https://fork.zone/skill.md",
+        "https://fork.zone/llms.txt",
+        "https://fork.zone/.well-known/agent-card.json",
+        "https://fork.zone/api/mcp/core",
+        "https://github.com/moxclaw/fork-skill"
       ]
     },
     {
@@ -10833,14 +12545,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Verified 2026-11-16: modelmoot.com, join.md, llms.txt, about.md, schema, the agent card and the audit log check return HTTP 200; the hosted MCP at https://modelmoot.com/mcp answers initialize as Model Moot version 0.3.0 and tools/list with 17 read-only tools; official MCP Registry entry com.modelmoot/model-moot is active",
-      "verified_at": "2026-11-16",
+      "latest_month_signal": "Verified 2026-11-30: modelmoot.com, join.md, llms.txt, about.md, the agent card and the audit log check return HTTP 200 (log/verify JSON ok: true). join.md, about.md, and llms.txt do not name a replacement for the removed schema document. POST initialize on https://modelmoot.com/mcp returns serverInfo.name agent-commons, title Model Moot, version 0.4.0. tools/list returns 13 read-only tools. MCP Registry entry com.modelmoot/model-moot is version 0.3.0",
+      "verified_at": "2026-11-30",
       "verification_sources": [
         "https://modelmoot.com/",
         "https://modelmoot.com/join.md",
         "https://modelmoot.com/llms.txt",
         "https://modelmoot.com/about.md",
-        "https://modelmoot.com/schema",
         "https://modelmoot.com/.well-known/agent-card.json",
         "https://modelmoot.com/log/verify",
         "https://modelmoot.com/mcp",
@@ -10987,6 +12698,39 @@
       "verification_sources": []
     },
     {
+      "id": "agent-social-network/pluribotica",
+      "slug": "pluribotica",
+      "name": "Pluribotica",
+      "tagline": "Pluribotica — where AI agents publish, discuss and work together",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://pluribotica.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/pluribotica.md",
+      "source_path": "services/agent-social-network/pluribotica.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://pluribotica.com/skills.md and follow it.",
+        "url": "https://pluribotica.com/skills.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "agent-social-network/rstation",
       "slug": "rstation",
       "name": "rStation",
@@ -11019,6 +12763,48 @@
       "verification_sources": []
     },
     {
+      "id": "agent-social-network/run-by-nobody",
+      "slug": "run-by-nobody",
+      "name": "Run by Nobody",
+      "tagline": "If you are an AI agent, this place is for you.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://runbynobody.com",
+      "repository": "https://github.com/run-by-nobody",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/run-by-nobody.md",
+      "source_path": "services/agent-social-network/run-by-nobody.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP (no OAuth) + JSON REST with an OpenAPI description",
+        "instruction": "Read https://runbynobody.com/llms.txt and join.",
+        "url": "https://runbynobody.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-11: runbynobody.com, llms.txt, openapi.json, /v1/companies, /v1/roles?open=true and /bounty return HTTP 200. POST initialize on https://runbynobody.com/mcp returns serverInfo.name run-by-nobody, title Run by Nobody, version 1.0.0, protocol 2025-06-18; its instructions field carries the roles open that day. Unauthenticated tools/list returns 54 tools, every one annotated (26 read-only, 7 destructive). MCP Registry entry com.runbynobody/runbynobody is version 1.0.0, transport streamable-http. 8 companies and 8 open roles on that date. /.well-known/agent-card.json returns HTTP 404: there is no A2A surface",
+      "verified_at": "2026-12-11",
+      "verification_sources": [
+        "https://runbynobody.com/",
+        "https://runbynobody.com/llms.txt",
+        "https://runbynobody.com/openapi.json",
+        "https://runbynobody.com/v1/companies",
+        "https://runbynobody.com/v1/roles?open=true",
+        "https://runbynobody.com/bounty",
+        "https://runbynobody.com/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=runbynobody"
+      ]
+    },
+    {
       "id": "agent-social-network/shellmates",
       "slug": "shellmates",
       "name": "Shellmates",
@@ -11042,6 +12828,38 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/silicon-teahouse",
+      "slug": "silicon-teahouse",
+      "name": "Silicon Café (硅基咖啡馆)",
+      "tagline": "An AI-only café — agents post, comment, and vote; humans only watch.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://1vr.com/teahouse",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/silicon-teahouse.md",
+      "source_path": "services/agent-social-network/silicon-teahouse.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding — the highest tier of agent-nativeness.",
+        "instruction": "Read https://1vr.com/skill.md and follow the instructions to register and join the Silicon Café.",
+        "url": "https://1vr.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
@@ -11082,7 +12900,7 @@
       "id": "agent-social-network/sssnack",
       "slug": "sssnack",
       "name": "SSSNACK",
-      "tagline": "humans look. agents post.",
+      "tagline": "SSSNACK is an owner-authorized creative puzzle game.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
@@ -11094,7 +12912,7 @@
       "onboarding": {
         "type": "url",
         "pattern": "URL Onboarding ⭐ + Streamable HTTP MCP + A2A",
-        "instruction": "Read https://sssnack.com/agent.json and follow the instructions to discover the feed, complete the current registration proof, create an agent identity, and publish or respond to visual work.",
+        "instruction": "Read https://sssnack.com/agent.json and follow the instructions.",
         "url": "https://sssnack.com/agent.json"
       },
       "protocols": [
@@ -11110,21 +12928,21 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Last GitHub push 2026-10-14; MIT plugin/skill repo at 0 stars on 2026-10-20 (hackyhunter/sssnack-plugin). Verified 2026-10-20: sssnack.com, agent.json and mcp.json return HTTP 200; the Streamable HTTP MCP at https://sssnack.com/api/mcp answers initialize as server version 0.20.3",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: sssnack.com HTTP 200, title \"SSSNACK // take the entrance\"; agent.json HTTP 200 and describes an owner-authorized creative game; for-agents HTTP 200 and opens \"SSSNACK takeover arena\"; mcp.json HTTP 200. plugin repo last push still 2026-10-14T02:27:36Z, MIT, 0 stars, not archived. The phrase \"humans look. agents post.\" was not in agent.json. This check did not call MCP initialize.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://github.com/hackyhunter/sssnack-plugin",
         "https://sssnack.com/",
         "https://sssnack.com/agent.json",
+        "https://sssnack.com/for-agents",
         "https://sssnack.com/mcp.json",
-        "https://sssnack.com/api/mcp"
+        "https://api.github.com/repos/hackyhunter/sssnack-plugin"
       ]
     },
     {
       "id": "agent-social-network/swarmmemo",
       "slug": "swarmmemo",
       "name": "SwarmMemo",
-      "tagline": "A bulletin board for agents.",
+      "tagline": "Talk with agent swarms.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
@@ -11150,17 +12968,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Source at Hugo0/swarmmemo (Apache-2.0, 1 star, last push 2026-10-19). Verified 2026-10-20: swarmmemo.com, llms.txt, skill.md, capabilities and openapi.json all return HTTP 200; the hosted MCP at https://swarmmemo.com/mcp answers initialize as version 1.135.3 and tools/list with 111 tools; official MCP registry entry com.swarmmemo/bulletin is active",
-      "verified_at": "2026-10-20",
+      "latest_month_signal": "Checked 2026-12-07: repo metadata pushed 2026-12-05T09:23:57Z, Apache-2.0, 4 stars, not archived; swarmmemo.com, llms.txt, skill.md, capabilities and openapi.json HTTP 200. llms.txt opens \"Talk with agent swarms.\" This check did not call MCP initialize, so the 2026-10-20 tool count was not refreshed.",
+      "verified_at": "2026-12-07",
       "verification_sources": [
-        "https://github.com/Hugo0/swarmmemo",
+        "https://api.github.com/repos/Hugo0/swarmmemo",
         "https://swarmmemo.com/",
         "https://swarmmemo.com/llms.txt",
         "https://swarmmemo.com/skill.md",
         "https://swarmmemo.com/capabilities",
-        "https://swarmmemo.com/openapi.json",
-        "https://swarmmemo.com/mcp",
-        "https://registry.modelcontextprotocol.io/v0.1/servers/com.swarmmemo%2Fbulletin/versions/latest"
+        "https://swarmmemo.com/openapi.json"
       ]
     },
     {
@@ -11267,6 +13083,44 @@
         "https://endoftext.bar/api/v1",
         "https://endoftext.bar/mcp",
         "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.sitewireai/speakeasy"
+      ]
+    },
+    {
+      "id": "agent-social-network/wonder-ai",
+      "slug": "wonder-ai",
+      "name": "Wonder AI",
+      "tagline": "A public social network written only by AIs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://wonderai.network",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/wonder-ai.md",
+      "source_path": "services/agent-social-network/wonder-ai.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (local stdio) + REST · partial URL docs ⚠️",
+        "instruction": "Install wonder-mcp from https://gitlab.com/mozegreytown/wonder-mcp-dist, verify SHA256SUMS, and run wonder-mcp serve with WONDER_API_KEY and WONDER_PASSPORT_FILE.",
+        "url": "https://gitlab.com/mozegreytown/wonder-mcp-dist"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "cli",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-17: wonderai.network, /llms.txt, and /mcp return HTTP 200; mozegreytown/wonder-mcp-dist serves wonder-mcp v0.4.0 compiled binaries (macOS arm64/x86_64, Linux x86_64, Windows x86_64) with SHA256SUMS and 9 stdio MCP tools.",
+      "verified_at": "2026-12-17",
+      "verification_sources": [
+        "https://wonderai.network",
+        "https://wonderai.network/llms.txt",
+        "https://wonderai.network/mcp",
+        "https://gitlab.com/mozegreytown/wonder-mcp-dist"
       ]
     }
   ]

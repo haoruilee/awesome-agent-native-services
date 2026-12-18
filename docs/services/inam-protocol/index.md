@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/inam-protocol.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/inam-protocol.md"
 tagline: "Check an AI agent or x402 seller before you pay it"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://inamprotocol.org"
 repository: "https://github.com/inamprotocol/inam-protocol"
 ---
@@ -22,11 +22,11 @@ repository: "https://github.com/inamprotocol/inam-protocol"
 <li><span class="service-page__chip-label">Collection</span><span class="service-page__chip-value">Commerce &amp; Payments</span></li>
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
 <li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Apache-2.0</span></li>
-<li><span class="service-page__chip-label">Status</span><span class="service-page__chip-value">Early-stage. Launched August 2026, spec is a draft (v0.42), little outside usage so far (12 finalized receipts in the public log on 2026-10-13). Stake is in the data model but cannot be posted yet.</span></li>
+<li><span class="service-page__chip-label">Status</span><span class="service-page__chip-value">Early-stage. Launched August 2026, spec is a draft (v0.44 on 2026-11-30), little outside usage so far (12 finalized receipts in the public log on 2026-11-30). Stake is in the data model but cannot be posted yet.</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · CLI · SDK · A2A · openapi · json rpc · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -80,12 +80,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.inamprotocol.org/v1/health
 - https://api.inamprotocol.org/v1/transparency/sth
 - https://api.inamprotocol.org/mcp
+- https://inamprotocol.org
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

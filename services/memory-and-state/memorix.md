@@ -4,25 +4,23 @@
 
 | | |
 |---|---|
-| **Website** | https://github.com/AVIDS2/memorix |
+| **Website** | https://mem.rglens.com |
 | **Docs** | https://github.com/AVIDS2/memorix#readme |
 | **GitHub** | https://github.com/AVIDS2/memorix |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/AVIDS2/memorix?style=social)](https://github.com/AVIDS2/memorix) |
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Last GitHub push 2026-10-17 ([repo metadata](https://api.github.com/repos/AVIDS2/memorix)); npm `memorix` 1.9.12; listed in the official MCP Registry |
-| **Verified at** | 2026-10-19 |
+| **Latest-month signal** | Checked 2026-12-07: [repo metadata](https://api.github.com/repos/AVIDS2/memorix) pushed 2026-12-06T14:38:47Z, not archived, Apache-2.0, homepage https://mem.rglens.com; [mem.rglens.com](https://mem.rglens.com) HTTP 200 and describes a local-first memory layer; npm [memorix](https://registry.npmjs.org/memorix/latest) 1.11.0. |
+| **Verified at** | 2026-12-07 |
 
 ---
 
 ## Official Website
 
-https://github.com/AVIDS2/memorix
+https://mem.rglens.com
 
-No separate marketing domain is published (`homepage` is empty on the GitHub repo). The README is the canonical surface.
-
-README H1 quote (live 2026-09-03): **"Local-first shared memory layer for AI coding agents."**
+Checked 2026-12-07: GitHub `homepage` is https://mem.rglens.com and that page returns HTTP 200. The meta description is "Memorix is a local-first memory layer for coding agents." The README links the same site. npm `memorix` 1.11.0 still describes a "Local-first shared memory layer for AI coding agents."
 
 ---
 

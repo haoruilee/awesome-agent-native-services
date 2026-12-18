@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/vertex-ai-agent-engine.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/vertex-ai-agent-engine.md"
 tagline: "Scale your agents — Gemini Enterprise Agent Platform"
-verified_at: "2026-10-19"
+verified_at: "2026-12-07"
 website: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale"
 repository: "https://github.com/googleapis/python-aiplatform"
 ---
@@ -24,7 +24,7 @@ repository: "https://github.com/googleapis/python-aiplatform"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">REST · GRPC · SDK · A2A · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -68,10 +68,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-19**.
+Last verified **2026-12-07**.
 
 Sources:
-- https://github.com/googleapis/python-aiplatform
+- https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale
+- https://api.github.com/repos/googleapis/python-aiplatform
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}"><small>Collection</small><strong>← Agent Runtime &amp; Infrastructure</strong></a>

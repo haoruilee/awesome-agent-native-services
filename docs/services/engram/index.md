@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/memory-and-state/engram.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/engram.md"
 tagline: "Persistent memory for AI coding agents"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://engram.gentlemanprogramming.com/"
 repository: "https://github.com/Gentleman-Programming/engram"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/Gentleman-Programming/engram"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -79,10 +79,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/Gentleman-Programming/engram
+- https://github.com/Gentleman-Programming/engram/releases/tag/v3.7.2
+- https://engram.gentlemanprogramming.com/
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/memory-and-state/' | relative_url }}"><small>Collection</small><strong>← Memory &amp; State</strong></a>

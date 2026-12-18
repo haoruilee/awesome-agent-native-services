@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/code-execution/kubernetes-agent-sandbox.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/kubernetes-agent-sandbox.md"
 tagline: "Agent Sandbox provides a secure and isolated execution layer to safely deploy autonomous AI agents on Kubernetes that generate and run untrusted code at scale"
-verified_at: "2026-10-13"
+verified_at: "2026-11-30"
 website: "https://agent-sandbox.sigs.k8s.io"
 repository: "https://github.com/kubernetes-sigs/agent-sandbox"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/kubernetes-sigs/agent-sandbox"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-13</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-30</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -76,10 +76,12 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-13**.
+Last verified **2026-11-30**.
 
 Sources:
 - https://api.github.com/repos/kubernetes-sigs/agent-sandbox
+- https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12
+- https://agent-sandbox.sigs.k8s.io
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/code-execution/' | relative_url }}"><small>Collection</small><strong>← Code Execution</strong></a>

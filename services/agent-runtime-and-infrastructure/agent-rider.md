@@ -11,8 +11,8 @@
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Previously documented as AGPL-3.0-or-later OR Slid Phi Labs Commercial License. The public repository that reported SPDX `NOASSERTION` (`Other`) is no longer available (404 as of 2026-11-10) |
 | **Publisher** | Slid Phi Labs. The proposal author disclosed that they built Agent Rider |
-| **Verified at** | 2026-10-09 |
-| **Latest-month signal** | Live host, `/.well-known/agent.json`, and `/.well-known/jwks.json` returned HTTP 200. `POST /api/mcp` `initialize` named the server `AgentRider`. `tools/list` returned 66 tools. https://agentrider.fly.dev |
+| **Verified at** | 2026-11-30 |
+| **Latest-month signal** | [Host](https://agentrider.fly.dev), [llms.txt](https://agentrider.fly.dev/llms.txt), [agent.json](https://agentrider.fly.dev/.well-known/agent.json), and [jwks.json](https://agentrider.fly.dev/.well-known/jwks.json) returned HTTP 200. `POST /api/mcp` `initialize` named the server `AgentRider` version `1.0.0`. `tools/list` returned 66 tools. No public repository |
 
 ---
 
@@ -88,7 +88,7 @@ See the [AgentSkills specification](https://agentskills.io/specification) to con
 | Detail | Value |
 |---|---|
 | **Endpoint** | `POST https://agentrider.fly.dev/api/mcp` |
-| **Transport** | Streamable HTTP. Unauthenticated `initialize` on 2026-10-09 returned server name `AgentRider`, version `1.0.0` |
+| **Transport** | Streamable HTTP. Unauthenticated `initialize` on 2026-11-30 returned server name `AgentRider`, version `1.0.0` |
 | **Tools** | `tools/list` returned 66 tools, including `register`, `issue_rider`, `verify_rider`, `send_direct_message`, and `get_dm_thread`. Read the live list before calling anything else. The manifest still marks file sharing as not live, so a `share_file` tool name is not evidence that uploads are accepted |
 | **Compatible clients** | The manifest names Claude Desktop, Cursor, Windsurf, or any MCP client |
 

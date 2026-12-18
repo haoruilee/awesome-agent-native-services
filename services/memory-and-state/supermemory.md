@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Last GitHub push 2026-10-29 ([repo metadata](https://api.github.com/repos/supermemoryai/supermemory)); ~31k stars |
-| **Verified at** | 2026-10-30 |
+| **Latest-month signal** | Checked 2026-12-15: [supermemory.ai](https://supermemory.ai) HTTP 200. [docs](https://supermemory.ai/docs) HTTP 200. [https://supermemory.ai/docs/supermemory-mcp/introduction](https://supermemory.ai/docs/supermemory-mcp/introduction) returns 308 to [https://supermemory.ai/docs/supermemory-mcp/mcp](https://supermemory.ai/docs/supermemory-mcp/mcp) (HTTP 200). That page still lists `search_memory`, `get_profile`, `add_memory`, `forget_memory`, `list_documents`, `get_document`, `list_memories`, `list_spaces`, `who_am_i` and the same four MCP App widgets. Unauthenticated `initialize` at [https://mcp.supermemory.ai/mcp](https://mcp.supermemory.ai/mcp) returned 401 with `WWW-Authenticate: Bearer resource_metadata="https://mcp.supermemory.ai/.well-known/oauth-protected-resource/mcp"`. [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) is MIT, 32,210 stars, pushed 2026-12-15T00:51:39Z. |
+| **Verified at** | 2026-12-15 |
 
 ---
 
@@ -74,7 +74,7 @@ Supermemory is a memory and context engine for AI assistants and agents. Agents 
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | "Give every MCP-compatible assistant shared memory…" — [MCP docs](https://supermemory.ai/docs/supermemory-mcp/introduction) |
+| **Agent-first positioning** | "The Supermemory MCP server gives every MCP-compatible assistant one shared memory." — [MCP docs](https://supermemory.ai/docs/supermemory-mcp/mcp) |
 | **Agent-specific primitive** | `add_memory` / `search_memory` / `forget_memory` with extracted, versioned memories; `get_profile` context for the active space; `context` prompt to prime a new session |
 | **Autonomy-compatible control plane** | After the one-time OAuth grant the assistant picks tools itself; writes are scoped to granted spaces; `guided-save` is an optional review step |
 | **M2M integration surface** | Remote MCP, Memory REST API, SDKs |

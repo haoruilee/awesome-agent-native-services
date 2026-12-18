@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/observability-and-tracing/orcareplay.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/orcareplay.md"
 tagline: "Your agent broke something at 2am. Replay it at 9am — exactly, offline, as many times as you like"
-verified_at: "2026-10-20"
+verified_at: "2026-12-07"
 website: "https://github.com/Continuum-AI-Corp/OrcaReplay"
 repository: "https://github.com/Continuum-AI-Corp/OrcaReplay"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/Continuum-AI-Corp/OrcaReplay"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · STDIO · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-10-20</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -86,12 +86,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-10-20**.
+Last verified **2026-12-07**.
 
 Sources:
 - https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay
-- https://registry.npmjs.org/orcareplay
-- https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Continuum-AI-Corp%2Forcareplay/versions/latest
+- https://registry.npmjs.org/orcareplay/latest
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/observability-and-tracing/' | relative_url }}"><small>Collection</small><strong>← Observability &amp; Tracing</strong></a>

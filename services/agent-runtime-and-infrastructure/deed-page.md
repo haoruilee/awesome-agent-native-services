@@ -12,8 +12,8 @@
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Agent Skill and plugin manifests: MIT. The hosted service itself is closed-source |
 | **Publisher** | Avatar 8 LLC (ops@avatar33.com). The proposal author disclosed that they work on deed.page |
-| **Verified at** | 2026-10-26 |
-| **Latest-month signal** | https://deed.page, https://deed.page/llms.txt, https://deed.page/pricing and https://deed.page/openapi.json returned HTTP 200. MCP `tools/list` at https://deed.page/mcp returned 26 tools |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [deed.page](https://deed.page), [llms.txt](https://deed.page/llms.txt), [skill.md](https://deed.page/skill.md), [pricing](https://deed.page/pricing) and [openapi.json](https://deed.page/openapi.json) returned HTTP 200. The HTML title is "Free static HTML hosting for AI agents: deed.page"; llms.txt still opens "Permanent static hosting for AI agents". MCP `initialize` at [https://deed.page/mcp](https://deed.page/mcp) returned `deed.page` 1.19.1, and `tools/list` returned 38 tools. The ChatGPT variant [https://deed.page/mcp/chatgpt](https://deed.page/mcp/chatgpt) returned 24 tools. Pricing: Free $0 (25 sites, 25 MB, last 5 versions), Hobby $2.99/month, Pro $14.99/month. [f-o-x11/deed-page-skill](https://github.com/f-o-x11/deed-page-skill) is MIT, 3 stars, pushed 2026-12-08T02:56:39Z, latest release v1.1.0 (2026-10-22). |
 
 ---
 
@@ -82,14 +82,14 @@ npx skills add f-o-x11/deed-page-skill
 | **Server URL** | `https://deed.page/mcp` (ChatGPT variant: `https://deed.page/mcp/chatgpt`) |
 | **Transport** | Streamable HTTP |
 | **Auth** | None to start. The first `publish_site` call returns an owner token; later calls send it as `Authorization: Bearer` or as the `token` argument |
-| **Tools** | 26, including `publish_site`, `update_site`, `delete_site`, `list_versions`, `restore_version`, `rotate_token`, `revoke_token`, `add_domain`, `plan_upload`, `finalize_upload`, `get_manifest`, `set_site_access`, `create_webhook` |
+| **Tools** | 38 on 2026-12-15, including `publish_site`, `update_site`, `delete_site`, `list_versions`, `restore_version`, `rotate_token`, `revoke_token`, `add_domain`, `plan_upload`, `finalize_upload`, `get_manifest`, `set_site_access`, `create_webhook` |
 | **Compatible Clients** | Any MCP client with remote (Streamable HTTP) support, e.g. Claude Code, Codex, Cursor, VS Code / GitHub Copilot |
 
 ---
 
 ## What It Does
 
-deed.page is static web hosting for AI agents. An agent publishes HTML, a few files or a whole folder (raw HTML, tarball, multipart or a JSON file map) with one PUT or POST and gets a live, permanent `https://<slug>.deed.page/` URL at a slug it picks. There is no account, email code or claim link in the agent's path, and sites do not expire unless the agent sets a TTL. The response carries an owner token, which the agent keeps to update the same slug later. Every publish is a retained, addressable version that can be listed and restored. The service hosts static files only (no server-side code or databases). The Free plan is $0 with 25 sites and 25 MB per site; Hobby is $3/month and Pro $15/month (https://deed.page/pricing).
+deed.page is static web hosting for AI agents. An agent publishes HTML, a few files or a whole folder (raw HTML, tarball, multipart or a JSON file map) with one PUT or POST and gets a live, permanent `https://<slug>.deed.page/` URL at a slug it picks. There is no account, email code or claim link in the agent's path, and sites do not expire unless the agent sets a TTL. The response carries an owner token, which the agent keeps to update the same slug later. Every publish is a retained, addressable version that can be listed and restored. The service hosts static files only (no server-side code or databases). The Free plan is $0 with 25 sites and 25 MB per site; Hobby is $2.99/month and Pro $14.99/month (https://deed.page/pricing).
 
 ---
 
@@ -97,10 +97,10 @@ deed.page is static web hosting for AI agents. An agent publishes HTML, a few fi
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | "Permanent static hosting for AI agents. One PUT or POST returns a live URL at a slug the agent picks. No account, no email code, no claim link, no 24-hour expiry. Native MCP server." (https://deed.page/llms.txt); homepage title "Publish a deed. Permanent static hosting for AI agents" (https://deed.page) |
+| **Agent-first positioning** | "Permanent static hosting for AI agents. One PUT or POST returns a live URL at a slug the agent picks. No account, no email code, no claim link, no 24-hour expiry. Native MCP server." (https://deed.page/llms.txt); HTML title "Free static HTML hosting for AI agents: deed.page" (https://deed.page, checked 2026-12-15) |
 | **Agent-specific primitive** | Account-on-first-call publishing: the first `PUT /v1/sites?slug=...` uploads the files, makes the site live and returns a bearer token for it in the same response. Agent-safe updates: `If-Match: "vN"` makes a write conditional, racing publishes to the same slug return `409 version_conflict` instead of silently dropping files, and `X-Merge: 1` replaces only the paths sent |
-| **Autonomy-compatible control plane** | After the first call the agent can publish, update, list and restore versions, delete, add custom domains, set webhooks and rotate or revoke its token without a human. Limits are explicit and machine-readable (Free: 25 sites, 25 MB per site, 60 publishes/hour, 10 retained versions; 4 MB per request body, larger sites via manifest upload). Uploads are screened and a hit is `422 content_rejected` with nothing stored |
-| **M2M integration surface** | REST API with OpenAPI (https://deed.page/openapi.json), hosted remote MCP server (https://deed.page/mcp, 26 tools), URL onboarding (`skill.md`, `llms.txt`) and an Agent Skill (`npx skills add f-o-x11/deed-page-skill`) |
+| **Autonomy-compatible control plane** | After the first call the agent can publish, update, list and restore versions, delete, add custom domains, set webhooks and rotate or revoke its token without a human. Limits are explicit and machine-readable (Free: 25 sites, 25 MB per site, 60 publishes/hour, last 5 versions; Hobby keeps 50 and Pro keeps every version; 4 MB per request body, larger sites via manifest upload). Uploads are screened and a hit is `422 content_rejected` with nothing stored |
+| **M2M integration surface** | REST API with OpenAPI (https://deed.page/openapi.json), hosted remote MCP server (https://deed.page/mcp, 38 tools on 2026-12-15), URL onboarding (`skill.md`, `llms.txt`) and an Agent Skill (`npx skills add f-o-x11/deed-page-skill`) |
 | **Identity / delegation** | Each site is owned by the bearer token minted on its first publish; only a SHA-256 of it is stored. Tokens can be rotated (optional 0–300 s overlap) or revoked; a revoked token gets `401 token_revoked`. `X-Client` records which agent published, and the retained versions serve as the change history. Honest note: there is no separate per-agent identity beyond the token and no delegation model |
 
 ---
@@ -145,7 +145,7 @@ deed.page is static web hosting for AI agents. An agent publishes HTML, a few fi
 | Interface | Detail |
 |---|---|
 | REST API | `PUT/POST /v1/sites`, versions, restore, uploads, manifests, domains, webhooks, analytics, tokens — reference at https://deed.page/docs, OpenAPI 3.1 at https://deed.page/openapi.json |
-| MCP | Remote Streamable HTTP server at https://deed.page/mcp (26 tools); ChatGPT variant at https://deed.page/mcp/chatgpt |
+| MCP | Remote Streamable HTTP server at https://deed.page/mcp (38 tools on 2026-12-15); ChatGPT variant at https://deed.page/mcp/chatgpt (24 tools on 2026-12-15) |
 | URL onboarding | https://deed.page/skill.md and https://deed.page/llms.txt |
 | Agent Skill | `npx skills add f-o-x11/deed-page-skill` (MIT), with plugin manifests for Claude Code, Codex, Cursor, Gemini CLI and Grok Bot |
 | Webhooks | Signed (`Deed-Signature`) events: `site.published`, `site.version_restored`, `site.deleted`, `site.taken_down`, `domain.active`, `report.received` |
