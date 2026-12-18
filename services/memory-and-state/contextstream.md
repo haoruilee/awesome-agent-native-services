@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MIT |
-| **Verified at** | 2026-10-27 |
-| **Latest-month signal** | Hosted MCP and docs return HTTP 200; [contextstream/mcp-server](https://github.com/contextstream/mcp-server) last push 2026-10-27; install scripts at `contextstream.io/scripts/mcp.sh` and `mcp.ps1` |
+| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [contextstream.io](https://contextstream.io), [docs](https://contextstream.io/docs), [editor setup](https://contextstream.io/docs/editors/setup), [llms.txt](https://contextstream.io/llms.txt), [mcp.sh](https://contextstream.io/scripts/mcp.sh) and [mcp.ps1](https://contextstream.io/scripts/mcp.ps1) returned HTTP 200. Unauthenticated `initialize` at [https://mcp.contextstream.io/mcp](https://mcp.contextstream.io/mcp) returned 401 with `WWW-Authenticate: Bearer resource_metadata="https://mcp.contextstream.io/.well-known/oauth-protected-resource/mcp"`. [contextstream/mcp-server](https://github.com/contextstream/mcp-server) is MIT, 49 stars, pushed 2026-12-14T21:23:49Z; latest release v1.0.167 (2026-12-11). |
 
 ---
 
@@ -163,6 +163,6 @@ Humans create/sign into the workspace and set privacy/indexing controls. Day-to-
 
 ## Verification Sources
 
-- https://github.com/contextstream/mcp-server (MIT, push 2026-10-27)
+- https://github.com/contextstream/mcp-server (MIT, push 2026-12-14)
 - https://contextstream.io/docs/editors/setup (HTTP 200)
 - https://contextstream.io/llms.txt (HTTP 200)

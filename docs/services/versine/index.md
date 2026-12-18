@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/versine.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/versine.md"
 tagline: "Let your agent send and receive money for you"
-verified_at: "2026-12-04"
+verified_at: "2026-12-15"
 website: "https://versine.com/"
 ---
 
@@ -24,7 +24,7 @@ website: "https://versine.com/"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-04</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -47,7 +47,7 @@ The developer platform (a REST API, webhooks, and a sandbox for building payment
 
 - **Interaction pattern:** URL Onboarding ⚠️ — partial.
 - **Catalog protocols:** URL onboarding, MCP, openapi, http, API
-- **MCP:** ✅ Available — auth required
+- **MCP:** ✅ Available — auth required. On 2026-12-15 the documented connector host did not resolve (NXDOMAIN). The MCP docs still name it. No replacement endpoint is documented.
 - **Agent Skill:** ⚠️ Not yet published as an npx skills add package. The connect guides under https://versine.com/agent/ are markdown pages, not an Agent Skills package.
 - **Onboarding type:** `url`
 
@@ -74,7 +74,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-12-04**.
+Last verified **2026-12-15**.
 
 Sources:
 - https://versine.com/
@@ -84,9 +84,6 @@ Sources:
 - https://versine.com/agent/custom.md
 - https://versine.com/docs/limits
 - https://versine.com/security
-- https://mcp.versine.com/
-- https://mcp.versine.com/.well-known/oauth-protected-resource
-- https://clerk.versine.com
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

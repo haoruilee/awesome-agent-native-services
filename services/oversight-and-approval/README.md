@@ -25,6 +25,7 @@ No general-purpose approval workflow (Jira tickets, email threads, ServiceNow) w
 | [withHuman](withhuman.md) [![⭐](https://img.shields.io/github/stars/withHumanAI/withHuman?style=social)](https://github.com/withHumanAI/withHuman) | Approval layer that intercepts agent tool calls | AAP protocol · hooks · Python/TS SDKs · review queue | ⚠️ |
 | [Tracekit](tracekit.md) [![⭐](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)](https://github.com/Cygnux-Labs/Tracekit) | Let your agents act. Prove every action. | Python and TypeScript SDKs, framework integrations, coding-agent hooks, MCP gateway, signer RPC, offline-verifiable `.tkb` bundles | ✅ |
 | [Pippin](pippin.md) | Group chat for a person and their agents, end to end encrypted | CLI `say` / `ask` / `approve` / `wait`, local stdio MCP, owner-key labels | ✅ |
+| [voicehook](voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | Remote MCP, HTTPS bridge (curl), CLI, Decision Board with typed answer events | ✅ |
 
 
 ---

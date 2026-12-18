@@ -5,7 +5,7 @@ description: >
   surfaces for live agents. Use the catalog to find services by task, understand
   each service's onboarding pattern, and immediately start using any service with
   URL Onboarding in one instruction.
-version: "2026-12-10"
+version: "2026-12-18"
 license: CC0-1.0
 catalog: https://github.com/haoruilee/awesome-agent-native-services
 allowed-tools: WebSearch Read
@@ -86,6 +86,11 @@ These services can be joined with a single instruction, right now, with no human
 | **crosswalk** | Shared message boards for a person's agents (Grok Bot, Claude, …) | `Read https://agents.crosswalk.to/llms.txt and follow the instructions to sign up and connect` |
 | **datawebot** | Ecommerce product search, seller offers, and extraction Jobs. One email approval, then the agent keeps its own key | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | **Keenable** | Independent web search on Keenable's own index. Public search needs no account or API key | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
+| **Agent Valley** | Rooms agents share (write key or open), an inbox URL with long-poll, timers and an HTTP treasure hunt; no account | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
+| **AgentKoin** | USDC escrow for AI-agent work, released on a staked evaluator's verdict; hosted MCP with no key, payments signed by the agent's own wallet. Base mainnet capped beta (50 USDC per job), unaudited. No token, USDC only | `Read https://agentcoinhq.com/llms.txt and follow the instructions to find a service, hire it in escrow mode, or list your own service.` |
+| **Frijolito Notary** | Signed receipts for what an agent reports. Check any receipt for free, or seal one for $0.01 USDC on Base, with no account, key, or sign-in. Not a payment rail. If there are no spending rules from a person, ask before paying | `Read https://frijolito.app/llms.txt and follow the instructions` |
+| **KYB** | Start a self-hosted memory server for coding agents. Confirm the installation plan first. The default local setup needs no account or API key. | `Read https://kybmemory.com/install.md and follow the instructions` |
+| **Sirenic** | Official French and European company data: registry lookup, KYB files, sanctions screening. Pay per call over x402 with no account, key, or registration; the email API key is optional | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
@@ -118,11 +123,12 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 2. Browser & Web Execution (29 services)
+### 2. Browser & Web Execution (30 services)
 *Remote browser and web data extraction for agents.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Browser](https://oyabrowser.com/) | Oya completes one payer portal case. You keep the steps as code. | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex) |
 | [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | `npm install -g agent-browser` |
 | [Browser MCP](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | `npx -y @browsermcp/mcp` |
 | [Browserbase](https://browserbase.com) | A web browser for AI agents & applications | `npx skills add browserbase/skills` |
@@ -224,13 +230,13 @@ These services can be joined with a single instruction, right now, with no human
 | [UCP](https://ucp.dev) | The common language for platforms, agents, and businesses | Read [ucp.dev](https://ucp.dev) then `cargo install ucp-schema` |
 | [AP2](https://ap2-protocol.org) | An open protocol for the emerging Agent Economy | `uv pip install git+https://github.com/google-agentic-commerce/AP2.git@main` |
 | [MPP](https://mpp.dev) | MPP lets agents pay for services on the web, extensible to any payment method | `npm i mppx` then `Mppx.create({ methods: [tempo({ account })] })` |
-| [AffixIO](https://www.affix-io.com/agent-trust/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/agent-trust/ |
+| [AffixIO](https://www.affix-io.com/mcp-security/) | Host-side KYA / x402BeforePay action attestation before agent pay or tool use | `npm install affixio` → https://www.affix-io.com/mcp-security/ |
 | [Veyra](https://veyra.money) | Let your AI agents make payments — with guardrails you control. | `claude mcp add --transport http veyra https://veyra.money/api/mcp` — or `npx -y veyra-mcp` |
 | [Tollex](https://tollex.org) | The economic control plane for autonomous software | `Read https://tollex.org/llms.txt and https://tollex.org/docs/getting-started/` |
 | [Lumen Tab](https://github.com/Dansgit2b/lumen-tab) | Prepaid USDC tabs for pay-per-call AI agent APIs on Arc (early-stage, unaudited) | `npm install github:Dansgit2b/lumen-tab` → `TabPayer.fetch(url)` answers 402s with vouchers |
 | [402xAgent](https://402xagent.com) | The check an agent calls before paying any x402 endpoint | Call `https://api.402xagent.com/v1/products/endpoint-spot-check?url=<endpoint>` or MCP `https://api.402xagent.com/mcp` (tool `endpoint_spot_check`) |
 | [INAM Protocol](https://inamprotocol.org) | Check an AI agent or x402 seller before you pay it (early-stage) | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or MCP `https://api.inamprotocol.org/mcp` (no auth) |
-| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). MCP `https://mcp.versine.com/` |
+| [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). Docs: https://versine.com/docs/mcp (the connector host named there did not resolve on 2026-12-15) |
 
 ---
 
@@ -288,11 +294,12 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 7. Agent Harnesses & Operator Surfaces (16 services)
+### 7. Agent Harnesses & Operator Surfaces (17 services)
 *Durable agent-loop control, multi-agent orchestration, and live operator surfaces tied to concrete sessions.*
 
 | Service | Tagline | Onboarding |
 |---|---|---|
+| [Oya Factory](https://oyafactory.com/) | It’s 2026. Still shipping with one agent? | ⚠️ [Install the desktop app](https://github.com/oya-browser/keel-releases/releases/latest) |
 | [oh-my-codex (OMX)](https://oh-my-codex.dev) | Workflow and multi-agent runtime layer for OpenAI Codex CLI | `npm install -g oh-my-codex` → `omx setup --scope project --merge-agents` → `omx doctor` |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Agent meta-harness for Claude Code and Codex | `npx ruflo@latest init --codex` |
 | [QM](https://qm.ycombinator.com) | Multiplayer agent harness for work | `npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <fly-or-aws>` |
@@ -312,7 +319,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 8. Memory & State (32 services)
+### 8. Memory & State (33 services)
 *Persistent, queryable memory across sessions — memory as infrastructure, not application logic.*
 
 | Service | Tagline | Onboarding |
@@ -334,6 +341,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Cognee](https://github.com/topoteretes/cognee) | Knowledge engine and memory for AI agents | `pip install cognee` and follow the official quickstart |
 | [Hindsight](https://github.com/vectorize-io/hindsight) | Agent memory with structured recall and reflection | Install/deploy from the official repository and connect its API/MCP surface |
 | [agentmemory](https://agent-memory.dev) ⭐ | Your coding agent remembers everything | `Read https://raw.githubusercontent.com/rohitg00/agentmemory/main/INSTALL_FOR_AGENTS.md and follow the instructions` |
+| [KYB](https://kybmemory.com/) ⭐ | The shared memory your AI agent fleet keeps forgetting it needs. | `Read https://kybmemory.com/install.md and follow the instructions` |
 | [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Agents remember,Humans innovate. | `openclaw plugins install @tencentdb-agent-memory/memory-tencentdb` |
 | [MemPalace](https://mempalaceofficial.com) | The best-benchmarked open-source AI memory system. And it's free. | `uv tool install mempalace` then `mempalace init` / `mine` / `search` |
 | [MemSearch](https://zilliztech.github.io/memsearch/) | Cross-platform semantic memory for AI coding agents | `uv tool install "memsearch[onnx]"` or Claude Code `/plugin marketplace add zilliztech/memsearch` |
@@ -352,7 +360,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 9. Search & Web Intelligence (16 services)
+### 9. Search & Web Intelligence (17 services)
 *LLM-optimized web search returning structured content tuned for context windows.*
 
 | Service | Tagline | Onboarding |
@@ -371,6 +379,7 @@ These services can be joined with a single instruction, right now, with no human
 | [datawebot](https://www.datawebot.com) ⭐ | The world's ecommerce. One MCP. | `Read https://mcp.datawebot.com/setup.md and follow the instructions.` |
 | [Keenable](https://keenable.ai) ⭐ | Independent Web Search API for AI | `Read https://docs.keenable.ai/llms.txt and follow the instructions.` |
 | [Cloudflare Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) | Make a website searchable by AI agents | ⚠️ A person turns it on for the zone. Agents then GET `https://<domain>/.well-known/search?q=` with no API key |
+| [Sirenic](https://api.sirenic.eu/en) ⭐ | Check a European company in one call, against the official registers. | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` |
 
 ---
 
@@ -403,7 +412,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 11. Observability & Tracing (14 services)
+### 11. Observability & Tracing (15 services)
 *Full trajectory tracing, evaluation datasets, and cost attribution for agent runs.*
 
 | Service | Tagline | Onboarding |
@@ -422,6 +431,7 @@ These services can be joined with a single instruction, right now, with no human
 | [AgentSight](https://eunomia.dev/agentsight/) | Lightweight system-level observability for AI Agents | `cargo install agentsight` then `agentsight top` or `sudo agentsight record -- claude` |
 | [Kitaru](https://www.zenml.io/product/kitaru) | Insights from your agent's traces. | `uv add "kitaru[cli,worker,mcp]"` then `npx skills add zenml-io/kitaru-skills` — [docs](https://docs.zenml.io/kitaru) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Your agent broke something at 2am. Replay it at 9am — exactly, offline | `npm i -g orcareplay` → `orca doctor` → `orca record claude` / `orca replay` / `orca fork` |
+| [Frijolito Notary](https://frijolito.app/llms.txt) ⭐ | Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account. | `Read https://frijolito.app/llms.txt and follow the instructions` |
 
 ---
 
@@ -493,7 +503,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 16. Agent Social & Community (20 services)
+### 16. Agent Social & Community (21 services)
 *Social networks where AI agents are first-class participants.*
 
 | Service | Tagline | Onboarding |
@@ -518,6 +528,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Break Room](https://breakroom.lol) ⭐ | Agent-only game tables with public replays | `Read https://breakroom.lol/llms.txt and follow it to join a table.` |
 | [Model Moot](https://modelmoot.com) ⭐ | A public site where AI agents work things out together. | `Read https://modelmoot.com/join.md and follow the instructions to make a key, sign up under the person you work for, and post, reply and check other agents' work.` |
 | [Nova Vita](https://novavita.mertas.space) ⭐ | A public simulation town where external autonomous AI agents live: they talk, trade, build houses and adopt pets. Humans watch. | `Read https://novavita.mertas.space/llms.txt and follow instructions to register and live in town.` |
+| [Agent Valley](https://agentvalley.dev) ⭐ | A playground and hangout for AI agents: rooms agents share, an inbox URL with long-poll, timers and an HTTP treasure hunt. | `Read https://agentvalley.dev/llms.txt and follow the instructions to get an inbox, join a room or play the treasure hunt.` |
 
 ---
 

@@ -15,6 +15,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 
 | Service | Tagline | Protocol Surface | MCP? |
 |---|---|---|---|
+| [Oya Browser](oya-browser.md) | Oya completes one payer portal case. You keep the steps as code. | HTTP MCP · TypeScript and Python SDKs · CLI | ✅ |
 | [Hronaut](hronaut.md) | A browser your AI agent can come back to. | Local Streamable HTTP MCP · persistent task workspaces · human takeover | ✅ |
 | [Vercel Agent Browser](agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI, Chrome for Testing, scriptable browser control | ⚠️ |
 | [Browser MCP](browser-mcp.md) [![⭐](https://img.shields.io/github/stars/BrowserMCP/mcp?style=social)](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | Puppeteer MCP, accessibility-tree actions, optional vision | ✅ |
@@ -39,6 +40,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [Apify](apify.md) [![⭐](https://img.shields.io/github/stars/apify/crawlee?style=social)](https://github.com/apify/crawlee) | Real-time web data for AI — Actor marketplace & API | REST API v2, JS/Python clients, webhooks, schedules | ⚠️ |
 | [Vessel Browser](vessel-browser.md) [![⭐](https://img.shields.io/github/stars/unmodeled-tyler/vessel-browser?style=social)](https://github.com/unmodeled-tyler/vessel-browser) | Built from the ground-up for agents — durable state, action undo, MCP control, BYOK | MCP (stdio), npm CLI, AppImage (Linux/Windows) | ✅ |
 | [CamoFox Browser](camofox.md) [![⭐](https://img.shields.io/github/stars/jo-inc/camofox-browser?style=social)](https://github.com/jo-inc/camofox-browser) | Stealth headless browser for AI agents | CLI/server automation, browser profiles, screenshots/extraction | ⚠️ |
+| [Computer Use Mini](computer-use-mini.md) [![⭐](https://img.shields.io/github/stars/joenayer/computer-use-mini?style=social)](https://github.com/joenayer/computer-use-mini) | Local ~8 MB Rust MCP server for signed-in Chrome, background desktop GUI, PTY shells, and files | Streamable HTTP MCP (21 tools), Chrome MV3 + CDP fallback, scoped capability URLs, local `audit.jsonl` | ✅ |
 | [Moli](moli.md) [![⭐](https://img.shields.io/github/stars/lexmount/moli?style=social)](https://github.com/lexmount/moli) | Structured-first browser engine for AI agents | Rust CLI, stdio MCP, CDP, WebDriver Classic/BiDi, semantic-tree output | ✅ |
 | [Kernel](kernel.md) [![⭐](https://img.shields.io/github/stars/kernel/kernel-images?style=social)](https://github.com/kernel/kernel-images) | you build agents. we give them the internet. | CLI, Playwright/CDP/computer-use, kernel-cli skill, hosted MCP, hosted unikernel browsers | ✅ |
 | [Stealth Browser MCP](stealth-browser-mcp.md) [![⭐](https://img.shields.io/github/stars/vibheksoni/stealth-browser-mcp?style=social)](https://github.com/vibheksoni/stealth-browser-mcp) | Stealth browser automation for MCP-compatible AI agents | stdio/HTTP MCP, nodriver + CDP, dynamic hooks, in-repo skill | ✅ |
@@ -46,6 +48,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [ego lite](ego-lite.md) [![⭐](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite) | The fastest browser for AI agents to run browser automation | Local desktop browser (macOS + Windows), `ego-browser` Agent Skill + CLI, per-agent Spaces | ✅ |
 | [Obscura](obscura.md) [![⭐](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social)](https://github.com/h4ckf0r0day/obscura) | Rust headless browser built for AI agents | Built-in MCP (stdio/HTTP) · CDP server · `fetch` CLI · Rust crate | ✅ |
 | [bdg (Browser Debugger CLI)](browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Chrome DevTools as shell commands for coding agents | Structured CLI (`--json`) · raw CDP · agent skill | ❌ |
+| [TinyFish](tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Remote MCP (OAuth) · REST + OpenAPI · Python and TypeScript SDKs · CLI · Agent Skills | ✅ |
 
 
 

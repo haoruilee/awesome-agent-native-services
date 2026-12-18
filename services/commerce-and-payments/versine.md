@@ -11,8 +11,8 @@
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | No public source repository and no software license was found on versine.com, `llms.txt`, or `llms-full.txt` on 2026-12-04. Treat the service as proprietary |
 | **Publisher** | Oversine, Inc. The connect guide says it is a Delaware corporation and that it is backed by Y Combinator. US residents 18 and older. Balances are dollars held as USDC and are not FDIC-insured |
-| **Latest-month signal** | Checked 2026-12-04: [homepage](https://versine.com/), [llms.txt](https://versine.com/llms.txt), [llms-full.txt](https://versine.com/llms-full.txt), [MCP docs](https://versine.com/docs/mcp), [custom connect guide](https://versine.com/agent/custom.md), [limits](https://versine.com/docs/limits) and [security](https://versine.com/security) returned HTTP 200. GET [https://mcp.versine.com/](https://mcp.versine.com/) returned 405 with `Allow: POST`. An unauthenticated MCP `initialize` returned 401 with `WWW-Authenticate: Bearer` and `resource_metadata="https://mcp.versine.com/.well-known/oauth-protected-resource"`. That metadata URL returned HTTP 200 and names authorization server https://clerk.versine.com |
-| **Verified at** | 2026-12-04 |
+| **Latest-month signal** | Checked 2026-12-15: [homepage](https://versine.com/), [llms.txt](https://versine.com/llms.txt), [llms-full.txt](https://versine.com/llms-full.txt), [MCP docs](https://versine.com/docs/mcp), [custom connect guide](https://versine.com/agent/custom.md), [limits](https://versine.com/docs/limits) and [security](https://versine.com/security) returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages. |
+| **Verified at** | 2026-12-15 |
 
 ---
 
@@ -41,6 +41,8 @@ Read https://versine.com/llms.txt and follow the connection guide the person sen
 ```
 
 **Interaction pattern:** `URL Onboarding` ⚠️ — partial.
+
+On 2026-12-15 the connector host, the authorization host, and api.versine.com did not resolve (NXDOMAIN). The commands below are what Versine's own docs still publish. No replacement endpoint is documented.
 
 `llms.txt` lists per-assistant guides (Claude, ChatGPT, Gemini, Grok, and others) and says to follow the link the person sends from the app. Assistants that connect by text use https://versine.com/agent/custom.md.
 
@@ -80,7 +82,7 @@ See: https://agentskills.io/specification to contribute one.
 
 ## MCP
 
-**Status:** ✅ Available — auth required
+**Status:** ✅ Available — auth required. On 2026-12-15 the documented connector host did not resolve (NXDOMAIN). The MCP docs still name it. No replacement endpoint is documented.
 
 | Detail | Value |
 |---|---|

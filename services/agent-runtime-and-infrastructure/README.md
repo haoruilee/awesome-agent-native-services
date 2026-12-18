@@ -60,11 +60,13 @@ The services in this category were purpose-built to fill this gap.
 | [Phonebox](phonebox.md) | The agent-first cloud phone — Android phones agents can see and control | Hosted MCP · SKILL.md · setup.md · OpenAPI · park-when-done | ✅ |
 | [Limrun](limrun.md) | Unlock cloud agents for mobile dev teams | `https://mcp.limrun.com/mcp` · per-instance MCP · `lim` CLI · Agent Skills | ✅ |
 | [E2B Desktop](e2b-desktop.md) [![⭐](https://img.shields.io/github/stars/e2b-dev/desktop?style=social)](https://github.com/e2b-dev/desktop) | Virtual Linux desktops for computer-use agents | `@e2b/desktop` / `e2b-desktop` SDK · screenshot/click/type · VNC stream | ⚠️ |
+| [TestMu Embody](testmu-embody.md) [![⭐](https://img.shields.io/github/stars/LambdaTest/embody?style=social)](https://github.com/LambdaTest/embody) | Give Every Agent a Body | Hosted MCP `embody-mcp.lambdatest.com/mcp` (OAuth) · macOS/Linux VMs, iOS Simulator, Android emulator, real phones · `lease_create` / `look` / `act` / `lease_release` · Agent Skills | ✅ |
 | [Mobilebox](mobilebox.md) [![⭐](https://img.shields.io/github/stars/mobilebox-dev/mobilebox?style=social)](https://github.com/mobilebox-dev/mobilebox) | Mobile sandboxes for your AI agents. | Hosted MCP · REST/OpenAPI · `create_phone` / `observe` / `act` / `park_phone` · setup.md | ✅ |
 | [PhoneUse](phoneuse.md) [![⭐](https://img.shields.io/github/stars/phoneuse-official/phoneuse?style=social)](https://github.com/phoneuse-official/phoneuse) | Your agent now has a phone. | Control-plane MCP · `devices:lease` / `devices:act` / runs · MIT local USB repo is not the cloud | ✅ |
 | [Phone Harness](phone-harness.md) [![⭐](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social)](https://github.com/phone-harness/phone-harness) | Let your agent use your phone. | MIT CLI · REST `api.phone-harness.com` · hosted MCP for cloud phones only | ✅ |
 | [ERIUS PHONE](erius-phone.md) [![⭐](https://img.shields.io/github/stars/Protremix/erius-phone-mcp?style=social)](https://github.com/Protremix/erius-phone-mcp) | Give your AI agent its own Android phone. | stdio MCP (`uvx erius-phone-mcp`) · MIT server; hosted site timed out 2026-12-07 | ✅ |
 | [Orgo](orgo.md) | Computers for Agents. | URL Onboarding (`orgo.md`) · REST agent signup · hosted MCP · closed-source computers | ✅ |
+| [PC Place](pc-place.md) | A full cloud PC for your AI agent. | URL Onboarding (`llms.txt`) · no-signup REST starter (`POST /v1/start`) · REST · `pc` CLI · local MCP · closed-source VMs | ✅ |
 | [box by Simular](simular-box.md) | Give your agents a computer. | One hosted Ubuntu desktop · Streamable HTTP MCP · OAuth or `cb_` key · sleeps when idle | ✅ |
 | [Mandala Computer](mandala-computer.md) | Computers for AI Agents. | Persistent Linux desktop · HTTP API · hosted MCP · local `npx mandala-computer-mcp` | ✅ |
 | [Holm](holm.md) [![⭐](https://img.shields.io/github/stars/holm-inc/holm?style=social)](https://github.com/holm-inc/holm) | Isolated desktops for AI agents. | Self-hosted CLI / Rust / REST / MCP · `hand_over` · traces and forks · MIT | ✅ |
@@ -74,6 +76,8 @@ The services in this category were purpose-built to fill this gap.
 | [three.ws](three-ws.md) [![⭐](https://img.shields.io/github/stars/nirholas/three.ws?style=social)](https://github.com/nirholas/three.ws) | The 3D Agent Layer of the Internet | In-repo Grok docs, Apache-2.0; public host failed TLS 2026-12-07 | ✅ |
 | [Lantern Works](lantern-works.md) | GPU price comparison for agents, refreshed regularly, with each price's age shown | stdio MCP (`lantern-works-deals-mcp`), hosted Streamable HTTP MCP, JSON feeds | ✅ |
 | [thelastapi](thelastapi.md) | One API for everything your business runs on. | Remote MCP (OAuth) · local stdio MCP · `vibiz` CLI · HTTP API · Agent Skills | ✅ |
+| [Revyl](revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Hosted MCP `backend.revyl.ai/api/v1/mcp` · `revyl` CLI + stdio relay · Verify SDKs · Agent Skills | ✅ |
+| [B3IQ Platform](b3iq.md) [![⭐](https://img.shields.io/github/stars/b3-fun/b3iq-skills?style=social)](https://github.com/b3-fun/b3iq-skills) | Run agents faster. Each in its own VM. (early preview) | Isolated Linux microVM sandboxes with COW forks · Vault egress secret proxy · Managed browsers · Remote MCP (`api.b3iq.org/mcp`) · Agent Skills | ✅ |
 
 
 

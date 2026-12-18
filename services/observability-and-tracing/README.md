@@ -37,6 +37,9 @@ Agent-native observability services capture **agent trajectory** — the semanti
 | [AgentSight](agentsight.md) [![⭐](https://img.shields.io/github/stars/eunomia-bpf/agentsight?style=social)](https://github.com/eunomia-bpf/agentsight) | Lightweight system-level observability for AI Agents | CLI wrapper, eBPF record, session DBs, OTLP GenAI | ⚠️ |
 | [Kitaru](kitaru.md) [![⭐](https://img.shields.io/github/stars/zenml-io/kitaru?style=social)](https://github.com/zenml-io/kitaru) | Insights from your agent's traces. | Python/TS SDKs, CLI, MCP, Agent Skills | ✅ |
 | [OrcaReplay](orcareplay.md) [![⭐](https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay?style=social)](https://github.com/Continuum-AI-Corp/OrcaReplay) | Your agent broke something at 2am. Replay it at 9am — exactly, offline | local CLI (process + socket interception), stdio MCP, Agent Skill | ✅ |
+| [traceroot](traceroot.md) [![⭐](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)](https://github.com/traceroot-ai/traceroot) | the open-source platform that continuously improves your ai agents. | Python/TS SDKs (OpenTelemetry), CLI, REST, MCP, Agent Skills | ✅ |
+| [Frijolito Notary](frijolito-notary.md) [![⭐](https://img.shields.io/github/stars/slyaidevelop/frijolito-plugins?style=social)](https://github.com/slyaidevelop/frijolito-plugins) | Any agent can find the Frijolito notary on its own, check a receipt for free, and seal one for a cent or under your account. | Signed receipts, Ed25519 and ML-DSA-65, daily Merkle root, free verify, $0.01 x402 seal | ✅ |
+| [Agnost AI](agnost-ai.md) | The Self-Maintaining Evals Platform. | OpenTelemetry ingest, Python/TS/Go SDKs, remote MCP, Auto Improve API, Agent Skills | ✅ |
 
 
 

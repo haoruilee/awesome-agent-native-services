@@ -14,6 +14,7 @@ dossier_path: "services/commerce-and-payments/affixio.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/affixio.md"
 tagline: "Know which agent acted. Prove it stayed inside the lines"
 website: "https://www.affix-io.com/"
+repository: "https://github.com/AffixIO/SDK"
 ---
 
 <ul class="service-page__chips">
@@ -26,7 +27,8 @@ website: "https://www.affix-io.com/"
 
 <ul class="service-page__links">
 <li><a href="https://www.affix-io.com/" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://www.affix-io.com/agent-trust/" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://www.affix-io.com/mcp-security/" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://github.com/AffixIO/SDK" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/affixio.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -58,11 +60,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Interface | Detail |
 |---|---|
 | npm SDK | `affixio` - https://www.npmjs.com/package/affixio |
-| TypeScript SDK | npm `affixio` (proprietary; no public GitHub source) |
-| HTTP API | `api.affix-io.com` (see agent-trust docs) |
+| TypeScript SDK | npm `affixio` (Apache-2.0; https://github.com/AffixIO/SDK) |
+| HTTP API | `api.affix-io.com` (see the mcp-security docs) |
 | Local dashboard | `npx affixio dashboard` |
-| Docs | https://www.affix-io.com/agent-trust/ |
-| MCP | Not an MCP server product; `mcpToolGate` + Streamable HTTP proof/tool endpoints as documented publicly |
+| Docs | https://www.affix-io.com/mcp-security/ |
+| MCP | Hosted proof-inspection server at https://www.affix-io.com/mcp/; host-side gate docs at https://www.affix-io.com/mcp-security/ |
 
 ---
 

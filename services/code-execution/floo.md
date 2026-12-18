@@ -1,12 +1,13 @@
 # Floo
 
-> **"Build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP."**
+> **"Cloud infrastructure for agents."**
 
 | | |
 |---|---|
 | **Website** | https://getfloo.com |
 | **Docs** | https://getfloo.com/docs/guides/mcp |
-| **GitHub** | https://github.com/getfloo |
+| **GitHub** | https://github.com/getfloo/floo-cli |
+| **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/getfloo/floo-cli?style=social)](https://github.com/getfloo/floo-cli) |
 | **Classification** | `agent-native` |
 | **Category** | [Code Execution Services](README.md) |
 
@@ -20,13 +21,13 @@ https://getfloo.com
 
 ## Official Repo
 
-The hosted service is closed source. The Python sandbox SDK is published on PyPI as [`floo-sandbox`](https://pypi.org/project/floo-sandbox/) (MIT).
+The hosted service is closed source. The CLI, plugin manifests, and Agent Skills are public at https://github.com/getfloo/floo-cli (MIT), and the Python sandbox SDK is published on PyPI as [`floo-sandbox`](https://pypi.org/project/floo-sandbox/).
 
 ---
 
 ## How to Use (Agent Onboarding)
 
-**The quickest path for an agent to start using this service.** A person creates a Floo account and API key once; after that the agent operates sandboxes and apps on its own through the SDK, the API, or MCP.
+**⚠️ Requires a one-time human setup.** A person creates a Floo account and API key (or completes OAuth sign-in in the browser) once; after that the agent operates sandboxes and apps on its own through the SDK, the CLI, the API, or MCP.
 
 ```
 # MCP (Streamable HTTP, OAuth or Bearer API key):
@@ -53,9 +54,29 @@ sandbox.terminate()
 
 ## Agent Skills
 
-**Status:** ⚠️ Not yet published
+**Status:** ✅ Available
 
-Search community skills: `npx clawhub@latest search floo`. See https://agentskills.io/specification to contribute one.
+Floo publishes its documentation skill at [`https://getfloo.com/docs/skill.md`](https://getfloo.com/docs/skill.md) and installs it via the `floo` CLI ([CLI docs](https://getfloo.com/docs/cli/skills.md)):
+
+```bash
+floo skills install --path .claude/skills/floo
+```
+
+Workflow-specific skills and plugin manifests are also published in [`getfloo/floo-cli`](https://github.com/getfloo/floo-cli) (MIT):
+
+```bash
+npx skills add getfloo/floo-cli
+```
+
+| Skill | What It Teaches the Agent |
+|---|---|
+| `floo` (`docs/skill.md`) | Configure `floo.app.toml`, run the CLI or `/v1` API, provision Postgres/Redis/Storage, promote releases, and debug deploys |
+| `deploy-to-floo` | Deploy and share apps or internal tools with managed Postgres, sign-in, and scheduled jobs |
+| `floo-postgres` | Provision and inspect managed Postgres databases |
+| `floo-scheduled-jobs` | Configure and manage scheduled cron jobs |
+| `floo-team-sign-in` | Set up team authentication and role-based access |
+| `host-internal-tool` | Host internal tools with RBAC and approval controls |
+| `migrate-to-floo` | Migrate existing apps onto Floo |
 
 ---
 
@@ -68,7 +89,7 @@ Search community skills: `npx clawhub@latest search floo`. See https://agentskil
 | **Endpoint** | `https://api.getfloo.com/mcp` |
 | **Transport** | Streamable HTTP |
 | **Auth** | OAuth, or `Authorization: Bearer` with the user's Floo API key (`FLOO_KEY`) |
-| **Tools** | 40 tools covering app deploy and hosting, Postgres, auth, scheduled jobs, file storage, secrets/env, and logs |
+| **Tools** | 31 tools covering orgs/apps, GitHub setup, file editing, deploy planning/status/rollbacks, Postgres/env/logs, spend caps, and `/v1` or app API calls |
 | **MCP Docs** | https://getfloo.com/docs/guides/mcp |
 | **Compatible Clients** | Claude, Claude Code, Cursor, VS Code, Codex, any MCP client |
 
@@ -86,10 +107,10 @@ The same account also runs the agent's production web apps: hosting, managed Pos
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | "Build and run production web apps with your agent" (https://getfloo.com); the sandbox SDK summary is "Sandboxes for AI agents on Floo" (https://pypi.org/project/floo-sandbox/) |
+| **Agent-first positioning** | Homepage H1: *"Cloud infrastructure for agents."* (https://getfloo.com); [llms.txt](https://getfloo.com/llms.txt): *"Build, launch and run apps with AI. Your agent builds the app. Floo runs it, watches it, and tells your agent when it breaks."*; the sandbox SDK summary is *"Sandboxes for AI agents on floo: files that need no machine, and a micro-VM only while a command runs"* (https://pypi.org/project/floo-sandbox/) |
 | **Agent-specific primitive** | Per-agent sandbox whose files persist with no machine attached, with a micro-VM that attaches only while a command runs; agent-managed app deploys through MCP tools |
 | **Autonomy-compatible control plane** | Agents create, exec in, and terminate sandboxes, and deploy and operate apps, via SDK/API/MCP with no per-action human confirmation |
-| **M2M integration surface** | Remote MCP server (Streamable HTTP, 40 tools), REST API, Python SDK (`floo-sandbox`) |
+| **M2M integration surface** | Remote MCP server (Streamable HTTP, 31 tools), REST API, Python SDK (`floo-sandbox`), `floo` CLI, Agent Skills |
 | **Identity / delegation** | API keys are scoped to an org; a person's key acts in the org named by `FLOO_ORG_ID`, and sign-in exists for both people and agents |
 
 ---
@@ -140,8 +161,9 @@ No human provisions compute, and the same credentials carry the agent from sandb
 
 | Interface | Detail |
 |---|---|
-| Python SDK | `pip install floo-sandbox`, then `import floo_sandbox as modal` (Modal-compatible `Sandbox` API, Python 3.10+, no dependencies) |
-| MCP | Remote Streamable HTTP at `https://api.getfloo.com/mcp`, 40 tools, OAuth or Bearer API key |
+| Python SDK | `pip install floo-sandbox`, then `import floo_sandbox as modal` (Modal-compatible `Sandbox` API) |
+| MCP | Remote Streamable HTTP at `https://api.getfloo.com/mcp`, 31 tools, OAuth or Bearer API key |
+| CLI & Skills | `floo` CLI ([`getfloo/floo-cli`](https://github.com/getfloo/floo-cli)) with `floo skills install --path .claude/skills/floo` and `npx skills add getfloo/floo-cli` |
 | REST API | Sandbox lifecycle and code execution, plus app hosting, Postgres, auth, scheduled jobs, and storage |
 
 ---
