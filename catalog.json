@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "77bd60bf3fc5454f92d11101bdca9525d897addeeb8f1ae856b67453b75021bc",
+      "value": "726f82523a1f071e3db58ae4acbea926cd22c8978e8eed0cf4e52f473f63587b",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -264,6 +264,7 @@
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/relate.md",
+        "services/memory-and-state/supacrm.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
         "services/memory-and-state/valorbrain.md",
@@ -419,7 +420,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 383
+    "services": 384
   },
   "categories": [
     {
@@ -476,7 +477,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 40
+      "service_count": 41
     },
     {
       "id": "search-and-web-intelligence",
@@ -8713,6 +8714,44 @@
         "https://relatedb.ai/skill.md",
         "https://relatedb.ai/.well-known/agent-skills/index.json",
         "https://github.com/relatedb/relate"
+      ]
+    },
+    {
+      "id": "memory-and-state/supacrm",
+      "slug": "supacrm",
+      "name": "supacrm",
+      "tagline": "The CRM that fills itself. Just ask your AI.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://supacrm.ai",
+      "repository": "https://github.com/alexandre-sarfati/supacrm",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/supacrm.md",
+      "source_path": "services/memory-and-state/supacrm.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + MCP — the agent starts from one URL (llms.txt) and can add the remote MCP server itself for local coding agents; a person completes the OAuth sign-in once, and hosted assistants (Claude, ChatGPT) require the person to add the connector.",
+        "instruction": "Read https://supacrm.ai/llms.txt and follow the instructions to set up supacrm.",
+        "url": "https://supacrm.ai/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "webhook",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-18: supacrm.ai, supacrm.ai/docs and supacrm.ai/llms.txt return HTTP 200; alexandre-sarfati/supacrm is AGPL-3.0, 4 stars, latest release v0.1.0 (2026-12-08). The remote MCP endpoint answers HTTP 401 with an OAuth challenge until sign-in.",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://supacrm.ai",
+        "https://supacrm.ai/docs",
+        "https://supacrm.ai/llms.txt",
+        "https://github.com/alexandre-sarfati/supacrm"
       ]
     },
     {
