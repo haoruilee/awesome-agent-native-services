@@ -39,6 +39,7 @@ The services in this category were designed with these requirements as the prima
 | [gaodong.ai Model Intelligence](gaodong-model-intel.md) | Verified LLM prices, context windows, LMArena ranks and local VRAM fit for agents, with change webhooks | REST API, remote MCP, signed webhooks, URL Onboarding | ✅ |
 | [Cloudflare Search for Agents](cloudflare-search-for-agents.md) | Make a website searchable by AI agents | `/.well-known/search` GET and HTTP QUERY, Markdown passages, `agent:` discovery metadata | ⚠️ |
 | [Sirenic](sirenic.md) [![⭐](https://img.shields.io/github/stars/sirenic-eu/sirenic-mcp?style=social)](https://github.com/sirenic-eu/sirenic-mcp) | Check a European company in one call, against the official registers. | REST/OpenAPI, x402, remote and local MCP, A2A, Agent Skill, URL Onboarding | ✅ |
+| [Bowmark](bowmark.md) [![⭐](https://img.shields.io/github/stars/bowmark-ai/skill?style=social)](https://github.com/bowmark-ai/skill) | Give your AI agent every website as an API | Remote MCP, HTTP API/OpenAPI, Node and Python libraries, Agent Skill (hosted service closed-source; skill MIT) | ✅ |
 
 
 ---

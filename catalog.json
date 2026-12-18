@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-17",
-  "generated_at": "2026-12-17",
+  "catalog_version": "2026-12-18",
+  "generated_at": "2026-12-18",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "867bbc4a9b4b901765ae873a21444ddd93cc5d61833a456a1c5e369d38479909",
+      "value": "6c4f242c47c7f7cc05492c383394180e1ebc91aa932fde7c063730e967d945c5",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -264,6 +264,7 @@
         "services/memory-and-state/zep.md",
         "services/search-and-web-intelligence/README.md",
         "services/search-and-web-intelligence/agent-search-mcp.md",
+        "services/search-and-web-intelligence/bowmark.md",
         "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
         "services/search-and-web-intelligence/context7.md",
         "services/search-and-web-intelligence/contextx.md",
@@ -406,7 +407,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 370
+    "services": 371
   },
   "categories": [
     {
@@ -470,7 +471,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 19
+      "service_count": 20
     },
     {
       "id": "code-execution",
@@ -8652,6 +8653,51 @@
       "verification_sources": [
         "https://github.com/lennney/agent-search-mcp/releases",
         "https://api.github.com/repos/lennney/agent-search-mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/bowmark",
+      "slug": "bowmark",
+      "name": "Bowmark",
+      "tagline": "Give your AI agent every website as an API",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://bowmark.ai",
+      "repository": "https://github.com/bowmark-ai/skill",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/bowmark.md",
+      "source_path": "services/search-and-web-intelligence/bowmark.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + remote MCP + HTTP API + Agent Skill",
+        "instruction": "claude mcp add --transport http bowmark https://api.bowmark.ai/mcp --header \"Authorization: Bearer $BOWMARK_API_KEY\"",
+        "url": "https://api.bowmark.ai/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-18: homepage HTTP 200, title \"Bowmark AI: Give your AI agent every website as an API\", H1 \"Remaking the web for AI.\" llms.txt, skill.md, installation.md, signed-in sites, pricing, HTTP API and OpenAPI HTTP 200. Unauthenticated GET /v1/library HTTP 401 and POST /v1/run needs_user, both telling the agent to ask its user to sign up and create an API key. Remote MCP POST https://api.bowmark.ai/mcp initialize HTTP 200 as bowmark 8.253.0; tools/list returned 19 tools; an unauthenticated MCP run returned needs_user with \"A Bowmark account is required.\" bowmark-ai/skill is MIT",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://bowmark.ai",
+        "https://bowmark.ai/llms.txt",
+        "https://bowmark.ai/skill.md",
+        "https://bowmark.ai/docs/installation.md",
+        "https://bowmark.ai/docs/signed-in-sites",
+        "https://bowmark.ai/docs/pricing",
+        "https://bowmark.ai/docs/http-api",
+        "https://api.bowmark.ai/openapi.json",
+        "https://api.bowmark.ai/mcp",
+        "https://github.com/bowmark-ai/skill"
       ]
     },
     {
