@@ -53,6 +53,7 @@ Agent-native tool access services solve all three problems with primitives that 
 | [Forma](forma.md) [![⭐](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | Local stdio MCP · `eval`/`inspect`/`tx`/`export` · CLI · WASM | ✅ |
 | [CreativeClaw](creativeclaw.md) [![⭐](https://img.shields.io/github/stars/CreativeClawCo/creative-claw-marketplace?style=social)](https://github.com/CreativeClawCo/creative-claw-marketplace) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Remote MCP (Clerk OAuth) · image/video/speech tools · skill pack | ✅ |
 | [FMF Tools](fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | URL onboarding (`/llms.txt`), remote MCP (Streamable HTTP), REST, OpenAPI, x402 discovery, Agent Skills | ✅ |
+| [SeedTopic](seedtopic.md) | Self-serve Reddit marketing API & MCP server with subreddit rule pre-check | Stdio MCP Server, OpenAPI 3.1 REST API | ✅ |
 
 
 

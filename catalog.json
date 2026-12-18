@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "867bbc4a9b4b901765ae873a21444ddd93cc5d61833a456a1c5e369d38479909",
+      "value": "8366ee8598ced65ed77f4e2fc6cf9feaa60d7da8eff3a21f5ccc00dc9aa7c715",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -103,6 +103,7 @@
         "services/tool-access-and-integration/rea.md",
         "services/tool-access-and-integration/sandbase-cli.md",
         "services/tool-access-and-integration/scalekit.md",
+        "services/tool-access-and-integration/seedtopic.md",
         "services/tool-access-and-integration/smithery.md",
         "services/tool-access-and-integration/snyk-agent-scan.md",
         "services/tool-access-and-integration/toolhive.md",
@@ -406,7 +407,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 370
+    "services": 371
   },
   "categories": [
     {
@@ -428,7 +429,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "oversight-and-approval",
@@ -3366,6 +3367,38 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "tool-access-and-integration/seedtopic",
+      "slug": "seedtopic",
+      "name": "SeedTopic",
+      "tagline": "Self-serve Reddit marketing API and MCP server with automated subreddit rule pre-check and logged-out visibility verification.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "tool-access-and-integration",
+      "website": "https://seedtopic.com/",
+      "repository": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/seedtopic.md",
+      "source_path": "services/tool-access-and-integration/seedtopic.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": null,
+        "instruction": "git clone https://github.com/Pocketaigc/seedtopic-mcp.git\npython3 seedtopic-mcp/server.py --demo --self-check",
+        "url": "https://github.com/Pocketaigc/seedtopic-mcp.git"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "openapi",
+        "stdio",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
