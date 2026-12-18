@@ -936,6 +936,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/grip/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/helicone/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
