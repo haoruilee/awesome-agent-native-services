@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8370dc754d324acf825f15d59ed865307cea132362aca23abe38690c3c880365",
+      "value": "9594309edd2eb6a08f4f9e1b2ef5fb0a7d02609abc2dd34f176fa72ee08c3c27",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -296,6 +296,7 @@
         "services/code-execution/cubesandbox.md",
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
+        "services/code-execution/floo.md",
         "services/code-execution/forkd.md",
         "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
@@ -407,7 +408,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 371
+    "services": 372
   },
   "categories": [
     {
@@ -478,7 +479,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 25
+      "service_count": 26
     },
     {
       "id": "observability-and-tracing",
@@ -9719,6 +9720,40 @@
         "mcp",
         "rest",
         "sdk",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "code-execution/floo",
+      "slug": "floo",
+      "name": "Floo",
+      "tagline": "Cloud infrastructure for agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://getfloo.com",
+      "repository": "https://github.com/getfloo/floo-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/floo.md",
+      "source_path": "services/code-execution/floo.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": null,
+        "instruction": "# MCP (Streamable HTTP, OAuth or Bearer API key):\nclaude mcp add --transport http floo https://api.getfloo.com/mcp\n\n# SDK / REST (API key):\npip install floo-sandbox  # then set FLOO_API_KEY and create a Sandbox (see below)",
+        "url": "https://api.getfloo.com/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
         "api"
       ],
       "mcp_status": "available",
