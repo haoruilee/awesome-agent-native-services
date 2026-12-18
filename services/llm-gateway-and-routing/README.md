@@ -28,6 +28,7 @@ Calling an LLM directly is fine for prototyping. Running agents in production �
 | [XiuRouter](xiurouter.md) | Claude, GPT, Gemini, and more through one API | OpenAI Responses/Chat, Anthropic Messages, Gemini GenerateContent, scoped keys | ⚠️ |
 | [Dasha Compute](dasha-compute.md) | OpenAI-compatible inference marketplace on idle community hardware | Guest-key minting by API · OpenAI-compatible REST · Static MCP catalog | ⚠️ |
 | [HopBase](hopbase.md) | Built for enterprise — A stable, high-concurrency AI gateway | OpenAI Chat/Responses, Anthropic Messages, native Gemini, key-scoped `/v1/models`, read-only MCP (Streamable HTTP) | ⚠️ |
+| [Magpie](magpie.md) [![⭐](https://img.shields.io/github/stars/yetone/magpie?style=social)](https://github.com/yetone/magpie) | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent | Local gateway (`127.0.0.1:3425`), OpenAI/Anthropic/Gemini wire translation, quota failover, privacy masking, `magpie` CLI, local MCP router | ✅ |
 
 
 ---

@@ -8,7 +8,7 @@ image: "/assets/images/editorial-search.webp"
 permalink: /categories/search-and-web-intelligence/
 page_kind: collection
 collection_number: "09"
-service_count: 20
+service_count: 21
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md">Collection notes ↗</a></p>
@@ -248,6 +248,20 @@ Judge the output, not the word "search." Does the response include the source UR
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://github.com/RustXNG/RustXNG" rel="noopener noreferrer">RustXNG</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/rustxng/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Fast, self-hosted metasearch and web extraction infrastructure for humans and AI agents, written in Rust.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/rustxng/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/rustxng.md">Dossier ↗</a>
+      <a href="https://github.com/RustXNG/RustXNG">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://serpkite.com" rel="noopener noreferrer">SerpKite</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/serpkite/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The Google SERP API built for AI agents</p>
@@ -258,7 +272,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--03">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -272,7 +286,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--03">
+  <article class="service-card atlas-sheet--arrival atlas-visual--04">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -286,7 +300,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card atlas-sheet--arrival atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

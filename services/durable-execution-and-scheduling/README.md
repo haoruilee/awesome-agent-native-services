@@ -26,6 +26,7 @@ Durable execution for agents requires:
 | [MCP-Cloud (mcp-agent)](mcp-cloud-mcp-agent.md) [![⭐](https://img.shields.io/github/stars/lastmile-ai/mcp-agent?style=social)](https://github.com/lastmile-ai/mcp-agent) | Host mcp-agents on cloud — Temporal-backed durable MCP servers | `uvx mcp-agent` CLI, HTTPS MCP endpoint, secrets, observability | ✅ |
 | [Inferable](inferable.md) [![⭐](https://img.shields.io/github/stars/inferablehq/inferable?style=social)](https://github.com/inferablehq/inferable) | Reliable AI workflows — humans in the loop, structured outputs, durable execution | TypeScript SDK, Python SDK, REST API, Slack/email HITL | ⚠️ |
 | [pi-dispatch](pi-dispatch.md) [![⭐](https://img.shields.io/github/stars/edgehero/pi-dispatch?style=social)](https://github.com/edgehero/pi-dispatch) | Run pi as a self-hosted scheduled/event-driven service with a durable queue and spend caps | CLI, cron, forge webhooks/pollers, BullMQ/Valkey, pi extension tools | ❌ |
+| [Agent Autoloop](agent-autoloop.md) [![⭐](https://img.shields.io/github/stars/KKKKhazix/agent-autoloop?style=social)](https://github.com/KKKKhazix/agent-autoloop) | Let your command-line agents pick up work and follow it through in the background | Deterministic kernel, `rules.json`, `ask`/`later`/`events` receipts, quota `limitedUntil` fallback, CLI, `/v1/state`, `SKILL.md` | ⚠️ |
 
 
 

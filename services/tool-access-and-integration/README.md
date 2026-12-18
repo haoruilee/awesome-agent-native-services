@@ -53,6 +53,7 @@ Agent-native tool access services solve all three problems with primitives that 
 | [Forma](forma.md) [![⭐](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | Local stdio MCP · `eval`/`inspect`/`tx`/`export` · CLI · WASM | ✅ |
 | [CreativeClaw](creativeclaw.md) [![⭐](https://img.shields.io/github/stars/CreativeClawCo/creative-claw-marketplace?style=social)](https://github.com/CreativeClawCo/creative-claw-marketplace) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Remote MCP (Clerk OAuth) · image/video/speech tools · skill pack | ✅ |
 | [FMF Tools](fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | URL onboarding (`/llms.txt`), remote MCP (Streamable HTTP), REST, OpenAPI, x402 discovery, Agent Skills | ✅ |
+| [API Anything](api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | Local stdio MCP (`npx -y api-anything mcp`), CLI, JS/Python API, `--max-tier` HTTP-first + `--fields`, Agent Skill | ✅ |
 
 
 

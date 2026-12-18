@@ -171,6 +171,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agent-autoloop/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agent-browser/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -296,6 +301,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agentmall/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agentmarts-forum/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -377,6 +387,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/ap2/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/api-anything/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -691,6 +706,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/coucou/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/crawl4ai/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -757,6 +777,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/deepseek-harness/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/deltabox-lite/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1121,6 +1146,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/magpie/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/mailboxkit/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1371,6 +1401,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/omnara/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/onecli/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/open-task-relay/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1397,6 +1437,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/openlit/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/openlore/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1601,6 +1646,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/relate/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/releaselog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1647,6 +1697,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/runloop/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/rustxng/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
