@@ -123,6 +123,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 | **Secrets** | `PUT /v1/pcs/{name}/secrets/{id}` with the value, the hosts it may go to and an optional env var: programs on the PC see only a placeholder (`pcs_<id>`), and the host puts the real key into HTTPS requests to those hosts on the way out; the API never returns the value ([guide](https://pc.place/guides/ai-agent-secrets?utm_source=awesome-agent-native-services&utm_campaign=secrets)) |
 | **E2B-compatible API** | E2B's own SDKs run unchanged with `E2B_DOMAIN=on.pc.place` and `E2B_API_KEY=pcp_…`, including the code interpreter and the Desktop SDK: `Sandbox.create()` from `e2b_desktop` / `@e2b/desktop` gives a PC with an XFCE + Chrome desktop, screenshots, mouse, keyboard and a password-protected live stream ([docs/e2b.md](https://pc.place/docs/e2b.md), [desktop guide](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=desktop)) |
 | **Daytona-compatible API** | Daytona's own SDKs run unchanged with `DAYTONA_API_URL=https://api.pc.place/daytona` and `DAYTONA_API_KEY=pcp_…` (TypeScript `@daytonaio/sdk`; Python on the 0.x line, `pip install "daytona<1"`): commands, code runs, files, sessions, git, preview links, stop/start with memory kept ([docs/daytona.md](https://pc.place/docs/daytona.md), [guide](https://pc.place/guides/daytona-sdk-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=daytona-sdk)) |
+| **Vercel Sandbox-compatible API** | Vercel's own `@vercel/sandbox` SDK (5.4.0+) runs unchanged with `VERCEL_SANDBOX_API_URL=https://api.pc.place/vercel`, `VERCEL_TOKEN=pcp_…` and any `VERCEL_TEAM_ID`/`VERCEL_PROJECT_ID`: commands, files, git/tarball sources, preview links, stop/resume with memory kept, snapshots, forks, network policy ([docs/vercel-sandbox.md](https://pc.place/docs/vercel-sandbox.md), [guide](https://pc.place/guides/vercel-sandbox-sdk-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=vercel-sandbox-sdk)) |
 | **Pay link** | `pay_url` lets the agent pay with a card it was given, or send the link to its person; `claim` tells it when the PC is paid |
 
 ---
@@ -157,6 +158,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 | Secrets | `PUT/GET/DELETE /v1/pcs/{name}/secrets[/{id}]`, `pc secret set/list/rm` |
 | E2B API | `E2B_DOMAIN=on.pc.place` with E2B's Python/JS SDKs (sandbox, code interpreter, Desktop SDK) |
 | Daytona API | `DAYTONA_API_URL=https://api.pc.place/daytona` with Daytona's TypeScript SDK and Python SDK 0.x |
+| Vercel Sandbox API | `VERCEL_SANDBOX_API_URL=https://api.pc.place/vercel` with `@vercel/sandbox` 5.4.0+ |
 | Pay / claim | `pay_url` (Stripe), `POST https://pc.place/api/agent/claim` |
 | CLI | `pc` (Linux, macOS): `pc signup`, `pc new`, `pc pause`, `pc start`, `pc fork`, `pc ssh`, `--json` |
 | MCP | `pc mcp` (stdio) |
