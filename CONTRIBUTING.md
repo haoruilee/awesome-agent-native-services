@@ -144,6 +144,7 @@ This means the service's onboarding flow — registration, authentication, capab
 | **Frijolito Notary** | `Read https://frijolito.app/llms.txt and follow the instructions`. Check a receipt for free, or seal one for $0.01 USDC on Base over x402, with no account, key, or sign-in. The listing is the notary only. If there are no spending rules from a person, the document says to ask before paying. |
 | **KYB** | `Read https://kybmemory.com/install.md and follow the instructions`. Confirm the installation plan first. The default local setup needs no account or API key. |
 | **Sirenic** | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` Pay per call over x402 with no account, key, or registration. The email API-key path and the OAuth connector are optional. |
+| **Diting** | `Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions`. Local Apache-2.0 install via Homebrew or prebuilt binary with no account, key, or sign-in. |
 
 Shellmates is retained in the catalog as an offline historical entry. Its former `shellmates.app/skill.md` URL onboarding returned HTTP 404 as of 2026-09-08 and is not a live join path.
 
