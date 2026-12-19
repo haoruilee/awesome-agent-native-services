@@ -64,6 +64,7 @@ Agent-native memory services solve this by providing:
 | [past.dev](past-dev.md) | Long-term, multiplayer memory for agents. | REST API (ingest, recall, deletion by source ID, webhooks), remote MCP (Streamable HTTP, OAuth), `past-dev` CLI, coding-agent plugins | ✅ |
 | [Relate](relate.md) [![⭐](https://img.shields.io/github/stars/relatedb/relate?style=social)](https://github.com/relatedb/relate) | The agent-native embedded Cypher graph database | Single-file `.rl` store, `relate` CLI (`agent-context`), stdio/HTTP MCP, Python/Rust/JS/Java/Go, Agent Skills | ✅ |
 | [OpenLore](openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`), Streamable HTTP MCP (`/mcp`), `ro`/`publish`/`rw` docset grants, `openlore-skill` | ✅ |
+| [supacrm](supacrm.md) [![⭐](https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social)](https://github.com/alexandre-sarfati/supacrm) | The CRM that fills itself. Just ask your AI. | Remote Streamable HTTP MCP (OAuth 2.1), self-hosted MCP, channel webhooks, `llms.txt` | ✅ |
 
 
 
