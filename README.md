@@ -88,12 +88,12 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**384 services across 16 categories.**
+**385 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
-| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 35 | Remote browser and web data extraction for agents |
+| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 38 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 27 | Agent-native wallets, identity, and transactions |
@@ -184,6 +184,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [FSB (Full Self Browsing)](services/browser-and-web-execution/fsb.md) [![⭐](https://img.shields.io/github/stars/fullselfbrowsing/FSB?style=social)](https://github.com/fullselfbrowsing/FSB) | DOM-first AI browser automation for Chrome and MCP clients. | Agent-owned tabs (`TAB_NOT_OWNED`) · Vault fill (secrets stay in the extension) · Outcome-unknown reporting · `run_task` delegated runs · Trigger watchers · Session replay | ✅ | `npx -y fsb-mcp-server@latest install --claude-code` + [Chrome extension](https://chromewebstore.google.com/detail/badgafnfchcihdfnjneklogedcdkmjfk) |
 | [ego lite](services/browser-and-web-execution/ego-lite.md) [![⭐](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite) | The fastest browser for AI agents to run browser automation | Per-agent Spaces · Shared signed-in browser state · Engine-level Snapshots · Code-based actions · macOS + Windows | ✅ | `npx skills add citrolabs/ego-lite` + [desktop app](https://lite.ego.app) |
 | [Obscura](services/browser-and-web-execution/obscura.md) [![⭐](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social)](https://github.com/h4ckf0r0day/obscura) | Open-source headless browser for AI agents and web scraping | Rust/V8 engine · built-in MCP (stdio/HTTP) · CDP server · native rendering · stealth | ✅ | [Install release](https://github.com/h4ckf0r0day/obscura/releases) → `obscura mcp` — [MCP guide](https://docs.obscura.sh/guides/use-the-mcp-server) |
+| [Diting](services/browser-and-web-execution/diting.md) [![⭐](https://img.shields.io/github/stars/yinnho/diting?style=social)](https://github.com/yinnho/diting) | The information engine built for agents. One Rust binary, zero Chromium, zero Docker. | Rust/V8 engine · `ref=eN` snapshots · zero-token Flows · native WebMCP · citation Markdown · built-in 15-tool MCP · CDP | ✅ | ⭐ Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions |
 | [bdg (Browser Debugger CLI)](services/browser-and-web-execution/browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Give your AI agent a real browser and DevTools from the shell | Background session · DOM/network/console commands · raw CDP · `--help --json` · agent skill | ❌ | `npm install -g browser-debugger-cli` → `bdg localhost:3000` → `bdg install-skill` |
 | [TinyFish](services/browser-and-web-execution/tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Goal → typed JSON web agent runs · Remote browser sessions (CDP) · Search + fetch · Per-step run records · Scoped vault logins | ✅ | ⚠️ Remote MCP `https://agent.tinyfish.ai/mcp` (a person completes OAuth once) or API key → [docs.tinyfish.ai/llms.txt](https://docs.tinyfish.ai/llms.txt); skills: `npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish` |
 

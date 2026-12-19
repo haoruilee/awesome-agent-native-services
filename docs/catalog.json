@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "94fff20beca746a2fbc6815755e9e56cf8334017d2810cf7805fef0b4eeb8fc7",
+      "value": "5113ad26763bfde1a82b200c0f29c7cbef65086592565063bb67841208c209b5",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -50,6 +50,7 @@
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
         "services/browser-and-web-execution/computer-use-mini.md",
         "services/browser-and-web-execution/crawl4ai.md",
+        "services/browser-and-web-execution/diting.md",
         "services/browser-and-web-execution/ego-lite.md",
         "services/browser-and-web-execution/firecrawl.md",
         "services/browser-and-web-execution/fsb.md",
@@ -420,7 +421,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 384
+    "services": 385
   },
   "categories": [
     {
@@ -435,7 +436,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 35
+      "service_count": 36
     },
     {
       "id": "tool-access-and-integration",
@@ -1611,6 +1612,44 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/diting",
+      "slug": "diting",
+      "name": "Diting",
+      "tagline": "The information engine built for agents. One Rust binary, zero Chromium, zero Docker. See, read, find, act, remember.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "browser-and-web-execution",
+      "website": "https://diting.aginx.net/",
+      "repository": "https://github.com/yinnho/diting",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/diting.md",
+      "source_path": "services/browser-and-web-execution/diting.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + MCP (stdio) + HTTP / CDP daemon",
+        "instruction": "Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions",
+        "url": "https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Diting v0.16.4 published 2026-12-18 (5-platform prebuilt binaries, built-in 15-tool stdio MCP server, Apache-2.0). Official site diting.aginx.net and GitHub repository return HTTP 200.",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://github.com/yinnho/diting/releases/tag/v0.16.4",
+        "https://diting.aginx.net/",
+        "https://github.com/yinnho/diting"
+      ]
     },
     {
       "id": "browser-and-web-execution/ego-lite",
