@@ -11,8 +11,8 @@
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Proprietary service; the agent skill is MIT-0 |
 | **Operator** | PC Place |
-| **Latest-month signal** | Checked 2026-12-17: homepage HTTP 200, H1 "A full cloud PC for your AI agent."; llms.txt, docs/agents.md and SKILL.md (version 1.2.0) HTTP 200; `POST https://api.pc.place/v1/start` returned a running free starter PC with its own `api_token` |
-| **Verified at** | 2026-12-17 |
+| **Latest-month signal** | Checked 2026-12-19: homepage, llms.txt, docs/agents.md, docs/e2b.md and SKILL.md (version 1.6.1) HTTP 200; docs/agents.md documents `PUT /v1/pcs/{name}/secrets/{id}` and links the E2B-compatible API. Checked 2026-12-17: `POST https://api.pc.place/v1/start` returned a running free starter PC with its own `api_token` |
+| **Verified at** | 2026-12-19 |
 
 Disclosure: this entry was submitted by PC Place ([issue #491](https://github.com/haoruilee/awesome-agent-native-services/issues/491)).
 
@@ -103,7 +103,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | Homepage H1: "A full cloud PC for your AI agent." llms.txt: "PC Place (pc.place) rents always-on computers for AI agents" (https://pc.place/llms.txt) |
+| **Agent-first positioning** | Homepage H1 (2026-12-19): "By far the cheapest always-on computer for your AI agent." llms.txt: "PC Place (pc.place) rents always-on computers for AI agents" (https://pc.place/llms.txt) |
 | **Agent-specific primitive** | An agent gets its own VM and token with one unauthenticated call (`POST /v1/start`) and hands its person a `pay_url` to keep it; `fork` copies a running PC "for subagents"; the desktop is where "your agent uses a real Chrome. Watch it live, take over the mouse and keyboard, then hand it back" (https://pc.place) |
 | **Autonomy-compatible control plane** | Create, pause, start, fork, exec, file upload and delete need no per-action confirmation; constraints are each size's monthly cap, the starter's limits (1 GB, 30 minutes, web-only egress, 3 at a time per address) (https://pc.place/docs/agents.md) |
 | **M2M integration surface** | REST API on `https://api.pc.place` (Bearer `pcp_` token), `pc` CLI with `--json`, MCP (`pc mcp`, stdio), Agent Skill; no dashboard is needed (https://pc.place/docs/agents.md) |
@@ -120,6 +120,8 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 | **Pause / start** | Pause keeps memory and disk and pays only for storage; start resumes "in seconds, right where it was" |
 | **Fork** | `POST /v1/pcs/{name}/fork` with `{"count": 1-5}`: copies with the same disk, for subagents |
 | **Exec / files** | `POST /v1/pcs/{name}/exec` runs a command as the PC's user; `POST /v1/pcs/{name}/files` unpacks a tar archive into a directory |
+| **Secrets** | `PUT /v1/pcs/{name}/secrets/{id}` with the value, the hosts it may go to and an optional env var: programs on the PC see only a placeholder (`pcs_<id>`), and the host puts the real key into HTTPS requests to those hosts on the way out; the API never returns the value ([guide](https://pc.place/guides/ai-agent-secrets?utm_source=awesome-agent-native-services&utm_campaign=secrets)) |
+| **E2B-compatible API** | E2B's own SDKs run unchanged with `E2B_DOMAIN=on.pc.place` and `E2B_API_KEY=pcp_…`, including the code interpreter and the Desktop SDK: `Sandbox.create()` from `e2b_desktop` / `@e2b/desktop` gives a PC with an XFCE + Chrome desktop, screenshots, mouse, keyboard and a password-protected live stream ([docs/e2b.md](https://pc.place/docs/e2b.md), [desktop guide](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=desktop)) |
 | **Pay link** | `pay_url` lets the agent pay with a card it was given, or send the link to its person; `claim` tells it when the PC is paid |
 
 ---
@@ -140,6 +142,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 - A person's token sees only that person's PCs; a paid starter moves to the person who paid, and the agent's token keeps working.
 - Money is the person's: the card is entered on Stripe's page at `pay_url`, and the agent never needs to see it unless its person chooses to give it one.
 - The desktop lets a person watch what the agent does and take over the mouse and keyboard at any time.
+- API keys the agent uses can be kept off its PC: the host injects them for listed hosts only (secrets above); `GET /v1/pcs/{name}/secrets` shows each secret's hosts and last use, never the value.
 - No per-agent audit trail beyond the person's own PCs.
 
 ---
@@ -150,6 +153,8 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 |---|---|
 | Agent start | `POST https://api.pc.place/v1/start` (no auth) |
 | REST | `https://api.pc.place/v1/pcs…` with `Authorization: Bearer pcp_…`: list, get, create, pause, start, fork, keys, files, exec, delete |
+| Secrets | `PUT/GET/DELETE /v1/pcs/{name}/secrets[/{id}]`, `pc secret set/list/rm` |
+| E2B API | `E2B_DOMAIN=on.pc.place` with E2B's Python/JS SDKs (sandbox, code interpreter, Desktop SDK) |
 | Pay / claim | `pay_url` (Stripe), `POST https://pc.place/api/agent/claim` |
 | CLI | `pc` (Linux, macOS): `pc signup`, `pc new`, `pc pause`, `pc start`, `pc fork`, `pc ssh`, `--json` |
 | MCP | `pc mcp` (stdio) |
@@ -179,4 +184,6 @@ The person is in the loop where money and oversight are: the agent can start a f
 - **An agent that needs a computer of its own** — one call gets a VM and token; the agent works, then asks its person to keep it.
 - **Long-running work after the laptop closes** — Claude Code or another agent runs 24/7 on a PC that has no idle timeout ([guide](https://pc.place/guides/claude-code-24-7)).
 - **A visible browser** — the agent uses Chrome on the desktop for sites with no API; the person watches and takes over when needed.
+- **Computer-use agents on E2B's Desktop SDK** — existing `e2b_desktop` code drives a PC Place desktop after setting two environment variables; the desktop stays until paused or killed.
+- **Agents that call paid APIs** — the agent uses an OpenAI, Anthropic or GitHub key through a placeholder, so a prompt-injected agent cannot print or send the key elsewhere.
 - **Subagents** — fork a set-up PC into up to 5 copies, one per subagent.

@@ -66,7 +66,7 @@ The services in this category were purpose-built to fill this gap.
 | [Phone Harness](phone-harness.md) [![⭐](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social)](https://github.com/phone-harness/phone-harness) | Let your agent use your phone. | MIT CLI · REST `api.phone-harness.com` · hosted MCP for cloud phones only | ✅ |
 | [ERIUS PHONE](erius-phone.md) [![⭐](https://img.shields.io/github/stars/Protremix/erius-phone-mcp?style=social)](https://github.com/Protremix/erius-phone-mcp) | Give your AI agent its own Android phone. | stdio MCP (`uvx erius-phone-mcp`) · MIT server; hosted site timed out 2026-12-07 | ✅ |
 | [Orgo](orgo.md) | Computers for Agents. | URL Onboarding (`orgo.md`) · REST agent signup · hosted MCP · closed-source computers | ✅ |
-| [PC Place](pc-place.md) | A full cloud PC for your AI agent. | URL Onboarding (`llms.txt`) · no-signup REST starter (`POST /v1/start`) · REST · `pc` CLI · local MCP · closed-source VMs | ✅ |
+| [PC Place](pc-place.md) | A full cloud PC for your AI agent. | URL Onboarding (`llms.txt`) · no-signup REST starter (`POST /v1/start`) · REST · `pc` CLI · local MCP · E2B-compatible API · closed-source VMs | ✅ |
 | [box by Simular](simular-box.md) | Give your agents a computer. | One hosted Ubuntu desktop · Streamable HTTP MCP · OAuth or `cb_` key · sleeps when idle | ✅ |
 | [Mandala Computer](mandala-computer.md) | Computers for AI Agents. | Persistent Linux desktop · HTTP API · hosted MCP · local `npx mandala-computer-mcp` | ✅ |
 | [Holm](holm.md) [![⭐](https://img.shields.io/github/stars/holm-inc/holm?style=social)](https://github.com/holm-inc/holm) | Isolated desktops for AI agents. | Self-hosted CLI / Rust / REST / MCP · `hand_over` · traces and forks · MIT | ✅ |
