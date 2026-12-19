@@ -496,7 +496,6 @@ If the protocol itself is unfamiliar, start with [Getting started with MCP serve
     <div class="service-card__actions">
       <a href="{{ '/services/smithery/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/smithery.md">Dossier ↗</a>
-      <a href="https://github.com/arcadeai-labs/smithery-cli">Official repo ↗</a>
     </div>
     </div>
   </article>

@@ -122,7 +122,7 @@ new_arrivals_count: 182
   <div class="section-intro">
     <span class="section-number">02</span>
     <h2 class="section-title" id="attention-title">Where attention clusters</h2>
-    <p class="section-note">GitHub stars · 2026-11-10 UTC</p>
+    <p class="section-note">GitHub stars · 2026-12-19 UTC</p>
   </div>
   <p class="home-editorial__lede home-editorial__disclaimer">Each figure is the public stargazers_count of one repository, read from the GitHub API and stored with the fetch date so the site can build without calling GitHub. Stars measure public interest in that repository, not traffic, revenue, or quality, and they are not a ranking of "best".</p>
   <p class="home-editorial__lede">The linked repository is the one the dossier's star badge points at, or the official repository when a dossier has no badge. OpenRouter and Skyfire are omitted: their dossiers do not name a single public repository, so there is no count to show.</p>
@@ -132,7 +132,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/firecrawl/' | relative_url }}">Firecrawl</a></h3>
-          <a class="attention-list__stars" href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">200,310 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">221,743 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -148,7 +148,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/mem0/' | relative_url }}">Mem0</a></h3>
-          <a class="attention-list__stars" href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">68,741 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">70,692 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/memory-and-state/' | relative_url }}">Memory &amp; State</a>
@@ -164,7 +164,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/playwright-mcp/' | relative_url }}">Playwright MCP</a></h3>
-          <a class="attention-list__stars" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">39,402 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">41,219 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -180,7 +180,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/langfuse/' | relative_url }}">Langfuse</a></h3>
-          <a class="attention-list__stars" href="https://github.com/langfuse/langfuse" rel="noopener noreferrer">37,246 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/langfuse/langfuse" rel="noopener noreferrer">38,804 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/observability-and-tracing/' | relative_url }}">Observability &amp; Tracing</a>
@@ -196,7 +196,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/github-mcp-server/' | relative_url }}">GitHub MCP Server</a></h3>
-          <a class="attention-list__stars" href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">34,360 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">35,377 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}">Tool Access &amp; Integration</a>
@@ -212,7 +212,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/composio/' | relative_url }}">Composio</a></h3>
-          <a class="attention-list__stars" href="https://github.com/ComposioHQ/composio" rel="noopener noreferrer">31,009 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/ComposioHQ/composio" rel="noopener noreferrer">31,651 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}">Tool Access &amp; Integration</a>
@@ -228,7 +228,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/browserbase/' | relative_url }}">Browserbase</a></h3>
-          <a class="attention-list__stars" href="https://github.com/browserbase/stagehand" rel="noopener noreferrer">25,991 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/browserbase/stagehand" rel="noopener noreferrer">26,368 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -244,7 +244,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/e2b/' | relative_url }}">E2B</a></h3>
-          <a class="attention-list__stars" href="https://github.com/e2b-dev/E2B" rel="noopener noreferrer">14,794 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/e2b-dev/E2B" rel="noopener noreferrer">15,292 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/code-execution/' | relative_url }}">Code Execution</a>
@@ -260,7 +260,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/humanlayer/' | relative_url }}">HumanLayer</a></h3>
-          <a class="attention-list__stars" href="https://github.com/humanlayer/humanlayer" rel="noopener noreferrer">12,849 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/humanlayer/humanlayer" rel="noopener noreferrer">13,059 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/oversight-and-approval/' | relative_url }}">Oversight &amp; Approval</a>
@@ -276,7 +276,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/steel/' | relative_url }}">Steel</a></h3>
-          <a class="attention-list__stars" href="https://github.com/steel-dev/steel-browser" rel="noopener noreferrer">7,939 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/steel-dev/steel-browser" rel="noopener noreferrer">8,124 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -292,7 +292,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/tavily/' | relative_url }}">Tavily</a></h3>
-          <a class="attention-list__stars" href="https://github.com/tavily-ai/tavily-mcp" rel="noopener noreferrer">2,483 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/tavily-ai/tavily-mcp" rel="noopener noreferrer">2,532 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/search-and-web-intelligence/' | relative_url }}">Search &amp; Web Intelligence</a>
@@ -308,7 +308,7 @@ new_arrivals_count: 182
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/vercel-sandbox/' | relative_url }}">Vercel Sandbox</a></h3>
-          <a class="attention-list__stars" href="https://github.com/vercel/sandbox" rel="noopener noreferrer">224 stars · 2026-11-10 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/vercel/sandbox" rel="noopener noreferrer">249 stars · 2026-12-19 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/code-execution/' | relative_url }}">Code Execution</a>
@@ -739,12 +739,20 @@ new_arrivals_count: 182
     <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
+        <span class="arrival-card__category">Commerce &amp; Payments</span>
+        <a class="arrival-card__name" href="https://getagentmall.com" rel="noopener noreferrer">AgentMall</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/agentmall/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
         <span class="arrival-card__category">LLM Gateway &amp; Routing</span>
         <a class="arrival-card__name" href="https://usemagpie.ai" rel="noopener noreferrer">Magpie</a>
         <span class="listing-source">Listed on <a href="{{ '/services/magpie/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -752,7 +760,7 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/supacrm/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--06">
+    <article class="arrival-card atlas-sheet--service atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -760,7 +768,7 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/relate/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--07">
+    <article class="arrival-card atlas-sheet--service atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -768,7 +776,7 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/openlore/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--08">
+    <article class="arrival-card atlas-sheet--service atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -776,7 +784,7 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/onecli/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--09">
+    <article class="arrival-card atlas-sheet--service atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -784,7 +792,7 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/omnara/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--10">
+    <article class="arrival-card atlas-sheet--service atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -792,20 +800,12 @@ new_arrivals_count: 182
         <span class="listing-source">Listed on <a href="{{ '/services/coucou/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--11">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
         <a class="arrival-card__name" href="https://bowmark.ai" rel="noopener noreferrer">Bowmark</a>
         <span class="listing-source">Listed on <a href="{{ '/services/bowmark/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Commerce &amp; Payments</span>
-        <a class="arrival-card__name" href="https://getagentmall.com" rel="noopener noreferrer">AgentMall</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/agentmall/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
     <article class="arrival-card atlas-sheet--service atlas-visual--13">

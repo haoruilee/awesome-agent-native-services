@@ -13,8 +13,8 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/smithery.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/smithery.md"
 tagline: "Connect your agent to thousands of MCP tools and Agent Skills"
+verified_at: "2026-12-19"
 website: "https://smithery.ai"
-repository: "https://github.com/arcadeai-labs/smithery-cli"
 ---
 
 <ul class="service-page__chips">
@@ -23,12 +23,12 @@ repository: "https://github.com/arcadeai-labs/smithery-cli"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · http · API</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-19</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://smithery.ai" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://smithery.ai/docs" rel="noopener noreferrer">Docs ↗</a></li>
-<li><a href="https://github.com/arcadeai-labs/smithery-cli" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/smithery.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -95,6 +95,13 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Docs API | https://smithery.ai/docs |
 
 ---
+
+## Verification
+
+Last verified **2026-12-19**.
+
+Sources:
+- https://smithery.ai
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}"><small>Collection</small><strong>← Tool Access &amp; Integration</strong></a>

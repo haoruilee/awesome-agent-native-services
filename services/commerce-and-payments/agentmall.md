@@ -9,8 +9,8 @@
 | **GitHub** | No public repository listed. |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
-| **Latest-month signal** | Checked 2026-12-18: [getagentmall.com](https://getagentmall.com), [getagentmall.com/SKILL.md](https://getagentmall.com/SKILL.md), and [console.getagentmall.com](https://console.getagentmall.com) return HTTP 200. `POST https://mcp.getagentmall.com` and `GET https://api.getagentmall.com/v1/merchants` return HTTP 401 `{"error":{"code":"unauthorized","message":"API key required. Send Authorization: Bearer <key>.","api_version":"2026-12-07"}}`. |
-| **Verified at** | 2026-12-18 |
+| **Latest-month signal** | Checked 2026-12-19: [getagentmall.com](https://getagentmall.com), [getagentmall.com/SKILL.md](https://getagentmall.com/SKILL.md), and [console.getagentmall.com](https://console.getagentmall.com) return HTTP 200. `POST https://mcp.getagentmall.com` (HTTP 405 on GET) and `POST https://api.getagentmall.com/v1/list_merchants` return HTTP 401 unauthorized without an API key, matching the operation name documented in `SKILL.md`. |
+| **Verified at** | 2026-12-19 |
 
 ---
 
