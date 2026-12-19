@@ -88,12 +88,12 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**384 services across 16 categories.**
+**385 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
-| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 35 | Remote browser and web data extraction for agents |
+| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 38 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 27 | Agent-native wallets, identity, and transactions |
@@ -151,6 +151,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 | Service | Tagline | Primitives | MCP | How to Use |
 |---|---|---|---|---|
+| [Grip](services/browser-and-web-execution/grip.md) | Your browser. Your logins. Your agent. | Numbered action sheet · Named profiles · Human handoff · MCP and CLI · Chrome + Firefox · paid licence ($129/year Solo Dev) | ✅ | ⚠️ Local install and paid licence: `curl -fsSL https://gripui.com/install.sh \| bash`, then `gripui teach` |
 | [Oya Browser](services/browser-and-web-execution/oya-browser.md) | Oya completes one payer portal case. You keep the steps as code. | Reserved browser sessions · replayable playbooks · human takeover leases | ✅ | ⚠️ [Desktop Connect or cloud MCP setup](https://github.com/oya-browser/oya-browser#install-for-claude-code-or-codex) |
 | [Hronaut](services/browser-and-web-execution/hronaut.md) | A browser your AI agent can come back to. | Local task workspaces · resumption · semantic browser tools · human takeover | ✅ | [Local desktop setup](https://hronaut.dev/setup) |
 | [Vercel Agent Browser](services/browser-and-web-execution/agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI · Chrome for Testing · scriptable browser control | ⚠️ | `npm install -g agent-browser` |

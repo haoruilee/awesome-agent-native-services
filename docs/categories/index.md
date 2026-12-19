@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 384 agent-native services across 16 curated infrastructure collections."
+description: "Browse 385 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -19,7 +19,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">02</span>
     <span class="collection-card__title">Browser &amp; Web Execution</span>
-    <span class="collection-card__count">35</span>
+    <span class="collection-card__count">36</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--03" href="{{ '/categories/tool-access-and-integration/' | relative_url }}">
