@@ -64,18 +64,17 @@ Use the **standard track** for infrastructure an agent consumes or invokes. Use 
 
 Do not use the exception for a generic dashboard, IDE skin, terminal theme, or process monitor that merely adds agent labels.
 
-## Standard track: five hard criteria
+## Standard track: five criteria
 
-A standard-track service must pass **all five**. Evaluate each one explicitly.
+Evaluate a standard-track service explicitly against all five criteria below. Criteria 1–4 keep generic human SaaS and raw API wrappers out; Criterion 5 strongly prefers per-agent identity while accepting account-scoped keys, OAuth 2.1 clients, on-chain wallets (e.g. x402), or local session attribution when documented transparently.
 
 ### Criterion 1 — Agent-First Positioning
 
-**Test:** Does the official homepage or documentation explicitly identify AI agents as the **primary consumer**?
+**Test:** Do the official homepage, docs, README, `llms.txt`, `SKILL.md`, or MCP server metadata identify AI agents as a **primary consumer**?
 
 **Evidence to look for:**
-- Homepage headline naming AI agents
-- Documentation framing agents as the core user
-- Product name or tagline that only makes sense for agents
+- Homepage, docs, `llms.txt`, `SKILL.md`, or MCP metadata framing agents as the core caller
+- Companion human web UIs/studios are fine as long as the agent interface (MCP, CLI, SDK, API) is a first-class primary product surface
 
 **Red flags:**
 - "Now with AI agent support" (agents are an add-on)
@@ -83,39 +82,38 @@ A standard-track service must pass **all five**. Evaluate each one explicitly.
 
 ### Criterion 2 — Agent-Specific Primitives
 
-**Test:** Does the API expose at least one primitive with **no meaningful human-facing equivalent**?
+**Test:** Does the service expose at least one primitive or workflow **specifically designed for autonomous or coding agents**?
 
 **Questions to ask:**
-- What is the core API object? Agent inbox? KYA token? Claim? Heartbeat? Or generic inbox/token/task?
-- Would this primitive exist if agents didn't exist?
-- Is the output format optimized for LLM consumption or human reading?
+- What is the core object or workflow? Agent inbox, KYA token, pre-action spend/signature safety check, quote-before-pay budget gate, cross-agent transcript/memory index, agent-to-agent task handoff, or durable step checkpoint?
+- Is the surface shaped around agent loops, context budgets, or safe autonomous execution?
 
-**Pass examples:** agent inbox, KYA identity token, approval gate with context-window injection, `claim_experiment()`, heartbeat protocol, `publish_hypothesis()`.
+**Pass examples:** agent inbox, KYA token, pre-payment safety pre-checks, quote-first / free-preview budget gates, cross-agent memory/transcript indexing, agent-to-agent task handoff, approval gate with context-window injection, `claim_experiment()`, heartbeat protocol.
 
-**Fail examples:** a REST API that sends emails (humans use it too), a webhook any server can receive.
+**Fail examples:** a standard REST CRUD API that an agent happens to call; a generic scraping, weather, news, or RPC API whose only agent angle is a bolted-on MCP wrapper or x402 paywall with no agent-specific workflow primitive.
 
 ### Criterion 3 — Autonomy-Compatible Control Plane
 
-**Test:** Can an agent complete a full task loop **without a human clicking anything**?
+**Test:** Once connected or configured, can an agent complete the core task loop **without a human clicking through every step**?
 
 **Questions to ask:**
-- Can the agent provision its own credentials?
-- Can the agent initiate, execute, and complete the action without a human redirect?
-- Does the service provide agent-appropriate constraint mechanisms?
+- Can the agent execute the core workflow unattended once connected?
+- Does the service provide appropriate constraints (spend caps, free previews / quote gates, credit limits, local/project scope, policy or approval gates)?
+- Note: Local zero-key stdio MCP servers, coding-agent plugins/hooks, OAuth 2.1 + PKCE flows, and stateless x402 wallet-paid endpoints all qualify without requiring a heavyweight cloud control plane.
 
 ### Criterion 4 — Machine-to-Machine Integration Surface
 
-**Test:** Is the **primary interface** an SDK, REST API, MCP server, webhook, or **machine-readable URL**?
+**Test:** Is a **primary interface** an MCP server (Streamable HTTP or stdio), SDK, HTTP/gRPC API, webhook, structured CLI, coding-agent plugin/hook, or **machine-readable URL** (`llms.txt` / `SKILL.md`)?
 
 **Questions to ask:**
-- Can an agent use this service without a human ever opening a browser?
-- Is there a URL, SDK, REST API, or MCP server documented as the primary integration path?
+- Can an agent use this service without clicking through a human dashboard during normal operation?
+- Is a machine interface documented as a primary integration path?
 
 **Note:** A service that exposes a machine-readable `skill.md` or protocol URL (URL Onboarding) passes this criterion with exceptional strength.
 
-### Criterion 5 — Agent Identity / Delegation Semantics
+### Criterion 5 — Identity, Attribution & Honest Boundaries
 
-**Test:** Does the service distinguish (a) agent's own identity, (b) delegated user permissions, (c) audit trail?
+**Test:** Dedicated per-agent identity, delegated permissions, and agent-attributed audit trails are strongly preferred (and expected for multi-agent custody or high-stakes messaging/payments). Account-scoped API keys, OAuth 2.1 client tokens, on-chain wallet attribution (x402), or local session/project attribution pass when the dossier documents those boundaries honestly rather than overclaiming per-agent identity.
 
 ---
 

@@ -6,7 +6,7 @@ This repository maintains a curated list of services **designed from the ground 
 
 ## Table of Contents
 
-1. [The Five Hard Criteria](#1-the-five-hard-criteria)
+1. [The Five Criteria](#1-the-five-criteria)
 2. [Bonus Signals](#2-bonus-signals)
 3. [Explicit Exclusions](#3-explicit-exclusions)
 4. [Contribution Workflow](#4-contribution-workflow)
@@ -20,9 +20,11 @@ This repository maintains a curated list of services **designed from the ground 
 
 ---
 
-## 1. The Five Hard Criteria
+## 1. The Five Criteria
 
-Most services qualify by satisfying **all five** criteria below. A narrow operator-surface track is also eligible when the product is purpose-built around live AI-agent state rather than being a generic human dashboard.
+Most services qualify through the **standard five-criteria track** below. A narrow **operator-surface track** is also eligible when the product is purpose-built around live AI-agent state rather than being a generic human dashboard.
+
+We keep the boundary against generic human SaaS and agent builders clear, while evaluating modern agent infrastructure pragmatically: local zero-key MCP servers, coding-agent plugins, x402 wallet-paid tools, and dual-surface products with a companion human UI are all welcome when they genuinely serve AI agents as first-class callers and document their boundaries honestly.
 
 ### Operator-Surface Track (Narrow Exception)
 
@@ -38,13 +40,16 @@ Generic terminal themes, IDE skins, process monitors, and dashboards that merely
 
 ### 1.1 Agent-First Positioning
 
-The official website or documentation must explicitly identify AI agents as the **primary consumer** — not a secondary use case, not an integration footnote, not a marketing addition.
+The official website, documentation, repository README, `llms.txt`, `SKILL.md`, or MCP server metadata must identify AI agents as a **primary consumer** — not a secondary footnote, marketing add-on, or afterthought.
+
+Having a companion human web UI, dashboard, or studio does **not** disqualify a service when the agent interface (MCP, CLI, SDK, or HTTP API) is designed and documented as a first-class primary product surface.
 
 **Pass examples:**
 - "Email for AI agents" (AgentMail)
 - "A web browser for AI agents & applications" (Browserbase)
 - "Human in the Loop for AI Agents" (HumanLayer)
 - "Identity and payments for autonomous AI agents" (Skyfire)
+- A hosted MCP server or local coding-agent tool whose docs, `llms.txt`, and `SKILL.md` center on autonomous agent workflows alongside an optional operator UI
 
 **Fail examples:**
 - "Powerful automation platform — now with AI agent support"
@@ -53,39 +58,41 @@ The official website or documentation must explicitly identify AI agents as the 
 
 ### 1.2 Agent-Specific Primitives
 
-The API must expose **primitives that only make sense for agents** — abstractions with no meaningful human-facing equivalent. If a human developer would use the exact same API without modification to build a human-facing product, the service does not qualify.
+The service must expose **at least one primitive or workflow specifically designed for autonomous or coding agents** — abstractions shaped around how agents inspect context, manage sessions, coordinate with other agents, or safely take action.
 
 **Pass examples:**
-- Agent inbox (not a user inbox) with webhook-on-inbound-message
+- Agent inbox (not a human's personal mailbox) with webhook-on-inbound-message or verification-code retrieval
 - Approval gate with denial-feedback injection into the agent's context window
-- Know Your Agent (KYA) identity token
-- Remote browser session lifecycle controlled by an agent
+- Know Your Agent (KYA) identity token, scoped agent wallet, or pre-action spend/signature safety check
+- Remote or local agent browser session lifecycle (semantic snapshots, ref-based actions, human takeover leases)
+- Cross-agent transcript/memory indexing with token-budgeted retrieval or agent-to-agent task handoff
+- Quote-first / free-preview budget gates (e.g., dry-run cost estimation and success-only charging for autonomous callers)
 - Durable step checkpoint between LLM calls
 
 **Fail examples:**
 - A standard REST CRUD API that happens to be callable by an agent
-- A webhook that any server can receive
+- A generic data, scraping, weather, news, or RPC API whose only agent angle is a bolted-on MCP wrapper or x402 paywall with no agent-specific workflow primitive
 - An email API that requires a human Gmail account
 
 ### 1.3 Autonomy-Compatible Control Plane
 
-The service must allow agents to operate **without per-action human confirmation**, while providing agent-appropriate constraint mechanisms (spending limits, policy gates, session isolation, approval gates, etc.).
+The service must allow agents to complete the core task loop **without per-action human confirmation**, while providing agent-appropriate constraint mechanisms (spending limits, free previews or quote-before-pay gates, credit balances, local/project scoping, policy gates, session isolation, or approval gates).
 
-The key question: *Can an agent complete a full task loop — including the actions this service provides — without a human clicking anything?*
+Local zero-key tools (stdio MCP servers, local CLIs, coding-agent hooks), OAuth 2.1 + PKCE flows, and stateless x402 wallet-paid endpoints all satisfy this criterion — a heavyweight hosted cloud control plane is not required.
+
+The key question: *Once connected or configured, can an agent complete the task loop this service exists for without a human clicking through every step?*
 
 ### 1.4 Machine-to-Machine Integration Surface
 
-For the standard track, the **primary interface** must be an SDK, REST API, MCP server, webhook, or structured CLI. A human-facing management dashboard is acceptable as a secondary surface but must not be required for the agent's operational flow.
+For the standard track, the **primary interface** must be an MCP server (Streamable HTTP or stdio), SDK, HTTP/gRPC API, webhook, structured CLI, coding-agent plugin/hook, or machine-readable onboarding doc (`llms.txt` / `SKILL.md`). A human-facing management dashboard or studio is fine as a secondary surface as long as the agent is not forced to click through it during normal operation.
 
 The operator-surface track may instead use a dedicated CLI wrapper, daemon, hook, or status-line protocol, provided it continuously consumes agent-native state and is not a generic dashboard.
 
-### 1.5 Agent Identity / Delegation Semantics
+### 1.5 Identity, Attribution, and Honest Boundaries
 
-Where the service involves external actions (payments, sending emails, executing tools, making API calls on behalf of users), it must:
+Where the service involves external actions (payments, sending emails, executing tools, making API calls on behalf of users), **dedicated per-agent identity, delegated permissions, and agent-attributed audit trails are strongly preferred** — and expected for multi-agent custody or high-stakes messaging and payment platforms.
 
-- Distinguish the **agent's own identity** from the user's identity
-- Model **delegated permissions** — what the agent is authorized to do on the user's behalf
-- Maintain an **audit trail** attributable to the specific agent
+At the same time, **account-scoped API keys, OAuth 2.1 client tokens, on-chain wallet attribution (such as x402), or local session/project attribution are acceptable** when the service meets Criteria 1.1–1.4 **and the dossier transparently documents the current identity, permission, and audit boundaries** rather than overclaiming per-agent delegation.
 
 Read-only operator surfaces do not need to mint delegated authority, but they must attribute displayed state to a concrete session or rollout and state clearly that observation is not authorization or enforcement.
 
@@ -177,11 +184,11 @@ The following categories are **not eligible** regardless of marketing language:
 
 1. Search [open and closed issues](../../issues?q=) to see if your service has been discussed.
 2. Check the [current list](../../blob/main/README.md) — the service may already be listed.
-3. Read the [qualification tracks](#1-the-five-hard-criteria) honestly. If you are unsure, open an issue before writing any files.
+3. Read the [qualification tracks](#1-the-five-criteria) honestly. If you are unsure, open an issue before writing any files.
 
 ### Step 2 — Open an issue
 
-**All new service proposals require a pre-approved issue before a PR is opened.** This prevents wasted work on entries that do not qualify.
+**Opening a proposal issue first is strongly recommended for all new services.** It gives you a quick ✅ Go / ❌ No-go check before you write a dossier and keeps reviews fast.
 
 Use the appropriate issue template:
 
@@ -196,16 +203,27 @@ Use the appropriate issue template:
 
 ### Step 3 — Wait for maintainer review
 
-A maintainer will respond to new service issues within **7 days** with one of:
-- ✅ **Go** — proceed with the PR
+A maintainer will respond to new service issues (usually within a few days, and within **7 days**) with one of:
+- ✅ **Go** — proceed with opening your inclusion PR!
 - ❌ **No-go** — explanation of which criterion is not met
 - ❓ **Needs clarification** — follow-up questions before a decision
 
-Do not open a PR until you receive a ✅ Go on your issue.
+### Step 4 — Write the PR (contributors encouraged!)
 
-### Step 4 — Write the PR
+Once your issue receives a ✅ **Go**, we strongly encourage **you** to open the inclusion PR yourself so you are credited in the repository's Contributors list and can keep the entry accurate.
 
-Follow the [service file format](#7-service-file-format) exactly. Use the [PR template](.github/PULL_REQUEST_TEMPLATE.md) checklist to verify your submission is complete.
+Follow the [service file format](#7-service-file-format) and run the generators if you can:
+
+```bash
+python3 scripts/build-machine-catalog.py
+bash scripts/build-github-pages.sh
+```
+
+If you run into trouble with generated files or merge conflicts after other PRs land, open the PR anyway — maintainers are happy to help rebase and regenerate `catalog.json` and `docs/` so your PR merges smoothly.
+
+> **14-day maintainer-assisted inclusion:** If an approved ✅ Go issue stays open for **14 days** without a contributor PR, a maintainer may re-verify the live service and open/merge the inclusion PR on your behalf (crediting your proposal) so qualifying services do not stall.
+
+Use the [PR template](.github/PULL_REQUEST_TEMPLATE.md) checklist to verify your submission is complete.
 
 **PR title format:**
 
@@ -298,8 +316,7 @@ Required information:
 ### What gets a PR rejected
 
 - Missing required sections in the service file
-- No linked issue for a new service
-- Classification as `agent-native` without meeting all five standard criteria or every operator-surface track requirement
+- Classification as `agent-native` without meeting the selected admission track (including honest boundary disclosure on Criterion 5)
 - Broken links in the submitted file
 - Undisclosed conflict of interest
 
@@ -555,7 +572,7 @@ The Agent Skills ecosystem is evolving quickly. When a service that currently sh
 
 - Be respectful and constructive in all issue and PR discussions.
 - **Disclose financial interests.** If you work for, invest in, or otherwise benefit financially from a service you are proposing, state this clearly in your issue and PR. Failure to disclose is grounds for immediate rejection.
-- Do not submit services that are vaporware, in closed beta without public documentation, or have not shipped a production-ready product.
+- Do not submit services that are vaporware, waitlist-only pages, or unverifiable closed demos without public documentation. Working open-source releases, live public MCP/API endpoints, and verifiable public betas are welcome.
 - Do not open duplicate issues. Search first.
 - Maintainers reserve the right to close issues and reject PRs that do not follow these guidelines without extended discussion.
 
