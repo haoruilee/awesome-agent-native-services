@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "726f82523a1f071e3db58ae4acbea926cd22c8978e8eed0cf4e52f473f63587b",
+      "value": "6ab5e91955cf680f3e34433c812a9c94486bd8ea40f05aa96ab89699a95a14c1",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -50,9 +50,11 @@
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
         "services/browser-and-web-execution/computer-use-mini.md",
         "services/browser-and-web-execution/crawl4ai.md",
+        "services/browser-and-web-execution/diting.md",
         "services/browser-and-web-execution/ego-lite.md",
         "services/browser-and-web-execution/firecrawl.md",
         "services/browser-and-web-execution/fsb.md",
+        "services/browser-and-web-execution/grip.md",
         "services/browser-and-web-execution/hronaut.md",
         "services/browser-and-web-execution/hyperbrowser.md",
         "services/browser-and-web-execution/jet-browser.md",
@@ -420,7 +422,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 384
+    "services": 386
   },
   "categories": [
     {
@@ -435,7 +437,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 34
+      "service_count": 36
     },
     {
       "id": "tool-access-and-integration",
@@ -1613,6 +1615,44 @@
       "verification_sources": []
     },
     {
+      "id": "browser-and-web-execution/diting",
+      "slug": "diting",
+      "name": "Diting",
+      "tagline": "The information engine built for agents. One Rust binary, zero Chromium, zero Docker. See, read, find, act, remember.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "browser-and-web-execution",
+      "website": "https://diting.aginx.net/",
+      "repository": "https://github.com/yinnho/diting",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/diting.md",
+      "source_path": "services/browser-and-web-execution/diting.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + MCP (stdio) + HTTP / CDP daemon",
+        "instruction": "Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions",
+        "url": "https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Diting v0.16.4 published 2026-12-18 (5-platform prebuilt binaries, built-in 15-tool stdio MCP server, Apache-2.0). Official site diting.aginx.net and GitHub repository return HTTP 200.",
+      "verified_at": "2026-12-18",
+      "verification_sources": [
+        "https://github.com/yinnho/diting/releases/tag/v0.16.4",
+        "https://diting.aginx.net/",
+        "https://github.com/yinnho/diting"
+      ]
+    },
+    {
       "id": "browser-and-web-execution/ego-lite",
       "slug": "ego-lite",
       "name": "ego lite",
@@ -1721,6 +1761,39 @@
         "https://github.com/fullselfbrowsing/FSB/blob/main/mcp/README.md",
         "https://clawhub.ai/lakshmanturlapati/full-selfbrowsing"
       ]
+    },
+    {
+      "id": "browser-and-web-execution/grip",
+      "slug": "grip",
+      "name": "Grip (gripui)",
+      "tagline": "Your browser. Your logins. Your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://gripui.com",
+      "repository": "https://github.com/DO-SAY-GO/gripui",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/grip.md",
+      "source_path": "services/browser-and-web-execution/grip.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "# macOS / Linux (Windows: irm https://gripui.com/install.ps1 | iex)\ncurl -fsSL https://gripui.com/install.sh | bash\n\n# Teach the agent the skill (writes the skill file into agent directories)\ngripui teach\n\n# First page\ngripui attach work\ngripui go https://example.com\ngripui hud",
+        "url": "https://gripui.com/install.ps1"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "browser-and-web-execution/hronaut",

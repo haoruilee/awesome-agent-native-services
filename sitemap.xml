@@ -801,6 +801,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/diting/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/dormice/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -932,6 +937,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/greyridge-x402-tools/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/grip/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

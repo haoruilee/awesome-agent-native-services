@@ -15,6 +15,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 
 | Service | Tagline | Protocol Surface | MCP? |
 |---|---|---|---|
+| [Grip](grip.md) | Your browser. Your logins. Your agent. | CLI, MCP over stdio, skill sheet; Chrome and Firefox on the user's machine | ✅ |
 | [Oya Browser](oya-browser.md) | Oya completes one payer portal case. You keep the steps as code. | HTTP MCP · TypeScript and Python SDKs · CLI | ✅ |
 | [Hronaut](hronaut.md) | A browser your AI agent can come back to. | Local Streamable HTTP MCP · persistent task workspaces · human takeover | ✅ |
 | [Vercel Agent Browser](agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI, Chrome for Testing, scriptable browser control | ⚠️ |
@@ -47,6 +48,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [FSB (Full Self Browsing)](fsb.md) [![⭐](https://img.shields.io/github/stars/fullselfbrowsing/FSB?style=social)](https://github.com/fullselfbrowsing/FSB) | DOM-first AI browser automation for Chrome and MCP clients. | MCP (stdio + local Streamable HTTP), browser-extension bridge, `fsb` Agent Skill | ✅ |
 | [ego lite](ego-lite.md) [![⭐](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite) | The fastest browser for AI agents to run browser automation | Local desktop browser (macOS + Windows), `ego-browser` Agent Skill + CLI, per-agent Spaces | ✅ |
 | [Obscura](obscura.md) [![⭐](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social)](https://github.com/h4ckf0r0day/obscura) | Rust headless browser built for AI agents | Built-in MCP (stdio/HTTP) · CDP server · `fetch` CLI · Rust crate | ✅ |
+| [Diting](diting.md) [![⭐](https://img.shields.io/github/stars/yinnho/diting?style=social)](https://github.com/yinnho/diting) | The information engine built for agents. One Rust binary, zero Chromium, zero Docker. | HTTP API · built-in 15-tool stdio MCP · Firecrawl-compatible scrape/search/map · CDP · WebMCP · zero-token Flows | ✅ |
 | [bdg (Browser Debugger CLI)](browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Chrome DevTools as shell commands for coding agents | Structured CLI (`--json`) · raw CDP · agent skill | ❌ |
 | [TinyFish](tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Remote MCP (OAuth) · REST + OpenAPI · Python and TypeScript SDKs · CLI · Agent Skills | ✅ |
 
