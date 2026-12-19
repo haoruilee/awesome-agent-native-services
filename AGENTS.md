@@ -43,10 +43,12 @@ services/
 
 ## Contribution Workflow
 
-1. **New service**: Open issue with [01-new-service.yml](.github/ISSUE_TEMPLATE/01-new-service.yml). Wait for ✅ Go. Then PR with:
+1. **New service**: Open an issue with [01-new-service.yml](.github/ISSUE_TEMPLATE/01-new-service.yml) and wait for ✅ Go. We strongly encourage the proposer to open the inclusion PR themselves (so they are credited as a contributor):
    - `services/{category}/{service-name}.md`
    - Row in `services/{category}/README.md`
    - Row in root `README.md`
+   - Regenerated `catalog.json` and `docs/**` (maintainers can help regenerate if needed)
+   - If an approved ✅ Go issue stays open for 14+ days without a contributor PR, a maintainer may re-verify the live service and open/merge the inclusion PR on the proposer's behalf.
 2. **Update**: Use [02-update-entry.yml](.github/ISSUE_TEMPLATE/02-update-entry.yml). Include source URL.
 3. **Fix**: Direct PR for typos, broken links — no issue needed.
 

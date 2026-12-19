@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         ## Before you submit
-        - Read the [qualification tracks](../blob/main/CONTRIBUTING.md#1-the-five-hard-criteria) in CONTRIBUTING.md.
+        - Read the [qualification tracks](../blob/main/CONTRIBUTING.md#1-the-five-criteria) in CONTRIBUTING.md.
         - Search [existing issues](../issues) and the [current list](../blob/main/README.md) to confirm this service is not already tracked.
         - If you are unsure whether the service qualifies, open this issue **before** writing a PR. Maintainers will give a go/no-go.
 
@@ -81,7 +81,7 @@ body:
     id: criterion-1
     attributes:
       label: "Criterion 1 — Agent-first positioning"
-      description: "Paste the exact quote from the official homepage or docs that positions AI agents as the primary consumer."
+      description: "Paste the exact quote from the official homepage, docs, README, llms.txt, SKILL.md, or MCP metadata positioning AI agents as a primary consumer."
       placeholder: |
         Quote: "..."
         Source URL: https://...
@@ -118,8 +118,8 @@ body:
   - type: textarea
     id: criterion-5
     attributes:
-      label: "Criterion 5 — Identity, attribution, and boundary"
-      description: "Standard track: describe agent identity, delegation, and audit. Operator track: show session/rollout attribution and disclose absent autonomy, enforcement, credentials, Skills, or MCP."
+      label: "Criterion 5 — Identity, attribution, and honest boundaries"
+      description: "Standard track: describe agent identity/delegation/audit (account-scoped keys, OAuth clients, x402 wallets, or local session attribution are acceptable when limitations are disclosed plainly). Operator track: show session/rollout attribution and disclose absent autonomy, enforcement, credentials, Skills, or MCP."
     validations:
       required: true
 
@@ -192,7 +192,7 @@ body:
           required: true
         - label: The service has public documentation I can link to.
           required: true
-        - label: The service is production-ready (not a demo or closed alpha).
+        - label: The service is a working public release, live endpoint, or verifiable public beta (not vaporware or waitlist-only).
           required: true
         - label: I have no undisclosed financial interest in this service.
           required: true

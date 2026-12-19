@@ -8,15 +8,15 @@ bash scripts/build-github-pages.sh. Do not hand-edit the generated section.
 
 Seven decisions the guides keep returning to. The essays are the long form. These are the lines that still seem true once the comparison tables are closed.
 
-## Four out of five is still a miss
+## Five tests, and honest boundaries
 
-takeaway: A page that says "for agents" can still be a person's account with a new headline.
+takeaway: A page that says "for agents" can still be a person's account with a new headline, while honest local and wallet-paid tools should not be turned away for naming their limits.
 guide: /guides/what-makes-a-service-agent-native/
 guide_title: What makes a service agent-native
 collection: /categories/
 collection_title: All collections
 
-The catalog refuses a service with tests you can point at. The vendor's pages have to name agents as the caller. The primitive has to be something a human product would not need. The agent has to finish the loop. The interface has to be a machine's. Outward action needs an identity that is not the operator's. Drop one and the proposal is out. The usual miss is an adapted product: a real API, a post that welcomes agents, and a user account. Operator surfaces are a narrow exception. They must read live agent state, tie it to a session, and admit the powers they lack. A passing card is a listing, not a recommendation.
+The catalog evaluates proposals against tests you can point at. Official pages, docs, `llms.txt`, or MCP metadata have to treat agents as a primary caller. The service has to expose an agent-shaped primitive or workflow, not just a generic API behind a bolted-on MCP or x402 paywall. Once connected, the agent has to finish the loop through a machine interface. Dedicated per-agent identity and delegation are strongly preferred, while account-scoped keys, OAuth clients, on-chain wallets, and local session attribution qualify when the dossier states those boundaries plainly. Operator surfaces remain a narrow exception: they must read live agent state, tie it to a session, and admit the powers they lack. A passing card is a listing, not a recommendation.
 
 ## Who replies decides the inbox
 

@@ -19,19 +19,19 @@ Contributions are licensed [CC0 1.0](https://creativecommons.org/publicdomain/ze
 
 ## How a listing is chosen
 
-A service enters the main list only when it passes a written admission track. The usual track is five tests, all required. The contribution guide states them in full. In short:
+A service enters the main list only when it passes a written admission track. The standard track uses five criteria. The contribution guide states them in full. In short:
 
-1. The official site or docs name AI agents as the primary consumer, not as a footnote.
-2. The API exposes a primitive that has no meaningful human equivalent. An agent inbox is one. A generic CRUD API that an agent happens to call is not.
-3. An agent can finish the loop this service provides without a person clicking each step, while constraints such as budgets, isolation, or approval gates still exist.
-4. The primary interface is a machine one: an SDK, an HTTP API, an MCP server, a webhook, or a structured CLI. A dashboard may exist. It must not be required for the agent to operate.
-5. Where the service acts outward, it distinguishes the agent from the user, models what the agent is allowed to do, and can attribute an action to that agent.
+1. The official site, docs, README, `llms.txt`, `SKILL.md`, or MCP metadata identify AI agents as a primary consumer (companion human UIs are fine when the agent interface is first-class).
+2. The service exposes at least one primitive or workflow built specifically for autonomous or coding agents — not just a generic CRUD, scraping, or RPC API with a bolted-on MCP or x402 paywall.
+3. Once connected, an agent can finish the core loop without a person clicking each step, with appropriate constraints (budgets, free previews or quote gates, local/project scope, session isolation, or approval gates).
+4. The primary interface is machine-facing: MCP (Streamable HTTP or stdio), SDK, HTTP/gRPC API, webhook, structured CLI, or coding-agent plugin/hooks. A dashboard may exist alongside it without being required for normal operation.
+5. Dedicated per-agent identity, delegated permissions, and agent-attributed audit trails are strongly preferred; account-scoped API keys, OAuth client tokens, on-chain wallet attribution (e.g. x402), or local session attribution are acceptable when the dossier documents those boundaries transparently.
 
 There is a narrow second track for operator surfaces. A human-facing view can qualify when it is built to operate live agents, continuously reads agent-specific state such as a session, tool calls, or context pressure, attributes that state to a session, and exposes a dedicated operational surface. Generic dashboards and terminal themes do not qualify. The exception is narrow on purpose. It is not a door for products that were built for people and later added an agent panel.
 
 Everything else waits outside. Agent builders, where a person assembles the agent, are out. RAG studios, chat workspaces, and no-code bot products are out. Agent-adapted services, the ones that were human products first, are recorded in an excluded section of the repository README when they are useful as boundary cases. They are not wrong. They are in the wrong list. The guide [What makes a service agent-native](/guides/what-makes-a-service-agent-native/) walks through the tests with the examples the contribution guide already uses.
 
-New services need a proposal issue and a maintainer's go-ahead before a pull request. That rule is in the contribution guide, along with the evidence each proposal has to include: a quote from the vendor's own site, and the URL of that quote. The editorial policy explains how updates, removals, and conflicts of interest work. There is no paid placement program in the repository. A listing is not for sale.
+New services normally start with a proposal issue and a maintainer's ✅ Go before a pull request, with source-linked evidence from the vendor's public pages. Proposers of approved issues are encouraged to open their own inclusion PR so they appear in Contributors (and maintainers may assist after 14 days if an approved issue remains open without a PR). The editorial policy explains how updates, removals, and conflicts of interest work. There is no paid placement program in the repository. A listing is not for sale.
 
 ## How to read the site
 

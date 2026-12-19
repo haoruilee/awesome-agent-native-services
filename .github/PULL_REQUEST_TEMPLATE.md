@@ -14,7 +14,8 @@
 
 Closes #<!-- issue number -->
 
-> **All new service PRs must have a linked issue that was approved by a maintainer before this PR was opened.**
+> **New service PRs normally link to a maintainer-approved ✅ Go issue.**
+> Proposers are warmly encouraged to open their own inclusion PR to be credited as contributors. If you run into trouble regenerating `catalog.json` or `docs/`, open the PR anyway and a maintainer can help refresh them.
 > Update/fix PRs for obvious factual corrections (broken links, typos) may be opened directly without a prior issue.
 
 ---
@@ -41,7 +42,7 @@ Closes #<!-- issue number -->
 | 2. Agent-specific primitive | |
 | 3. Autonomy-compatible control plane | |
 | 4. Machine-to-machine integration surface | |
-| 5. Agent identity / delegation semantics | |
+| 5. Identity, attribution & honest boundaries | |
 
 For the operator-surface track, use the five rows for: agent-operations-first positioning, agent-specific live state, session attribution, dedicated operational surface, and an honest boundary around missing control/autonomy/delegation.
 

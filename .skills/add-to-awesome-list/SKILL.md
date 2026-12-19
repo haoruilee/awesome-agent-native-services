@@ -109,22 +109,22 @@ If any requirement in the selected track fails: tell the user which failed and w
 
 ## Phase 2 — Open a GitHub issue
 
-**Do not write the PR before the issue is approved.**
+**Opening a proposal issue first is strongly recommended** so you get a quick ✅ Go / ❌ No-go before writing a full dossier.
 
 Issue URL: https://github.com/haoruilee/awesome-agent-native-services/issues/new?template=01-new-service.yml
 
 Required fields:
 - Service name and official website
-- Official tagline — exact quote from homepage
+- Official tagline — exact quote from homepage or official docs
 - Proposed category
-- Admission track and evidence — one field per requirement
+- Admission track and evidence — one field per requirement (disclose identity/delegation scope honestly)
 - **URL Onboarding instruction** — if available, provide the exact sentence
 - MCP status — is there a published MCP server?
 - Agent Skills status — is there a published SKILL.md?
 - Classification: `agent-native`
 - Generic alternative comparison
 
-After submission, wait for a maintainer ✅ Go before proceeding.
+Once you receive a maintainer ✅ Go, we strongly encourage you to open the inclusion PR yourself so you are credited in Contributors (if an approved issue stays open for 14 days without a contributor PR, a maintainer may assist by opening and merging the entry).
 
 ---
 

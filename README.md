@@ -744,13 +744,13 @@ Every service in this repository is tagged with one of three labels:
 
 **This list only contains `agent-native` services.** See [Excluded / Boundary Cases](#excluded--boundary-cases) for examples of what does not qualify and why.
 
-Normal agent-native infrastructure must satisfy **all five**:
+Standard agent-native infrastructure is evaluated against **five criteria**:
 
-1. **Agent-First Positioning** — Official docs or homepage explicitly identify AI agents as the core consumer.
-2. **Agent-Specific Primitives** — The API exposes abstractions with no meaningful human-facing equivalent.
-3. **Autonomy-Compatible Control Plane** — Agents operate without per-action human confirmation.
-4. **Machine-to-Machine Integration Surface** — SDK / REST API / MCP / webhook is the primary interface.
-5. **Agent Identity / Delegation Semantics** — Where relevant, agent identity, delegated permissions, and audit trails are first-class concepts.
+1. **Agent-First Positioning** — Official homepage, docs, README, `llms.txt`, `SKILL.md`, or MCP metadata identify AI agents as a primary consumer (companion human UIs are fine when the agent surface is first-class).
+2. **Agent-Specific Primitives** — Exposes at least one primitive or workflow built specifically for autonomous or coding agents (not just a generic CRUD/data API with a bolted-on MCP or x402 paywall).
+3. **Autonomy-Compatible Control Plane** — Once connected, agents can complete the core loop without per-action human confirmation, with appropriate constraints (local/project scope, spend caps, free previews/quotes, credit limits, policy or approval gates).
+4. **Machine-to-Machine Integration Surface** — MCP (Streamable HTTP or stdio), SDK, HTTP/gRPC API, webhook, structured CLI, or coding-agent plugin/hooks is a primary interface.
+5. **Identity, Attribution & Honest Boundaries** — Dedicated per-agent identity and delegated permissions are strongly preferred; account-scoped API keys, OAuth client tokens, on-chain wallet attribution (e.g. x402), or local session attribution are acceptable when limitations are documented transparently in the dossier.
 
 Purpose-built **operator surfaces** use a narrow alternative track: they must be agent-operations-first, continuously expose agent-specific live state, attribute it to concrete sessions or rollouts, and provide a dedicated CLI, status-line, or daemon surface. Read-only entries must explicitly disclose absent autonomy, MCP, identity, and delegation rather than implying control they do not provide. Generic dashboards, terminal themes, and process monitors remain excluded.
 
@@ -775,14 +775,15 @@ If this catalog helps you, you can support maintenance and new reviews via Strip
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission guide, criteria checklist, and entry format.
 
-**Quick checklist (normal infrastructure track):**
-- [ ] Official homepage/docs explicitly name AI agents as the primary consumer
-- [ ] At least one primitive with no meaningful human-facing equivalent
-- [ ] Primary interface is API/SDK/MCP/webhook
-- [ ] Production-ready with public documentation
+**Quick checklist (standard infrastructure track):**
+- [ ] Official homepage, docs, README, `llms.txt`, `SKILL.md`, or MCP metadata identify AI agents as a primary consumer
+- [ ] At least one primitive or workflow specifically designed for autonomous or coding agents
+- [ ] Primary interface is MCP / API / SDK / webhook / structured CLI / coding-agent plugin
+- [ ] Working public release, live endpoint, or verifiable public beta with public documentation
+- [ ] Honest disclosure of identity/delegation scope and any financial interest
 - [ ] Entry follows the per-service file format in the relevant category folder
 
-Purpose-built operator surfaces use the alternative track in [Classification](#classification) and must disclose missing autonomy, MCP, identity, and delegation explicitly.
+Proposers of approved ✅ Go issues are encouraged to open their own inclusion PR so they appear in Contributors (maintainers can help with generated files, and may assist after 14 days if an approved issue stays idle). Purpose-built operator surfaces use the alternative track in [Classification](#classification) and must disclose missing autonomy, MCP, identity, and delegation explicitly.
 
 ---
 
