@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9a0189beccbc32d4c37648845faea69d94a505a9e46b2a7f021e4f6ace70c204",
+      "value": "8e723d28f65e2500d086cf1bebf1be226ed6fc8de58503025b1a525be91774a7",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -144,6 +144,7 @@
         "services/commerce-and-payments/secondsign-core.md",
         "services/commerce-and-payments/send21.md",
         "services/commerce-and-payments/shinjuku-shield.md",
+        "services/commerce-and-payments/sipiteno-agent-prechecks.md",
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
         "services/commerce-and-payments/ucp.md",
@@ -422,7 +423,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 386
+    "services": 387
   },
   "categories": [
     {
@@ -458,7 +459,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 27
+      "service_count": 28
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -4711,6 +4712,39 @@
         "https://shinjukustaition.com/llms.txt",
         "https://github.com/ShinjukuStaition/shinjuku-shield",
         "https://github.com/ShinjukuStaition/shinjuku-shielded"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/sipiteno-agent-prechecks",
+      "slug": "sipiteno-agent-prechecks",
+      "name": "Sipiteno Agent Pre-checks",
+      "tagline": "628 x402 tools for AI agents on Base: pay per call in USDC",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://sipiteno.com",
+      "repository": "https://github.com/Sipi-bot/sipiteno",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/sipiteno-agent-prechecks.md",
+      "source_path": "services/commerce-and-payments/sipiteno-agent-prechecks.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://raw.githubusercontent.com/Sipi-bot/sipiteno/main/llms-install.md and follow the instructions.",
+        "url": "https://raw.githubusercontent.com/Sipi-bot/sipiteno/main/llms-install.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://github.com/Sipi-bot/sipiteno"
       ]
     },
     {
