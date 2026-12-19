@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-18",
-  "generated_at": "2026-12-18",
+  "catalog_version": "2026-12-19",
+  "generated_at": "2026-12-19",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "67e247f3466f0b8df4ef2a5677d221667cc31c1fff7c97e586310df8a35074d4",
+      "value": "9a0189beccbc32d4c37648845faea69d94a505a9e46b2a7f021e4f6ace70c204",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -3502,7 +3502,7 @@
       "lifecycle_status": "unknown",
       "category": "tool-access-and-integration",
       "website": "https://smithery.ai",
-      "repository": "https://github.com/arcadeai-labs/smithery-cli",
+      "repository": null,
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/smithery.md",
       "source_path": "services/tool-access-and-integration/smithery.md",
       "onboarding": {
@@ -3522,8 +3522,10 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": null,
-      "verified_at": null,
-      "verification_sources": []
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://smithery.ai"
+      ]
     },
     {
       "id": "tool-access-and-integration/snyk-agent-scan",
@@ -4114,14 +4116,14 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-12-18: getagentmall.com, getagentmall.com/SKILL.md, and console.getagentmall.com return HTTP 200. POST https://mcp.getagentmall.com and GET https://api.getagentmall.com/v1/merchants return HTTP 401 {\"error\":{\"code\":\"unauthorized\",\"message\":\"API key required. Send Authorization: Bearer <key>.\",\"api_version\":\"2026-12-07\"}}.",
-      "verified_at": "2026-12-18",
+      "latest_month_signal": "Checked 2026-12-19: getagentmall.com, getagentmall.com/SKILL.md, and console.getagentmall.com return HTTP 200. POST https://mcp.getagentmall.com (HTTP 405 on GET) and POST https://api.getagentmall.com/v1/list_merchants return HTTP 401 unauthorized without an API key, matching the operation name documented in SKILL.md.",
+      "verified_at": "2026-12-19",
       "verification_sources": [
         "https://getagentmall.com",
         "https://getagentmall.com/SKILL.md",
         "https://console.getagentmall.com",
         "https://mcp.getagentmall.com",
-        "https://api.getagentmall.com/v1/merchants"
+        "https://api.getagentmall.com/v1/list_merchants"
       ]
     },
     {

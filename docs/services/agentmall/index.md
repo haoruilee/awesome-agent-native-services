@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/agentmall.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentmall.md"
 tagline: "One API for your personal agent to search, build a basket and check out at real stores, with spending limits and vaulted credentials"
-verified_at: "2026-12-18"
+verified_at: "2026-12-19"
 website: "https://getagentmall.com"
 ---
 
@@ -23,7 +23,7 @@ website: "https://getagentmall.com"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-18</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-19</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -72,14 +72,14 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-12-18**.
+Last verified **2026-12-19**.
 
 Sources:
 - https://getagentmall.com
 - https://getagentmall.com/SKILL.md
 - https://console.getagentmall.com
 - https://mcp.getagentmall.com
-- https://api.getagentmall.com/v1/merchants
+- https://api.getagentmall.com/v1/list_merchants
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

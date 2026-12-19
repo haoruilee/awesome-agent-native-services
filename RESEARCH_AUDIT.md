@@ -1,8 +1,23 @@
-# Research & Freshness Audit — 2026-11-03
+# Research & Freshness Audit — 2026-12-19
 
 This note records the latest catalog-wide research and freshness pass. New
-services remain issue-first; this file records the scope, evidence window, and
-maintenance work that was actually completed.
+services remain issue-first by default; this file records the scope, evidence
+window, and maintenance work that was actually completed.
+
+## Catalog-wide freshness and link audit — 2026-12-19
+
+Audited the full catalog at **386 services across 16 categories** (after merging
+Diting #498, Grip #501, and supacrm #502, and modernizing admission criteria in
+#505):
+
+- **Canonical link audit:** Checked 1,433 canonical URLs (`check-repository-health.py --external-canonical`): 1,281 HTTP 2xx OK, 135 protected (401/402/403/405/etc.), 2 documented Tollex maintenance exemptions, and 15 failures inspected individually.
+- **Confirmed 404 repairs:**
+  - **Smithery** (`services/tool-access-and-integration/smithery.md`): `https://github.com/arcadeai-labs/smithery-cli` returned HTTP 404 (and `smithery-ai` has no public repos); removed the dead repo link and star badge while keeping live `https://smithery.ai` and `https://smithery.ai/docs`. `verified_at` set to `2026-12-19`.
+  - **AgentMall** (`services/commerce-and-payments/agentmall.md`): `GET https://api.getagentmall.com/v1/merchants` returned HTTP 404; updated the documented REST endpoint check to `POST https://api.getagentmall.com/v1/list_merchants` (HTTP 401 unauthorized, matching `getagentmall.com/SKILL.md`). `verified_at` set to `2026-12-19`.
+- **Re-verified on curl (transient client errors, listings kept):** `402xagent.com/v1/receipts/sc-1373dc485641b938`, `www.respan.ai/docs/documentation/overview`, `www.sandbase.ai/docs/sandbox/quickstart`, and `www.tinyfish.ai` all returned HTTP 200 on direct curl re-check.
+- **Transient / upstream degradation noted (listings kept for now):** `versine.com` homepage and `versine.com/llms.txt` returned HTTP 200 while `versine.com/agent/custom.md` returned HTTP 502; `novavita.mertas.space` and `mcp.twitter.monster/mcp` timed out during this pass and will be re-checked on the next daily poll.
+- **Oldest dossiers approaching 45-day window:** Verified live HTTP 200 on `placecall` (`voygr.tech/placecall/`), `serpkite` (`serpkite.com`), `crosswalk` (`crosswalk.to`), and `mobbin` (`mobbin.com/mcp`); none exceed 45 days.
+- **Website refresh:** Updated `editorial/home/github-stars.json` via `scripts/refresh-github-stars.py` (previously fetched `2026-11-10`), bumped `catalog_version` (`skill.md` and `.skills/*/SKILL.md`) to `2026-12-19`, and verified `https://theagentnative.com/` public endpoints (`scripts/check-agent-endpoints.sh`).
 
 ## Dossier re-check — 2026-11-30
 

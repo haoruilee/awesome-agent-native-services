@@ -6,10 +6,10 @@
 |---|---|
 | **Website** | https://smithery.ai |
 | **Docs** | https://smithery.ai/docs |
-| **GitHub** | https://github.com/arcadeai-labs/smithery-cli |
-| **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/arcadeai-labs/smithery-cli?style=social)](https://github.com/arcadeai-labs/smithery-cli) |
+| **GitHub** | No public CLI repository currently available |
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
+| **Verified at** | 2026-12-19 |
 
 ---
 
@@ -21,9 +21,7 @@ https://smithery.ai
 
 ## Official Repo
 
-https://github.com/arcadeai-labs/smithery-cli — CLI for installing and managing MCP servers and skills (transferred from `smithery-ai/cli`)
-
-Arcade.dev acquired Smithery on 2026-08-05 ([Smithery Is Now Part of Arcade.dev](https://arcade.dev/blog/smithery-joins-arcade)). Homepage https://smithery.ai remains live. Former extra repos `smithery-ai/sdk` and `smithery-ai/smithery-cli-mcp` return 404 and are no longer cited.
+No public source repository is currently linked. Arcade.dev acquired Smithery on 2026-08-05 ([Smithery Is Now Part of Arcade.dev](https://arcade.dev/blog/smithery-joins-arcade)). Homepage https://smithery.ai and docs https://smithery.ai/docs remain live; the former CLI repository (`arcadeai-labs/smithery-cli`, transferred from `smithery-ai/cli`) and earlier repos (`smithery-ai/sdk`, `smithery-ai/smithery-cli-mcp`) returned HTTP 404 on 2026-12-19 and are no longer cited.
 
 ---
 
