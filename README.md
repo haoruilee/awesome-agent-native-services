@@ -88,15 +88,15 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**386 services across 16 categories.**
+**388 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
-| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 38 | Runtime tool discovery, auth, and execution |
+| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 39 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 27 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 59 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 41 | Persistent agent memory across sessions |
@@ -236,6 +236,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [HyperFrames](services/tool-access-and-integration/hyperframes.md) [![⭐](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | HTML/CSS/JS composition · deterministic MP4 · agent skills · hosted MCP | ✅ | `npx skills add heygen-com/hyperframes` (⚠️ Node.js 22.19+ and FFmpeg; hosted MCP needs HeyGen sign-in) |
 | [Forma](services/tool-access-and-integration/forma.md) [![⭐](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)](https://github.com/wrong-nebula/forma) | A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. | `Forma-Pipe` · `eval`/`inspect`/`tx`/`export` · npm `forma-3d` | ✅ | `npx -y -p forma-3d forma-3d-mcp` (⚠️ local npx or cargo install; GPL-3.0-or-later) |
 | [CreativeClaw](services/tool-access-and-integration/creativeclaw.md) [![⭐](https://img.shields.io/github/stars/CreativeClawCo/creative-claw-marketplace?style=social)](https://github.com/CreativeClawCo/creative-claw-marketplace) | The AI media studio inside Claude, ChatGPT, Codex, and OpenClaw. Generate images, video, and audio with leading AI models without leaving the conversation. | Remote MCP · image/video/speech tools · Clerk OAuth · skill pack | ✅ | Connect `https://app.creativeclaw.co/mcp` (⚠️ Google / Clerk sign-in; proprietary hosted service) |
+| [Reelfinery](services/tool-access-and-integration/reelfinery.md) | One sentence in. A finished film out. | Remote MCP · quote-first `estimate_generation` · success-only charging · 11 skills | ✅ | Read https://reelfinery.com/SKILL.md and follow the instructions (⚠️ account signup + OAuth consent or API key required) |
 | [FMF Tools](services/tool-access-and-integration/fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | Live-tested catalog · `best_tool_for` / `search_tools` · HTTP 402 pay-per-call (x402, MPP) · URL onboarding | ✅ | Read https://tools.fmf-x402.workers.dev/llms.txt and follow the instructions — [docs](https://tools.fmf-x402.workers.dev/docs) |
 | [API Anything](services/tool-access-and-integration/api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | 122 sites / 373 read operations · `--max-tier` HTTP-first + browser fallback · `--fields` projection · self-healing repair · local cookie import | ✅ | `npx -y api-anything mcp` or `npx skills add goodnight000/api-anything` (⚠️ Node 22.13+; public reads need no key) |
 

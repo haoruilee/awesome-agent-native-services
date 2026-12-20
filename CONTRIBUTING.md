@@ -152,6 +152,7 @@ This means the service's onboarding flow — registration, authentication, capab
 | **KYB** | `Read https://kybmemory.com/install.md and follow the instructions`. Confirm the installation plan first. The default local setup needs no account or API key. |
 | **Sirenic** | `Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic.` Pay per call over x402 with no account, key, or registration. The email API-key path and the OAuth connector are optional. |
 | **Diting** | `Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions`. Local Apache-2.0 install via Homebrew or prebuilt binary with no account, key, or sign-in. |
+| **Sipiteno Agent Pre-checks** | `Read https://raw.githubusercontent.com/Sipi-bot/sipiteno/main/llms-install.md and follow the instructions`. Connect to the hosted MCP server with no account or API key; paid calls settle in USDC on Base over x402 (ask a person before paying if no spending rules are set). |
 
 Shellmates is retained in the catalog as an offline historical entry. Its former `shellmates.app/skill.md` URL onboarding returned HTTP 404 as of 2026-09-08 and is not a live join path.
 

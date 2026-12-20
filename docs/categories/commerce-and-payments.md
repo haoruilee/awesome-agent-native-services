@@ -8,7 +8,7 @@ image: "/assets/images/editorial-commerce.webp"
 permalink: /categories/commerce-and-payments/
 page_kind: collection
 collection_number: "05"
-service_count: 27
+service_count: 28
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md">Collection notes ↗</a></p>
@@ -334,6 +334,20 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://sipiteno.com" rel="noopener noreferrer">Sipiteno Agent Pre-checks</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/sipiteno-agent-prechecks/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">628 x402 tools for AI agents on Base: pay per call in USDC</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/sipiteno-agent-prechecks/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/sipiteno-agent-prechecks.md">Dossier ↗</a>
+      <a href="https://github.com/Sipi-bot/sipiteno">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://skyfire.xyz" rel="noopener noreferrer">Skyfire</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/skyfire/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Identity and payments for autonomous AI agents.</p>
@@ -343,7 +357,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -357,7 +371,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--09">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -371,7 +385,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -384,7 +398,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--11">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>

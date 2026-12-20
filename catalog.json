@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8e723d28f65e2500d086cf1bebf1be226ed6fc8de58503025b1a525be91774a7",
+      "value": "6c4346bcafedcacb6e27b0f312073d17805e838d437e6f2e54da18dd6f9c0635",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -104,6 +104,7 @@
         "services/tool-access-and-integration/obot.md",
         "services/tool-access-and-integration/openchatcut.md",
         "services/tool-access-and-integration/rea.md",
+        "services/tool-access-and-integration/reelfinery.md",
         "services/tool-access-and-integration/sandbase-cli.md",
         "services/tool-access-and-integration/scalekit.md",
         "services/tool-access-and-integration/smithery.md",
@@ -423,7 +424,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 387
+    "services": 388
   },
   "categories": [
     {
@@ -445,7 +446,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 38
+      "service_count": 39
     },
     {
       "id": "oversight-and-approval",
@@ -3421,6 +3422,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "tool-access-and-integration/reelfinery",
+      "slug": "reelfinery",
+      "name": "Reelfinery",
+      "tagline": "One sentence in. A finished film out.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "tool-access-and-integration",
+      "website": "https://reelfinery.com/",
+      "repository": "https://github.com/lizhenhub/reelfinery-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/reelfinery.md",
+      "source_path": "services/tool-access-and-integration/reelfinery.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP, with a documented URL onboarding step.",
+        "instruction": "Read https://reelfinery.com/SKILL.md and follow the instructions to connect Reelfinery, quote first with estimate_generation, and never generate without showing the cost.",
+        "url": "https://reelfinery.com/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://github.com/lizhenhub/reelfinery-mcp"
+      ]
     },
     {
       "id": "tool-access-and-integration/sandbase-cli",
