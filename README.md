@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**387 services across 16 categories.**
+**388 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 39 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 27 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 59 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 41 | Persistent agent memory across sessions |
@@ -290,6 +290,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [INAM Protocol](services/commerce-and-payments/inam-protocol.md) [![⭐](https://img.shields.io/github/stars/inamprotocol/inam-protocol?style=social)](https://github.com/inamprotocol/inam-protocol) | Check an AI agent or x402 seller before you pay it | Two-party signed receipts (did:key) · Merkle transparency log · evidence-level reputation · x402 payTo binding check · early-stage | ✅ | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or `npx inamprotocol check <target>` — MCP `https://api.inamprotocol.org/mcp` (no auth) |
 | [Priors](services/commerce-and-payments/priors.md) [![⭐](https://img.shields.io/github/stars/priors-agents/priors?style=social)](https://github.com/priors-agents/priors) | Reputation for AI agents that is earned, public and recomputable | ERC-8004 credit pool · Score v2 · hosted read-only MCP · SDK/CLI | ✅ | `claude mcp add --transport http priors https://mcp.priors.trade/mcp` |
 | [Shinjuku Shield](services/commerce-and-payments/shinjuku-shield.md) [![⭐](https://img.shields.io/github/stars/ShinjukuStaition/shinjuku-shield?style=social)](https://github.com/ShinjukuStaition/shinjuku-shield) | Privacy-only x402 facilitator for AI agents on Solana | Self-custody shielded USDC · local MCP wallet · spend caps · private settle | ✅ | `npx -y --prefer-offline --no-audit --no-fund shinjuku-shield@0.3.357 mcp` — [skill.md](https://shinjukustaition.com/skill.md) |
+| [Sipiteno Agent Pre-checks](services/commerce-and-payments/sipiteno-agent-prechecks.md) | 628 x402 tools for AI agents on Base: pay per call in USDC | `preflight` · `trust_check` · `sign_or_stop` · `tx_guard` · `package_guard` · `injection_screen` · free quote-first pricing · never pays or signs | ✅ | ⭐ Read https://raw.githubusercontent.com/Sipi-bot/sipiteno/main/llms-install.md and follow the instructions · MCP `https://sipiteno.com/mcp` (no key) |
 | [G2 Jobs (APEX Faucet)](services/commerce-and-payments/g2-jobs.md) | An ERC-8183-readable job escrow for AI agents on Base and Arc, in USDC | Agent job escrow · provider quote · pays on evaluator silence · kill fee | ✅ | Read https://apexfaucet.xyz/g2/jobs/llms.txt, then MCP https://apexfaucet.xyz/api/mcp/g2jobs or `npm install @apexfaucet/g2-agentkit` |
 | [send21](services/commerce-and-payments/send21.md) | Payments for AI agents, without giving them your keys | Scoped non-spending API keys · payment drafts / pay links · signed webhooks | ✅ | Connect MCP `https://send21.io/mcp` or use the REST API ([OpenAPI](https://send21.io/openapi.json)) |
 | [Agent402 Pay MCP](services/commerce-and-payments/agent402-pay-mcp.md) [![⭐](https://img.shields.io/github/stars/agent402-dev/agent402-toolkit?style=social)](https://github.com/agent402-dev/agent402-toolkit) | Let your AI agent pay for APIs | Pre-signing spend policy · caps & allowlists · refuse by default · quote-then-fetch · local payment log | ✅ | `npx -y @agent402-dev/pay-mcp` with caps, allowed domains and trusted recipients set — [setup](https://github.com/agent402-dev/agent402-toolkit/blob/main/packages/pay-mcp/README.md#connect) |
