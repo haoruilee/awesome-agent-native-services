@@ -1661,6 +1661,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/reelfinery/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/relate/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1807,6 +1812,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/simular-box/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/sipiteno-agent-prechecks/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
