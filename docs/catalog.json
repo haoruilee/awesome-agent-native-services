@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a82debfa8b91dda0442a1cbb468061733d3bfeee706b1a015efb9e8e14e809e6",
+      "value": "ac196746ac472d1bc8d710d785df1099bbd168bac9d963dc816a7f8db6c5d51d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -6392,15 +6392,17 @@
         "mcp",
         "rest",
         "cli",
+        "sdk",
         "stdio",
         "http",
         "api"
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-12-17: homepage HTTP 200, H1 \"A full cloud PC for your AI agent.\"; llms.txt, docs/agents.md and SKILL.md (version 1.2.0) HTTP 200; POST https://api.pc.place/v1/start returned a running free starter PC with its own api_token",
-      "verified_at": "2026-12-17",
+      "latest_month_signal": "Checked 2026-12-20 (UTC): POST https://api.pc.place/v1/credit answered 402 with WWW-Authenticate: Payment … method=\"stripe\", intent=\"charge\" (live mode), documented in docs/agents.md (\"Pay it yourself: prepaid credit, no person (MPP)\"). Checked 2026-12-19: homepage, llms.txt, docs/agents.md, docs/e2b.md and SKILL.md (version 1.6.1) HTTP 200; docs/agents.md documents PUT /v1/pcs/{name}/secrets/{id} and links the E2B-compatible API. Checked 2026-12-17: POST https://api.pc.place/v1/start returned a running free starter PC with its own api_token",
+      "verified_at": "2026-12-19",
       "verification_sources": [
+        "https://api.pc.place/v1/credit",
         "https://api.pc.place/v1/start"
       ]
     },
