@@ -88,13 +88,13 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**389 services across 16 categories.**
+**390 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
-| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 39 | Runtime tool discovery, auth, and execution |
+| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 59 | Execution, session isolation, secrets, and gateway |
@@ -202,6 +202,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 |---|---|---|---|---|
 | [Account Access](services/tool-access-and-integration/account-access.md) | Local delegated account reads for existing agents | Named operations · scoped client identities · resumable tasks · owner challenges | ⚠️ | Follow the [official setup guide](https://github.com/fainir/account-access#easy-installation); the installer provides the skill and CLI |
 | [Apify MCP Server](services/tool-access-and-integration/apify-mcp-server.md) [![⭐](https://img.shields.io/github/stars/apify/apify-mcp-server?style=social)](https://github.com/apify/apify-mcp-server) | MCP access to Apify Actors for agent web data tasks | Actor discovery/execution · dataset retrieval · x402/Skyfire payments | ✅ | Connect the official remote MCP endpoint following the [repository README](https://github.com/apify/apify-mcp-server) |
+| [Bitpont workflow validation](services/tool-access-and-integration/bitpont.md) | Check proposed tool calls before execution | Input schemas · per-step field errors · access requirements | ✅ | [Validate a two-step plan](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/) over MCP or REST without a key or wallet |
 | [Composio](services/tool-access-and-integration/composio.md) [![⭐](https://img.shields.io/github/stars/ComposioHQ/composio?style=social)](https://github.com/ComposioHQ/composio) | The tool platform built for agents | Runtime tool discovery · Connect Link OAuth · Per-user credential scoping | ✅ | `npx skills add composiohq/skills` |
 | [Nango](services/tool-access-and-integration/nango.md) [![⭐](https://img.shields.io/github/stars/NangoHQ/nango?style=social)](https://github.com/NangoHQ/nango) | OAuth and credential layer for AI agents | `getConnection()` · Automatic token refresh · 700+ API integrations | ✅ | `$skills install @NangoHQ/sync-builder-skill` |
 | [Toolhouse](services/tool-access-and-integration/toolhouse.md) | Repetitive tasks, done for you, by AI workers | Agent endpoint · MCP tool registry · Built-in RAG · Cron scheduling | ✅ | `npm install -g toolhouse` then `th deploy` |

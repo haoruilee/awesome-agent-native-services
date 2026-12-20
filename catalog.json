@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ac196746ac472d1bc8d710d785df1099bbd168bac9d963dc816a7f8db6c5d51d",
+      "value": "81b38bbd8ec3ecd78041a6d1e0e060cf2f1bab2a40b9ef5b44682a8ddca37bbf",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -81,6 +81,7 @@
         "services/tool-access-and-integration/api-anything.md",
         "services/tool-access-and-integration/apify-mcp-server.md",
         "services/tool-access-and-integration/arcade.md",
+        "services/tool-access-and-integration/bitpont.md",
         "services/tool-access-and-integration/clawhub.md",
         "services/tool-access-and-integration/cli-anything.md",
         "services/tool-access-and-integration/composio.md",
@@ -425,7 +426,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 389
+    "services": 390
   },
   "categories": [
     {
@@ -447,7 +448,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 39
+      "service_count": 40
     },
     {
       "id": "oversight-and-approval",
@@ -2633,6 +2634,38 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "tool-access-and-integration/bitpont",
+      "slug": "bitpont",
+      "name": "Bitpont workflow validation",
+      "tagline": "Bitpont | Onchain Finance for Humans and AI Agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "tool-access-and-integration",
+      "website": "https://www.bitpont.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/bitpont.md",
+      "source_path": "services/tool-access-and-integration/bitpont.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Hosted MCP over Streamable HTTP or a REST request.",
+        "instruction": "Connect to https://www.bitpont.com/api/v1/mcp over Streamable HTTP with no authentication.\nInspect checkWorkflow with bitpont_getTool. Submit only the following validation request to bitpont_callTool.\n{\"name\":\"checkWorkflow\",\"arguments\":{\"calls\":[{\"tool\":\"findAssets\",\"input\":{\"q\":\"USDC\",\"chainId\":\"solana:mainnet\",\"limit\":3}},{\"tool\":\"solQuote\",\"input\":{\"inputMint\":\"So11111111111111111111111111111111111111112\",\"outputMint\":\"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\",\"amount\":\"10000000\",\"slippageBps\":50}}]}}\nCheck data.valid and data.executed. Stop after validation.",
+        "url": "https://www.bitpont.com/api/v1/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
