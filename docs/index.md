@@ -1809,7 +1809,7 @@ new_arrivals_count: 182
   <div class="section-intro">
     <span class="section-number">04</span>
     <h2 class="section-title" id="collections-title">The collections</h2>
-    <p class="section-note">16 fields · 386 dossiers</p>
+    <p class="section-note">16 fields · 387 dossiers</p>
   </div>
   <div class="collection-grid">
     <a class="collection-card atlas-visual--01" href="{{ '/categories/communication/' | relative_url }}">
@@ -1833,7 +1833,7 @@ new_arrivals_count: 182
       <span class="collection-card__copy">
       <span class="collection-card__number">03</span>
       <span class="collection-card__title">Tool Access &amp; Integration</span>
-      <span class="collection-card__count">38</span>
+      <span class="collection-card__count">39</span>
       </span>
     </a>
     <a class="collection-card atlas-visual--04" href="{{ '/categories/oversight-and-approval/' | relative_url }}">

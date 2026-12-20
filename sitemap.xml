@@ -1641,11 +1641,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theagentnative.com/services/reelfinery/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://theagentnative.com/services/recall/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1657,6 +1652,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/reef/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/reelfinery/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
