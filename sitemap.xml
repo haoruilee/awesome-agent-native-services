@@ -1401,6 +1401,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/offhand-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/oh-my-codex/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

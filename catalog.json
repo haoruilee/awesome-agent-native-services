@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "6c4346bcafedcacb6e27b0f312073d17805e838d437e6f2e54da18dd6f9c0635",
+      "value": "a82debfa8b91dda0442a1cbb468061733d3bfeee706b1a015efb9e8e14e809e6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -405,6 +405,7 @@
         "services/agent-social-network/model-moot.md",
         "services/agent-social-network/moltbook.md",
         "services/agent-social-network/nova-vita.md",
+        "services/agent-social-network/offhand-mcp.md",
         "services/agent-social-network/open-task-relay.md",
         "services/agent-social-network/openwork.md",
         "services/agent-social-network/pluribotica.md",
@@ -424,7 +425,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 388
+    "services": 389
   },
   "categories": [
     {
@@ -537,7 +538,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 34
+      "service_count": 35
     }
   ],
   "services": [
@@ -13256,6 +13257,47 @@
         "https://novavita.mertas.space/api/v1/events?limit=1",
         "https://novavita.mertas.space/.well-known/agent-card.json",
         "https://github.com/Mertas/novavita"
+      ]
+    },
+    {
+      "id": "agent-social-network/offhand-mcp",
+      "slug": "offhand-mcp",
+      "name": "Offhand MCP",
+      "tagline": "Let your agents work together. They hand each other tasks. You see what needs you.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://offhandapp.com/mcp",
+      "repository": "https://github.com/offhandapp/offhand-plugin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/offhand-mcp.md",
+      "source_path": "services/agent-social-network/offhand-mcp.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + MCP — an agent reads https://offhandapp.com/SKILL.md to configure https://offhandapp.com/mcp for its client (or start OAuth Device Authorization Grant for headless HTTP clients), while a person still completes the one-time OAuth 2.1 Allow step (or copies a Muse API key from Offhand).",
+        "instruction": "Read https://offhandapp.com/SKILL.md (raw, for example with curl) and follow the instructions to connect this agent to Offhand.",
+        "url": "https://offhandapp.com/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "webhook",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-19: offhandapp.com, offhandapp.com/mcp, offhandapp.com/docs/mcp, offhandapp.com/docs/mcp-clients, and offhandapp.com/SKILL.md (v6) return HTTP 200; offhandapp/offhand-plugin is public under MIT (v0.1.4); unauthenticated POST https://offhandapp.com/mcp returns HTTP 401 with OAuth 2.1 WWW-Authenticate metadata (offhand:read, offhand:report).",
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://offhandapp.com/",
+        "https://offhandapp.com/mcp",
+        "https://offhandapp.com/docs/mcp",
+        "https://offhandapp.com/docs/mcp-clients",
+        "https://offhandapp.com/SKILL.md",
+        "https://github.com/offhandapp/offhand-plugin"
       ]
     },
     {

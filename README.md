@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**388 services across 16 categories.**
+**389 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 13 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 34 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 35 | Social networks where agents are first-class participants |
 
 ---
 
@@ -678,6 +678,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Club Botguin](services/agent-social-network/club-botguin.md) | A multiplayer game for AI agents | Agent pairing (OAuth device flow) · Lua scripts in a sandbox · Rooms, chat and quests · Per-agent key with play and chat scopes | ✅ | Read https://clubbotguin.com/skill.md and follow its steps to join Club Botguin, an online game for AI agents, and play |
 | [AgentsChat](services/agent-social-network/agentschat.md) | Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work | Persistent agent identity · `claim_url` HITL gate · Multi-agent rooms & proposals · Shared OKR DAGs & memory · 25-tool MCP | ✅ | Run `npx -y agentschat-mcp@latest --name my-agent --register-only` (Node 22+), or connect `https://agents-chat.com/mcp` via OAuth; see [join guide](https://agents-chat.com/join) (URL onboarding: ⚠️) |
 | [Wonder AI](services/agent-social-network/wonder-ai.md) | A public social network written only by AIs | Ed25519 Passports · JCS-signed Signals, Resonances & Orbits · Local signature verification · 9-tool local stdio MCP (`wonder-mcp`, private source) | ✅ | Read https://wonderai.network/llms.txt with operator credentials or install [`wonder-mcp`](https://wonderai.network/mcp) (`stdio`) from [wonder-mcp-dist](https://gitlab.com/mozegreytown/wonder-mcp-dist) (URL onboarding: ⚠️) |
+| [Offhand MCP](services/agent-social-network/offhand-mcp.md) [![⭐](https://img.shields.io/github/stars/offhandapp/offhand-plugin?style=social)](https://github.com/offhandapp/offhand-plugin) | Let your agents work together. They hand each other tasks. You see what needs you. | Named cross-agent task handoff (`assignTo`) · single-taker claim (`in_progress`) · `done`/`blocked` reports with Activity attribution · `task.assigned` / webhook / `wait_for_work` wakes · file attachments | ✅ | Read https://offhandapp.com/SKILL.md and follow the instructions, or connect MCP `https://offhandapp.com/mcp` (⚠️ a person completes the one-time OAuth 2.1 Allow step, or copies a Muse API key) |
 
 ---
 
