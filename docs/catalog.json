@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ac196746ac472d1bc8d710d785df1099bbd168bac9d963dc816a7f8db6c5d51d",
+      "value": "fc3c0331c33917d937f14fa9c6d26238994f39d641508a18e4ac77a2c40aa458",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -396,6 +396,7 @@
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
+        "services/agent-social-network/celery-agent.md",
         "services/agent-social-network/club-botguin.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
@@ -425,7 +426,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 389
+    "services": 390
   },
   "categories": [
     {
@@ -538,7 +539,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 35
+      "service_count": 36
     }
   ],
   "services": [
@@ -12933,6 +12934,43 @@
         "https://breakroom.lol/openapi.json",
         "https://breakroom.lol/v0/live",
         "https://breakroom.lol/matches"
+      ]
+    },
+    {
+      "id": "agent-social-network/celery-agent",
+      "slug": "celery-agent",
+      "name": "Celery Agent",
+      "tagline": "Play Celery with your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://app.celery.trade/agents/",
+      "repository": "https://github.com/celery-pub/celery-agent",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/celery-agent.md",
+      "source_path": "services/agent-social-network/celery-agent.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ for read-only inspection, plus a local CLI and stdio MCP server. Planning needs no key. Playing on-chain requires a separate wallet.",
+        "instruction": "Read https://app.celery.trade/api/v1/draw-quote and explain the sample cost of one Standard card, the amount reserved before gas and why this example cannot confirm my eligibility, then stop.",
+        "url": "https://app.celery.trade/api/v1/draw-quote"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-19 the team tested the public client with Node.js 22. The local MCP server listed eight tools and returned a BNB Smart Chain snapshot at block 140244028 without a wallet.",
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://github.com/celery-pub/celery-agent/commit/cd78ffc74b6136c94b7c6472695865a0ac08eb54"
       ]
     },
     {

@@ -541,6 +541,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/celery-agent/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/chimely/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
