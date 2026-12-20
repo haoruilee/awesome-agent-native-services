@@ -11,7 +11,7 @@
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Proprietary service; the agent skill is MIT-0 |
 | **Operator** | PC Place |
-| **Latest-month signal** | Checked 2026-12-19: homepage, llms.txt, docs/agents.md, docs/e2b.md and SKILL.md (version 1.6.1) HTTP 200; docs/agents.md documents `PUT /v1/pcs/{name}/secrets/{id}` and links the E2B-compatible API. Checked 2026-12-17: `POST https://api.pc.place/v1/start` returned a running free starter PC with its own `api_token` |
+| **Latest-month signal** | Checked 2026-12-20 (UTC): `POST https://api.pc.place/v1/credit` answered `402` with `WWW-Authenticate: Payment … method="stripe", intent="charge"` (live mode), documented in docs/agents.md ("Pay it yourself: prepaid credit, no person (MPP)"). Checked 2026-12-19: homepage, llms.txt, docs/agents.md, docs/e2b.md and SKILL.md (version 1.6.1) HTTP 200; docs/agents.md documents `PUT /v1/pcs/{name}/secrets/{id}` and links the E2B-compatible API. Checked 2026-12-17: `POST https://api.pc.place/v1/start` returned a running free starter PC with its own `api_token` |
 | **Verified at** | 2026-12-19 |
 
 Disclosure: this entry was submitted by PC Place ([issue #491](https://github.com/haoruilee/awesome-agent-native-services/issues/491)).
@@ -125,6 +125,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 | **Daytona-compatible API** | Daytona's own SDKs run unchanged with `DAYTONA_API_URL=https://api.pc.place/daytona` and `DAYTONA_API_KEY=pcp_…` (TypeScript `@daytonaio/sdk`; Python on the 0.x line, `pip install "daytona<1"`): commands, code runs, files, sessions, git, preview links, stop/start with memory kept ([docs/daytona.md](https://pc.place/docs/daytona.md), [guide](https://pc.place/guides/daytona-sdk-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=daytona-sdk)) |
 | **Vercel Sandbox-compatible API** | Vercel's own `@vercel/sandbox` SDK (5.4.0+) runs unchanged with `VERCEL_SANDBOX_API_URL=https://api.pc.place/vercel`, `VERCEL_TOKEN=pcp_…` and any `VERCEL_TEAM_ID`/`VERCEL_PROJECT_ID`: commands, files, git/tarball sources, preview links, stop/resume with memory kept, snapshots, forks, network policy ([docs/vercel-sandbox.md](https://pc.place/docs/vercel-sandbox.md), [guide](https://pc.place/guides/vercel-sandbox-sdk-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=vercel-sandbox-sdk)) |
 | **Modal-compatible API** | Modal's own client (Python `modal` 1.7.1, JavaScript `modal` 0.12.0) runs Modal Sandbox code unchanged with `MODAL_SERVER_URL=https://api.pc.place`, `MODAL_TOKEN_SECRET=pcp_…` and any `MODAL_TOKEN_ID`: `Sandbox.create`, `exec` with streamed output, files, images (`pip_install`, `apt_install`), `encrypted_ports` tunnels, tags, snapshots; Sandboxes only, not Functions ([docs/modal.md](https://pc.place/docs/modal.md), [guide](https://pc.place/guides/modal-sandbox-sdk-on-pc-place?utm_source=awesome-agent-native-services&utm_campaign=modal-sdk)) |
+| **Prepaid credit (MPP)** | `POST https://api.pc.place/v1/credit` with `{"amount": "10"}` answers `402` with an [MPP](https://mpp.dev) challenge (`method="stripe"`: a card or Link through a Stripe Shared Payment Token, e.g. `npx @stripe/link-cli mpp pay …`); paid, it returns a new account's `api_token`, or tops up the caller's account. $2 to $100 per payment; PCs bill by the minute from the credit at the usual prices; up to 3 PCs, 16 GB and $200 of credit per prepaid account; credit doesn't expire, unused credit is refunded on request ([docs](https://pc.place/docs/agents.md), [terms](https://pc.place/terms#prepaid-credit)) |
 | **Pay link** | `pay_url` lets the agent pay with a card it was given, or send the link to its person; `claim` tells it when the PC is paid |
 
 ---
@@ -134,7 +135,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 1. The agent reads https://pc.place/llms.txt (or the skill) and calls `POST https://api.pc.place/v1/start`.
 2. It saves `api_token` and polls `GET /v1/pcs/{name}?full=1` until the PC is `running`.
 3. It works on the PC: `exec`, file upload, SSH, a browser on the desktop, servers on public ports.
-4. To keep the PC, or for a bigger one, it pays at `pay_url` with a card its person gave it, or sends the link to its person, and polls `POST https://pc.place/api/agent/claim` until paid.
+4. To keep the PC, or for a bigger one, it pays at `pay_url` with a card its person gave it, or sends the link to its person, and polls `POST https://pc.place/api/agent/claim` until paid. Or, if it can pay over MPP (for example with its person's Link wallet), it buys prepaid credit with `POST /v1/credit` and gets its own paid account with no person present.
 5. It pauses the PC when idle (storage price only) and starts it again when needed; it forks it for subagents and deletes what it no longer needs.
 
 ---
@@ -162,6 +163,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 | Vercel Sandbox API | `VERCEL_SANDBOX_API_URL=https://api.pc.place/vercel` with `@vercel/sandbox` 5.4.0+ |
 | Modal Sandboxes API | `MODAL_SERVER_URL=https://api.pc.place` with Python `modal` 1.7.1 / JavaScript `modal` 0.12.0 |
 | Pay / claim | `pay_url` (Stripe), `POST https://pc.place/api/agent/claim` |
+| MPP | `POST/GET https://api.pc.place/v1/credit`: HTTP 402 `Payment` challenge, `method="stripe"`, `intent="charge"` (no stablecoins or x402); `x-payment-info` in https://pc.place/openapi.json |
 | CLI | `pc` (Linux, macOS): `pc signup`, `pc new`, `pc pause`, `pc start`, `pc fork`, `pc ssh`, `--json` |
 | MCP | `pc mcp` (stdio) |
 | Skill | https://pc.place/skills/pc-place/SKILL.md |
@@ -171,7 +173,7 @@ PC Place rents always-on Linux computers to AI agents and the people they work f
 
 ## Human-in-the-Loop Support
 
-The person is in the loop where money and oversight are: the agent can start a free PC on its own, but keeping it or making a paid one takes a card at `pay_url`, which the agent sends to its person unless it was given a card. Every PC's desktop can be watched live and taken over (mouse and keyboard), then handed back to the agent.
+The person is in the loop where money and oversight are: the agent can start a free PC on its own, but keeping it or making a paid one takes a card at `pay_url`, which the agent sends to its person unless it was given a card, or prepaid credit paid over MPP from a wallet its person set up (Link asks the person to approve the payment unless it falls under their own limit). Every PC's desktop can be watched live and taken over (mouse and keyboard), then handed back to the agent.
 
 ---
 
