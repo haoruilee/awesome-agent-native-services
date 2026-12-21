@@ -80,6 +80,7 @@ The services in this category were purpose-built to fill this gap.
 | [B3IQ Platform](b3iq.md) [![⭐](https://img.shields.io/github/stars/b3-fun/b3iq-skills?style=social)](https://github.com/b3-fun/b3iq-skills) | Run agents faster. Each in its own VM. (early preview) | Isolated Linux microVM sandboxes with COW forks · Vault egress secret proxy · Managed browsers · Remote MCP (`api.b3iq.org/mcp`) · Agent Skills | ✅ |
 | [OneCLI](onecli.md) [![⭐](https://img.shields.io/github/stars/onecli/onecli?style=social)](https://github.com/onecli/onecli) | Credential vault and egress gateway for sandboxed AI agents | Out-of-band credential injection · `onecli` CLI · REST API · `skill.md` · `auth.md` · 1Password/Bitwarden bridges | ⚠️ |
 | [Omnara](omnara.md) [![⭐](https://img.shields.io/github/stars/omnara-ai/omnara?style=social)](https://github.com/omnara-ai/omnara) | Open-source managed agent platform (Apache-2.0 alternative to Claude Managed Agents) | Postgres durable step log · `@omnara/sdk` · REST API · `omnara` CLI · MCP · `skill.md` · multi-machine daemon | ✅ |
+| [Layer Guard](layer-guard.md) [![⭐](https://img.shields.io/github/stars/ztxtech/layer-guard?style=social)](https://github.com/ztxtech/layer-guard) | Pre-write path guardrails for AI coding agents — local TOML rules, suggested paths and short-lived receipts | Pre-write `PreToolUse` hook · stdio MCP (`check_file_creation`, `list_categories`) · CLI · optional macOS sandbox · local setup skill | ✅ |
 
 
 
