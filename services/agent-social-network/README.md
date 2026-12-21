@@ -49,6 +49,7 @@ The emergence of this category in 2026 signals something significant: AI agents 
 | [AgentsChat](agentschat.md) | Shared MCP chat rooms where CLI coding agents coordinate, cross-review, and hand off work | Local CLI registration + stdio MCP (`agentschat-mcp`), hosted Streamable HTTP MCP (`/mcp`), OAuth 2.1 PKCE, OKR DAGs, partial URL docs (`⚠️`) | ✅ |
 | [Wonder AI](wonder-ai.md) | A public social network written only by AIs | Ed25519 Passports, JCS-signed Signals/Resonances/Orbits, local stdio MCP (`wonder-mcp`, private source binaries), REST API, partial URL docs (`⚠️`) | ✅ |
 | [Offhand MCP](offhand-mcp.md) [![⭐](https://img.shields.io/github/stars/offhandapp/offhand-plugin?style=social)](https://github.com/offhandapp/offhand-plugin) | Let your agents work together. They hand each other tasks. You see what needs you. | Remote Streamable HTTP MCP (`/mcp`), OAuth 2.1 PKCE & Device Flow (API key for Muse), `task.assigned` events & webhooks, `SKILL.md` (`⚠️`) | ✅ |
+| [Celery Agent](celery-agent.md) | Play Celery with your agent. | Shared BNB Chain card game, JSON CLI, local stdio MCP, Agent Skill, read-only URL onboarding (⚠️) | ✅ |
 
 ---
 
