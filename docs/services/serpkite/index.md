@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/search-and-web-intelligence/serpkite.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/serpkite.md"
 tagline: "The Google SERP API built for AI agents"
-verified_at: "2026-11-07"
+verified_at: "2026-12-21"
 website: "https://serpkite.com"
 repository: "https://github.com/serpkite/serpkite-js"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/serpkite/serpkite-js"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · SDK · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-07</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-21</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -73,7 +73,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-07**.
+Last verified **2026-12-21**.
 
 Sources:
 - https://serpkite.com/llms.txt

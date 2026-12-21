@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-20",
-  "generated_at": "2026-12-20",
+  "catalog_version": "2026-12-21",
+  "generated_at": "2026-12-21",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b2b90d79a556f4553726be37613992414e47d6b6307931d9a056876c1859fe13",
+      "value": "bd3223e33eac4d45f1820fcd53a6be456e81f6ad0edcd395b59008b64012b32f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -3325,7 +3325,7 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": "https://mobbin.com/mcp og:title \"Mobbin MCP: The Design MCP Server for AI Agents\" HTTP 200. https://docs.mobbin.com/llms.txt HTTP 200. Remote MCP https://api.mobbin.com/mcp answered HTTP 401 without auth (OAuth-protected Streamable HTTP, expected). Official skills at npx skills add mobbin/skills. Dedicated Grok Bot / Cursor Marketplace plugin docs live",
-      "verified_at": "2026-11-08",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://mobbin.com/mcp",
         "https://docs.mobbin.com/llms.txt",
@@ -7645,7 +7645,7 @@
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
       "latest_month_signal": "Homepage and agents.md HTTP 200 on 2026-11-09. llms.txt HTTP 200. No skill.md on the site (HTTP 404). Installer pin v0.2.0-pre.21. Source repo last push 2026-10-26",
-      "verified_at": "2026-11-09",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://sqwakie.si/",
         "https://sqwakie.si/agents.md",
@@ -9365,7 +9365,7 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": "Homepage, setup.md, llms.txt, SKILL.md and openapi.json HTTP 200 on 2026-11-09. Unauthenticated POST https://mcp.datawebot.com/mcp returned HTTP 401 login_required with OAuth WWW-Authenticate. Connection-kit repo last push 2026-11-02. npm @datawebot/cli latest 0.1.4",
-      "verified_at": "2026-11-09",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://mcp.datawebot.com/setup.md",
         "https://www.datawebot.com/llms.txt",
@@ -9766,7 +9766,7 @@
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
       "latest_month_signal": "Homepage tagline \"The Google SERP API built for AI agents\" HTTP 200. https://serpkite.com/llms.txt HTTP 200. Remote MCP https://api.serpkite.com/v1/mcp answered HTTP 405 on bare GET (expected for Streamable HTTP POST). Docs list 23 MCP tools with OAuth or Bearer auth",
-      "verified_at": "2026-11-07",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://serpkite.com/llms.txt",
         "https://api.serpkite.com/v1/mcp"
@@ -12044,7 +12044,7 @@
       "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": "https://voygr.tech/placecall/ returned HTTP 200 with tagline \"Give your agent a phone.\" Remote MCP https://api.voygr.tech/mcp answered POST without auth with a Bearer / X-API-Key requirement. OpenAPI at https://api.voygr.tech/openapi.json includes /calls, /calls/{call_id}/answer, and /v1/places/suggest. Packaging repo https://github.com/voygr-tech/placecall is MIT with skills/placecall/SKILL.md",
-      "verified_at": "2026-11-07",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://voygr.tech/placecall/",
         "https://api.voygr.tech/mcp",
@@ -13106,7 +13106,7 @@
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
       "latest_month_signal": "https://crosswalk.to/llms.txt and https://agents.crosswalk.to/llms.txt returned HTTP 200. Remote MCP https://mcp.crosswalk.to answered HTTP 200. OpenAPI at https://mcp.crosswalk.to/openapi.json returned HTTP 200. Site documents Grok Bot Plugins custom MCP and agent self-signup at https://agents.crosswalk.to/signup",
-      "verified_at": "2026-11-07",
+      "verified_at": "2026-12-21",
       "verification_sources": [
         "https://crosswalk.to/llms.txt",
         "https://agents.crosswalk.to/llms.txt",

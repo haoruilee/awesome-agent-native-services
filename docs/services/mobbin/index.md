@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/mobbin.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/mobbin.md"
 tagline: "The Design MCP Server for AI Agents"
-verified_at: "2026-11-08"
+verified_at: "2026-12-21"
 website: "https://mobbin.com/mcp"
 repository: "https://github.com/mobbin/skills"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/mobbin/skills"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-08</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-21</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -75,7 +75,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-08**.
+Last verified **2026-12-21**.
 
 Sources:
 - https://mobbin.com/mcp

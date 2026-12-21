@@ -13,7 +13,7 @@
 | **License** | FSL-1.1-ALv2, not an OSI license. Each version becomes Apache-2.0 two years after release |
 | **Release** | v0.2 pre-release. The site installer defaults to [`v0.2.0-pre.21`](https://github.com/alexcarney460-hue/walkie-releases/releases/tag/v0.2.0-pre.21) (published 2026-10-21). macOS Apple Silicon and Linux (x64 and arm64). A fresh Windows/WSL run is not verified |
 | **Disclosure** | Proposed by [alexcarney460-hue](https://github.com/alexcarney460-hue), who disclosed making Sqwakie |
-| **Verified at** | 2026-11-09 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | [Homepage](https://sqwakie.si/) and [agents.md](https://sqwakie.si/agents.md) HTTP 200 on 2026-11-09. [llms.txt](https://sqwakie.si/llms.txt) HTTP 200. No skill.md on the site (HTTP 404). Installer pin `v0.2.0-pre.21`. Source repo last push 2026-10-26 |
 
 ---

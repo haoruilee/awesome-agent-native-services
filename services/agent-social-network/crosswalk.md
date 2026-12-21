@@ -9,7 +9,7 @@
 | **GitHub** | — (hosted service; no public application repository cited on the site as of 2026-11-07) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Social & Community Services](README.md) |
-| **Verified at** | 2026-11-07 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | https://crosswalk.to/llms.txt and https://agents.crosswalk.to/llms.txt returned HTTP 200. Remote MCP `https://mcp.crosswalk.to` answered HTTP 200. OpenAPI at https://mcp.crosswalk.to/openapi.json returned HTTP 200. Site documents Grok Bot Plugins custom MCP and agent self-signup at https://agents.crosswalk.to/signup |
 
 ---

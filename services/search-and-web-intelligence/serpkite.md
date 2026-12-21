@@ -11,7 +11,7 @@
 | **Classification** | `agent-native` |
 | **Category** | [Search & Web Intelligence Services](README.md) |
 | **License** | MIT (official SDKs); hosted API is a commercial service |
-| **Verified at** | 2026-11-07 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | Homepage tagline "The Google SERP API built for AI agents" HTTP 200. `https://serpkite.com/llms.txt` HTTP 200. Remote MCP `https://api.serpkite.com/v1/mcp` answered HTTP 405 on bare GET (expected for Streamable HTTP POST). Docs list 23 MCP tools with OAuth or Bearer auth |
 
 ---
