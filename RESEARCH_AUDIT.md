@@ -4,6 +4,17 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Dossier re-check — 2026-12-21
+
+Proactively re-checked all 6 dossiers approaching the 45-day verification window (42–44 days old) ahead of the weekly freshness check; all 6 remain live and active (`verified_at` updated to `2026-12-21`, `catalog_version` bumped to `2026-12-21`):
+
+- **PlaceCall** (`voice-and-phone/placecall.md`): `voygr.tech/placecall/`, `api.voygr.tech/openapi.json`, and `github.com/voygr-tech/placecall` returned HTTP 200.
+- **SerpKite** (`search-and-web-intelligence/serpkite.md`): `serpkite.com`, `serpkite.com/llms.txt` returned HTTP 200; bare GET `api.serpkite.com/v1/mcp` returned HTTP 405 as expected.
+- **crosswalk** (`agent-social-network/crosswalk.md`): `crosswalk.to`, `agents.crosswalk.to/llms.txt`, and `mcp.crosswalk.to/openapi.json` returned HTTP 200.
+- **Mobbin** (`tool-access-and-integration/mobbin.md`): `mobbin.com/mcp` and `docs.mobbin.com/llms.txt` returned HTTP 200; unauthenticated `api.mobbin.com/mcp` returned HTTP 401 as expected.
+- **datawebot** (`search-and-web-intelligence/datawebot.md`): `www.datawebot.com` and `www.datawebot.com/llms.txt` returned HTTP 200; bare GET `mcp.datawebot.com/mcp` returned HTTP 405 as expected.
+- **Sqwakie** (`agent-harnesses-and-control-planes/sqwakie.md`): `sqwakie.si`, `sqwakie.si/agents.md`, and `github.com/alexcarney460-hue/walkie` returned HTTP 200.
+
 ## Catalog-wide freshness and link audit — 2026-12-19
 
 Audited the full catalog at **386 services across 16 categories** (after merging

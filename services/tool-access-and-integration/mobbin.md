@@ -10,7 +10,7 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | Hosted commercial product (Pro / Team / Enterprise); skills repo is public |
-| **Verified at** | 2026-11-08 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | `https://mobbin.com/mcp` og:title "Mobbin MCP: The Design MCP Server for AI Agents" HTTP 200. `https://docs.mobbin.com/llms.txt` HTTP 200. Remote MCP `https://api.mobbin.com/mcp` answered HTTP 401 without auth (OAuth-protected Streamable HTTP, expected). Official skills at `npx skills add mobbin/skills`. Dedicated Grok Bot / Cursor Marketplace plugin docs live |
 
 ---

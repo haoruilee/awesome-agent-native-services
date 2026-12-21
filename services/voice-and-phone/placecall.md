@@ -12,7 +12,7 @@
 | **Category** | [Voice & Phone Services](README.md) |
 | **License** | MIT (client packaging repository; hosted service is closed source) |
 | **Publisher** | Voygr Tech (stated in issue #244 disclosure and the packaging repo) |
-| **Verified at** | 2026-11-07 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | https://voygr.tech/placecall/ returned HTTP 200 with tagline "Give your agent a phone." Remote MCP `https://api.voygr.tech/mcp` answered POST without auth with a Bearer / `X-API-Key` requirement. OpenAPI at https://api.voygr.tech/openapi.json includes `/calls`, `/calls/{call_id}/answer`, and `/v1/places/suggest`. Packaging repo https://github.com/voygr-tech/placecall is MIT with `skills/placecall/SKILL.md` |
 
 ---

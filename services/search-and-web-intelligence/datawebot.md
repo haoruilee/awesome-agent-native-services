@@ -13,7 +13,7 @@
 | **License** | Hosted service closed source. Connection kit MIT |
 | **Operator** | Revenue Scaler Pte. Ltd., as named in https://www.datawebot.com/llms.txt |
 | **Disclosure** | Proposed by [Wakmagpie](https://github.com/Wakmagpie), who disclosed working on datawebot |
-| **Verified at** | 2026-11-09 |
+| **Verified at** | 2026-12-21 |
 | **Latest-month signal** | Homepage, [setup.md](https://mcp.datawebot.com/setup.md), [llms.txt](https://www.datawebot.com/llms.txt), [SKILL.md](https://www.datawebot.com/SKILL.md) and [openapi.json](https://www.datawebot.com/openapi.json) HTTP 200 on 2026-11-09. Unauthenticated `POST https://mcp.datawebot.com/mcp` returned HTTP 401 `login_required` with OAuth `WWW-Authenticate`. Connection-kit repo last push 2026-11-02. npm `@datawebot/cli` latest 0.1.4 |
 
 ---
