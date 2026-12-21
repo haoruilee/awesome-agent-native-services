@@ -1106,6 +1106,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/layer-guard/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/letta/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**390 services across 16 categories.**
+**391 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 39 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 59 | Execution, session isolation, secrets, and gateway |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 60 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 41 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 21 | LLM-optimized web search and content retrieval |
@@ -368,6 +368,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Revyl](services/agent-runtime-and-infrastructure/revyl.md) [![⭐](https://img.shields.io/github/stars/RevylAI/revyl-cli?style=social)](https://github.com/RevylAI/revyl-cli) | Verification infrastructure for cloud agents | Cloud iOS sim / Android emu / browser / macOS sessions · plain-language step + check with screenshots · recordings · saved E2E tests · Atlas | ✅ | Read https://docs.revyl.com/agents/mcp.md and follow it (⚠️ a person signs in with OAuth, or a headless agent needs a personal Revyl API key) — hosted MCP `https://backend.revyl.ai/api/v1/mcp`; skills: `npx skills add RevylAI/revyl-cli#stable -y` |
 | [OneCLI](services/agent-runtime-and-infrastructure/onecli.md) [![⭐](https://img.shields.io/github/stars/onecli/onecli?style=social)](https://github.com/onecli/onecli) | Credential vault and gateway for AI agents that run in sandboxes | Out-of-band credential injection · time/service-scoped `ONECLI_AGENT_TOKEN` · `onecli check` preflight · `onecli connect` device approval · 1Password/Bitwarden bridges | ⚠️ | Read https://onecli.sh/skill.md and follow the instructions (`onecli connect` or `onecli signup` — ⚠️ a person approves/claims vault & stores keys) |
 | [Omnara](services/agent-runtime-and-infrastructure/omnara.md) [![⭐](https://img.shields.io/github/stars/omnara-ai/omnara?style=social)](https://github.com/omnara-ai/omnara) | Open-source managed agent platform (Apache-2.0 alternative to Claude Managed Agents) | Postgres durable step log · crash resume with interrupted-tool marking · `@omnara/sdk` · multi-machine outbound daemon · per-tool approvals | ✅ | `npx omnara login` or follow https://www.omnara.com/skill.md (⚠️ browser sign-in or `OMNARA_TOKEN`, or self-host via Docker Compose) |
+| [Layer Guard](services/agent-runtime-and-infrastructure/layer-guard.md) [![⭐](https://img.shields.io/github/stars/ztxtech/layer-guard?style=social)](https://github.com/ztxtech/layer-guard) | Pre-write path guardrails for AI coding agents — local TOML rules, suggested paths and short-lived receipts | Local TOML rules · `check_file_creation` + 10-minute receipt · pre-write hook · CLI · optional macOS sandbox | ✅ | Local install + hook setup: `git clone https://github.com/ztxtech/layer-guard.git`, `pip install -e .`, register `layer-guard-hook` and `layer-guard-mcp` — [setup guide](https://github.com/ztxtech/layer-guard/blob/main/skills/layer-guard/SKILL.md) (⚠️ not a one-URL join path) |
 
 ---
 

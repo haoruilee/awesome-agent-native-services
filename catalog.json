@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-19",
-  "generated_at": "2026-12-19",
+  "catalog_version": "2026-12-20",
+  "generated_at": "2026-12-20",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "fc3c0331c33917d937f14fa9c6d26238994f39d641508a18e4ac77a2c40aa458",
+      "value": "129d360eba65ee47b8a021003919ac095921b1ec559c34facf045a7a178df086",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -182,6 +182,7 @@
         "services/agent-runtime-and-infrastructure/holm.md",
         "services/agent-runtime-and-infrastructure/infisical-agent-sentinel.md",
         "services/agent-runtime-and-infrastructure/lantern-works.md",
+        "services/agent-runtime-and-infrastructure/layer-guard.md",
         "services/agent-runtime-and-infrastructure/letta.md",
         "services/agent-runtime-and-infrastructure/limrun.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
@@ -426,7 +427,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 390
+    "services": 391
   },
   "categories": [
     {
@@ -469,7 +470,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 59
+      "service_count": 60
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -5937,6 +5938,43 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/layer-guard",
+      "slug": "layer-guard",
+      "name": "Layer Guard",
+      "tagline": "The test passed. Why is it in src/?",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://ztxtech.github.io/layer-guard/",
+      "repository": "https://github.com/ztxtech/layer-guard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/layer-guard.md",
+      "source_path": "services/agent-runtime-and-infrastructure/layer-guard.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (stdio) + pre-write hook + local CLI — ⚠️ local install and hook setup are required; this is not a one-URL join path.",
+        "instruction": "git clone https://github.com/ztxtech/layer-guard.git\ncd layer-guard\npython -m venv .venv && source .venv/bin/activate\npython -m pip install -e .",
+        "url": "https://github.com/ztxtech/layer-guard.git"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-20 (UTC): homepage, repository, README, SKILL.md and skills.sh listing returned HTTP 200. Public repo, default branch main at da5f25f, v0.3.0, MIT, no tagged releases yet, 1 Star. README documents stdio MCP layer-guard-mcp, pre-write hook layer-guard-hook, CLI layer-guard check and optional macOS layer-guard run sandbox.",
+      "verified_at": "2026-12-20",
+      "verification_sources": [
+        "https://ztxtech.github.io/layer-guard/",
+        "https://github.com/ztxtech/layer-guard",
+        "https://github.com/ztxtech/layer-guard/blob/main/README.md",
+        "https://github.com/ztxtech/layer-guard/blob/main/skills/layer-guard/SKILL.md",
+        "https://www.skills.sh/ztxtech/layer-guard"
+      ]
     },
     {
       "id": "agent-runtime-and-infrastructure/letta",
