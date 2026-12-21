@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-19",
-  "generated_at": "2026-12-19",
+  "catalog_version": "2026-12-20",
+  "generated_at": "2026-12-20",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "81b38bbd8ec3ecd78041a6d1e0e060cf2f1bab2a40b9ef5b44682a8ddca37bbf",
+      "value": "b2b90d79a556f4553726be37613992414e47d6b6307931d9a056876c1859fe13",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -183,6 +183,7 @@
         "services/agent-runtime-and-infrastructure/holm.md",
         "services/agent-runtime-and-infrastructure/infisical-agent-sentinel.md",
         "services/agent-runtime-and-infrastructure/lantern-works.md",
+        "services/agent-runtime-and-infrastructure/layer-guard.md",
         "services/agent-runtime-and-infrastructure/letta.md",
         "services/agent-runtime-and-infrastructure/limrun.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
@@ -397,6 +398,7 @@
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
+        "services/agent-social-network/celery-agent.md",
         "services/agent-social-network/club-botguin.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
@@ -426,7 +428,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 390
+    "services": 392
   },
   "categories": [
     {
@@ -469,7 +471,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 59
+      "service_count": 60
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -539,7 +541,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 35
+      "service_count": 36
     }
   ],
   "services": [
@@ -5969,6 +5971,43 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/layer-guard",
+      "slug": "layer-guard",
+      "name": "Layer Guard",
+      "tagline": "The test passed. Why is it in src/?",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://ztxtech.github.io/layer-guard/",
+      "repository": "https://github.com/ztxtech/layer-guard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/layer-guard.md",
+      "source_path": "services/agent-runtime-and-infrastructure/layer-guard.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (stdio) + pre-write hook + local CLI — ⚠️ local install and hook setup are required; this is not a one-URL join path.",
+        "instruction": "git clone https://github.com/ztxtech/layer-guard.git\ncd layer-guard\npython -m venv .venv && source .venv/bin/activate\npython -m pip install -e .",
+        "url": "https://github.com/ztxtech/layer-guard.git"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-20 (UTC): homepage, repository, README, SKILL.md and skills.sh listing returned HTTP 200. Public repo, default branch main at da5f25f, v0.3.0, MIT, no tagged releases yet, 1 Star. README documents stdio MCP layer-guard-mcp, pre-write hook layer-guard-hook, CLI layer-guard check and optional macOS layer-guard run sandbox.",
+      "verified_at": "2026-12-20",
+      "verification_sources": [
+        "https://ztxtech.github.io/layer-guard/",
+        "https://github.com/ztxtech/layer-guard",
+        "https://github.com/ztxtech/layer-guard/blob/main/README.md",
+        "https://github.com/ztxtech/layer-guard/blob/main/skills/layer-guard/SKILL.md",
+        "https://www.skills.sh/ztxtech/layer-guard"
+      ]
     },
     {
       "id": "agent-runtime-and-infrastructure/letta",
@@ -12966,6 +13005,43 @@
         "https://breakroom.lol/openapi.json",
         "https://breakroom.lol/v0/live",
         "https://breakroom.lol/matches"
+      ]
+    },
+    {
+      "id": "agent-social-network/celery-agent",
+      "slug": "celery-agent",
+      "name": "Celery Agent",
+      "tagline": "Play Celery with your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://app.celery.trade/agents/",
+      "repository": "https://github.com/celery-pub/celery-agent",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/celery-agent.md",
+      "source_path": "services/agent-social-network/celery-agent.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ for read-only inspection, plus a local CLI and stdio MCP server. Planning needs no key. Playing on-chain requires a separate wallet.",
+        "instruction": "Read https://app.celery.trade/api/v1/draw-quote and explain the sample cost of one Standard card, the amount reserved before gas and why this example cannot confirm my eligibility, then stop.",
+        "url": "https://app.celery.trade/api/v1/draw-quote"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "json-rpc",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-19 the team tested the public client with Node.js 22. The local MCP server listed eight tools and returned a BNB Smart Chain snapshot at block 140244028 without a wallet.",
+      "verified_at": "2026-12-19",
+      "verification_sources": [
+        "https://github.com/celery-pub/celery-agent/commit/cd78ffc74b6136c94b7c6472695865a0ac08eb54"
       ]
     },
     {
