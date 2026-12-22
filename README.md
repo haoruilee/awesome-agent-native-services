@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**392 services across 16 categories.**
+**394 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 60 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 41 | Persistent agent memory across sessions |
+| 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 21 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 27 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 17 | Agent trajectory tracing and evaluation |
@@ -456,6 +456,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Relate](services/memory-and-state/relate.md) [![⭐](https://img.shields.io/github/stars/relatedb/relate?style=social)](https://github.com/relatedb/relate) | The agent-native embedded Cypher graph database | Single-file `.rl` store (WAL + Parquet/JSON) · Cypher 25 + vector/geo · `relate-agent-memory` bi-temporal schema · `relate agent-context` · read-only stdio/HTTP MCP | ✅ | `relate serve --mcp stdio --database ./graph.rl --read-only` & `npx skills add https://relatedb.ai --skill relate` (⚠️ binary install first) |
 | [OpenLore](services/memory-and-state/openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`/`find`) · Streamable HTTP MCP (`/mcp`) · `ro`/`publish`/`rw` docset grants · `lore meta` NDJSON | ✅ | `openlore ./docs` then `claude mcp add --transport http openlore http://localhost:8080/mcp` or `ssh openlore.sh teach \| claude` (⚠️ server setup) |
 | [supacrm](services/memory-and-state/supacrm.md) [![⭐](https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social)](https://github.com/alexandre-sarfati/supacrm) | The CRM that fills itself. Just ask your AI. | `supacrm_ask`/`supacrm_log` · one row per person · channel webhooks · signed idempotent lines · AGPL-3.0 | ✅ | Read https://supacrm.ai/llms.txt and follow the instructions (⚠️ a person completes the OAuth sign-in) |
+| [Lobu](services/memory-and-state/lobu.md) [![⭐](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)](https://github.com/lobu-ai/lobu) | Keep your context when you change agents. | Ontology for entities, relationships, segments, and metrics · shared permission-aware memory · corrections preserve history · live tools · Automations | ✅ | `npx @lobu/cli@latest connect` or add `https://lobu.ai/mcp` (⚠️ hosted OAuth sign-in or self-hosted MCP setup; see https://lobu.ai/agents.md) |
 
 ---
 

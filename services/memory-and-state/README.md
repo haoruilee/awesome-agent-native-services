@@ -65,6 +65,7 @@ Agent-native memory services solve this by providing:
 | [Relate](relate.md) [![⭐](https://img.shields.io/github/stars/relatedb/relate?style=social)](https://github.com/relatedb/relate) | The agent-native embedded Cypher graph database | Single-file `.rl` store, `relate` CLI (`agent-context`), stdio/HTTP MCP, Python/Rust/JS/Java/Go, Agent Skills | ✅ |
 | [OpenLore](openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`), Streamable HTTP MCP (`/mcp`), `ro`/`publish`/`rw` docset grants, `openlore-skill` | ✅ |
 | [supacrm](supacrm.md) [![⭐](https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social)](https://github.com/alexandre-sarfati/supacrm) | The CRM that fills itself. Just ask your AI. | Remote Streamable HTTP MCP (OAuth 2.1), self-hosted MCP, channel webhooks, `llms.txt` | ✅ |
+| [Lobu](lobu.md) [![⭐](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)](https://github.com/lobu-ai/lobu) | Keep your context when you change agents. | Hosted Streamable HTTP MCP (OAuth), self-hosted MCP, CLI connect, TypeScript/connector SDKs, REST API, optional device connections | ✅ |
 
 
 

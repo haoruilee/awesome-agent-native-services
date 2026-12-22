@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "926acd1a3851725858f37cd98fb2536c222187b07a84499eb3627efbcdfe67a3",
+      "value": "b2ec6b361cc7042f8d078eaa1c62c5f775d2de2ba6c11c98d3c1f054b4c95f4b",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -250,6 +250,7 @@
         "services/memory-and-state/hindsight.md",
         "services/memory-and-state/kyb.md",
         "services/memory-and-state/llm-wiki.md",
+        "services/memory-and-state/lobu.md",
         "services/memory-and-state/loom.md",
         "services/memory-and-state/mcp-memory-service.md",
         "services/memory-and-state/mem0.md",
@@ -429,7 +430,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 393
+    "services": 394
   },
   "categories": [
     {
@@ -486,7 +487,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 41
+      "service_count": 42
     },
     {
       "id": "search-and-web-intelligence",
@@ -8240,6 +8241,47 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/lobu",
+      "slug": "lobu",
+      "name": "Lobu",
+      "tagline": "Keep your context when you change agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://lobu.ai",
+      "repository": "https://github.com/lobu-ai/lobu",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/lobu.md",
+      "source_path": "services/memory-and-state/lobu.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP — hosted Streamable HTTP endpoint with OAuth sign-in, or self-hosted MCP setup (⚠️ a person signs in or completes self-hosted setup first).",
+        "instruction": "npx @lobu/cli@latest connect",
+        "url": "https://lobu.ai/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-21: homepage, llms.txt, agents.md, MCP page, repository, and OAuth protected-resource metadata returned HTTP 200. An unauthenticated MCP initialize POST to https://lobu.ai/mcp returned HTTP 401 with WWW-Authenticate pointing to the protected-resource metadata. Repository is Apache-2.0 and TypeScript.",
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://lobu.ai/",
+        "https://lobu.ai/llms.txt",
+        "https://lobu.ai/agents.md",
+        "https://lobu.ai/mcp/",
+        "https://github.com/lobu-ai/lobu",
+        "https://lobu.ai/.well-known/oauth-protected-resource/mcp",
+        "https://lobu.ai/mcp"
+      ]
     },
     {
       "id": "memory-and-state/loom",
