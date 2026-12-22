@@ -9,7 +9,7 @@
 | **GitHub** | No public repository listed. |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
-| **Latest-month signal** | Checked 2026-12-19: [getagentmall.com](https://getagentmall.com), [getagentmall.com/SKILL.md](https://getagentmall.com/SKILL.md), and [console.getagentmall.com](https://console.getagentmall.com) return HTTP 200. `POST https://mcp.getagentmall.com` (HTTP 405 on GET) and `POST https://api.getagentmall.com/v1/list_merchants` return HTTP 401 unauthorized without an API key, matching the operation name documented in `SKILL.md`. |
+| **Latest-month signal** | Checked 2026-12-19: [getagentmall.com](https://getagentmall.com), [getagentmall.com/SKILL.md](https://getagentmall.com/SKILL.md), and [console.getagentmall.com](https://console.getagentmall.com) return HTTP 200. `POST https://mcp.getagentmall.com` (HTTP 405 on GET) and `POST /v1/list_merchants` on `api.getagentmall.com` return HTTP 401 unauthorized without an API key, matching the operation name documented in `SKILL.md`. |
 | **Verified at** | 2026-12-19 |
 
 ---

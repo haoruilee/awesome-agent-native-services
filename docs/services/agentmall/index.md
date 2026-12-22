@@ -79,7 +79,6 @@ Sources:
 - https://getagentmall.com/SKILL.md
 - https://console.getagentmall.com
 - https://mcp.getagentmall.com
-- https://api.getagentmall.com/v1/list_merchants
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/commerce-and-payments/' | relative_url }}"><small>Collection</small><strong>← Commerce &amp; Payments</strong></a>

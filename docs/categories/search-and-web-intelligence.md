@@ -8,7 +8,7 @@ image: "/assets/images/editorial-search.webp"
 permalink: /categories/search-and-web-intelligence/
 page_kind: collection
 collection_number: "09"
-service_count: 21
+service_count: 20
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md">Collection notes ↗</a></p>
@@ -17,7 +17,7 @@ service_count: 21
 
 A search API built for a results page returns titles, links, and a short snippet. The agent then has to fetch the page, strip the layout, and guess which source was worth opening. This collection is for retrieval that tries to hand back something a model can quote or reason over: a cleaned page, a docs lookup, a cited passage, or a research pass.
 
-Exa, Tavily, Linkup, Parallel, and SerpKite are search APIs positioned for agents. Jina Reader is the pattern of turning a URL into model-friendly text. Jina DeepSearch is the multi-step research API beside it. Context7 is specifically current library documentation. ProofFetch is about pages an agent can cite. ReleaseLog is a verified calendar of AI releases, published separately from this catalog. NotHumanSearch is an index of services for agents. A web search API, a docs index, and a citation store do not answer the same question, even when they sit in one table.
+Exa, Tavily, Linkup, Parallel, and SerpKite are search APIs positioned for agents. Jina Reader is the pattern of turning a URL into model-friendly text. Jina DeepSearch is the multi-step research API beside it. Context7 is specifically current library documentation. ReleaseLog is a verified calendar of AI releases, published separately from this catalog. NotHumanSearch is an index of services for agents. A web search API, a docs index, and a citation store do not answer the same question, even when they sit in one table.
 
 Judge the output, not the word "search." Does the response include the source URL and enough text to use, or only a rank and a title? Can the agent ask for one page rendered as text, or only a query? Freshness and depth are documented by each vendor. This catalog does not score them against each other. Clicking through a logged-in application is a browser problem. Paying per request is a commerce problem. Both show up next to search, and neither is solved by a cleaner snippet.
 
@@ -221,19 +221,6 @@ Judge the output, not the word "search." Does the response include the source UR
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://prooffetch.steellantern.com" rel="noopener noreferrer">ProofFetch</a></h2>
-    <p class="listing-source">Listed on <a href="{{ '/services/prooffetch/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Web pages your agent can quote.</p>
-    <div class="service-card__actions">
-      <a href="{{ '/services/prooffetch/' | relative_url }}">Introduction</a>
-      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/prooffetch.md">Dossier ↗</a>
-    </div>
-    </div>
-  </article>
-  <article class="service-card atlas-sheet--service atlas-visual--16">
-    <span class="service-card__image" aria-hidden="true"></span>
-    <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://releaselog.site" rel="noopener noreferrer">ReleaseLog</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/releaselog/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Verified AI release intelligence for AI agents.</p>
@@ -244,7 +231,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--01">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -258,7 +245,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -272,7 +259,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--03">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -286,7 +273,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card atlas-sheet--arrival atlas-visual--03">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -300,7 +287,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--05">
+  <article class="service-card atlas-sheet--arrival atlas-visual--04">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
