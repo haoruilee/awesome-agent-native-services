@@ -88,12 +88,12 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**394 services across 16 categories.**
+**395 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
-| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
+| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 37 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
@@ -187,6 +187,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Diting](services/browser-and-web-execution/diting.md) [![⭐](https://img.shields.io/github/stars/yinnho/diting?style=social)](https://github.com/yinnho/diting) | The information engine built for agents. One Rust binary, zero Chromium, zero Docker. | Rust/V8 engine · `ref=eN` snapshots · zero-token Flows · native WebMCP · citation Markdown · built-in 15-tool MCP · CDP | ✅ | ⭐ Read https://raw.githubusercontent.com/yinnho/diting/main/llms-install.md and https://raw.githubusercontent.com/yinnho/diting/main/SKILL.md and follow the instructions |
 | [bdg (Browser Debugger CLI)](services/browser-and-web-execution/browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Give your AI agent a real browser and DevTools from the shell | Background session · DOM/network/console commands · raw CDP · `--help --json` · agent skill | ❌ | `npm install -g browser-debugger-cli` → `bdg localhost:3000` → `bdg install-skill` |
 | [TinyFish](services/browser-and-web-execution/tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Goal → typed JSON web agent runs · Remote browser sessions (CDP) · Search + fetch · Per-step run records · Scoped vault logins | ✅ | ⚠️ Remote MCP `https://agent.tinyfish.ai/mcp` (a person completes OAuth once) or API key → [docs.tinyfish.ai/llms.txt](https://docs.tinyfish.ai/llms.txt); skills: `npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish` |
+| [StaticBox](services/browser-and-web-execution/staticbox.md) [![⭐](https://img.shields.io/github/stars/staticbox-co/staticbox?style=social)](https://github.com/staticbox-co/staticbox) | A real browser for your AI agent. | Persistent Chrome profile · page snapshots with element refs · saved logins · human handoff · one-use CDP tickets | ✅ | Read https://staticbox.co/agents.md and follow the instructions (⚠️ an unclaimed box runs for five minutes until the owner confirms an email) |
 
 ---
 

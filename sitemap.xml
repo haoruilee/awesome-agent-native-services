@@ -1901,6 +1901,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/staticbox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/stealth-browser-mcp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
