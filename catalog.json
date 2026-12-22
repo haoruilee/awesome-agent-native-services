@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "556b5de57d61534d2e2eb3cf76b9f7ce2cfbd2a335c50b686af8b516e144c056",
+      "value": "4a43eed593d5c908c61879d910a796e41cc8b5221016bf90059fef33598ccfb7",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -293,7 +293,6 @@
         "services/search-and-web-intelligence/linkup.md",
         "services/search-and-web-intelligence/nothumansearch.md",
         "services/search-and-web-intelligence/parallel.md",
-        "services/search-and-web-intelligence/prooffetch.md",
         "services/search-and-web-intelligence/releaselog.md",
         "services/search-and-web-intelligence/rustxng.md",
         "services/search-and-web-intelligence/serpkite.md",
@@ -431,7 +430,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 395
+    "services": 394
   },
   "categories": [
     {
@@ -495,7 +494,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 21
+      "service_count": 20
     },
     {
       "id": "code-execution",
@@ -3585,7 +3584,7 @@
         "type": "mcp",
         "pattern": null,
         "instruction": "npx @smithery/cli@latest setup\n# or\nnpm install -g @smithery/cli\nsmithery auth login\nsmithery mcp add <server>\nsmithery tool list\nsmithery tool call <server> <tool> '<json-args>'",
-        "url": "https://smithery.ai/docs"
+        "url": "https://docs.arcade.dev/en/home"
       },
       "protocols": [
         "agent-skill",
@@ -4228,14 +4227,13 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-12-19: getagentmall.com, getagentmall.com/SKILL.md, and console.getagentmall.com return HTTP 200. POST https://mcp.getagentmall.com (HTTP 405 on GET) and POST https://api.getagentmall.com/v1/list_merchants return HTTP 401 unauthorized without an API key, matching the operation name documented in SKILL.md.",
+      "latest_month_signal": "Checked 2026-12-19: getagentmall.com, getagentmall.com/SKILL.md, and console.getagentmall.com return HTTP 200. POST https://mcp.getagentmall.com (HTTP 405 on GET) and POST /v1/list_merchants on api.getagentmall.com return HTTP 401 unauthorized without an API key, matching the operation name documented in SKILL.md.",
       "verified_at": "2026-12-19",
       "verification_sources": [
         "https://getagentmall.com",
         "https://getagentmall.com/SKILL.md",
         "https://console.getagentmall.com",
-        "https://mcp.getagentmall.com",
-        "https://api.getagentmall.com/v1/list_merchants"
+        "https://mcp.getagentmall.com"
       ]
     },
     {
@@ -9711,40 +9709,6 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unknown",
-      "latest_month_signal": null,
-      "verified_at": null,
-      "verification_sources": []
-    },
-    {
-      "id": "search-and-web-intelligence/prooffetch",
-      "slug": "prooffetch",
-      "name": "ProofFetch",
-      "tagline": "Web pages your agent can quote.",
-      "classification": "agent-native",
-      "status": "listed",
-      "lifecycle_status": "unknown",
-      "category": "search-and-web-intelligence",
-      "website": "https://prooffetch.steellantern.com",
-      "repository": null,
-      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/prooffetch.md",
-      "source_path": "services/search-and-web-intelligence/prooffetch.md",
-      "onboarding": {
-        "type": "url",
-        "pattern": "remote MCP + REST, with an llms.txt agent guide.",
-        "instruction": "# Agent guide:\nRead https://prooffetch.steellantern.com/llms.txt and follow the instructions.\n\n# MCP (Claude Code):\nclaude mcp add --transport http proof-fetch https://prooffetch.steellantern.com/mcp\n\n# REST: get a free key (1,000 extractions, shown once), then fetch a page\nPOST https://prooffetch.steellantern.com/v1/keys/free\nPOST https://prooffetch.steellantern.com/v1/evidence   (Authorization: Bearer <key>; body: url, idempotencyKey)",
-        "url": "https://prooffetch.steellantern.com/llms.txt"
-      },
-      "protocols": [
-        "url-onboarding",
-        "mcp",
-        "rest",
-        "a2a",
-        "openapi",
-        "http",
-        "api"
-      ],
-      "mcp_status": "available",
-      "agent_skill_status": "unavailable",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []

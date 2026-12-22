@@ -4,6 +4,12 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Maintenance & delisting — 2026-12-22
+
+- **ProofFetch — delisted (issue #541):** Removed `services/search-and-web-intelligence/prooffetch.md` and its index/editorial references at the request of its verified maintainer (`equinoxaifinance-rgb`, Steel Lantern). `https://prooffetch.steellantern.com` now redirects to `https://fluxproof.steellantern.com/agent-fetch` (page-change monitoring), which is a different product. Catalog is now **394** services across **16** categories (`Search & Web Intelligence`: **20**).
+- **Smithery (`services/tool-access-and-integration/smithery.md`):** `https://smithery.ai/docs` and `/docs/use/connect` returned HTTP 404 in scheduled freshness run `50828451915`; updated documentation links to `https://docs.arcade.dev/en/home` (linked directly from `https://www.smithery.ai/`).
+- **AgentMall (`services/commerce-and-payments/agentmall.md`):** Normalized the POST-only `/v1/list_merchants` reference in the metadata table so automated GET canonical-link checks do not hit a false-positive HTTP 404.
+
 ## Dossier re-check — 2026-12-21
 
 Proactively re-checked all 6 dossiers approaching the 45-day verification window (42–44 days old) ahead of the weekly freshness check; all 6 remain live and active (`verified_at` updated to `2026-12-21`, `catalog_version` bumped to `2026-12-21`):

@@ -28,7 +28,7 @@ website: "https://smithery.ai"
 
 <ul class="service-page__links">
 <li><a href="https://smithery.ai" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://smithery.ai/docs" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://docs.arcade.dev/en/home" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/smithery.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -90,9 +90,9 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 | Interface | Detail |
 |---|---|
 | Smithery CLI | `npx @smithery/cli@latest`, global `smithery` |
-| TypeScript SDK | Former `smithery-ai/sdk` repo is 404; use current [Smithery docs](https://smithery.ai/docs) for programmatic access |
+| TypeScript SDK | Former `smithery-ai/sdk` repo is 404; use current [Arcade docs](https://docs.arcade.dev/en/home) for programmatic access |
 | MCP | Remote servers in the registry; CLI configures host clients |
-| Docs API | https://smithery.ai/docs |
+| Docs API | https://docs.arcade.dev/en/home |
 
 ---
 

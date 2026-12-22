@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Website** | https://smithery.ai |
-| **Docs** | https://smithery.ai/docs |
+| **Docs** | https://docs.arcade.dev/en/home |
 | **GitHub** | No public CLI repository currently available |
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
@@ -21,7 +21,7 @@ https://smithery.ai
 
 ## Official Repo
 
-No public source repository is currently linked. Arcade.dev acquired Smithery on 2026-08-05 ([Smithery Is Now Part of Arcade.dev](https://arcade.dev/blog/smithery-joins-arcade)). Homepage https://smithery.ai and docs https://smithery.ai/docs remain live; the former CLI repository (`arcadeai-labs/smithery-cli`, transferred from `smithery-ai/cli`) and earlier repos (`smithery-ai/sdk`, `smithery-ai/smithery-cli-mcp`) returned HTTP 404 on 2026-12-19 and are no longer cited.
+No public source repository is currently linked. Arcade.dev acquired Smithery on 2026-08-05 ([Smithery Is Now Part of Arcade.dev](https://arcade.dev/blog/smithery-joins-arcade)). Homepage https://smithery.ai remains live and documentation links now point to [Arcade docs](https://docs.arcade.dev/en/home); the former CLI repository (`arcadeai-labs/smithery-cli`, transferred from `smithery-ai/cli`), earlier repos (`smithery-ai/sdk`, `smithery-ai/smithery-cli-mcp`), and former `smithery.ai/docs` paths returned HTTP 404 and are no longer cited.
 
 ---
 
@@ -39,7 +39,7 @@ smithery tool list
 smithery tool call <server> <tool> '<json-args>'
 ```
 
-See the current [Smithery documentation](https://smithery.ai/docs) and [Connect guide](https://smithery.ai/docs/use/connect).
+See the current [Arcade documentation](https://docs.arcade.dev/en/home) linked from https://smithery.ai.
 
 ---
 
@@ -55,7 +55,7 @@ See the current [Smithery documentation](https://smithery.ai/docs) and [Connect 
 
 | Detail | Value |
 |---|---|
-| **MCP Docs** | https://smithery.ai/docs |
+| **MCP Docs** | https://docs.arcade.dev/en/home |
 | **Transport** | Remote MCP (HTTP/SSE per server) + CLI stdio bridging for local clients |
 | **Compatible Clients** | Cursor, Claude Desktop, VS Code MCP hosts, ChatGPT Apps, other MCP-compatible hosts |
 
@@ -120,9 +120,9 @@ Results return as MCP tool outputs; no per-call human UI
 | Interface | Detail |
 |---|---|
 | Smithery CLI | `npx @smithery/cli@latest`, global `smithery` |
-| TypeScript SDK | Former `smithery-ai/sdk` repo is 404; use current [Smithery docs](https://smithery.ai/docs) for programmatic access |
+| TypeScript SDK | Former `smithery-ai/sdk` repo is 404; use current [Arcade docs](https://docs.arcade.dev/en/home) for programmatic access |
 | MCP | Remote servers in the registry; CLI configures host clients |
-| Docs API | https://smithery.ai/docs |
+| Docs API | https://docs.arcade.dev/en/home |
 
 ---
 
