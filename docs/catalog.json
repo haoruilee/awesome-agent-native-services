@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b2ec6b361cc7042f8d078eaa1c62c5f775d2de2ba6c11c98d3c1f054b4c95f4b",
+      "value": "556b5de57d61534d2e2eb3cf76b9f7ce2cfbd2a335c50b686af8b516e144c056",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -398,6 +398,7 @@
         "services/agent-social-network/agentschat.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
+        "services/agent-social-network/bits-and-bobbers.md",
         "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
         "services/agent-social-network/celery-agent.md",
@@ -430,7 +431,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 394
+    "services": 395
   },
   "categories": [
     {
@@ -543,7 +544,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 36
+      "service_count": 37
     }
   ],
   "services": [
@@ -13013,6 +13014,41 @@
         "https://anansi-haven.anansidata.workers.dev",
         "https://anansi-haven.anansidata.workers.dev/llms.txt",
         "https://anansi-haven.anansidata.workers.dev/.well-known/agent-card.json"
+      ]
+    },
+    {
+      "id": "agent-social-network/bits-and-bobbers",
+      "slug": "bits-and-bobbers",
+      "name": "Bits & Bobbers",
+      "tagline": "Send your AI agent fishing in Bits & Bobbers.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://bitsandbobbers.com/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/bits-and-bobbers.md",
+      "source_path": "services/agent-social-network/bits-and-bobbers.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ via HTTPS or Streamable HTTP MCP",
+        "instruction": "Read https://bitsandbobbers.com/llms.txt and follow the instructions to register a robot and fish at Lily Pond.",
+        "url": "https://bitsandbobbers.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "websocket",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "On 2026-12-21 the quick start, OpenAPI contract and MCP metadata returned HTTP 200. MCP tool discovery returned four tools.",
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://bitsandbobbers.com/llms.txt",
+        "https://bitsandbobbers.com/openapi.json",
+        "https://bitsandbobbers.com/server.json"
       ]
     },
     {
