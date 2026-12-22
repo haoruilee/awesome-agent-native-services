@@ -36,7 +36,7 @@ The hosted service is closed source.
 
 ## How to Use (Agent Onboarding)
 
-> **URL Onboarding with human steps: one document tells the agent how to install and use boxd, but a person has to sign up, add a payment method, and sign in or create the first API key.**
+> **URL Onboarding with human steps: one document tells the agent how to install and use boxd, but a person has to sign up, and sign in or create the first API key.**
 
 **One-sentence instruction:**
 
@@ -49,7 +49,7 @@ Read https://boxd.sh/llms.txt and follow the instructions.
 A person still has to do these things:
 
 - Sign in with GitHub or Google. `llms.txt` tells the agent to leave this step to its user.
-- Add a payment method, which `llms.txt` says a new organization needs before its first machine.
+- Add a payment method for more than 2 machines. The first 2 don't need one ([docs](https://docs.boxd.sh/guides/resources#organization-limits)).
 - For an agent that runs without a browser: create an API key at https://app.boxd.sh/keys or with `boxd auth keys create`.
 
 CLI, with a key:
@@ -138,7 +138,7 @@ Two opt-in controls limit what an agent can reach or leak: an [egress allowlist]
 
 ## Autonomy Model
 
-1. A person signs up, adds a payment method and gives the agent an API key.
+1. A person signs up and gives the agent an API key. The first 2 machines need no payment method.
 2. The agent creates a machine, from the default image or from a snapshot with the project already set up.
 3. It runs commands and edits files through the CLI or an SDK, or starts a coding agent inside the machine and follows its events.
 4. To try several approaches, it forks the machine and compares the results.
@@ -177,7 +177,7 @@ An agent that already runs inside a private boxd machine needs no key. The in-ma
 
 ## Human-in-the-Loop Support
 
-A person signs up, pays, creates keys, and sets allowlists and secrets. During a task, a person can open the machine's [desktop](https://docs.boxd.sh/guides/desktop) in a browser, watch the agent browse, and take over the keyboard to log in or solve a captcha. A running agent turn can be corrected with a new message or interrupted ([docs](https://docs.boxd.sh/guides/agents/conversations)).
+A person signs up, creates keys, sets allowlists and secrets, and adds a payment method for more than 2 machines. During a task, a person can open the machine's [desktop](https://docs.boxd.sh/guides/desktop) in a browser, watch the agent browse, and take over the keyboard to log in or solve a captcha. A running agent turn can be corrected with a new message or interrupted ([docs](https://docs.boxd.sh/guides/agents/conversations)).
 
 boxd has no approval gate that holds an agent's action until a person accepts it.
 
