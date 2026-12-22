@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-21",
-  "generated_at": "2026-12-21",
+  "catalog_version": "2026-12-22",
+  "generated_at": "2026-12-22",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "4a43eed593d5c908c61879d910a796e41cc8b5221016bf90059fef33598ccfb7",
+      "value": "fce27b9ccf8b8d0081cb0927d9bd275cac73879df901103df27c7e4c01fee9d5",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -165,6 +165,7 @@
         "services/agent-runtime-and-infrastructure/atxp.md",
         "services/agent-runtime-and-infrastructure/auten.md",
         "services/agent-runtime-and-infrastructure/b3iq.md",
+        "services/agent-runtime-and-infrastructure/boxd.md",
         "services/agent-runtime-and-infrastructure/chrome-devtools-mcp.md",
         "services/agent-runtime-and-infrastructure/claude-managed-agents.md",
         "services/agent-runtime-and-infrastructure/claude-peers.md",
@@ -430,7 +431,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 394
+    "services": 395
   },
   "categories": [
     {
@@ -473,7 +474,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 60
+      "service_count": 61
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -5397,6 +5398,47 @@
         "https://docs.b3iq.org/concepts/beta",
         "https://github.com/b3-fun/b3iq-skills",
         "https://api.b3iq.org/.well-known/oauth-protected-resource"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/boxd",
+      "slug": "boxd",
+      "name": "boxd",
+      "tagline": "Composable computers for Devs and Agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://boxd.sh",
+      "repository": "https://github.com/boxd-sh/sdk",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/boxd.md",
+      "source_path": "services/agent-runtime-and-infrastructure/boxd.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ (partial).",
+        "instruction": "Read https://boxd.sh/llms.txt and follow the instructions.",
+        "url": "https://boxd.sh/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "grpc",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-22: homepage, llms.txt, agents API docs, sandbox docs and egress docs returned HTTP 200. The SDK repository was updated on 2026-12-17, and version 0.3.10 is on PyPI and npm",
+      "verified_at": "2026-12-22",
+      "verification_sources": [
+        "https://boxd.sh",
+        "https://boxd.sh/llms.txt",
+        "https://docs.boxd.sh/guides/agents",
+        "https://docs.boxd.sh/use-cases/sandboxes",
+        "https://docs.boxd.sh/guides/egress",
+        "https://github.com/boxd-sh/sdk"
       ]
     },
     {
