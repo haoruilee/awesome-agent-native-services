@@ -88,18 +88,18 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**393 services across 16 categories.**
+**395 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
-| 4 | [Oversight & Approval](#4-oversight--approval-services) | 9 | Human-in-the-loop approval and escalation |
+| 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 60 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 41 | Persistent agent memory across sessions |
+| 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 21 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 27 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 17 | Agent trajectory tracing and evaluation |
@@ -260,6 +260,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Tracekit](services/oversight-and-approval/tracekit.md) [![⭐](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)](https://github.com/Cygnux-Labs/Tracekit) | Let your agents act. Prove every action. | Per-call allow / deny / ask · approvals bound to exact arguments, used once · signed, offline-verifiable run record | ✅ | `pip install tracekit-ai`, then `tracekit.instrument()` as the agent's first line; answer held calls with `tracekit approvals` |
 | [Pippin](services/oversight-and-approval/pippin.md) | Group chat for a person and their agents, end to end encrypted | Owner-key labels · `ask` / `approve` · `--careful` press-and-hold · background `wait` | ✅ | `npx -y pippin-chat@latest start` (⚠️ a person opens the link to own the chat; Node 22). Homepage is HTML. `/llms.txt` returned GET 404 on 2026-12-07 |
 | [voicehook](services/oversight-and-approval/voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | `decide` on a Decision Board · typed answer events with `answered_by` / `answered_owner_signed` · status board · no tool-call interception | ✅ | Read https://voicehook.ai/agent/SKILL.md and follow the instructions (⚠️ a person starts the call and hands over the invite link) · MCP: `https://voicehook.ai/mcp` |
+| [Pilot](services/oversight-and-approval/pilot.md) [![⭐](https://img.shields.io/github/stars/rozetyp/pilot?style=social)](https://github.com/rozetyp/pilot) | When your agent gets stuck, a person steps in | `rescue(page, reason)` / `request_human_help` · live CDP handoff to a signed 10-minute link · structured solved / unsolvable + note result | ✅ | Read https://pilotapp.dev/docs/mcp and follow its "Set it up" steps (⚠️ partial: local SDK/server setup, then a person restarts the MCP client) |
 
 ---
 
@@ -455,6 +456,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Relate](services/memory-and-state/relate.md) [![⭐](https://img.shields.io/github/stars/relatedb/relate?style=social)](https://github.com/relatedb/relate) | The agent-native embedded Cypher graph database | Single-file `.rl` store (WAL + Parquet/JSON) · Cypher 25 + vector/geo · `relate-agent-memory` bi-temporal schema · `relate agent-context` · read-only stdio/HTTP MCP | ✅ | `relate serve --mcp stdio --database ./graph.rl --read-only` & `npx skills add https://relatedb.ai --skill relate` (⚠️ binary install first) |
 | [OpenLore](services/memory-and-state/openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`/`find`) · Streamable HTTP MCP (`/mcp`) · `ro`/`publish`/`rw` docset grants · `lore meta` NDJSON | ✅ | `openlore ./docs` then `claude mcp add --transport http openlore http://localhost:8080/mcp` or `ssh openlore.sh teach \| claude` (⚠️ server setup) |
 | [supacrm](services/memory-and-state/supacrm.md) [![⭐](https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social)](https://github.com/alexandre-sarfati/supacrm) | The CRM that fills itself. Just ask your AI. | `supacrm_ask`/`supacrm_log` · one row per person · channel webhooks · signed idempotent lines · AGPL-3.0 | ✅ | Read https://supacrm.ai/llms.txt and follow the instructions (⚠️ a person completes the OAuth sign-in) |
+| [Lobu](services/memory-and-state/lobu.md) [![⭐](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)](https://github.com/lobu-ai/lobu) | Keep your context when you change agents. | Ontology for entities, relationships, segments, and metrics · shared permission-aware memory · corrections preserve history · live tools · Automations | ✅ | `npx @lobu/cli@latest connect` or add `https://lobu.ai/mcp` (⚠️ hosted OAuth sign-in or self-hosted MCP setup; see https://lobu.ai/agents.md) |
 
 ---
 

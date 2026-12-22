@@ -1156,6 +1156,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/lobu/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/longhorizon-harness/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1587,6 +1592,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/pi-dispatch/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/pilot/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

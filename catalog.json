@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "445c7efb60c7c22ffaeb52e2b33deae7a41bfab8a9e0a0d4d821d41f77d8eee9",
+      "value": "556b5de57d61534d2e2eb3cf76b9f7ce2cfbd2a335c50b686af8b516e144c056",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -116,6 +116,7 @@
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
         "services/oversight-and-approval/sallyport.md",
@@ -249,6 +250,7 @@
         "services/memory-and-state/hindsight.md",
         "services/memory-and-state/kyb.md",
         "services/memory-and-state/llm-wiki.md",
+        "services/memory-and-state/lobu.md",
         "services/memory-and-state/loom.md",
         "services/memory-and-state/mcp-memory-service.md",
         "services/memory-and-state/mem0.md",
@@ -429,7 +431,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 393
+    "services": 395
   },
   "categories": [
     {
@@ -458,7 +460,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 9
+      "service_count": 10
     },
     {
       "id": "commerce-and-payments",
@@ -486,7 +488,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 41
+      "service_count": 42
     },
     {
       "id": "search-and-web-intelligence",
@@ -3786,6 +3788,42 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "oversight-and-approval/pilot",
+      "slug": "pilot",
+      "name": "Pilot",
+      "tagline": "When your agent gets stuck, a person steps in",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://pilotapp.dev",
+      "repository": "https://github.com/rozetyp/pilot",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pilot.md",
+      "source_path": "services/oversight-and-approval/pilot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ partial (local SDK/server setup).",
+        "instruction": "Read https://pilotapp.dev/docs/mcp and follow its \"Set it up\" steps to add Pilot and Playwright MCP.",
+        "url": "https://pilotapp.dev/docs/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "websocket",
+        "webhook",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-21: GET https://pilotapp.dev, /llms.txt, /docs/mcp, /docs/phone, /relay, /docs/security and /docs/limitations returned HTTP 200. GitHub rozetyp/pilot returned HTTP 200, license MIT, last push 2026-12-20 (MCP server and phone rescues)",
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://pilotapp.dev"
+      ]
     },
     {
       "id": "oversight-and-approval/pippin",
@@ -8204,6 +8242,47 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/lobu",
+      "slug": "lobu",
+      "name": "Lobu",
+      "tagline": "Keep your context when you change agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://lobu.ai",
+      "repository": "https://github.com/lobu-ai/lobu",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/lobu.md",
+      "source_path": "services/memory-and-state/lobu.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP — hosted Streamable HTTP endpoint with OAuth sign-in, or self-hosted MCP setup (⚠️ a person signs in or completes self-hosted setup first).",
+        "instruction": "npx @lobu/cli@latest connect",
+        "url": "https://lobu.ai/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-21: homepage, llms.txt, agents.md, MCP page, repository, and OAuth protected-resource metadata returned HTTP 200. An unauthenticated MCP initialize POST to https://lobu.ai/mcp returned HTTP 401 with WWW-Authenticate pointing to the protected-resource metadata. Repository is Apache-2.0 and TypeScript.",
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://lobu.ai/",
+        "https://lobu.ai/llms.txt",
+        "https://lobu.ai/agents.md",
+        "https://lobu.ai/mcp/",
+        "https://github.com/lobu-ai/lobu",
+        "https://lobu.ai/.well-known/oauth-protected-resource/mcp",
+        "https://lobu.ai/mcp"
+      ]
     },
     {
       "id": "memory-and-state/loom",
