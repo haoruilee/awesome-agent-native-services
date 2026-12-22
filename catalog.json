@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "bd3223e33eac4d45f1820fcd53a6be456e81f6ad0edcd395b59008b64012b32f",
+      "value": "926acd1a3851725858f37cd98fb2536c222187b07a84499eb3627efbcdfe67a3",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -116,6 +116,7 @@
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
         "services/oversight-and-approval/sallyport.md",
@@ -428,7 +429,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 392
+    "services": 393
   },
   "categories": [
     {
@@ -457,7 +458,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 9
+      "service_count": 10
     },
     {
       "id": "commerce-and-payments",
@@ -3785,6 +3786,42 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "oversight-and-approval/pilot",
+      "slug": "pilot",
+      "name": "Pilot",
+      "tagline": "When your agent gets stuck, a person steps in",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "oversight-and-approval",
+      "website": "https://pilotapp.dev",
+      "repository": "https://github.com/rozetyp/pilot",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pilot.md",
+      "source_path": "services/oversight-and-approval/pilot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ partial (local SDK/server setup).",
+        "instruction": "Read https://pilotapp.dev/docs/mcp and follow its \"Set it up\" steps to add Pilot and Playwright MCP.",
+        "url": "https://pilotapp.dev/docs/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "websocket",
+        "webhook",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-21: GET https://pilotapp.dev, /llms.txt, /docs/mcp, /docs/phone, /relay, /docs/security and /docs/limitations returned HTTP 200. GitHub rozetyp/pilot returned HTTP 200, license MIT, last push 2026-12-20 (MCP server and phone rescues)",
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://pilotapp.dev"
+      ]
     },
     {
       "id": "oversight-and-approval/pippin",
