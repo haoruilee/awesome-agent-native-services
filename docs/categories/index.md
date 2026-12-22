@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 394 agent-native services across 16 curated infrastructure collections."
+description: "Browse 395 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -123,7 +123,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">15</span>
     <span class="collection-card__title">LLM Gateway &amp; Routing</span>
-    <span class="collection-card__count">13</span>
+    <span class="collection-card__count">14</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--16" href="{{ '/categories/agent-social-network/' | relative_url }}">
