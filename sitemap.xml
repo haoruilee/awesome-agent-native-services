@@ -1591,6 +1591,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/pilot/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/pipecat/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
