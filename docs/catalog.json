@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "1d9306b5bf71b565eae59eaedeb97172dc4d9379baa7d06345c93c314a9edae6",
+      "value": "1d78d3ac82a89c97a4285cb32399cc81e7e674f74b120bf6324745846c21958d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -351,6 +351,7 @@
         "services/observability-and-tracing/numbat.md",
         "services/observability-and-tracing/openlit.md",
         "services/observability-and-tracing/orcareplay.md",
+        "services/observability-and-tracing/scanpay.md",
         "services/observability-and-tracing/traceroot.md",
         "services/durable-execution-and-scheduling/README.md",
         "services/durable-execution-and-scheduling/agent-autoloop.md",
@@ -438,7 +439,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 402
+    "services": 403
   },
   "categories": [
     {
@@ -516,7 +517,7 @@
       "name": "Observability & Tracing",
       "description": "Services that give teams structured visibility into agent execution — capturing the full trajectory of an agent's reasoning, tool calls, memory accesses, and outputs in a semantic format that humans can inspect and improve upon.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md",
-      "service_count": 17
+      "service_count": 18
     },
     {
       "id": "durable-execution-and-scheduling",
@@ -11636,6 +11637,41 @@
       "verification_sources": [
         "https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay",
         "https://registry.npmjs.org/orcareplay/latest"
+      ]
+    },
+    {
+      "id": "observability-and-tracing/scanpay",
+      "slug": "scanpay",
+      "name": "ScanPay",
+      "tagline": "Check the code before you run it.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "observability-and-tracing",
+      "website": "https://misterio070.github.io/scanpay-landing/",
+      "repository": "https://github.com/Misterio070/scanpay",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/scanpay.md",
+      "source_path": "services/observability-and-tracing/scanpay.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "⚠️ Read the documentation by URL. Use remote MCP or the HTTP API with a separately authorized payer for paid requests.",
+        "instruction": "curl -i https://scanpay-ob3w.onrender.com/api/v1/scan/quick\ncurl -i https://scanpay-ob3w.onrender.com/api/v1/scan\ncurl -i https://scanpay-ob3w.onrender.com/api/v1/trust/check",
+        "url": "https://scanpay-ob3w.onrender.com/api/v1/scan/quick"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/Misterio070/scanpay"
       ]
     },
     {
