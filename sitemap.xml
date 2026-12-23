@@ -191,6 +191,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agent-commerce-guard/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agent-commons/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -482,6 +487,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/bowmark/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/boxd/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1081,6 +1091,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/kunavo-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/kwant/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1197,6 +1212,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/mandala-computer/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/mario-radar/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2092,6 +2112,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/xiurouter/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/xno-skills/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
