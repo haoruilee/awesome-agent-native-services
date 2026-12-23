@@ -546,6 +546,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/browz/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/buddy-sandboxes/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1551,6 +1556,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/oversia/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/oya-browser/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1811,6 +1821,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/scanpay/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/scrapybara/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1967,6 +1982,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/switchboard/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/switchboard-chat/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

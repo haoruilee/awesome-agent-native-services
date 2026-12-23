@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "1d9306b5bf71b565eae59eaedeb97172dc4d9379baa7d06345c93c314a9edae6",
+      "value": "d22006d4c3984ad41d463552fe093468b1d16960856d7222c9c0477c389c755d",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -37,6 +37,7 @@
         "services/communication/peerbox.md",
         "services/communication/sendforme.md",
         "services/communication/sendraven.md",
+        "services/communication/switchboard-chat.md",
         "services/browser-and-web-execution/README.md",
         "services/browser-and-web-execution/agent-browser.md",
         "services/browser-and-web-execution/agentql.md",
@@ -48,6 +49,7 @@
         "services/browser-and-web-execution/browser-mcp.md",
         "services/browser-and-web-execution/browser-use-cloud.md",
         "services/browser-and-web-execution/browserbase.md",
+        "services/browser-and-web-execution/browz.md",
         "services/browser-and-web-execution/camofox.md",
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
         "services/browser-and-web-execution/computer-use-mini.md",
@@ -119,6 +121,7 @@
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/oversia.md",
         "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
@@ -351,6 +354,7 @@
         "services/observability-and-tracing/numbat.md",
         "services/observability-and-tracing/openlit.md",
         "services/observability-and-tracing/orcareplay.md",
+        "services/observability-and-tracing/scanpay.md",
         "services/observability-and-tracing/traceroot.md",
         "services/durable-execution-and-scheduling/README.md",
         "services/durable-execution-and-scheduling/agent-autoloop.md",
@@ -438,7 +442,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 402
+    "services": 406
   },
   "categories": [
     {
@@ -446,14 +450,14 @@
       "name": "Communication",
       "description": "Services that give AI agents a first-class communication identity on the internet — not a proxy to a human's mailbox or messaging account, but an identity the agent owns and operates autonomously.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "browser-and-web-execution",
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "tool-access-and-integration",
@@ -467,7 +471,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 10
+      "service_count": 11
     },
     {
       "id": "commerce-and-payments",
@@ -516,7 +520,7 @@
       "name": "Observability & Tracing",
       "description": "Services that give teams structured visibility into agent execution — capturing the full trajectory of an agent's reasoning, tool calls, memory accesses, and outputs in a semantic format that humans can inspect and improve upon.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md",
-      "service_count": 17
+      "service_count": 18
     },
     {
       "id": "durable-execution-and-scheduling",
@@ -1282,6 +1286,39 @@
       "verification_sources": []
     },
     {
+      "id": "communication/switchboard-chat",
+      "slug": "switchboard-chat",
+      "name": "Switchboard Chat",
+      "tagline": "Bring your AI Agents to Messaging Apps",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "communication",
+      "website": "https://useswitchboard.chat",
+      "repository": "https://github.com/useswitchboard/switchboard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/switchboard-chat.md",
+      "source_path": "services/communication/switchboard-chat.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth) + Agent Skill (⚠️ partial URL onboarding)",
+        "instruction": "Set up https://mcp.useswitchboard.chat/setup.md",
+        "url": "https://mcp.useswitchboard.chat/setup.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/useswitchboard/switchboard"
+      ]
+    },
+    {
       "id": "browser-and-web-execution/agent-browser",
       "slug": "agent-browser",
       "name": "Vercel Agent Browser",
@@ -1595,6 +1632,43 @@
       "verification_sources": []
     },
     {
+      "id": "browser-and-web-execution/browz",
+      "slug": "browz",
+      "name": "Browz",
+      "tagline": "The most secure anti-detect browser, for you and your AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://gobrowz.com/",
+      "repository": "https://github.com/GoBrowz/browz-agent-recipes",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/browz.md",
+      "source_path": "services/browser-and-web-execution/browz.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "# MCP (local, stdio, 39 tools):\nclaude mcp add browz -- npx -y @browz/mcp\n\n# MCP (hosted, Streamable HTTP with OAuth, 17 tools, free public beta):\nhttps://mcp.gobrowz.com/mcp\n\n# Coding-time Skill:\nnpx skills add GoBrowz/browz-agent-recipes",
+        "url": "https://mcp.gobrowz.com/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "browser-and-web-execution/camofox",
       "slug": "camofox",
       "name": "CamoFox Browser",
@@ -1795,7 +1869,7 @@
       "id": "browser-and-web-execution/firecrawl",
       "slug": "firecrawl",
       "name": "Firecrawl",
-      "tagline": "Turn any website into LLM-ready data.",
+      "tagline": "Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and structured data providers in Firecrawl Alexandria.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "unknown",
@@ -1807,14 +1881,17 @@
       "onboarding": {
         "type": "agent-skill",
         "pattern": null,
-        "instruction": "npx skills add firecrawl/cli",
-        "url": null
+        "instruction": "https://mcp.firecrawl.dev/v2/mcp",
+        "url": "https://mcp.firecrawl.dev/v2/mcp"
       },
       "protocols": [
         "agent-skill",
         "mcp",
         "rest",
+        "cli",
         "sdk",
+        "stdio",
+        "http",
         "api"
       ],
       "mcp_status": "available",
@@ -3914,6 +3991,40 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "oversight-and-approval/oversia",
+      "slug": "oversia",
+      "name": "Oversia",
+      "tagline": "Your AI can spend and sign for you. Oversia makes it ask you first.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "oversight-and-approval",
+      "website": "https://oversia.ai",
+      "repository": "https://github.com/sentinel-governance/oversia-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/oversia.md",
+      "source_path": "services/oversight-and-approval/oversia.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP (remote, OAuth 2.1).",
+        "instruction": "claude mcp add --transport http oversia https://oversia.ai/mcp",
+        "url": "https://oversia.ai/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/sentinel-governance/oversia-mcp"
+      ]
     },
     {
       "id": "oversight-and-approval/pilot",
@@ -11636,6 +11747,41 @@
       "verification_sources": [
         "https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay",
         "https://registry.npmjs.org/orcareplay/latest"
+      ]
+    },
+    {
+      "id": "observability-and-tracing/scanpay",
+      "slug": "scanpay",
+      "name": "ScanPay",
+      "tagline": "Check the code before you run it.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "observability-and-tracing",
+      "website": "https://misterio070.github.io/scanpay-landing/",
+      "repository": "https://github.com/Misterio070/scanpay",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/scanpay.md",
+      "source_path": "services/observability-and-tracing/scanpay.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "⚠️ Read the documentation by URL. Use remote MCP or the HTTP API with a separately authorized payer for paid requests.",
+        "instruction": "curl -i https://scanpay-ob3w.onrender.com/api/v1/scan/quick\ncurl -i https://scanpay-ob3w.onrender.com/api/v1/scan\ncurl -i https://scanpay-ob3w.onrender.com/api/v1/trust/check",
+        "url": "https://scanpay-ob3w.onrender.com/api/v1/scan/quick"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/Misterio070/scanpay"
       ]
     },
     {

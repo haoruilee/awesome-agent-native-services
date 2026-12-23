@@ -22,7 +22,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [Vercel Agent Browser](agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI, Chrome for Testing, scriptable browser control | ⚠️ |
 | [Browser MCP](browser-mcp.md) [![⭐](https://img.shields.io/github/stars/BrowserMCP/mcp?style=social)](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | Puppeteer MCP, accessibility-tree actions, optional vision | ✅ |
 | [Browserbase](browserbase.md) | A web browser for AI agents & applications | REST, Playwright, Puppeteer, Selenium, CDP | ✅ |
-| [Firecrawl](firecrawl.md) | Turn any website into LLM-ready data | REST, Python SDK, Node.js SDK | ✅ |
+| [Firecrawl](firecrawl.md) | Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and data providers in Firecrawl Alexandria | Hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), REST API, Python/Node SDKs, CLI, Skills | ✅ |
 | [Bright Data Agent Browser](bright-data-agent-browser.md) | A cloud browser built for AI agents — with built-in website unlocking | REST API, AI SDK, MCP | ✅ |
 | [bb-browser](bb-browser.md) | Your browser is the API — 103 commands across 36 platforms using your real login state | CLI, MCP server, HTTP daemon | ✅ |
 | [OpenCLI](opencli.md) | Make any website, Electron app, or local tool your CLI — reuse Chrome login, structured output | CLI, Browser Bridge extension, npm `registry` export | ⚠️ |

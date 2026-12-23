@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 402 agent-native services across 16 curated infrastructure collections."
+description: "Browse 406 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -11,7 +11,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">01</span>
     <span class="collection-card__title">Communication</span>
-    <span class="collection-card__count">21</span>
+    <span class="collection-card__count">22</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--02" href="{{ '/categories/browser-and-web-execution/' | relative_url }}">
@@ -19,7 +19,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">02</span>
     <span class="collection-card__title">Browser &amp; Web Execution</span>
-    <span class="collection-card__count">37</span>
+    <span class="collection-card__count">38</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--03" href="{{ '/categories/tool-access-and-integration/' | relative_url }}">
@@ -35,7 +35,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">04</span>
     <span class="collection-card__title">Oversight &amp; Approval</span>
-    <span class="collection-card__count">10</span>
+    <span class="collection-card__count">11</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--05" href="{{ '/categories/commerce-and-payments/' | relative_url }}">
@@ -91,7 +91,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">11</span>
     <span class="collection-card__title">Observability &amp; Tracing</span>
-    <span class="collection-card__count">17</span>
+    <span class="collection-card__count">18</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--12" href="{{ '/categories/durable-execution-and-scheduling/' | relative_url }}">
