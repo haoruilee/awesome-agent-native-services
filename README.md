@@ -497,6 +497,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [RustXNG](services/search-and-web-intelligence/rustxng.md) [![⭐](https://img.shields.io/github/stars/RustXNG/RustXNG?style=social)](https://github.com/RustXNG/RustXNG) | Self-hosted Rust metasearch and grounding engine for AI agents | Merged metasearch · `/scrape`/`/crawl`/`/map`/`/extract` · session-scoped `read_page` · `max_payload_tokens` caps · optional Tantivy index | ✅ | `cargo install rustxng --locked` (or Docker) then `rustxng mcp` or `POST /mcp` (⚠️ self-hosted setup) |
 
 ---
+| [OpenIntel MCP](services/search-and-web-intelligence/open-intel-mcp.md) [![⭐](https://img.shields.io/github/stars/sanfeng666/open-intel-mcp?style=social)](https://github.com/sanfeng666/open-intel-mcp) | Zero-auth remote MCP for Kalshi/Polymarket odds, 125+ direct ATS jobs & B2B domain tech/DNS intelligence | `query_prediction_markets` · `search_direct_ats_jobs` · `enrich_b2b_domain` · Streamable HTTP · MIT | ✅ | Connect directly to `https://rapidapi-edge-hub.rapidapi-edge-hub.workers.dev/mcp` (no API key required; Official MCP Registry `io.github.sanfeng666/open-intel-mcp`) |
 
 ## 10. Code Execution Services
 
