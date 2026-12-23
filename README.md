@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**398 services across 16 categories.**
+**399 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 29 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 61 | Execution, session isolation, secrets, and gateway |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 62 | Execution, session isolation, secrets, and gateway |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 61 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
@@ -376,6 +376,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Omnara](services/agent-runtime-and-infrastructure/omnara.md) [![⭐](https://img.shields.io/github/stars/omnara-ai/omnara?style=social)](https://github.com/omnara-ai/omnara) | Open-source managed agent platform (Apache-2.0 alternative to Claude Managed Agents) | Postgres durable step log · crash resume with interrupted-tool marking · `@omnara/sdk` · multi-machine outbound daemon · per-tool approvals | ✅ | `npx omnara login` or follow https://www.omnara.com/skill.md (⚠️ browser sign-in or `OMNARA_TOKEN`, or self-host via Docker Compose) |
 | [Layer Guard](services/agent-runtime-and-infrastructure/layer-guard.md) [![⭐](https://img.shields.io/github/stars/ztxtech/layer-guard?style=social)](https://github.com/ztxtech/layer-guard) | Pre-write path guardrails for AI coding agents — local TOML rules, suggested paths and short-lived receipts | Local TOML rules · `check_file_creation` + 10-minute receipt · pre-write hook · CLI · optional macOS sandbox | ✅ | Local install + hook setup: `git clone https://github.com/ztxtech/layer-guard.git`, `pip install -e .`, register `layer-guard-hook` and `layer-guard-mcp` — [setup guide](https://github.com/ztxtech/layer-guard/blob/main/skills/layer-guard/SKILL.md) (⚠️ not a one-URL join path) |
 | [boxd](services/agent-runtime-and-infrastructure/boxd.md) [![⭐](https://img.shields.io/github/stars/boxd-sh/sdk?style=social)](https://github.com/boxd-sh/sdk) | Composable computers for Devs and Agents | Agent sessions with numbered events · persistent microVMs · live fork · egress allowlist · host-bound secrets | ⚠️ | ⚠️ Read https://boxd.sh/llms.txt and follow the instructions. A person signs up, then signs in or creates the API key. The first 2 machines need no payment method |
+| [Mario Radar](services/agent-runtime-and-infrastructure/mario-radar.md) [![⭐](https://img.shields.io/github/stars/SimplibotAI/mario-plugin?style=social)](https://github.com/SimplibotAI/mario-plugin) | Security alerts for the tools your code depends on | Agent-kept project tool list · alert sheet checked against the code and ticked · `mario exposed` · package check without an account | ✅ | `Check my project: https://marioradar.com/start` (⚠️ synced alerts need a Mario account and an API key typed by the human) or `npx skills add SimplibotAI/mario-plugin`; MCP: `https://marioradar.com/mcp/public` (no account) |
 
 ---
 

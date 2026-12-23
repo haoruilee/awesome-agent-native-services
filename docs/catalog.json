@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "0fdeb328ad250c700ef4bbc6ea7436adf73ebe1f1707ce96fdae354463271ae3",
+      "value": "cd4b0c5f38e6341197d459a7210df7078ee20da414e1c94f782a3360fd43a302",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -191,6 +191,7 @@
         "services/agent-runtime-and-infrastructure/letta.md",
         "services/agent-runtime-and-infrastructure/limrun.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
+        "services/agent-runtime-and-infrastructure/mario-radar.md",
         "services/agent-runtime-and-infrastructure/mobile-next.md",
         "services/agent-runtime-and-infrastructure/mobilebox.md",
         "services/agent-runtime-and-infrastructure/mobilerun.md",
@@ -434,7 +435,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 398
+    "services": 399
   },
   "categories": [
     {
@@ -477,7 +478,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 61
+      "service_count": 62
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6261,6 +6262,48 @@
         "https://mandala.computer/llms.txt",
         "https://app.mandala.computer/docs",
         "https://app.mandala.computer/mcp"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/mario-radar",
+      "slug": "mario-radar",
+      "name": "Mario Radar",
+      "tagline": "Mario Radar: security alerts for the tools your code depends on",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://marioradar.com",
+      "repository": "https://github.com/SimplibotAI/mario-plugin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mario-radar.md",
+      "source_path": "services/agent-runtime-and-infrastructure/mario-radar.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL onboarding + CLI + MCP + Agent Skill. ⚠️ The survey and the list work without an account, but synced project alerts need a Mario account and its API key, created by the human.",
+        "instruction": "Check my project: https://marioradar.com/start",
+        "url": "https://marioradar.com/start"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-22 (UTC): homepage, skill.md, start guide, llms.txt, repository and skills.sh listing returned HTTP 200. Public repo, default branch main at 96cb0b0, latest release v1.0.18, MIT. The public MCP endpoint answered tools/list with 3 tools.",
+      "verified_at": "2026-12-22",
+      "verification_sources": [
+        "https://marioradar.com",
+        "https://marioradar.com/skill.md",
+        "https://marioradar.com/start",
+        "https://marioradar.com/llms.txt",
+        "https://github.com/SimplibotAI/mario-plugin",
+        "https://www.skills.sh/simplibotai/mario-plugin"
       ]
     },
     {

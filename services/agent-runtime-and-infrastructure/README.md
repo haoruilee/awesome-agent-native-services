@@ -82,6 +82,7 @@ The services in this category were purpose-built to fill this gap.
 | [Omnara](omnara.md) [![⭐](https://img.shields.io/github/stars/omnara-ai/omnara?style=social)](https://github.com/omnara-ai/omnara) | Open-source managed agent platform (Apache-2.0 alternative to Claude Managed Agents) | Postgres durable step log · `@omnara/sdk` · REST API · `omnara` CLI · MCP · `skill.md` · multi-machine daemon | ✅ |
 | [Layer Guard](layer-guard.md) [![⭐](https://img.shields.io/github/stars/ztxtech/layer-guard?style=social)](https://github.com/ztxtech/layer-guard) | Pre-write path guardrails for AI coding agents — local TOML rules, suggested paths and short-lived receipts | Pre-write `PreToolUse` hook · stdio MCP (`check_file_creation`, `list_categories`) · CLI · optional macOS sandbox · local setup skill | ✅ |
 | [boxd](boxd.md) [![⭐](https://img.shields.io/github/stars/boxd-sh/sdk?style=social)](https://github.com/boxd-sh/sdk) | Composable computers for Devs and Agents | Persistent Linux microVMs · `boxd` CLI (`--json`) · Python/TypeScript SDKs · agent sessions API · host-bound secrets · Agent Skill | ⚠️ |
+| [Mario Radar](mario-radar.md) [![⭐](https://img.shields.io/github/stars/SimplibotAI/mario-plugin?style=social)](https://github.com/SimplibotAI/mario-plugin) | Security alerts for the tools your code depends on | Public MCP (`marioradar.com/mcp/public`) and keyed MCP · `mario` CLI · JSON API · `skill.md` · plugin | ✅ |
 
 
 
