@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "1d9306b5bf71b565eae59eaedeb97172dc4d9379baa7d06345c93c314a9edae6",
+      "value": "a93d2185101bf281bfc99dcad2e575abe684440f59e00661a9d54e4c907b4ef2",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -37,6 +37,7 @@
         "services/communication/peerbox.md",
         "services/communication/sendforme.md",
         "services/communication/sendraven.md",
+        "services/communication/switchboard-chat.md",
         "services/browser-and-web-execution/README.md",
         "services/browser-and-web-execution/agent-browser.md",
         "services/browser-and-web-execution/agentql.md",
@@ -438,7 +439,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 402
+    "services": 403
   },
   "categories": [
     {
@@ -446,7 +447,7 @@
       "name": "Communication",
       "description": "Services that give AI agents a first-class communication identity on the internet — not a proxy to a human's mailbox or messaging account, but an identity the agent owns and operates autonomously.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "browser-and-web-execution",
@@ -1280,6 +1281,39 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "communication/switchboard-chat",
+      "slug": "switchboard-chat",
+      "name": "Switchboard Chat",
+      "tagline": "Bring your AI Agents to Messaging Apps",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "communication",
+      "website": "https://useswitchboard.chat",
+      "repository": "https://github.com/useswitchboard/switchboard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/switchboard-chat.md",
+      "source_path": "services/communication/switchboard-chat.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth) + Agent Skill (⚠️ partial URL onboarding)",
+        "instruction": "Set up https://mcp.useswitchboard.chat/setup.md",
+        "url": "https://mcp.useswitchboard.chat/setup.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/useswitchboard/switchboard"
+      ]
     },
     {
       "id": "browser-and-web-execution/agent-browser",
