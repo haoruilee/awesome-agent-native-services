@@ -1831,6 +1831,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/sendforme/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/sendraven/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

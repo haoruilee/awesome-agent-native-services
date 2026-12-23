@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "382283f91ff693059315a72fbe16b1c12e777843fbfff9096f9d58df74ecf084",
+      "value": "2d1186b111e2326edf128d133b6e7777281b3b7153c9fd66ccc47ac1b76ff751",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -35,6 +35,7 @@
         "services/communication/openmail.md",
         "services/communication/outreachagent.md",
         "services/communication/peerbox.md",
+        "services/communication/sendforme.md",
         "services/communication/sendraven.md",
         "services/browser-and-web-execution/README.md",
         "services/browser-and-web-execution/agent-browser.md",
@@ -437,7 +438,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 401
+    "services": 402
   },
   "categories": [
     {
@@ -445,7 +446,7 @@
       "name": "Communication",
       "description": "Services that give AI agents a first-class communication identity on the internet — not a proxy to a human's mailbox or messaging account, but an identity the agent owns and operates autonomously.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md",
-      "service_count": 20
+      "service_count": 21
     },
     {
       "id": "browser-and-web-execution",
@@ -1202,6 +1203,48 @@
         "https://github.com/BukeLy/peerbox#quick-start",
         "https://github.com/BukeLy/peerbox/releases/tag/v0.3.3",
         "https://registry.modelcontextprotocol.io/v0/servers?search=peerbox"
+      ]
+    },
+    {
+      "id": "communication/sendforme",
+      "slug": "sendforme",
+      "name": "SendForMe",
+      "tagline": "SendForMe: Mail Letters From Your AI Agent (MCP + API)",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "communication",
+      "website": "https://sendforme.co/",
+      "repository": "https://github.com/sendforme-co/sendforme",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/sendforme.md",
+      "source_path": "services/communication/sendforme.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth) + REST API + Agent Skill (⚠️ partial URL onboarding)",
+        "instruction": "Read https://sendforme.co/skill.md and follow the instructions to connect and mail a letter.",
+        "url": "https://sendforme.co/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Re-checked 2026-12-23: homepage, llms.txt, skill.md, MCP docs, and public repo (MIT) returned HTTP 200; POST https://sendforme.co/mcp/open initialize returned HTTP 200 (sendforme 1.0.0); bare GET on https://sendforme.co/mcp returned HTTP 405 (Streamable HTTP POST endpoint).",
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://sendforme.co/",
+        "https://sendforme.co/llms.txt",
+        "https://sendforme.co/skill.md",
+        "https://sendforme.co/docs/mcp",
+        "https://github.com/sendforme-co/sendforme",
+        "https://sendforme.co/mcp/open",
+        "https://sendforme.co/mcp"
       ]
     },
     {

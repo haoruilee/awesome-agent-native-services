@@ -8,7 +8,7 @@ image: "/assets/images/editorial-communication.webp"
 permalink: /categories/communication/
 page_kind: collection
 collection_number: "01"
-service_count: 20
+service_count: 21
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md">Collection notes ↗</a></p>
@@ -288,7 +288,21 @@ The longer comparison is [How to choose an email API for AI agents](/guides/choo
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://sendforme.co/" rel="noopener noreferrer">SendForMe</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/sendforme/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">SendForMe: Mail Letters From Your AI Agent (MCP + API)</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/sendforme/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/sendforme.md">Dossier ↗</a>
+      <a href="https://github.com/sendforme-co/sendforme">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
