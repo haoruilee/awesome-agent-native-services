@@ -1811,6 +1811,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/scanpay/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/scrapybara/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

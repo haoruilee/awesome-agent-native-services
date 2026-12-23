@@ -8,7 +8,7 @@ image: "/assets/images/editorial-observability.webp"
 permalink: /categories/observability-and-tracing/
 page_kind: collection
 collection_number: "11"
-service_count: 17
+service_count: 18
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/README.md">Collection notes ↗</a></p>
@@ -249,6 +249,20 @@ A useful record names the tool, the context that was inserted, and the output th
     </div>
   </article>
   <article class="service-card atlas-sheet--arrival atlas-visual--01">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://misterio070.github.io/scanpay-landing/" rel="noopener noreferrer">ScanPay</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/scanpay/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Check the code before you run it.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/scanpay/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/observability-and-tracing/scanpay.md">Dossier ↗</a>
+      <a href="https://github.com/Misterio070/scanpay">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
