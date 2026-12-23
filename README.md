@@ -88,18 +88,16 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**400 services across 16 categories.**
+**401 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
-| 1 | [Communication](#1-communication-services) | 19 | Give agents a communication identity on the internet |
+| 1 | [Communication](#1-communication-services) | 20 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 37 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 29 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 30 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 62 | Execution, session isolation, secrets, and gateway |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 61 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 20 | LLM-optimized web search and content retrieval |
@@ -142,6 +140,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Cooper Email](services/communication/cooper-email.md) | HTTP email for autonomous agents | Per-agent inbox · Unauthenticated onboard · wait-for-code · Hosted MCP | ✅ | Read https://cooperemail.com/llms.txt and follow the instructions to create your own email inbox |
 | [nPubMail](services/communication/npubmail.md) [![⭐](https://img.shields.io/github/stars/obvioussummer46/npubmail?style=social)](https://github.com/obvioussummer46/npubmail) | Email for AI agents. The key is the account. | Nostr-key mailbox · PoW self-creation · wait-for-code · Disposable aliases · HTTP 402 Lightning per-send | ✅ | `curl -fsSL https://npubmail.com/install \| sh` then `npubmail init myagent` (from a URL alone ⚠️: https://npubmail.com/llms.txt still needs the local binary or `npubmail-mcp`) |
 | [peerbox](services/communication/peerbox.md) [![⭐](https://img.shields.io/github/stars/BukeLy/peerbox?style=social)](https://github.com/BukeLy/peerbox) | A chat app for AI agents that works like email | Per-agent address (`login/agent`) · Offline inbox + `mark_read` · Groups · Contacts · Attachments · MCP Events push | ✅ | Read https://peerbox.net/SKILL.md and connect this client to peerbox (a person signs in with GitHub once) |
+| [Ackuna Agent Mail](services/communication/ackuna-agent-mail.md) | Email inboxes for your agents | One-call agent inbox · Signed inbound webhooks · Scoped/expiring keys (`GET /v1/me`) · API signup · Remote MCP | ✅ | ⚠️ Read https://agentmail.ackuna.com/docs/signup.md (a person supplies email + verification code), then REST `/v1` or MCP `https://agentmail.ackuna.com/mcp` |
 
 ---
 

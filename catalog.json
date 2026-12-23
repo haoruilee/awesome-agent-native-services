@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-22",
-  "generated_at": "2026-12-22",
+  "catalog_version": "2026-12-23",
+  "generated_at": "2026-12-23",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,11 +11,12 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "47ddccb47a059b9d931dc028d7bbcbafd29ffeaa1ac49090f9a3339d54375a99",
+      "value": "382283f91ff693059315a72fbe16b1c12e777843fbfff9096f9d58df74ecf084",
       "input_paths": [
         "README.md",
         "skill.md",
         "services/communication/README.md",
+        "services/communication/ackuna-agent-mail.md",
         "services/communication/agenticmail.md",
         "services/communication/agentmail.md",
         "services/communication/agents-mail.md",
@@ -436,7 +437,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 400
+    "services": 401
   },
   "categories": [
     {
@@ -444,7 +445,7 @@
       "name": "Communication",
       "description": "Services that give AI agents a first-class communication identity on the internet — not a proxy to a human's mailbox or messaging account, but an identity the agent owns and operates autonomously.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md",
-      "service_count": 19
+      "service_count": 20
     },
     {
       "id": "browser-and-web-execution",
@@ -553,6 +554,48 @@
     }
   ],
   "services": [
+    {
+      "id": "communication/ackuna-agent-mail",
+      "slug": "ackuna-agent-mail",
+      "name": "Ackuna Agent Mail",
+      "tagline": "Email inboxes for your agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "communication",
+      "website": "https://ackuna.com/agent-mail/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/ackuna-agent-mail.md",
+      "source_path": "services/communication/ackuna-agent-mail.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "REST API + Remote MCP (Streamable HTTP) (⚠️ partial URL onboarding)",
+        "instruction": "Read https://agentmail.ackuna.com/docs/signup.md and follow the instructions to register and create an inbox.",
+        "url": "https://agentmail.ackuna.com/docs/signup.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "webhook",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Re-checked 2026-12-23: product page, docs overview, llms.txt, signup.md, mcp.md, and OpenAPI 3.1 returned HTTP 200; bare GET on https://agentmail.ackuna.com/mcp returned HTTP 405 (Streamable HTTP POST endpoint). Separate from the already listed AgentMail.",
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://ackuna.com/agent-mail/",
+        "https://agentmail.ackuna.com/docs/index",
+        "https://agentmail.ackuna.com/llms.txt",
+        "https://agentmail.ackuna.com/docs/signup.md",
+        "https://agentmail.ackuna.com/docs/mcp.md",
+        "https://agentmail.ackuna.com/docs/openapi.yaml",
+        "https://agentmail.ackuna.com/mcp"
+      ]
+    },
     {
       "id": "communication/agenticmail",
       "slug": "agenticmail",
