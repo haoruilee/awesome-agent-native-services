@@ -95,7 +95,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 37 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
-| 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
+| 4 | [Oversight & Approval](#4-oversight--approval-services) | 11 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 30 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 62 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
@@ -265,6 +265,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Pippin](services/oversight-and-approval/pippin.md) | Group chat for a person and their agents, end to end encrypted | Owner-key labels · `ask` / `approve` · `--careful` press-and-hold · background `wait` | ✅ | `npx -y pippin-chat@latest start` (⚠️ a person opens the link to own the chat; Node 22). Homepage is HTML. `/llms.txt` returned GET 404 on 2026-12-07 |
 | [voicehook](services/oversight-and-approval/voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | `decide` on a Decision Board · typed answer events with `answered_by` / `answered_owner_signed` · status board · no tool-call interception | ✅ | Read https://voicehook.ai/agent/SKILL.md and follow the instructions (⚠️ a person starts the call and hands over the invite link) · MCP: `https://voicehook.ai/mcp` |
 | [Pilot](services/oversight-and-approval/pilot.md) [![⭐](https://img.shields.io/github/stars/rozetyp/pilot?style=social)](https://github.com/rozetyp/pilot) | When your agent gets stuck, a person steps in | `rescue(page, reason)` / `request_human_help` · live CDP handoff to a signed 10-minute link · structured solved / unsolvable + note result | ✅ | Read https://pilotapp.dev/docs/mcp and follow its "Set it up" steps (⚠️ partial: local SDK/server setup, then a person restarts the MCP client) |
+| [Oversia](services/oversight-and-approval/oversia.md) [![⭐](https://img.shields.io/github/stars/sentinel-governance/oversia-mcp?style=social)](https://github.com/sentinel-governance/oversia-mcp) | Your AI can spend and sign for you. Oversia makes it ask you first. | `ask_before_acting` / `check_ask` · structured go ahead / no / wait answer · spending limits and always-ask kinds · dated record · cooperative gate, holds no wallet | ✅ | `claude mcp add --transport http oversia https://oversia.ai/mcp` (⚠️ a person signs in and presses Allow once) |
 
 ---
 

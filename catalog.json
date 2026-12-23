@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c5653f90e0e07342683a6a093b284e2ca5682935e71198cfd85daaad3512d54d",
+      "value": "280997e249c68d3f71b33342dbd2b40fc1702fb1c5fca9dec03b6a5e0e0bbf6f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -120,6 +120,7 @@
         "services/oversight-and-approval/README.md",
         "services/oversight-and-approval/cordum.md",
         "services/oversight-and-approval/humanlayer.md",
+        "services/oversight-and-approval/oversia.md",
         "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
@@ -440,7 +441,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 404
+    "services": 405
   },
   "categories": [
     {
@@ -469,7 +470,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 10
+      "service_count": 11
     },
     {
       "id": "commerce-and-payments",
@@ -3952,6 +3953,40 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "oversight-and-approval/oversia",
+      "slug": "oversia",
+      "name": "Oversia",
+      "tagline": "Your AI can spend and sign for you. Oversia makes it ask you first.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "oversight-and-approval",
+      "website": "https://oversia.ai",
+      "repository": "https://github.com/sentinel-governance/oversia-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/oversia.md",
+      "source_path": "services/oversight-and-approval/oversia.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP (remote, OAuth 2.1).",
+        "instruction": "claude mcp add --transport http oversia https://oversia.ai/mcp",
+        "url": "https://oversia.ai/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-23",
+      "verification_sources": [
+        "https://github.com/sentinel-governance/oversia-mcp"
+      ]
     },
     {
       "id": "oversight-and-approval/pilot",
