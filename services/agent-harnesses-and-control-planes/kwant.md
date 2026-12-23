@@ -12,8 +12,8 @@
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | AGPL-3.0 |
 | **Disclosure** | Proposed by [alexsergivan](https://github.com/alexsergivan), who disclosed being the author of kwant |
-| **Latest-month signal** | [0.8.2](https://github.com/alexsergivan/kwant/releases/tag/mac-v0.8.2) released 2026-11-10; 472 stars; AGPL-3.0; [kwant.si](https://kwant.si) returned HTTP 200. Operator-surface evidence is pinned to commit [2c93196](https://github.com/alexsergivan/kwant/commit/2c931968680ce26d65ec79e08cbf2527c0d2d25f) |
-| **Verified at** | 2026-11-10 |
+| **Latest-month signal** | Re-checked 2026-12-23: [kwant.si](https://kwant.si) returned HTTP 200; [alexsergivan/kwant](https://github.com/alexsergivan/kwant) actively pushed (`2026-12-23`), 741 stars, AGPL-3.0. Operator-surface evidence pinned to commit [2c93196](https://github.com/alexsergivan/kwant/commit/2c931968680ce26d65ec79e08cbf2527c0d2d25f) |
+| **Verified at** | 2026-12-23 |
 
 ---
 

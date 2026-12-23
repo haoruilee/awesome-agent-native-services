@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2d1186b111e2326edf128d133b6e7777281b3b7153c9fd66ccc47ac1b76ff751",
+      "value": "1d9306b5bf71b565eae59eaedeb97172dc4d9379baa7d06345c93c314a9edae6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -2962,11 +2962,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Homepage (apex https://corpusiq.io returns 308), llms.txt, developers, pricing.md and openapi.json HTTP 200 on 2026-11-10. POST https://mcp2.corpusiq.io/mcp initialize returned serverInfo.name multi-source-mcp version 1.0.0. Unauthenticated tools/list returned 121 tools. Unauthenticated tools/call returned HTTP 401. Registry io.corpusiq/multi-source-mcp 1.0.3 is latest. corpusiq-docs last push 2026-11-10, 28 stars, no license file",
-      "verified_at": "2026-11-10",
+      "latest_month_signal": "Re-checked 2026-12-23: homepage returned HTTP 200; corpusiq-docs last push 2026-12-22, 30 stars, no license file. Prior deep probe (2026-11-10): llms.txt, developers, pricing.md, and openapi.json HTTP 200; POST https://mcp2.corpusiq.io/mcp initialize returned multi-source-mcp with 121 tools (tools/call HTTP 401 without auth)",
+      "verified_at": "2026-12-23",
       "verification_sources": [
         "https://www.corpusiq.io/",
-        "https://corpusiq.io",
+        "https://github.com/CorpusIQ/corpusiq-docs",
         "https://www.corpusiq.io/llms.txt",
         "https://www.corpusiq.io/developers",
         "https://www.corpusiq.io/pricing.md",
@@ -6048,9 +6048,10 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Active on 2026-11-11 (~1.5k★)",
-      "verified_at": "2026-11-12",
+      "latest_month_signal": "Re-checked 2026-12-23: e2b.dev HTTP 200; e2b-dev/desktop last push 2026-12-22, ~1.6k★, Apache-2.0",
+      "verified_at": "2026-12-23",
       "verification_sources": [
+        "https://e2b.dev",
         "https://github.com/e2b-dev/desktop"
       ]
     },
@@ -6319,7 +6320,7 @@
       "tagline": "Unlock cloud agents for mobile dev teams",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
       "website": "https://limrun.com",
       "repository": "https://github.com/limrun-inc",
@@ -6343,10 +6344,10 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": null,
-      "verified_at": "2026-11-12",
+      "latest_month_signal": "Re-checked 2026-12-23: limrun.com returned HTTP 200 (\"Limrun \\| Serverless compute for agents\")",
+      "verified_at": "2026-12-23",
       "verification_sources": [
-        "https://github.com/limrun-inc"
+        "https://limrun.com"
       ]
     },
     {
@@ -6456,9 +6457,10 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Active on 2026-11-11 (~10.5k★ on mobile-mcp)",
-      "verified_at": "2026-11-12",
+      "latest_month_signal": "Re-checked 2026-12-23: mobilenext.ai HTTP 200; mobile-next/mobile-mcp last push 2026-12-21, ~11.5k★, Apache-2.0",
+      "verified_at": "2026-12-23",
       "verification_sources": [
+        "https://mobilenext.ai",
         "https://github.com/mobile-next/mobile-mcp"
       ]
     },
@@ -6531,9 +6533,10 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Active on 2026-11-12 (~10.0k★); formerly published as Droidrun",
-      "verified_at": "2026-11-12",
+      "latest_month_signal": "Re-checked 2026-12-23: mobilerun.ai HTTP 200; droidrun/mobilerun last push 2026-12-22, ~10.5k★, MIT; formerly published as Droidrun",
+      "verified_at": "2026-12-23",
       "verification_sources": [
+        "https://mobilerun.ai",
         "https://github.com/droidrun/mobilerun"
       ]
     },
@@ -6838,7 +6841,7 @@
       "tagline": "The agent-first cloud phone: cloud Android phones that AI agents can see and control, billed per second.",
       "classification": "agent-native",
       "status": "listed",
-      "lifecycle_status": "unknown",
+      "lifecycle_status": "active",
       "category": "agent-runtime-and-infrastructure",
       "website": "https://phonebox.dev",
       "repository": null,
@@ -6860,8 +6863,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": null,
-      "verified_at": "2026-11-12",
+      "latest_month_signal": "Re-checked 2026-12-23: phonebox.dev returned HTTP 200 (\"Phonebox: cloud Android phones for AI agents\")",
+      "verified_at": "2026-12-23",
       "verification_sources": [
         "https://phonebox.dev"
       ]
@@ -7620,11 +7623,11 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "0.8.2 released 2026-11-10; 472 stars; AGPL-3.0; kwant.si returned HTTP 200. Operator-surface evidence is pinned to commit 2c93196",
-      "verified_at": "2026-11-10",
+      "latest_month_signal": "Re-checked 2026-12-23: kwant.si returned HTTP 200; alexsergivan/kwant actively pushed (2026-12-23), 741 stars, AGPL-3.0. Operator-surface evidence pinned to commit 2c93196",
+      "verified_at": "2026-12-23",
       "verification_sources": [
-        "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.8.2",
         "https://kwant.si",
+        "https://github.com/alexsergivan/kwant",
         "https://github.com/alexsergivan/kwant/commit/2c931968680ce26d65ec79e08cbf2527c0d2d25f"
       ]
     },

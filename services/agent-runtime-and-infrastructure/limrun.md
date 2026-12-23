@@ -9,7 +9,8 @@
 | **GitHub** | https://github.com/limrun-inc (SDKs and skills; Apache-2.0 TypeScript/Python/Java SDKs) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
-| **Verified at** | 2026-11-12 |
+| **Latest-month signal** | Re-checked 2026-12-23: [limrun.com](https://limrun.com) returned HTTP 200 ("Limrun \| Serverless compute for agents") |
+| **Verified at** | 2026-12-23 |
 
 ---
 

@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Active on 2026-11-11 (~1.5k★) |
-| **Verified at** | 2026-11-12 |
+| **Latest-month signal** | Re-checked 2026-12-23: [e2b.dev](https://e2b.dev) HTTP 200; [e2b-dev/desktop](https://github.com/e2b-dev/desktop) last push `2026-12-22`, ~1.6k★, Apache-2.0 |
+| **Verified at** | 2026-12-23 |
 
 ---
 
