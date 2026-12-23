@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "6357a07f070f8e3d3a2b21bb752168647e1f248d6992a7626bfac7e7747f9b8e",
+      "value": "47ddccb47a059b9d931dc028d7bbcbafd29ffeaa1ac49090f9a3339d54375a99",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -128,6 +128,7 @@
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
         "services/commerce-and-payments/affixio.md",
+        "services/commerce-and-payments/agent-commerce-guard.md",
         "services/commerce-and-payments/agent402-pay-mcp.md",
         "services/commerce-and-payments/agentkoin.md",
         "services/commerce-and-payments/agentmall.md",
@@ -154,6 +155,7 @@
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
+        "services/commerce-and-payments/xno-skills.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
         "services/agent-runtime-and-infrastructure/aembit.md",
@@ -166,6 +168,7 @@
         "services/agent-runtime-and-infrastructure/atxp.md",
         "services/agent-runtime-and-infrastructure/auten.md",
         "services/agent-runtime-and-infrastructure/b3iq.md",
+        "services/agent-runtime-and-infrastructure/boxd.md",
         "services/agent-runtime-and-infrastructure/chrome-devtools-mcp.md",
         "services/agent-runtime-and-infrastructure/claude-managed-agents.md",
         "services/agent-runtime-and-infrastructure/claude-peers.md",
@@ -189,6 +192,7 @@
         "services/agent-runtime-and-infrastructure/letta.md",
         "services/agent-runtime-and-infrastructure/limrun.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
+        "services/agent-runtime-and-infrastructure/mario-radar.md",
         "services/agent-runtime-and-infrastructure/mobile-next.md",
         "services/agent-runtime-and-infrastructure/mobilebox.md",
         "services/agent-runtime-and-infrastructure/mobilerun.md",
@@ -381,6 +385,7 @@
         "services/llm-gateway-and-routing/helicone.md",
         "services/llm-gateway-and-routing/hopbase.md",
         "services/llm-gateway-and-routing/keywords-ai.md",
+        "services/llm-gateway-and-routing/kunavo-mcp.md",
         "services/llm-gateway-and-routing/litellm.md",
         "services/llm-gateway-and-routing/magpie.md",
         "services/llm-gateway-and-routing/openrouter.md",
@@ -431,7 +436,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 395
+    "services": 400
   },
   "categories": [
     {
@@ -467,14 +472,14 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 28
+      "service_count": 30
     },
     {
       "id": "agent-runtime-and-infrastructure",
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 60
+      "service_count": 62
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -537,7 +542,7 @@
       "name": "LLM Gateway & Routing",
       "description": "Services that give AI agents a reliable, observable, and cost-controlled interface to LLM providers — with per-agent routing, budget enforcement, fallback logic, and semantic caching as first-class primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/README.md",
-      "service_count": 13
+      "service_count": 14
     },
     {
       "id": "agent-social-network",
@@ -4163,6 +4168,41 @@
       "verification_sources": []
     },
     {
+      "id": "commerce-and-payments/agent-commerce-guard",
+      "slug": "agent-commerce-guard",
+      "name": "Agent Commerce Guard",
+      "tagline": "Check what an AI agent plans to do. Guard reports allow, review or deny. Your workflow must enforce the result and verify any approval.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://agent-commerce-guard.vercel.app/",
+      "repository": "https://github.com/fxjim/agent-commerce-guard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent-commerce-guard.md",
+      "source_path": "services/commerce-and-payments/agent-commerce-guard.md",
+      "onboarding": {
+        "type": "api",
+        "pattern": "REST API",
+        "instruction": "POST 1–5 public, non-sensitive actions to https://agent-commerce-guard.vercel.app/api/policy-review and inspect each decision by ID. The host must enforce stops and verify permission.",
+        "url": "https://agent-commerce-guard.vercel.app/api/policy-review"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/fxjim/agent-commerce-guard"
+      ]
+    },
+    {
       "id": "commerce-and-payments/agent402-pay-mcp",
       "slug": "agent402-pay-mcp",
       "name": "Agent402 Pay MCP",
@@ -5071,6 +5111,38 @@
       ]
     },
     {
+      "id": "commerce-and-payments/xno-skills",
+      "slug": "xno-skills",
+      "name": "xno-skills",
+      "tagline": "A CLI, MCP server, and AI skills for Nano (XNO).",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://www.npmjs.com/package/xno-skills",
+      "repository": "https://github.com/CasualSecurityInc/xno-skills",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/xno-skills.md",
+      "source_path": "services/commerce-and-payments/xno-skills.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP (local stdio server) + Coding-time Skill",
+        "instruction": "# Install the CLI, the MCP server and the Nano skill (non-interactive, as the README gives it for agent use)\nnpm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all\n\n# MCP: add to mcp_servers\n\"command\": \"xno-skills\", \"args\": [\"mcp\"]",
+        "url": null
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "agent-runtime-and-infrastructure/acpx",
       "slug": "acpx",
       "name": "acpx",
@@ -5433,6 +5505,47 @@
         "https://docs.b3iq.org/concepts/beta",
         "https://github.com/b3-fun/b3iq-skills",
         "https://api.b3iq.org/.well-known/oauth-protected-resource"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/boxd",
+      "slug": "boxd",
+      "name": "boxd",
+      "tagline": "Composable computers for Devs and Agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://boxd.sh",
+      "repository": "https://github.com/boxd-sh/sdk",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/boxd.md",
+      "source_path": "services/agent-runtime-and-infrastructure/boxd.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ (partial).",
+        "instruction": "Read https://boxd.sh/llms.txt and follow the instructions.",
+        "url": "https://boxd.sh/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "grpc",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-22: homepage, llms.txt, agents API docs, sandbox docs and egress docs returned HTTP 200. The SDK repository was updated on 2026-12-17, and version 0.3.10 is on PyPI and npm",
+      "verified_at": "2026-12-22",
+      "verification_sources": [
+        "https://boxd.sh",
+        "https://boxd.sh/llms.txt",
+        "https://docs.boxd.sh/guides/agents",
+        "https://docs.boxd.sh/use-cases/sandboxes",
+        "https://docs.boxd.sh/guides/egress",
+        "https://github.com/boxd-sh/sdk"
       ]
     },
     {
@@ -6185,6 +6298,48 @@
         "https://mandala.computer/llms.txt",
         "https://app.mandala.computer/docs",
         "https://app.mandala.computer/mcp"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/mario-radar",
+      "slug": "mario-radar",
+      "name": "Mario Radar",
+      "tagline": "Mario Radar: security alerts for the tools your code depends on",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://marioradar.com",
+      "repository": "https://github.com/SimplibotAI/mario-plugin",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mario-radar.md",
+      "source_path": "services/agent-runtime-and-infrastructure/mario-radar.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL onboarding + CLI + MCP + Agent Skill. ⚠️ The survey and the list work without an account, but synced project alerts need a Mario account and its API key, created by the human.",
+        "instruction": "Check my project: https://marioradar.com/start",
+        "url": "https://marioradar.com/start"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-22 (UTC): homepage, skill.md, start guide, llms.txt, repository and skills.sh listing returned HTTP 200. Public repo, default branch main at 96cb0b0, latest release v1.0.18, MIT. The public MCP endpoint answered tools/list with 3 tools.",
+      "verified_at": "2026-12-22",
+      "verification_sources": [
+        "https://marioradar.com",
+        "https://marioradar.com/skill.md",
+        "https://marioradar.com/start",
+        "https://marioradar.com/llms.txt",
+        "https://github.com/SimplibotAI/mario-plugin",
+        "https://www.skills.sh/simplibotai/mario-plugin"
       ]
     },
     {
@@ -12456,6 +12611,39 @@
         "https://www.respan.ai/docs/documentation/overview",
         "https://www.respan.ai/about",
         "https://api.respan.ai/"
+      ]
+    },
+    {
+      "id": "llm-gateway-and-routing/kunavo-mcp",
+      "slug": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "tagline": "The AI gateway built for builders who ship.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "llm-gateway-and-routing",
+      "website": "https://kunavo.com/",
+      "repository": "https://github.com/cooldk/kunavo-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/kunavo-mcp.md",
+      "source_path": "services/llm-gateway-and-routing/kunavo-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP over stdio",
+        "instruction": "Have a person supply KUNAVO_API_KEY to the server process and configure an MCP client to launch npx -y kunavo-mcp@0.1.0 over stdio.",
+        "url": "https://github.com/cooldk/kunavo-mcp#set-it-up"
+      },
+      "protocols": [
+        "mcp",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/cooldk/kunavo-mcp"
       ]
     },
     {
