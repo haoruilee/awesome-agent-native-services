@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "cd4b0c5f38e6341197d459a7210df7078ee20da414e1c94f782a3360fd43a302",
+      "value": "47ddccb47a059b9d931dc028d7bbcbafd29ffeaa1ac49090f9a3339d54375a99",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -68,6 +68,7 @@
         "services/browser-and-web-execution/oya-browser.md",
         "services/browser-and-web-execution/playwright-mcp.md",
         "services/browser-and-web-execution/skyvern.md",
+        "services/browser-and-web-execution/staticbox.md",
         "services/browser-and-web-execution/stealth-browser-mcp.md",
         "services/browser-and-web-execution/steel.md",
         "services/browser-and-web-execution/tinyfish.md",
@@ -435,7 +436,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 399
+    "services": 400
   },
   "categories": [
     {
@@ -450,7 +451,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 36
+      "service_count": 37
     },
     {
       "id": "tool-access-and-integration",
@@ -2229,6 +2230,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/staticbox",
+      "slug": "staticbox",
+      "name": "StaticBox",
+      "tagline": "A real browser for your AI agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://staticbox.co",
+      "repository": "https://github.com/staticbox-co/staticbox",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/staticbox.md",
+      "source_path": "services/browser-and-web-execution/staticbox.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://staticbox.co/agents.md and follow the instructions.",
+        "url": "https://staticbox.co/agents.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-22",
+      "verification_sources": [
+        "https://github.com/staticbox-co/staticbox"
+      ]
     },
     {
       "id": "browser-and-web-execution/stealth-browser-mcp",

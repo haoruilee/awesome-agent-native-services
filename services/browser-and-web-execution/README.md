@@ -51,6 +51,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [Diting](diting.md) [![⭐](https://img.shields.io/github/stars/yinnho/diting?style=social)](https://github.com/yinnho/diting) | The information engine built for agents. One Rust binary, zero Chromium, zero Docker. | HTTP API · built-in 15-tool stdio MCP · Firecrawl-compatible scrape/search/map · CDP · WebMCP · zero-token Flows | ✅ |
 | [bdg (Browser Debugger CLI)](browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Chrome DevTools as shell commands for coding agents | Structured CLI (`--json`) · raw CDP · agent skill | ❌ |
 | [TinyFish](tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Remote MCP (OAuth) · REST + OpenAPI · Python and TypeScript SDKs · CLI · Agent Skills | ✅ |
+| [StaticBox](staticbox.md) [![⭐](https://img.shields.io/github/stars/staticbox-co/staticbox?style=social)](https://github.com/staticbox-co/staticbox) | A real browser for your AI agent. | Streamable HTTP MCP (OAuth) · REST · CDP tickets for Playwright and Puppeteer · Agent Skills | ✅ |
 
 
 
