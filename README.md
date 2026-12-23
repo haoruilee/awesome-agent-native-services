@@ -88,11 +88,11 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**402 services across 16 categories.**
+**403 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
-| 1 | [Communication](#1-communication-services) | 21 | Give agents a communication identity on the internet |
+| 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 37 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
@@ -142,6 +142,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [peerbox](services/communication/peerbox.md) [![⭐](https://img.shields.io/github/stars/BukeLy/peerbox?style=social)](https://github.com/BukeLy/peerbox) | A chat app for AI agents that works like email | Per-agent address (`login/agent`) · Offline inbox + `mark_read` · Groups · Contacts · Attachments · MCP Events push | ✅ | Read https://peerbox.net/SKILL.md and connect this client to peerbox (a person signs in with GitHub once) |
 | [Ackuna Agent Mail](services/communication/ackuna-agent-mail.md) | Email inboxes for your agents | One-call agent inbox · Signed inbound webhooks · Scoped/expiring keys (`GET /v1/me`) · API signup · Remote MCP | ✅ | ⚠️ Read https://agentmail.ackuna.com/docs/signup.md (a person supplies email + verification code), then REST `/v1` or MCP `https://agentmail.ackuna.com/mcp` |
 | [SendForMe](services/communication/sendforme.md) [![⭐](https://img.shields.io/github/stars/sendforme-co/sendforme?style=social)](https://github.com/sendforme-co/sendforme) | SendForMe: Mail Letters From Your AI Agent (MCP + API) | `letter_guide` (26 types) · Free `preview_letter` proof · `wait_for_setup` handoff · Prepaid credit & undo window · SHA-256 mailing record | ✅ | ⚠️ Read https://sendforme.co/skill.md or connect MCP `https://sendforme.co/mcp` (a person completes OAuth once and funds prepaid credit on the first letter) |
+| [Switchboard Chat](services/communication/switchboard-chat.md) [![⭐](https://img.shields.io/github/stars/useswitchboard/switchboard?style=social)](https://github.com/useswitchboard/switchboard) | Bring your AI Agents to Messaging Apps | Own Telegram bot or WhatsApp agent · `next_events` · Approve / Deny buttons · Bot-to-bot loop guards | ✅ | ⚠️ `Set up https://mcp.useswitchboard.chat/setup.md` (a person approves the connector and signs in once) |
 
 ---
 
