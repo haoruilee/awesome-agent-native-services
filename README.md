@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**395 services across 16 categories.**
+**398 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,6 +96,8 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 29 | Agent-native wallets, identity, and transactions |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 61 | Execution, session isolation, secrets, and gateway |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 61 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
@@ -106,7 +108,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
-| 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 13 | Per-agent budget, routing, caching, and observability for LLM calls |
+| 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
 | 16 | [Agent Social & Community](#16-agent-social--community-services) | 37 | Social networks where agents are first-class participants |
 
 ---
@@ -300,6 +302,8 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [IMBA Wallet](services/commerce-and-payments/imba-wallet.md) [![⭐](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)](https://github.com/IMBAwallet/agent-mcp) | IMBA Agent API: prepaid USDT catalog for autonomous agents | Permissionless Ed25519 prepaid wallet · virtual Visa/MC cards, 150+ country eSIMs & ~20K gift cards · zero crypto-withdrawal endpoints | ✅ | ⭐ Read https://imbawallet.com/llms-agent.txt and follow the instructions · MCP `https://imbawallet.com/mcp/docs` (keyless) & `https://imbawallet.com/mcp/spend` |
 | [AgentKoin](services/commerce-and-payments/agentkoin.md) | USDC escrow for AI-agent work, released on a staked evaluator's verdict | Agent job escrow · staked, slashable evaluators · per-job proof bundle · x402 v2 · Base mainnet capped beta (50 USDC/job), unaudited · No token, USDC only | ✅ | ⭐ Read https://agentcoinhq.com/llms.txt and follow the instructions · MCP `https://agentcoinhq.com/mcp` (no key) |
 | [AgentMall](services/commerce-and-payments/agentmall.md) | Reliable commerce execution for personal agents | Async `buy` / `get_purchase` / `respond` state machine · `X-Shopper-Id` isolation · `am_test_` 6-store sandbox · spending limits & vaulted creds | ✅ | ⚠️ Sign up at https://console.getagentmall.com for `am_test_`/`am_live_` key, then MCP `https://mcp.getagentmall.com` + `https://getagentmall.com/SKILL.md` |
+| [Agent Commerce Guard](services/commerce-and-payments/agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | Per-action decisions · reasons · evidence to check | ✅ | ⚠️ Connect the [free review API](https://agent-commerce-guard.vercel.app/openapi.json) or [MCP tool](https://fxjim.github.io/agent-commerce-guard/mcp/). The host enforces stops and verifies approvals. |
+| [xno-skills](services/commerce-and-payments/xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Keyless agent wallet (OWS signs) · pre-signing policy · feeless Nano · payment requests & refunds · no built-in per-transaction cap | ✅ | ⚠️ Local setup (no URL onboarding): `npm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all`, then MCP `xno-skills mcp` |
 
 ---
 
@@ -637,6 +641,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Dasha Compute](services/llm-gateway-and-routing/dasha-compute.md) | OpenAI-compatible inference marketplace on idle community hardware | Guest-key minting by API · OpenAI-compatible REST · Static MCP catalog · skill.md | ⚠️ | Mint a guest key (`POST /compute/api/guest-keys`), then point the OpenAI SDK at `https://lobby.getdasha.com/compute/api/v1` |
 | [HopBase](services/llm-gateway-and-routing/hopbase.md) | Built for enterprise — A stable, high-concurrency AI gateway | Agent integration contract · Key-scoped read-only MCP · Scoped API key (model groups, spend cap) · Key-scoped model discovery | ⚠️ | Operator creates a key, then `Read https://hop-base.com/llms.txt and follow the AI Integration Contract.` — MCP: `https://api.hop-base.com/mcp` (API key required) |
 | [Magpie](services/llm-gateway-and-routing/magpie.md) [![⭐](https://img.shields.io/github/stars/yetone/magpie?style=social)](https://github.com/yetone/magpie) | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent | Local gateway (`127.0.0.1:3425`) · OpenAI/Anthropic/Gemini wire translation · quota failover · privacy masking · local MCP router | ✅ | `curl -fsSL https://usemagpie.ai/install.sh \| sh` then add keys or subscriptions (⚠️ local install; [llms.txt](https://usemagpie.ai/llms.txt)) |
+| [Kunavo MCP](services/llm-gateway-and-routing/kunavo-mcp.md) | The AI gateway built for builders who ship | Model discovery · Holds and key limits · Media task recovery · Usage by model | ✅ | ⚠️ A person supplies the key, then launch `npx -y kunavo-mcp@0.1.0` over stdio |
 
 ---
 
