@@ -242,7 +242,7 @@ The comparison is [Browser infrastructure for agents compared](/guides/browser-i
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://firecrawl.dev" rel="noopener noreferrer">Firecrawl</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/firecrawl/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Turn any website into LLM-ready data.</p>
+    <p class="service-card__tagline">Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and structured data providers in Firecrawl Alexandria.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/firecrawl/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/firecrawl.md">Dossier ↗</a>
