@@ -1086,6 +1086,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/kunavo-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/kwant/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

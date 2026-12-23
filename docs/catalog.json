@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "856f35147656c37877dd08431d616d077d8c938f824c60665498838c07eaa13c",
+      "value": "8219999df1b55d337cc87ec9ae614f82afe7175d6620b949dff1006de91a3d08",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -381,6 +381,7 @@
         "services/llm-gateway-and-routing/helicone.md",
         "services/llm-gateway-and-routing/hopbase.md",
         "services/llm-gateway-and-routing/keywords-ai.md",
+        "services/llm-gateway-and-routing/kunavo-mcp.md",
         "services/llm-gateway-and-routing/litellm.md",
         "services/llm-gateway-and-routing/magpie.md",
         "services/llm-gateway-and-routing/openrouter.md",
@@ -431,7 +432,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 395
+    "services": 396
   },
   "categories": [
     {
@@ -537,7 +538,7 @@
       "name": "LLM Gateway & Routing",
       "description": "Services that give AI agents a reliable, observable, and cost-controlled interface to LLM providers — with per-agent routing, budget enforcement, fallback logic, and semantic caching as first-class primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/README.md",
-      "service_count": 13
+      "service_count": 14
     },
     {
       "id": "agent-social-network",
@@ -12456,6 +12457,39 @@
         "https://www.respan.ai/docs/documentation/overview",
         "https://www.respan.ai/about",
         "https://api.respan.ai/"
+      ]
+    },
+    {
+      "id": "llm-gateway-and-routing/kunavo-mcp",
+      "slug": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "tagline": "The AI gateway built for builders who ship.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "llm-gateway-and-routing",
+      "website": "https://kunavo.com/",
+      "repository": "https://github.com/cooldk/kunavo-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/kunavo-mcp.md",
+      "source_path": "services/llm-gateway-and-routing/kunavo-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP over stdio",
+        "instruction": "Have a person supply KUNAVO_API_KEY to the server process and configure an MCP client to launch npx -y kunavo-mcp@0.1.0 over stdio.",
+        "url": "https://github.com/cooldk/kunavo-mcp#set-it-up"
+      },
+      "protocols": [
+        "mcp",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/cooldk/kunavo-mcp"
       ]
     },
     {
