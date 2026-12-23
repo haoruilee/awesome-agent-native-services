@@ -10,6 +10,7 @@
 | **Classification** | `agent-native` |
 | **Category** | [Category README](README.md) |
 | **Disclosure** | Submitted by someone who works on Browz |
+| **URL onboarding** | ⚠️ Requires human setup: a person installs the Browz app, and the hosted MCP needs an account and OAuth consent. |
 
 ---
 
@@ -42,7 +43,7 @@ npx skills add GoBrowz/browz-agent-recipes
 
 Setup steps per client: https://gobrowz.com/docs/ai-agents. Tool reference: https://gobrowz.com/docs/mcp-tools. Official MCP Registry name: `com.gobrowz/browz`.
 
-URL onboarding: not available. An agent cannot sign itself up; a person installs the app, and the hosted server needs an account and OAuth consent.
+⚠️ URL onboarding: not available. An agent cannot sign itself up; a person installs the app, and the hosted server needs an account and OAuth consent.
 
 ---
 
