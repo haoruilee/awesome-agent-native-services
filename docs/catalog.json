@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "4a43eed593d5c908c61879d910a796e41cc8b5221016bf90059fef33598ccfb7",
+      "value": "0ab18486cb126fed85df3f8b232095a5d0ff2d06678ae48121d948cb795ae117",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -127,6 +127,7 @@
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
         "services/commerce-and-payments/affixio.md",
+        "services/commerce-and-payments/agent-commerce-guard.md",
         "services/commerce-and-payments/agent402-pay-mcp.md",
         "services/commerce-and-payments/agentkoin.md",
         "services/commerce-and-payments/agentmall.md",
@@ -153,6 +154,7 @@
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
+        "services/commerce-and-payments/xno-skills.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
         "services/agent-runtime-and-infrastructure/aembit.md",
@@ -380,6 +382,7 @@
         "services/llm-gateway-and-routing/helicone.md",
         "services/llm-gateway-and-routing/hopbase.md",
         "services/llm-gateway-and-routing/keywords-ai.md",
+        "services/llm-gateway-and-routing/kunavo-mcp.md",
         "services/llm-gateway-and-routing/litellm.md",
         "services/llm-gateway-and-routing/magpie.md",
         "services/llm-gateway-and-routing/openrouter.md",
@@ -430,7 +433,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 394
+    "services": 397
   },
   "categories": [
     {
@@ -466,7 +469,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 28
+      "service_count": 30
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -536,7 +539,7 @@
       "name": "LLM Gateway & Routing",
       "description": "Services that give AI agents a reliable, observable, and cost-controlled interface to LLM providers — with per-agent routing, budget enforcement, fallback logic, and semantic caching as first-class primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/README.md",
-      "service_count": 13
+      "service_count": 14
     },
     {
       "id": "agent-social-network",
@@ -4127,6 +4130,41 @@
       "verification_sources": []
     },
     {
+      "id": "commerce-and-payments/agent-commerce-guard",
+      "slug": "agent-commerce-guard",
+      "name": "Agent Commerce Guard",
+      "tagline": "Check what an AI agent plans to do. Guard reports allow, review or deny. Your workflow must enforce the result and verify any approval.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://agent-commerce-guard.vercel.app/",
+      "repository": "https://github.com/fxjim/agent-commerce-guard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent-commerce-guard.md",
+      "source_path": "services/commerce-and-payments/agent-commerce-guard.md",
+      "onboarding": {
+        "type": "api",
+        "pattern": "REST API",
+        "instruction": "POST 1–5 public, non-sensitive actions to https://agent-commerce-guard.vercel.app/api/policy-review and inspect each decision by ID. The host must enforce stops and verify permission.",
+        "url": "https://agent-commerce-guard.vercel.app/api/policy-review"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/fxjim/agent-commerce-guard"
+      ]
+    },
+    {
       "id": "commerce-and-payments/agent402-pay-mcp",
       "slug": "agent402-pay-mcp",
       "name": "Agent402 Pay MCP",
@@ -5033,6 +5071,38 @@
         "https://veyra.money/pricing",
         "https://github.com/zapxlabs/veyra-mcp/releases/tag/v0.1.1"
       ]
+    },
+    {
+      "id": "commerce-and-payments/xno-skills",
+      "slug": "xno-skills",
+      "name": "xno-skills",
+      "tagline": "A CLI, MCP server, and AI skills for Nano (XNO).",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://www.npmjs.com/package/xno-skills",
+      "repository": "https://github.com/CasualSecurityInc/xno-skills",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/xno-skills.md",
+      "source_path": "services/commerce-and-payments/xno-skills.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP (local stdio server) + Coding-time Skill",
+        "instruction": "# Install the CLI, the MCP server and the Nano skill (non-interactive, as the README gives it for agent use)\nnpm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all\n\n# MCP: add to mcp_servers\n\"command\": \"xno-skills\", \"args\": [\"mcp\"]",
+        "url": null
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "agent-runtime-and-infrastructure/acpx",
@@ -12420,6 +12490,39 @@
         "https://www.respan.ai/docs/documentation/overview",
         "https://www.respan.ai/about",
         "https://api.respan.ai/"
+      ]
+    },
+    {
+      "id": "llm-gateway-and-routing/kunavo-mcp",
+      "slug": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "tagline": "The AI gateway built for builders who ship.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "llm-gateway-and-routing",
+      "website": "https://kunavo.com/",
+      "repository": "https://github.com/cooldk/kunavo-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/llm-gateway-and-routing/kunavo-mcp.md",
+      "source_path": "services/llm-gateway-and-routing/kunavo-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP over stdio",
+        "instruction": "Have a person supply KUNAVO_API_KEY to the server process and configure an MCP client to launch npx -y kunavo-mcp@0.1.0 over stdio.",
+        "url": "https://github.com/cooldk/kunavo-mcp#set-it-up"
+      },
+      "protocols": [
+        "mcp",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/cooldk/kunavo-mcp"
       ]
     },
     {

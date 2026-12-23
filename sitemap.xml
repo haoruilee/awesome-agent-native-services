@@ -191,6 +191,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agent-commerce-guard/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agent-commons/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1077,6 +1082,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/kubernetes-agent-sandbox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/kunavo-mcp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2092,6 +2102,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/xiurouter/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/xno-skills/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
