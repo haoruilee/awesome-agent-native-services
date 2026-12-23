@@ -8,7 +8,7 @@ image: "/assets/images/editorial-communication.webp"
 permalink: /categories/communication/
 page_kind: collection
 collection_number: "01"
-service_count: 21
+service_count: 22
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md">Collection notes ↗</a></p>
@@ -313,6 +313,20 @@ The longer comparison is [How to choose an email API for AI agents](/guides/choo
       <a href="{{ '/services/sendraven/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/sendraven.md">Dossier ↗</a>
       <a href="https://github.com/CommonNinja/sendraven-mcp-server">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--06">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://useswitchboard.chat" rel="noopener noreferrer">Switchboard Chat</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/switchboard-chat/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Bring your AI Agents to Messaging Apps</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/switchboard-chat/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/switchboard-chat.md">Dossier ↗</a>
+      <a href="https://github.com/useswitchboard/switchboard">Official repo ↗</a>
     </div>
     </div>
   </article>

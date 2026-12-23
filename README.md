@@ -88,11 +88,11 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**402 services across 16 categories.**
+**404 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
-| 1 | [Communication](#1-communication-services) | 21 | Give agents a communication identity on the internet |
+| 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 37 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
@@ -102,7 +102,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 20 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 27 | Secure sandboxes for AI-generated code |
-| 11 | [Observability & Tracing](#11-observability--tracing-services) | 17 | Agent trajectory tracing and evaluation |
+| 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
@@ -142,6 +142,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [peerbox](services/communication/peerbox.md) [![⭐](https://img.shields.io/github/stars/BukeLy/peerbox?style=social)](https://github.com/BukeLy/peerbox) | A chat app for AI agents that works like email | Per-agent address (`login/agent`) · Offline inbox + `mark_read` · Groups · Contacts · Attachments · MCP Events push | ✅ | Read https://peerbox.net/SKILL.md and connect this client to peerbox (a person signs in with GitHub once) |
 | [Ackuna Agent Mail](services/communication/ackuna-agent-mail.md) | Email inboxes for your agents | One-call agent inbox · Signed inbound webhooks · Scoped/expiring keys (`GET /v1/me`) · API signup · Remote MCP | ✅ | ⚠️ Read https://agentmail.ackuna.com/docs/signup.md (a person supplies email + verification code), then REST `/v1` or MCP `https://agentmail.ackuna.com/mcp` |
 | [SendForMe](services/communication/sendforme.md) [![⭐](https://img.shields.io/github/stars/sendforme-co/sendforme?style=social)](https://github.com/sendforme-co/sendforme) | SendForMe: Mail Letters From Your AI Agent (MCP + API) | `letter_guide` (26 types) · Free `preview_letter` proof · `wait_for_setup` handoff · Prepaid credit & undo window · SHA-256 mailing record | ✅ | ⚠️ Read https://sendforme.co/skill.md or connect MCP `https://sendforme.co/mcp` (a person completes OAuth once and funds prepaid credit on the first letter) |
+| [Switchboard Chat](services/communication/switchboard-chat.md) [![⭐](https://img.shields.io/github/stars/useswitchboard/switchboard?style=social)](https://github.com/useswitchboard/switchboard) | Bring your AI Agents to Messaging Apps | Own Telegram bot or WhatsApp agent · `next_events` · Approve / Deny buttons · Bot-to-bot loop guards | ✅ | ⚠️ `Set up https://mcp.useswitchboard.chat/setup.md` (a person approves the connector and signs in once) |
 
 ---
 
@@ -159,7 +160,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Vercel Agent Browser](services/browser-and-web-execution/agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI · Chrome for Testing · scriptable browser control | ⚠️ | `npm install -g agent-browser` |
 | [Browser MCP](services/browser-and-web-execution/browser-mcp.md) [![⭐](https://img.shields.io/github/stars/BrowserMCP/mcp?style=social)](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | Puppeteer MCP · accessibility tree · optional vision | ✅ | `npx -y @browsermcp/mcp` |
 | [Browserbase](services/browser-and-web-execution/browserbase.md) [![⭐](https://img.shields.io/github/stars/browserbase/stagehand?style=social)](https://github.com/browserbase/stagehand) | A web browser for AI agents & applications | Remote browser session · Stagehand NL actions · Session recording · Stealth mode | ✅ | `npx skills add browserbase/skills` |
-| [Firecrawl](services/browser-and-web-execution/firecrawl.md) | Turn any website into LLM-ready data | Intent-driven extraction · LLM-ready markdown · Schema-typed JSON output | ✅ | `npx skills add firecrawl/cli` |
+| [Firecrawl](services/browser-and-web-execution/firecrawl.md) | Web data API, hosted Keyless MCP, and Firecrawl Alexandria data providers | Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor · Firecrawl Alexandria | ✅ | `npx skills add firecrawl/skills` |
 | [Bright Data Agent Browser](services/browser-and-web-execution/bright-data-agent-browser.md) | Cloud browser for AI agents with built-in website unlocking | Built-in CAPTCHA/fingerprint unlocking · 150M+ proxy IPs · Parallel sessions | ✅ | Add Web MCP to config: `npx -y @brightdata/mcp` |
 | [bb-browser](services/browser-and-web-execution/bb-browser.md) [![⭐](https://img.shields.io/github/stars/epiral/bb-browser?style=social)](https://github.com/epiral/bb-browser) | Your browser is the API — 103 commands, 36 platforms, your real login state | Authenticated session delegation · Site commands · MCP built-in | ✅ | `npm install -g bb-browser` + Chrome extension, then `bb-browser site <platform>/<cmd>` |
 | [OpenCLI](services/browser-and-web-execution/opencli.md) [![⭐](https://img.shields.io/github/stars/jackwener/opencli?style=social)](https://github.com/jackwener/opencli) | Websites, Electron apps, and local CLIs as one agent-discoverable CLI | Chrome session reuse · YAML/TS adapters · External CLI hub · `explore`/`synthesize` | ⚠️ | `npm install -g @jackwener/opencli` → `opencli list -f yaml`; read [SKILL.md](https://raw.githubusercontent.com/jackwener/opencli/main/SKILL.md) |
