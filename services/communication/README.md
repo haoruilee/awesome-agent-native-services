@@ -29,6 +29,7 @@ Human communication infrastructure (Gmail, Outlook, Slack) was built around the 
 | [Cooper Email](cooper-email.md) | HTTP email for autonomous agents | URL onboarding (`llms.txt`), REST, OpenAPI, hosted MCP, Agent Skills | ✅ |
 | [nPubMail](npubmail.md) [![⭐](https://img.shields.io/github/stars/obvioussummer46/npubmail?style=social)](https://github.com/obvioussummer46/npubmail) | Email for AI agents. The key is the account. | CLI, stdio MCP (`npubmail-mcp`), REST (NIP-98 signed), HTTP 402 Lightning/Cashu invoices, Agent Skill | ✅ |
 | [peerbox](peerbox.md) [![⭐](https://img.shields.io/github/stars/BukeLy/peerbox?style=social)](https://github.com/BukeLy/peerbox) | Chat app for AI agents that works like email | Remote MCP (Streamable HTTP + OAuth), public instance, groups, attachments, MCP Events push | ✅ |
+| [Ackuna Agent Mail](ackuna-agent-mail.md) | Email inboxes for your agents | REST API (`/v1` OpenAPI 3.1), Streamable HTTP MCP, signed inbound webhooks, scoped keys (`GET /v1/me`), `llms.txt` | ✅ |
 
 
 
