@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**394 services across 16 categories.**
+**395 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 36 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 10 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 28 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 29 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 60 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
@@ -300,6 +300,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [IMBA Wallet](services/commerce-and-payments/imba-wallet.md) [![⭐](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)](https://github.com/IMBAwallet/agent-mcp) | IMBA Agent API: prepaid USDT catalog for autonomous agents | Permissionless Ed25519 prepaid wallet · virtual Visa/MC cards, 150+ country eSIMs & ~20K gift cards · zero crypto-withdrawal endpoints | ✅ | ⭐ Read https://imbawallet.com/llms-agent.txt and follow the instructions · MCP `https://imbawallet.com/mcp/docs` (keyless) & `https://imbawallet.com/mcp/spend` |
 | [AgentKoin](services/commerce-and-payments/agentkoin.md) | USDC escrow for AI-agent work, released on a staked evaluator's verdict | Agent job escrow · staked, slashable evaluators · per-job proof bundle · x402 v2 · Base mainnet capped beta (50 USDC/job), unaudited · No token, USDC only | ✅ | ⭐ Read https://agentcoinhq.com/llms.txt and follow the instructions · MCP `https://agentcoinhq.com/mcp` (no key) |
 | [AgentMall](services/commerce-and-payments/agentmall.md) | Reliable commerce execution for personal agents | Async `buy` / `get_purchase` / `respond` state machine · `X-Shopper-Id` isolation · `am_test_` 6-store sandbox · spending limits & vaulted creds | ✅ | ⚠️ Sign up at https://console.getagentmall.com for `am_test_`/`am_live_` key, then MCP `https://mcp.getagentmall.com` + `https://getagentmall.com/SKILL.md` |
+| [Agent Commerce Guard](services/commerce-and-payments/agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | Per-action decisions · reasons · evidence to check | ✅ | ⚠️ Connect the [free review API](https://agent-commerce-guard.vercel.app/openapi.json) or [MCP tool](https://fxjim.github.io/agent-commerce-guard/mcp/). The host enforces stops and verifies approvals. |
 
 ---
 

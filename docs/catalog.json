@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "4a43eed593d5c908c61879d910a796e41cc8b5221016bf90059fef33598ccfb7",
+      "value": "856f35147656c37877dd08431d616d077d8c938f824c60665498838c07eaa13c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -127,6 +127,7 @@
         "services/commerce-and-payments/README.md",
         "services/commerce-and-payments/402xagent.md",
         "services/commerce-and-payments/affixio.md",
+        "services/commerce-and-payments/agent-commerce-guard.md",
         "services/commerce-and-payments/agent402-pay-mcp.md",
         "services/commerce-and-payments/agentkoin.md",
         "services/commerce-and-payments/agentmall.md",
@@ -430,7 +431,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 394
+    "services": 395
   },
   "categories": [
     {
@@ -466,7 +467,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 28
+      "service_count": 29
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -4125,6 +4126,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/agent-commerce-guard",
+      "slug": "agent-commerce-guard",
+      "name": "Agent Commerce Guard",
+      "tagline": "Check what an AI agent plans to do. Guard reports allow, review or deny. Your workflow must enforce the result and verify any approval.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://agent-commerce-guard.vercel.app/",
+      "repository": "https://github.com/fxjim/agent-commerce-guard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agent-commerce-guard.md",
+      "source_path": "services/commerce-and-payments/agent-commerce-guard.md",
+      "onboarding": {
+        "type": "api",
+        "pattern": "REST API",
+        "instruction": "POST 1–5 public, non-sensitive actions to https://agent-commerce-guard.vercel.app/api/policy-review and inspect each decision by ID. The host must enforce stops and verify permission.",
+        "url": "https://agent-commerce-guard.vercel.app/api/policy-review"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-21",
+      "verification_sources": [
+        "https://github.com/fxjim/agent-commerce-guard"
+      ]
     },
     {
       "id": "commerce-and-payments/agent402-pay-mcp",
