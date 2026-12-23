@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8219999df1b55d337cc87ec9ae614f82afe7175d6620b949dff1006de91a3d08",
+      "value": "0ab18486cb126fed85df3f8b232095a5d0ff2d06678ae48121d948cb795ae117",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -154,6 +154,7 @@
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
+        "services/commerce-and-payments/xno-skills.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
         "services/agent-runtime-and-infrastructure/aembit.md",
@@ -432,7 +433,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 396
+    "services": 397
   },
   "categories": [
     {
@@ -468,7 +469,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 29
+      "service_count": 30
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5070,6 +5071,38 @@
         "https://veyra.money/pricing",
         "https://github.com/zapxlabs/veyra-mcp/releases/tag/v0.1.1"
       ]
+    },
+    {
+      "id": "commerce-and-payments/xno-skills",
+      "slug": "xno-skills",
+      "name": "xno-skills",
+      "tagline": "A CLI, MCP server, and AI skills for Nano (XNO).",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://www.npmjs.com/package/xno-skills",
+      "repository": "https://github.com/CasualSecurityInc/xno-skills",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/xno-skills.md",
+      "source_path": "services/commerce-and-payments/xno-skills.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "MCP (local stdio server) + Coding-time Skill",
+        "instruction": "# Install the CLI, the MCP server and the Nano skill (non-interactive, as the README gives it for agent use)\nnpm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all\n\n# MCP: add to mcp_servers\n\"command\": \"xno-skills\", \"args\": [\"mcp\"]",
+        "url": null
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "agent-runtime-and-infrastructure/acpx",

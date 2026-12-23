@@ -47,6 +47,7 @@ No legacy payment processor was designed with these requirements. The services i
 | [AgentKoin](agentkoin.md) | USDC escrow for AI-agent work, released on a staked evaluator's verdict | URL onboarding (`llms.txt`), hosted Streamable HTTP MCP (no key), REST + OpenAPI, x402 v2, A2A · Base mainnet capped beta, unaudited | ✅ |
 | [AgentMall](agentmall.md) | Reliable commerce execution for personal agents | Remote Streamable HTTP MCP (`mcp.getagentmall.com`), REST API, async `buy`/`get_purchase`/`respond`, `am_test_` sandbox keys, `SKILL.md` | ✅ |
 | [Agent Commerce Guard](agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | REST API, MCP, Agent Skill | ✅ |
+| [xno-skills](xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Local stdio MCP · agent never sees keys (OWS signs, pre-signing policy) · feeless Nano sends/receives · payment requests & refunds · no built-in per-transaction cap | ✅ |
 
 
 ---

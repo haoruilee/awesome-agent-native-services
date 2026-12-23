@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**396 services across 16 categories.**
+**397 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -301,6 +301,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [AgentKoin](services/commerce-and-payments/agentkoin.md) | USDC escrow for AI-agent work, released on a staked evaluator's verdict | Agent job escrow · staked, slashable evaluators · per-job proof bundle · x402 v2 · Base mainnet capped beta (50 USDC/job), unaudited · No token, USDC only | ✅ | ⭐ Read https://agentcoinhq.com/llms.txt and follow the instructions · MCP `https://agentcoinhq.com/mcp` (no key) |
 | [AgentMall](services/commerce-and-payments/agentmall.md) | Reliable commerce execution for personal agents | Async `buy` / `get_purchase` / `respond` state machine · `X-Shopper-Id` isolation · `am_test_` 6-store sandbox · spending limits & vaulted creds | ✅ | ⚠️ Sign up at https://console.getagentmall.com for `am_test_`/`am_live_` key, then MCP `https://mcp.getagentmall.com` + `https://getagentmall.com/SKILL.md` |
 | [Agent Commerce Guard](services/commerce-and-payments/agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | Per-action decisions · reasons · evidence to check | ✅ | ⚠️ Connect the [free review API](https://agent-commerce-guard.vercel.app/openapi.json) or [MCP tool](https://fxjim.github.io/agent-commerce-guard/mcp/). The host enforces stops and verifies approvals. |
+| [xno-skills](services/commerce-and-payments/xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Keyless agent wallet (OWS signs) · pre-signing policy · feeless Nano · payment requests & refunds · no built-in per-transaction cap | ✅ | ⚠️ Local setup (no URL onboarding): `npm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all`, then MCP `xno-skills mcp` |
 
 ---
 
