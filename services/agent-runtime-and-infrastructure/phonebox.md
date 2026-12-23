@@ -9,7 +9,8 @@
 | **GitHub** | Not published (hosted service; public OpenAPI, skill, and MCP docs) |
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
-| **Verified at** | 2026-11-12 |
+| **Latest-month signal** | Re-checked 2026-12-23: [phonebox.dev](https://phonebox.dev) returned HTTP 200 ("Phonebox: cloud Android phones for AI agents") |
+| **Verified at** | 2026-12-23 |
 
 ---
 

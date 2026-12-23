@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | Apache-2.0 (open-source Mobile MCP) |
-| **Latest-month signal** | Active on 2026-11-11 (~10.5k★ on mobile-mcp) |
-| **Verified at** | 2026-11-12 |
+| **Latest-month signal** | Re-checked 2026-12-23: [mobilenext.ai](https://mobilenext.ai) HTTP 200; [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) last push `2026-12-21`, ~11.5k★, Apache-2.0 |
+| **Verified at** | 2026-12-23 |
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-harnesses-and-control-planes/kwant.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/kwant.md"
 tagline: "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots"
-verified_at: "2026-11-10"
+verified_at: "2026-12-23"
 website: "https://kwant.si"
 repository: "https://github.com/alexsergivan/kwant"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/alexsergivan/kwant"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · CLI · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-10</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-23</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -78,11 +78,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-10**.
+Last verified **2026-12-23**.
 
 Sources:
-- https://github.com/alexsergivan/kwant/releases/tag/mac-v0.8.2
 - https://kwant.si
+- https://github.com/alexsergivan/kwant
 - https://github.com/alexsergivan/kwant/commit/2c931968680ce26d65ec79e08cbf2527c0d2d25f
 
 <nav class="service-page__nav" aria-label="Service placement">

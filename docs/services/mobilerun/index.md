@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/mobilerun.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mobilerun.md"
 tagline: "Give your AI Agent a phone"
-verified_at: "2026-11-12"
+verified_at: "2026-12-23"
 website: "https://mobilerun.ai"
 repository: "https://github.com/droidrun/mobilerun"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/droidrun/mobilerun"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · CLI · SDK · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-12</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-23</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -77,9 +77,10 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-12**.
+Last verified **2026-12-23**.
 
 Sources:
+- https://mobilerun.ai
 - https://github.com/droidrun/mobilerun
 
 <nav class="service-page__nav" aria-label="Service placement">

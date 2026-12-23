@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/corpusiq.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/corpusiq.md"
 tagline: "Accelerate your business. All your tools in one place"
-verified_at: "2026-11-10"
+verified_at: "2026-12-23"
 website: "https://www.corpusiq.io"
 repository: "https://github.com/CorpusIQ/corpusiq-docs"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/CorpusIQ/corpusiq-docs"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-10</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-23</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -80,11 +80,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-10**.
+Last verified **2026-12-23**.
 
 Sources:
 - https://www.corpusiq.io/
-- https://corpusiq.io
+- https://github.com/CorpusIQ/corpusiq-docs
 - https://www.corpusiq.io/llms.txt
 - https://www.corpusiq.io/developers
 - https://www.corpusiq.io/pricing.md

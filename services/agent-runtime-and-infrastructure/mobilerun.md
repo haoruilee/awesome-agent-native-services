@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | MIT (open-source framework) |
-| **Latest-month signal** | Active on 2026-11-12 (~10.0k★); formerly published as Droidrun |
-| **Verified at** | 2026-11-12 |
+| **Latest-month signal** | Re-checked 2026-12-23: [mobilerun.ai](https://mobilerun.ai) HTTP 200; [droidrun/mobilerun](https://github.com/droidrun/mobilerun) last push `2026-12-22`, ~10.5k★, MIT; formerly published as Droidrun |
+| **Verified at** | 2026-12-23 |
 
 ---
 

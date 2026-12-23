@@ -13,8 +13,8 @@
 | **License** | Platform API declared proprietary (`LicenseRef-CorpusIQ-Proprietary`) in [openapi.json](https://www.corpusiq.io/openapi.json). MCP server source is private. `corpusiq-docs` has no license file |
 | **Operator** | CorpusIQ LLC, as named on https://www.corpusiq.io/developers |
 | **Disclosure** | Proposed by [Ben-Home](https://github.com/Ben-Home) in [#146](https://github.com/haoruilee/awesome-agent-native-services/issues/146). That issue does not state a financial interest |
-| **Verified at** | 2026-11-10 |
-| **Latest-month signal** | [Homepage](https://www.corpusiq.io/) (apex [https://corpusiq.io](https://corpusiq.io) returns 308), [llms.txt](https://www.corpusiq.io/llms.txt), [developers](https://www.corpusiq.io/developers), [pricing.md](https://www.corpusiq.io/pricing.md) and [openapi.json](https://www.corpusiq.io/openapi.json) HTTP 200 on 2026-11-10. `POST https://mcp2.corpusiq.io/mcp` `initialize` returned `serverInfo.name` `multi-source-mcp` version `1.0.0`. Unauthenticated `tools/list` returned 121 tools. Unauthenticated `tools/call` returned HTTP 401. Registry `io.corpusiq/multi-source-mcp` `1.0.3` is latest. `corpusiq-docs` last push 2026-11-10, 28 stars, no license file |
+| **Verified at** | 2026-12-23 |
+| **Latest-month signal** | Re-checked 2026-12-23: [homepage](https://www.corpusiq.io/) returned HTTP 200; [corpusiq-docs](https://github.com/CorpusIQ/corpusiq-docs) last push `2026-12-22`, 30 stars, no license file. Prior deep probe (2026-11-10): [llms.txt](https://www.corpusiq.io/llms.txt), [developers](https://www.corpusiq.io/developers), [pricing.md](https://www.corpusiq.io/pricing.md), and [openapi.json](https://www.corpusiq.io/openapi.json) HTTP 200; `POST https://mcp2.corpusiq.io/mcp` `initialize` returned `multi-source-mcp` with 121 tools (`tools/call` HTTP 401 without auth) |
 
 ---
 

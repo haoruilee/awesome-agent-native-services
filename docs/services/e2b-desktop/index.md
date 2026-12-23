@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/e2b-desktop.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/e2b-desktop.md"
 tagline: "Build AI agents that see, understand, and control virtual Linux desktops using E2B Desktop sandboxes"
-verified_at: "2026-11-12"
+verified_at: "2026-12-23"
 website: "https://e2b.dev"
 repository: "https://github.com/e2b-dev/desktop"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/e2b-dev/desktop"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unknown</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">SDK · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-12</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-23</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -75,9 +75,10 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-12**.
+Last verified **2026-12-23**.
 
 Sources:
+- https://e2b.dev
 - https://github.com/e2b-dev/desktop
 
 <nav class="service-page__nav" aria-label="Service placement">

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/mobile-next.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mobile-next.md"
 tagline: "Real iOS and Android devices for AI agents"
-verified_at: "2026-11-12"
+verified_at: "2026-12-23"
 website: "https://mobilenext.ai"
 repository: "https://github.com/mobile-next/mobile-mcp"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/mobile-next/mobile-mcp"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · openapi · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-12</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-23</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -74,9 +74,10 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-12**.
+Last verified **2026-12-23**.
 
 Sources:
+- https://mobilenext.ai
 - https://github.com/mobile-next/mobile-mcp
 
 <nav class="service-page__nav" aria-label="Service placement">

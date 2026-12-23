@@ -4,6 +4,18 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Dossier re-check — 2026-12-23
+
+Proactively re-checked all 7 dossiers aged 41–43 days (`2026-11-10` and `2026-11-12`) ahead of the 45-day freshness threshold; all 7 remain live and active (`verified_at` updated to `2026-12-23`, `catalog_version` at `2026-12-23`):
+
+- **CorpusIQ** (`tool-access-and-integration/corpusiq.md`): `www.corpusiq.io` HTTP 200; `CorpusIQ/corpusiq-docs` pushed `2026-12-22` (30★).
+- **kwant** (`agent-harnesses-and-control-planes/kwant.md`): `kwant.si` HTTP 200; `alexsergivan/kwant` pushed `2026-12-23` (741★, AGPL-3.0).
+- **E2B Desktop** (`agent-runtime-and-infrastructure/e2b-desktop.md`): `e2b.dev` HTTP 200; `e2b-dev/desktop` pushed `2026-12-22` (1,591★, Apache-2.0).
+- **Limrun** (`agent-runtime-and-infrastructure/limrun.md`): `limrun.com` HTTP 200.
+- **Mobile Next** (`agent-runtime-and-infrastructure/mobile-next.md`): `mobilenext.ai` HTTP 200; `mobile-next/mobile-mcp` pushed `2026-12-21` (11,528★, Apache-2.0).
+- **Mobilerun** (`agent-runtime-and-infrastructure/mobilerun.md`): `mobilerun.ai` HTTP 200; `droidrun/mobilerun` pushed `2026-12-22` (10,458★, MIT).
+- **Phonebox** (`agent-runtime-and-infrastructure/phonebox.md`): `phonebox.dev` HTTP 200.
+
 ## Maintenance & delisting — 2026-12-22
 
 - **ProofFetch — delisted (issue #541):** Removed `services/search-and-web-intelligence/prooffetch.md` and its index/editorial references at the request of its verified maintainer (`equinoxaifinance-rgb`, Steel Lantern). `https://prooffetch.steellantern.com` now redirects to `https://fluxproof.steellantern.com/agent-fetch` (page-change monitoring), which is a different product. Catalog is now **394** services across **16** categories (`Search & Web Intelligence`: **20**).

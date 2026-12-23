@@ -510,10 +510,10 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://limrun.com" rel="noopener noreferrer">Limrun</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/limrun/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Unlock cloud agents for mobile dev teams</p>
@@ -689,10 +689,10 @@ That test is spelled out in [What makes a service agent-native](/guides/what-mak
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--01">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
-    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://phonebox.dev" rel="noopener noreferrer">Phonebox</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/phonebox/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The agent-first cloud phone: cloud Android phones that AI agents can see and control, billed per second.</p>
