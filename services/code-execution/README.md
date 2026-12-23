@@ -46,6 +46,7 @@ Agent-native code execution services solve this with:
 | [SandBase Sandbox](sandbase-sandbox.md) | A dedicated sandbox for every agent run. | E2B SDK 2.51.0, Sandbox API, Console | ⚠️ |
 | [boxfork](boxfork.md) [![⭐](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)](https://github.com/mvplab-ai/boxfork) | A sandbox for each agent. Fork it like a file. | Self-hosted daemon (gVisor), HTTP API, Python/TypeScript SDKs, `boxfork mcp` (stdio), CLI | ✅ |
 | [kosa8](kosa8.md) | Zero Trust cybersecurity infrastructure for AI agents | MCP (Streamable HTTP, OAuth or API key), REST API (OpenAPI), Python/TypeScript/Go/Ruby/Java SDKs, CLI, keyless trial, URL onboarding (`AGENTS.md`), Agent Skill | ✅ |
+| [Heaven](heaven.md) | Fast, reliable, and cheap sandboxes for agents. | MCP (Streamable HTTP, OAuth or project key), HTTP API (OpenAPI 3.1), TypeScript/Python/Ruby/Go/Java SDKs, `hvn` CLI, Agent Skill | ✅ |
 | [DeltaBox Lite](deltabox-lite.md) [![⭐](https://img.shields.io/github/stars/delta-box/deltabox-lite?style=social)](https://github.com/delta-box/deltabox-lite) | Lightweight, agent-native sandboxing with diff · commit · abort | `deltabox` CLI, Native Node API, JSON-RPC over stdio, native Landlock/Seatbelt/WinFsp CB-CoW, Pi & DSH plugins | ⚠️ |
 
 

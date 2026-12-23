@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "87876ddc52903e6db4c06e88719069e651e69ec6e4b79e32b8716ba2b42f7aa8",
+      "value": "28939076c92549d24b9b198ce4608ec208ff49fec8a96a945c35aa1c55fedc2b",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -325,6 +325,7 @@
         "services/code-execution/e2b.md",
         "services/code-execution/floo.md",
         "services/code-execution/forkd.md",
+        "services/code-execution/heaven.md",
         "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
@@ -442,7 +443,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 406
+    "services": 407
   },
   "categories": [
     {
@@ -513,7 +514,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 27
+      "service_count": 28
     },
     {
       "id": "observability-and-tracing",
@@ -10827,6 +10828,41 @@
       "verification_sources": [
         "https://api.github.com/repos/deeplethe/sandstorm"
       ]
+    },
+    {
+      "id": "code-execution/heaven",
+      "slug": "heaven",
+      "name": "Heaven",
+      "tagline": "Fast, reliable, and cheap sandboxes for agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://heaven.dev",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/heaven.md",
+      "source_path": "services/code-execution/heaven.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "⚠️ Remote MCP after a person signs in and approves access",
+        "instruction": "https://heaven.dev/mcp",
+        "url": "https://heaven.dev/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "webhook",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "code-execution/kosa8",
