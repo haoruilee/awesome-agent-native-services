@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "280997e249c68d3f71b33342dbd2b40fc1702fb1c5fca9dec03b6a5e0e0bbf6f",
+      "value": "87876ddc52903e6db4c06e88719069e651e69ec6e4b79e32b8716ba2b42f7aa8",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -49,6 +49,7 @@
         "services/browser-and-web-execution/browser-mcp.md",
         "services/browser-and-web-execution/browser-use-cloud.md",
         "services/browser-and-web-execution/browserbase.md",
+        "services/browser-and-web-execution/browz.md",
         "services/browser-and-web-execution/camofox.md",
         "services/browser-and-web-execution/cloudflare-browser-rendering.md",
         "services/browser-and-web-execution/computer-use-mini.md",
@@ -441,7 +442,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 405
+    "services": 406
   },
   "categories": [
     {
@@ -456,7 +457,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 37
+      "service_count": 38
     },
     {
       "id": "tool-access-and-integration",
@@ -1622,6 +1623,43 @@
         "mcp",
         "rest",
         "sdk",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "browser-and-web-execution/browz",
+      "slug": "browz",
+      "name": "Browz",
+      "tagline": "The most secure anti-detect browser, for you and your AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://gobrowz.com/",
+      "repository": "https://github.com/GoBrowz/browz-agent-recipes",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/browz.md",
+      "source_path": "services/browser-and-web-execution/browz.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "# MCP (local, stdio, 39 tools):\nclaude mcp add browz -- npx -y @browz/mcp\n\n# MCP (hosted, Streamable HTTP with OAuth, 17 tools, free public beta):\nhttps://mcp.gobrowz.com/mcp\n\n# Coding-time Skill:\nnpx skills add GoBrowz/browz-agent-recipes",
+        "url": "https://mcp.gobrowz.com/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
         "api"
       ],
       "mcp_status": "available",
