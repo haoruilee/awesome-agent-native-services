@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a93d2185101bf281bfc99dcad2e575abe684440f59e00661a9d54e4c907b4ef2",
+      "value": "369621b04853251bbac2af480c9368e05a04057d0234009ce1caf81db3c0a748",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -1829,7 +1829,7 @@
       "id": "browser-and-web-execution/firecrawl",
       "slug": "firecrawl",
       "name": "Firecrawl",
-      "tagline": "Turn any website into LLM-ready data.",
+      "tagline": "Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and structured data providers in Firecrawl Alexandria.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "unknown",
@@ -1841,14 +1841,17 @@
       "onboarding": {
         "type": "agent-skill",
         "pattern": null,
-        "instruction": "npx skills add firecrawl/cli",
-        "url": null
+        "instruction": "https://mcp.firecrawl.dev/v2/mcp",
+        "url": "https://mcp.firecrawl.dev/v2/mcp"
       },
       "protocols": [
         "agent-skill",
         "mcp",
         "rest",
+        "cli",
         "sdk",
+        "stdio",
+        "http",
         "api"
       ],
       "mcp_status": "available",

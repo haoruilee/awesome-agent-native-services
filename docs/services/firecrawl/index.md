@@ -1,7 +1,7 @@
 ---
 title: "Firecrawl | Agent-Native Services"
 service_name: "Firecrawl"
-description: "Turn any website into LLM-ready data"
+description: "Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and structured data providers in Firecrawl Alexandria"
 permalink: /services/firecrawl/
 page_kind: service
 service_slug: "firecrawl"
@@ -12,7 +12,7 @@ image: "/assets/images/editorial-browser.webp"
 classification: "agent-native"
 dossier_path: "services/browser-and-web-execution/firecrawl.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/firecrawl.md"
-tagline: "Turn any website into LLM-ready data"
+tagline: "Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and structured data providers in Firecrawl Alexandria"
 website: "https://firecrawl.dev"
 repository: "https://github.com/firecrawl/firecrawl"
 ---
@@ -22,7 +22,7 @@ repository: "https://github.com/firecrawl/firecrawl"
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · SDK · API</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · CLI · SDK · STDIO · http · API</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -60,25 +60,35 @@ Research and ingestion agents that want page content as model-ready text, and do
 
 ## What it does
 
-Firecrawl is a web extraction API that converts websites into clean, LLM-ready markdown or structured JSON. Its `/agent` endpoint goes further: agents describe *what data they need* in natural language — no URLs required. Firecrawl autonomously searches, navigates, and extracts across multiple sources in parallel, returning structured output directly consumable by an LLM.
+Firecrawl gives agents Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor endpoints that turn web pages and documents into clean Markdown or structured JSON, alongside structured data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer). Its `/agent` endpoint accepts natural-language data requests without requiring pre-selected URLs, navigating sources in parallel to return structured outputs.
 
 ---
 
 ## Agent-facing interfaces
 
-- **Catalog protocols:** Agent Skill, MCP, REST, SDK, API
+- **Catalog protocols:** Agent Skill, MCP, REST, CLI, SDK, STDIO, http, API
 - **MCP:** ✅ Available
-- **Agent Skill:** ✅ Official skill published at firecrawl/cli
+- **Agent Skill:** ✅ Published at firecrawl/skills and firecrawl/cli
 - **Onboarding type:** `agent-skill`
+
+## How agents onboard
+
+```text
+https://mcp.firecrawl.dev/v2/mcp
+```
+
+See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/firecrawl.md#how-to-use-agent-onboarding).
 
 ## Protocol surface
 
 | Interface | Detail |
 |---|---|
-| REST API | All endpoints (agent, scrape, crawl, extract, map) |
-| Python SDK | `pip install firecrawl-py`; Pydantic schema support |
-| Node.js SDK | `npm install @mendable/firecrawl-js`; Zod schema support |
-| MCP Server | Model Context Protocol for direct LLM tool use |
+| Hosted MCP | Streamable HTTP at `https://mcp.firecrawl.dev/v2/mcp` (Keyless or API key) |
+| Local MCP | `npx -y firecrawl-mcp` (stdio transport) |
+| REST API | Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and Firecrawl Alexandria |
+| Python SDK | `pip install firecrawl-py` with Pydantic schema support |
+| Node.js SDK | `npm install @mendable/firecrawl-js` with Zod schema support |
+| CLI & Skills | `npx -y firecrawl-cli@latest` and `npx skills add firecrawl/skills` |
 
 ---
 
