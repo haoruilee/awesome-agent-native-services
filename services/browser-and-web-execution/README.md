@@ -15,6 +15,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 
 | Service | Tagline | Protocol Surface | MCP? |
 |---|---|---|---|
+| [Browz](browz.md) | The most secure anti-detect browser, for you and your AI agents. | MCP over stdio (39 tools) and hosted Streamable HTTP, local REST (OpenAPI 3.1), CLI, SDKs, CDP; per-agent scoped keys | ✅ |
 | [Grip](grip.md) | Your browser. Your logins. Your agent. | CLI, MCP over stdio, skill sheet; Chrome and Firefox on the user's machine | ✅ |
 | [Oya Browser](oya-browser.md) | Oya completes one payer portal case. You keep the steps as code. | HTTP MCP · TypeScript and Python SDKs · CLI | ✅ |
 | [Hronaut](hronaut.md) | A browser your AI agent can come back to. | Local Streamable HTTP MCP · persistent task workspaces · human takeover | ✅ |
