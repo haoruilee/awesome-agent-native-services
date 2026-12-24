@@ -8,7 +8,7 @@ image: "/assets/images/editorial-search.webp"
 permalink: /categories/search-and-web-intelligence/
 page_kind: collection
 collection_number: "09"
-service_count: 20
+service_count: 25
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md">Collection notes ↗</a></p>
@@ -42,6 +42,33 @@ Judge the output, not the word "search." Does the response include the source UR
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://asta.allen.ai/" rel="noopener noreferrer">Ai2 Asta</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/ai2-asta/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Advancing Scientific AI with Agents &amp; Benchmarks</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/ai2-asta/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/ai2-asta.md">Dossier ↗</a>
+      <a href="https://github.com/allenai/asta-bench">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--03">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.alphaxiv.org/" rel="noopener noreferrer">alphaXiv</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/alphaxiv/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Explore, discuss, and research arXiv papers with an agent-native MCP server</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/alphaxiv/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/alphaxiv.md">Dossier ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://bowmark.ai" rel="noopener noreferrer">Bowmark</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/bowmark/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Give your AI agent every website as an API</p>
@@ -52,7 +79,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--03">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -65,7 +92,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--04">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -79,7 +106,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--05">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -93,7 +120,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--06">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -107,7 +134,21 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--07">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--09">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://edisonscientific.com/" rel="noopener noreferrer">Edison Scientific</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/edison-scientific/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">The AI Platform for scientific R&amp;D</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/edison-scientific/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/edison-scientific.md">Dossier ↗</a>
+      <a href="https://github.com/Future-House/paper-qa">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -121,7 +162,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--08">
+  <article class="service-card atlas-sheet--service atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -134,7 +175,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--09">
+  <article class="service-card atlas-sheet--service atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -148,7 +189,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--10">
+  <article class="service-card atlas-sheet--service atlas-visual--13">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -162,7 +203,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--11">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -176,7 +217,21 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--12">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--15">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.leanexplore.com/" rel="noopener noreferrer">LeanExplore</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/lean-explore/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">A search engine for Lean 4 declarations</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/lean-explore/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/lean-explore.md">Dossier ↗</a>
+      <a href="https://github.com/justincasher/lean-explore">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--service atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -190,7 +245,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--13">
+  <article class="service-card atlas-sheet--arrival atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -203,7 +258,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--14">
+  <article class="service-card atlas-sheet--arrival atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -217,7 +272,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--service atlas-visual--15">
+  <article class="service-card atlas-sheet--arrival atlas-visual--03">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -231,7 +286,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--16">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--04">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -245,7 +300,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--01">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--05">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -259,7 +314,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--02">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--06">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -273,7 +328,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--03">
+  <article class="service-card atlas-sheet--arrival atlas-visual--07">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -287,7 +342,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--04">
+  <article class="service-card atlas-sheet--arrival atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -298,6 +353,20 @@ Judge the output, not the word "search." Does the response include the source UR
       <a href="{{ '/services/tavily/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/tavily.md">Dossier ↗</a>
       <a href="https://github.com/tavily-ai/tavily-python">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--09">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://www.valyu.ai/" rel="noopener noreferrer">Valyu</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/valyu/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Search API and agents for knowledge work</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/valyu/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/valyu.md">Dossier ↗</a>
+      <a href="https://github.com/valyu-network/valyu-py">Official repo ↗</a>
     </div>
     </div>
   </article>

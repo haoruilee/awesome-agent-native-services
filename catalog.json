@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-23",
-  "generated_at": "2026-12-23",
+  "catalog_version": "2026-12-24",
+  "generated_at": "2026-12-24",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "28939076c92549d24b9b198ce4608ec208ff49fec8a96a945c35aa1c55fedc2b",
+      "value": "de9f1aa8061df49822d1035b0ed87431f2cf6c4afa2b7093b7daedbe631a4112",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -100,6 +100,7 @@
         "services/tool-access-and-integration/google-mcp-toolbox.md",
         "services/tool-access-and-integration/greyridge-x402-tools.md",
         "services/tool-access-and-integration/hyperframes.md",
+        "services/tool-access-and-integration/lean-lsp-mcp.md",
         "services/tool-access-and-integration/mcp-gateway-registry.md",
         "services/tool-access-and-integration/mcpgateway.md",
         "services/tool-access-and-integration/mcphub.md",
@@ -290,16 +291,20 @@
         "services/memory-and-state/zep.md",
         "services/search-and-web-intelligence/README.md",
         "services/search-and-web-intelligence/agent-search-mcp.md",
+        "services/search-and-web-intelligence/ai2-asta.md",
+        "services/search-and-web-intelligence/alphaxiv.md",
         "services/search-and-web-intelligence/bowmark.md",
         "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
         "services/search-and-web-intelligence/context7.md",
         "services/search-and-web-intelligence/contextx.md",
         "services/search-and-web-intelligence/datawebot.md",
+        "services/search-and-web-intelligence/edison-scientific.md",
         "services/search-and-web-intelligence/exa.md",
         "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
         "services/search-and-web-intelligence/keenable.md",
+        "services/search-and-web-intelligence/lean-explore.md",
         "services/search-and-web-intelligence/linkup.md",
         "services/search-and-web-intelligence/nothumansearch.md",
         "services/search-and-web-intelligence/parallel.md",
@@ -309,9 +314,11 @@
         "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
+        "services/search-and-web-intelligence/valyu.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
+        "services/code-execution/aristotle.md",
         "services/code-execution/axern.md",
         "services/code-execution/bead.md",
         "services/code-execution/boxfork.md",
@@ -326,6 +333,7 @@
         "services/code-execution/floo.md",
         "services/code-execution/forkd.md",
         "services/code-execution/heaven.md",
+        "services/code-execution/kimina-lean-server.md",
         "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
@@ -443,7 +451,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 407
+    "services": 415
   },
   "categories": [
     {
@@ -465,7 +473,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 40
+      "service_count": 41
     },
     {
       "id": "oversight-and-approval",
@@ -507,14 +515,14 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 20
+      "service_count": 25
     },
     {
       "id": "code-execution",
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 28
+      "service_count": 30
     },
     {
       "id": "observability-and-tracing",
@@ -3326,6 +3334,40 @@
         "https://hyperframes.heygen.com/guides/mcp.md",
         "https://mcp.heygen.com/mcp/hyperframes/",
         "https://mcp.heygen.com/.well-known/oauth-protected-resource/mcp/hyperframes"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/lean-lsp-mcp",
+      "slug": "lean-lsp-mcp",
+      "name": "lean-lsp-mcp",
+      "tagline": "Lean Theorem Prover MCP",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://github.com/oOo0oOo/lean-lsp-mcp",
+      "repository": "https://github.com/oOo0oOo/lean-lsp-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/lean-lsp-mcp.md",
+      "source_path": "services/tool-access-and-integration/lean-lsp-mcp.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local MCP Server (stdio / Streamable HTTP) (⚠️ local Lean 4 project & uv required)",
+        "instruction": "# Claude Code\nclaude mcp add lean-lsp -- uvx lean-lsp-mcp",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-24: GitHub repository (590 stars, MIT, pushed 2026-11-03) and PyPI lean-lsp-mcp 0.33.0 returned HTTP 200.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://github.com/oOo0oOo/lean-lsp-mcp",
+        "https://pypi.org/project/lean-lsp-mcp/"
       ]
     },
     {
@@ -9656,6 +9698,76 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/ai2-asta",
+      "slug": "ai2-asta",
+      "name": "Ai2 Asta",
+      "tagline": "Advancing Scientific AI with Agents & Benchmarks",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://asta.allen.ai/",
+      "repository": "https://github.com/allenai/asta-bench",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/ai2-asta.md",
+      "source_path": "services/search-and-web-intelligence/ai2-asta.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP (Streamable HTTP) (⚠️ API key via Ai2 portal recommended for production quotas)",
+        "instruction": "claude mcp add --transport http asta https://asta-tools.allen.ai/mcp/v1 \\\n  --header \"x-api-key: $ASTA_API_KEY\"",
+        "url": "https://asta-tools.allen.ai/mcp/v1"
+      },
+      "protocols": [
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-24: asta.allen.ai, allenai.org/asta, Asta MCP docs, and allenai/asta-bench (146 stars, Apache-2.0) returned HTTP 200; POST https://asta-tools.allen.ai/mcp/v1 initialize returned HTTP 200 (Asta Scientific Corpus Tools 1.12.3).",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://asta.allen.ai/",
+        "https://allenai.org/asta",
+        "https://allenai.org/asta/resources/mcp",
+        "https://github.com/allenai/asta-bench",
+        "https://asta-tools.allen.ai/mcp/v1"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/alphaxiv",
+      "slug": "alphaxiv",
+      "name": "alphaXiv",
+      "tagline": "Explore, discuss, and research arXiv papers with an agent-native MCP server",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://www.alphaxiv.org/",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/alphaxiv.md",
+      "source_path": "services/search-and-web-intelligence/alphaxiv.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth 2.1 or Bearer API Key) (⚠️ human sign-in or API key required once)",
+        "instruction": "# Claude Code (triggers OAuth 2.1 sign-in on first /mcp connect)\nclaude mcp add --transport http alphaxiv https://api.alphaxiv.org/mcp/v1\n\n# Stdio-only clients via mcp-remote bridge\nnpx mcp-remote https://api.alphaxiv.org/mcp/v1",
+        "url": "https://api.alphaxiv.org/mcp/v1"
+      },
+      "protocols": [
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-24: homepage and MCP Server Documentation returned HTTP 200; POST https://api.alphaxiv.org/mcp/v1 returned HTTP 401 (Missing Authorization), confirming a live authenticated Streamable HTTP MCP endpoint.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://www.alphaxiv.org/",
+        "https://www.alphaxiv.org/docs/mcp",
+        "https://api.alphaxiv.org/mcp/v1"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/bowmark",
       "slug": "bowmark",
       "name": "Bowmark",
@@ -9845,6 +9957,44 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/edison-scientific",
+      "slug": "edison-scientific",
+      "name": "Edison Scientific",
+      "tagline": "The AI Platform for scientific R&D",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://edisonscientific.com/",
+      "repository": "https://github.com/Future-House/paper-qa",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/edison-scientific.md",
+      "source_path": "services/search-and-web-intelligence/edison-scientific.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Python Client SDK (edison-client) + REST API + MCP (⚠️ API key from platform.edisonscientific.com required)",
+        "instruction": "pip install edison-client\nexport EDISON_API_KEY=\"your_api_key\"",
+        "url": "https://platform.edisonscientific.com/"
+      },
+      "protocols": [
+        "mcp",
+        "sdk",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-24: edisonscientific.com, platform.edisonscientific.com, docs.edisonscientific.com, docs llms.txt, agents.md, PyPI edison-client 0.19.0 (Apache-2.0), and Future-House/paper-qa (9,820 stars, Apache-2.0, pushed 2026-12-14) returned HTTP 200.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://edisonscientific.com/",
+        "https://platform.edisonscientific.com/",
+        "https://docs.edisonscientific.com/",
+        "https://docs.edisonscientific.com/llms.txt",
+        "https://docs.edisonscientific.com/agents.md",
+        "https://pypi.org/project/edison-client/",
+        "https://github.com/Future-House/paper-qa"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/exa",
       "slug": "exa",
       "name": "Exa",
@@ -10009,6 +10159,43 @@
         "https://github.com/keenableai/keenable-mcp",
         "https://github.com/keenableai/keenable-sdk",
         "https://github.com/keenableai/keenable-cli"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/lean-explore",
+      "slug": "lean-explore",
+      "name": "LeanExplore",
+      "tagline": "A search engine for Lean 4 declarations",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://www.leanexplore.com/",
+      "repository": "https://github.com/justincasher/lean-explore",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/lean-explore.md",
+      "source_path": "services/search-and-web-intelligence/lean-explore.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP Server (remote API or local backend) + Python SDK + CLI + Claude Code / Codex Plugin (⚠️ package install required)",
+        "instruction": "# Lightweight install (connects to the remote LeanExplore API)\npip install lean-explore\n\n# Or local self-contained search backend (on-device embeddings & reranking)\npip install \"lean-explore[local]\"\nlean-explore data fetch\nlean-explore mcp serve --backend local",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-24: leanexplore.com, GitHub repo (88 stars, Apache-2.0, pushed 2026-12-24), and PyPI lean-explore 1.3.0 returned HTTP 200.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://www.leanexplore.com/",
+        "https://github.com/justincasher/lean-explore",
+        "https://pypi.org/project/lean-explore/"
       ]
     },
     {
@@ -10321,6 +10508,46 @@
       "verification_sources": []
     },
     {
+      "id": "search-and-web-intelligence/valyu",
+      "slug": "valyu",
+      "name": "Valyu",
+      "tagline": "Search API and agents for knowledge work",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://www.valyu.ai/",
+      "repository": "https://github.com/valyu-network/valyu-py",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/valyu.md",
+      "source_path": "services/search-and-web-intelligence/valyu.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth 2.1 or API Key) + REST API + SDKs (⚠️ account sign-in or API key required)",
+        "instruction": "claude mcp add --transport http valyu https://mcp.valyu.ai/mcp",
+        "url": "https://mcp.valyu.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-24: valyu.ai, docs.valyu.ai/home, llms.txt, AGENTS.md, and valyu-network/valyu-py (pushed 2026-12-21) returned HTTP 200; POST https://mcp.valyu.ai/mcp returned JSON-RPC 401 advertising OAuth 2.1 and Bearer/X-API-Key auth.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://www.valyu.ai/",
+        "https://docs.valyu.ai/home",
+        "https://docs.valyu.ai/llms.txt",
+        "https://docs.valyu.ai/AGENTS.md",
+        "https://github.com/valyu-network/valyu-py",
+        "https://mcp.valyu.ai/mcp"
+      ]
+    },
+    {
       "id": "code-execution/agent-infra-sandbox",
       "slug": "agent-infra-sandbox",
       "name": "AIO Sandbox (agent-infra)",
@@ -10384,6 +10611,44 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/aristotle",
+      "slug": "aristotle",
+      "name": "Harmonic Aristotle",
+      "tagline": "Aristotle: AI that formally verifies your code",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://www.harmonic.fun/aristotle/",
+      "repository": "https://github.com/harmonic-ai/aristotle",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/aristotle.md",
+      "source_path": "services/code-execution/aristotle.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP (Streamable HTTP + OAuth) + CLI + Async Python SDK (⚠️ account login required)",
+        "instruction": "# CLI & Python SDK (aristotlelib >= 3)\nuv tool install \"aristotlelib>=3\"\naristotle login\naristotle submit \"Prove this FIFO never overflows\" --project-dir ./my-design --wait\naristotle properties <project-id>",
+        "url": "https://aristotle.harmonic.fun/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "sdk",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-24: Aristotle homepage, overview docs, MCP & CLI docs, llms.txt, and PyPI aristotlelib 3.11.0 returned HTTP 200; POST https://aristotle.harmonic.fun/mcp returned HTTP 401 (OAuth-protected Streamable HTTP MCP); harmonic-ai/aristotle pushed 2026-12-22.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://www.harmonic.fun/aristotle/",
+        "https://docs.harmonic.fun/overview",
+        "https://docs.harmonic.fun/installation",
+        "https://docs.harmonic.fun/llms.txt",
+        "https://pypi.org/project/aristotlelib/",
+        "https://aristotle.harmonic.fun/mcp"
+      ]
     },
     {
       "id": "code-execution/axern",
@@ -10863,6 +11128,40 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/kimina-lean-server",
+      "slug": "kimina-lean-server",
+      "name": "Kimina Lean Server",
+      "tagline": "Check Lean 4 code at scale",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://github.com/project-numina/kimina-lean-server",
+      "repository": "https://github.com/project-numina/kimina-lean-server",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/kimina-lean-server.md",
+      "source_path": "services/code-execution/kimina-lean-server.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "Self-hosted HTTP Verification Server (FastAPI) + Python Client SDK (⚠️ local/server setup required)",
+        "instruction": "pip install kimina-client",
+        "url": "http://localhost:8000"
+      },
+      "protocols": [
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Verified 2026-12-24: GitHub repository (228 stars, MIT) and PyPI kimina-client 0.2.1 returned HTTP 200.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://github.com/project-numina/kimina-lean-server",
+        "https://pypi.org/project/kimina-client/"
+      ]
     },
     {
       "id": "code-execution/kosa8",

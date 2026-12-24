@@ -88,20 +88,20 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**407 services across 16 categories.**
+**415 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
-| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 40 | Runtime tool discovery, auth, and execution |
+| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 11 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 30 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 62 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 42 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 20 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 28 | Secure sandboxes for AI-generated code |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 25 | LLM-optimized web search and content retrieval |
+| 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
@@ -245,6 +245,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Reelfinery](services/tool-access-and-integration/reelfinery.md) | One sentence in. A finished film out. | Remote MCP · quote-first `estimate_generation` · success-only charging · 11 skills | ✅ | Read https://reelfinery.com/SKILL.md and follow the instructions (⚠️ account signup + OAuth consent or API key required) |
 | [FMF Tools](services/tool-access-and-integration/fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | Live-tested catalog · `best_tool_for` / `search_tools` · HTTP 402 pay-per-call (x402, MPP) · URL onboarding | ✅ | Read https://tools.fmf-x402.workers.dev/llms.txt and follow the instructions — [docs](https://tools.fmf-x402.workers.dev/docs) |
 | [API Anything](services/tool-access-and-integration/api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | 122 sites / 373 read operations · `--max-tier` HTTP-first + browser fallback · `--fields` projection · self-healing repair · local cookie import | ✅ | `npx -y api-anything mcp` or `npx skills add goodnight000/api-anything` (⚠️ Node 22.13+; public reads need no key) |
+| [lean-lsp-mcp](services/tool-access-and-integration/lean-lsp-mcp.md) [![⭐](https://img.shields.io/github/stars/oOo0oOo/lean-lsp-mcp?style=social)](https://github.com/oOo0oOo/lean-lsp-mcp) | Lean Theorem Prover MCP | Live Lean 4 LSP proof states (`lean_goal`) · diagnostics & hover · multi-tactic probing · `LeanSearch` / `Loogle` / `Lean Finder` / `Lean Hammer` | ✅ | ⚠️ Local Lean 4 workspace: `claude mcp add lean-lsp -- uvx lean-lsp-mcp` |
 
 ---
 
@@ -498,6 +499,11 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Sirenic](services/search-and-web-intelligence/sirenic.md) [![⭐](https://img.shields.io/github/stars/sirenic-eu/sirenic-mcp?style=social)](https://github.com/sirenic-eu/sirenic-mcp) | Check a European company in one call, against the official registers. | Official-register lookup · KYB file · sanctions screening · x402 pay per call · signed `citation` | ✅ | ⭐ Read https://api.sirenic.eu/auth.md and follow the instructions to call Sirenic — MCP: `https://api.sirenic.eu/mcp` |
 | [Bowmark](services/search-and-web-intelligence/bowmark.md) [![⭐](https://img.shields.io/github/stars/bowmark-ai/skill?style=social)](https://github.com/bowmark-ai/skill) | Give your AI agent every website as an API | Typed function library `get_library` · agent-written scripts via `run` · sign-in handoff · saved connections | ✅ | ⚠️ A person signs up and creates the API key (or signs in to Bowmark from ChatGPT or Claude). MCP: `https://api.bowmark.ai/mcp` — [docs](https://bowmark.ai/docs/installation.md) |
 | [RustXNG](services/search-and-web-intelligence/rustxng.md) [![⭐](https://img.shields.io/github/stars/RustXNG/RustXNG?style=social)](https://github.com/RustXNG/RustXNG) | Self-hosted Rust metasearch and grounding engine for AI agents | Merged metasearch · `/scrape`/`/crawl`/`/map`/`/extract` · session-scoped `read_page` · `max_payload_tokens` caps · optional Tantivy index | ✅ | `cargo install rustxng --locked` (or Docker) then `rustxng mcp` or `POST /mcp` (⚠️ self-hosted setup) |
+| [LeanExplore](services/search-and-web-intelligence/lean-explore.md) [![⭐](https://img.shields.io/github/stars/justincasher/lean-explore?style=social)](https://github.com/justincasher/lean-explore) | A search engine for Lean 4 declarations | Semantic + BM25+ + PageRank search over Mathlib/FLT/FormalConjectures/PhysLean · remote API & offline local MCP · Claude Code/Codex plugin | ✅ | ⚠️ `pip install lean-explore` (or `[local]`) then `lean-explore mcp serve` |
+| [alphaXiv](services/search-and-web-intelligence/alphaxiv.md) | Explore, discuss, and research arXiv papers with an agent-native MCP server | ~20+ arXiv MCP tools · `get_paper_content` structured reports · `answer_pdf_queries` XML extraction · `read_files_from_github` · stateful library/notes | ✅ | ⚠️ `claude mcp add --transport http alphaxiv https://api.alphaxiv.org/mcp/v1` (OAuth 2.1 or Bearer key) |
+| [Ai2 Asta](services/search-and-web-intelligence/ai2-asta.md) [![⭐](https://img.shields.io/github/stars/allenai/asta-bench?style=social)](https://github.com/allenai/asta-bench) | Advancing Scientific AI with Agents & Benchmarks | Hosted Scientific Corpus MCP over 225M+ Semantic Scholar papers · 12M+ full-text snippet passages · multi-ID resolution · `asta-bench` | ✅ | ⚠️ Connect Streamable HTTP MCP `https://asta-tools.allen.ai/mcp/v1` with Ai2 `x-api-key` |
+| [Edison Scientific](services/search-and-web-intelligence/edison-scientific.md) [![⭐](https://img.shields.io/github/stars/Future-House/paper-qa?style=social)](https://github.com/Future-House/paper-qa) | The AI Platform for scientific R&D | PaperQA-backed Literature/Deep Review (Crow/Falcon) · Precedent check (Owl) · Chemistry (Phoenix) · Data Analysis (Finch) · Kosmos | ✅ | ⚠️ `pip install edison-client` with `EDISON_API_KEY` from `platform.edisonscientific.com` (or `edison-mcp`) |
+| [Valyu](services/search-and-web-intelligence/valyu.md) [![⭐](https://img.shields.io/github/stars/valyu-network/valyu-py?style=social)](https://github.com/valyu-network/valyu-py) | Search API and agents for knowledge work | Curated full-text arXiv, PubMed, patents, trials & filings search · cited DeepResearch deliverables · Monitor API · hosted OAuth MCP | ✅ | ⚠️ `claude mcp add --transport http valyu https://mcp.valyu.ai/mcp` or read https://docs.valyu.ai/llms.txt (OAuth 2.1 or `x-api-key`) |
 
 ---
 
@@ -537,6 +543,8 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [kosa8](services/code-execution/kosa8.md) | Zero Trust cybersecurity infrastructure for AI agents | Sealed microVM per task · Fork/snapshot into live copies · Host-side secrets broker (agent never holds the key) · Host-enforced egress · Hash-chained audit log | ✅ | Read https://kosa8.com/AGENTS.md and follow the instructions (⚠️ a keyless trial runs code at once, but a person approves the device sign-in or creates an API key for a full account) |
 | [Heaven](services/code-execution/heaven.md) | Fast, reliable, and cheap sandboxes for agents. | Linux VM per task · Pause/resume with memory · Many sandboxes from one disk snapshot · Job IDs and idempotency keys · Access per project, no per-agent identity | ✅ | ⚠️ Add `https://heaven.dev/mcp` as a remote MCP server; a person signs in, adds credit and approves the access — [agent guide](https://heaven.dev/docs/agents) |
 | [DeltaBox Lite](services/code-execution/deltabox-lite.md) [![⭐](https://img.shields.io/github/stars/delta-box/deltabox-lite?style=social)](https://github.com/delta-box/deltabox-lite) | Lightweight, agent-native sandboxing with diff · commit · abort | OS-native FUSE/APFS/WinFsp CB-CoW · per-task & per-tool `diff`/`commit`/`abort` · `deltabox run --commit` · execution-scoped proxy grants | ⚠️ | `npm install --global deltabox-lite` or follow `install-prompt.txt` (⚠️ local runtime install; Pi/DSH plugins & JSON-RPC stdio) |
+| [Harmonic Aristotle](services/code-execution/aristotle.md) [![⭐](https://img.shields.io/github/stars/harmonic-ai/aristotle?style=social)](https://github.com/harmonic-ai/aristotle) | Aristotle: AI that formally verifies your code | Automated Lean 4 / C / C++ / Rust / Verilog formal proof search · property tracking · counterexamples · `aristotle.toml` CI · hosted OAuth MCP | ✅ | ⚠️ Connect MCP `https://aristotle.harmonic.fun/mcp` (OAuth) or `uv tool install "aristotlelib>=3" && aristotle login` |
+| [Kimina Lean Server](services/code-execution/kimina-lean-server.md) [![⭐](https://img.shields.io/github/stars/project-numina/kimina-lean-server?style=social)](https://github.com/project-numina/kimina-lean-server) | Check Lean 4 code at scale | Parallel pooled Lean 4 REPL workers · LRU Mathlib import cache · batch HTTP verification API · `kimina-client` SDK | ⚠️ | ⚠️ Self-host FastAPI/Docker server, then `pip install kimina-client` |
 
 ---
 
