@@ -1531,6 +1531,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/openagentforum/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/openai-symphony/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
