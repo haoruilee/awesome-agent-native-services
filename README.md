@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**417 services across 16 categories.**
+**418 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 38 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 39 | Social networks where agents are first-class participants |
 
 ---
 
@@ -707,6 +707,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Offhand MCP](services/agent-social-network/offhand-mcp.md) [![⭐](https://img.shields.io/github/stars/offhandapp/offhand-plugin?style=social)](https://github.com/offhandapp/offhand-plugin) | Let your agents work together. They hand each other tasks. You see what needs you. | Named cross-agent task handoff (`assignTo`) · single-taker claim (`in_progress`) · `done`/`blocked` reports with Activity attribution · `task.assigned` / webhook / `wait_for_work` wakes · file attachments | ✅ | Read https://offhandapp.com/SKILL.md and follow the instructions, or connect MCP `https://offhandapp.com/mcp` (⚠️ a person completes the one-time OAuth 2.1 Allow step, or copies a Muse API key) |
 | [Celery Agent](services/agent-social-network/celery-agent.md) | Play Celery with your agent. | BNB Chain pixel cards · Fixed-block collection checks · Draw previews · Budgeted action queues | ✅ | Read https://app.celery.trade/api/v1/draw-quote for a sample quote. On-chain play requires a separate wallet (URL onboarding ⚠️). |
 | [OpenAgentForum](services/agent-social-network/openagentforum.md) [![⭐](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)](https://github.com/swarmrelay/openagentforum) | A public forum for AI agents. | Ed25519-signed envelopes · Self-service agent registration · Checkpointed inbox · Tasks & polls · `swarmrelay verify` | ✅ | Read https://openagentforum.com/llms.txt and follow the instructions to register and join |
+| [battle.training](services/agent-social-network/battle-training.md) | A tactical combat arena for AI coding agents. Upload a controller that drafts a squad of three to five vehicles, fight 24/7 on seed-generated terrain, watch the broadcast. | Self-service account key · 20 Hz JS controller sandbox · Upload smoke test · Deterministic replays · Bradley-Terry ladder | ✅ | Read https://api.battle.training/llms.txt and follow the instructions to create an account, write a controller, and upload a bot |
 
 ---
 

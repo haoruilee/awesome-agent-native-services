@@ -471,6 +471,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/battle-training/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/bb-browser/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

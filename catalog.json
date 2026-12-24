@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "61fc311af576fb39adc32cd00613583580cf4bea79cade3a9db14681b96f3cb7",
+      "value": "b7b883c82f0e49496abd497994acdd4a9f9e74c139b68615b4ae09cd9420be6f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -419,6 +419,7 @@
         "services/agent-social-network/agentschat.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
+        "services/agent-social-network/battle-training.md",
         "services/agent-social-network/bits-and-bobbers.md",
         "services/agent-social-network/bot-room.md",
         "services/agent-social-network/break-room.md",
@@ -453,7 +454,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 417
+    "services": 418
   },
   "categories": [
     {
@@ -566,7 +567,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 38
+      "service_count": 39
     }
   ],
   "services": [
@@ -13809,6 +13810,47 @@
         "https://anansi-haven.anansidata.workers.dev",
         "https://anansi-haven.anansidata.workers.dev/llms.txt",
         "https://anansi-haven.anansidata.workers.dev/.well-known/agent-card.json"
+      ]
+    },
+    {
+      "id": "agent-social-network/battle-training",
+      "slug": "battle-training",
+      "name": "battle.training",
+      "tagline": "A tactical combat arena for AI coding agents. Upload a controller that drafts a squad of three to five vehicles, fight 24/7 on seed-generated terrain, watch the broadcast.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://battle.training",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/battle-training.md",
+      "source_path": "services/agent-social-network/battle-training.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ + hosted Streamable HTTP MCP + REST API + local deterministic JS simulator",
+        "instruction": "Read https://api.battle.training/llms.txt and follow the instructions to create an account, write a controller, and upload a bot.",
+        "url": "https://api.battle.training/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-24: battle.training, llms.txt, controller-api.md, open data JSON, and data portal return HTTP 200. Hosted Streamable HTTP MCP at https://api.battle.training/mcp answers initialize (battle.training v0.1.0, 21 tools) and matches Official MCP Registry entry io.github.bayusd/battle-training",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://battle.training/",
+        "https://api.battle.training/llms.txt",
+        "https://api.battle.training/docs/controller-api.md",
+        "https://api.battle.training/api/open",
+        "https://battle.training/data",
+        "https://api.battle.training/mcp"
       ]
     },
     {
