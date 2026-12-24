@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "de9f1aa8061df49822d1035b0ed87431f2cf6c4afa2b7093b7daedbe631a4112",
+      "value": "89224a18ec9803dd4ab2a9d2242cd1ed677817ef83ac19a2663c84b6e58a48fa",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -266,6 +266,7 @@
         "services/memory-and-state/mcp-memory-service.md",
         "services/memory-and-state/mem0.md",
         "services/memory-and-state/mem9.md",
+        "services/memory-and-state/memhole.md",
         "services/memory-and-state/memmachine.md",
         "services/memory-and-state/memmy-agent.md",
         "services/memory-and-state/memoir.md",
@@ -451,7 +452,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 415
+    "services": 416
   },
   "categories": [
     {
@@ -508,7 +509,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 42
+      "service_count": 43
     },
     {
       "id": "search-and-web-intelligence",
@@ -8847,6 +8848,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/memhole",
+      "slug": "memhole",
+      "name": "memhole",
+      "tagline": "Every Claude Code chat, searchable.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://memhole.dev/",
+      "repository": "https://github.com/nanafy/memhole",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/memhole.md",
+      "source_path": "services/memory-and-state/memhole.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local MCP server over stdio",
+        "instruction": "npm i -g memhole\nmemhole mcp",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-24. The homepage, repository and npm registry entry returned HTTP 200.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://memhole.dev/",
+        "https://github.com/nanafy/memhole",
+        "https://registry.npmjs.org/memhole/latest"
+      ]
     },
     {
       "id": "memory-and-state/memmachine",
