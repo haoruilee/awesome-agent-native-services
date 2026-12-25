@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8db6ceff5706234dcd5fa71cbdc4cf969c1eb8d2c33b608fa4d9e17bb04b3dd2",
+      "value": "6301ab1e407efebef6bd5bc41d28cd96bba2e3c1d70257b6605b29e8775e6696",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -4022,16 +4022,17 @@
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/humanlayer.md",
       "source_path": "services/oversight-and-approval/humanlayer.md",
       "onboarding": {
-        "type": "sdk",
+        "type": "documentation",
         "pattern": null,
-        "instruction": "pip install humanlayer then decorate high-risk functions with @hl.require_approval()",
-        "url": null
+        "instruction": "Self-host the open-source stack: open https://github.com/humanlayer/humanlayer and ask an agent to run /self-host-humanlayer (skill at .claude/skills/self-host-humanlayer/).",
+        "url": "https://github.com/humanlayer/humanlayer"
       },
       "protocols": [
         "rest",
         "webhook",
         "sdk",
-        "api"
+        "api",
+        "documentation"
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",

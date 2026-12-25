@@ -139,7 +139,7 @@ cp -R .skills/install-agent-service ~/.claude/skills/
 | Notte | `pip install notte-sdk` |
 | E2B | `pip install e2b-code-interpreter` |
 | Riza | Install the Riza SDK or MCP server from upstream docs |
-| HumanLayer | `pip install humanlayer` |
+| HumanLayer | ⚠️ Hosted service closed (December 4, 2026). Self-host the Apache-2.0 repo: open https://github.com/humanlayer/humanlayer and run `/self-host-humanlayer` |
 | Payman AI | `npm install @paymanai/payman-node` |
 | Nevermined | `pip install payments-py` |
 | Mem0 | `pip install mem0ai` |

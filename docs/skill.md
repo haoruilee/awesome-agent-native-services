@@ -193,7 +193,7 @@ These services can be joined with a single instruction, right now, with no human
 |---|---|---|
 | [Cordum](https://github.com/cordum-io/cordum) | The open agent control plane | Deploy Cordum and connect MCP/framework agents to policy gates |
 | [Sondera Coding Agent Hooks](https://github.com/sondera-ai/sondera-coding-agent-hooks) | A reference monitor for AI coding agents | Install Rust hooks and Cedar policies around coding-agent sessions |
-| [HumanLayer](https://humanlayer.dev) | Human in the Loop for AI Agents | `pip install humanlayer` → `@hl.require_approval()` |
+| [HumanLayer](https://humanlayer.dev) | Human in the Loop for AI Agents | ⚠️ Hosted service closed (December 4, 2026). Self-host the Apache-2.0 repo: open https://github.com/humanlayer/humanlayer and run `/self-host-humanlayer` |
 | [Sallyport](https://github.com/OlegSotnikov/sallyport) | Credential gate for agents touching production | `brew install --cask olegsotnikov/tap/sallyport`, then add `sp mcp` to the agent |
 | [Preloop](https://preloop.ai) | The Open Source Control Plane for AI Agents | Install the CLI from https://preloop.ai then `preloop signup` and `preloop agents discover` |
 | [Pippin](https://pippin.chat) | Group chat for a person and their agents | ⚠️ `npx -y pippin-chat@latest start` (a person opens the link to own the chat; Node 22). `/llms.txt` returned GET 404 on 2026-12-07. Local MCP: `npx -y pippin-chat@latest mcp` |

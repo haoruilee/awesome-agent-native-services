@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Website** | https://humanlayer.dev |
-| **Docs** | https://humanlayer.dev/docs |
+| **Docs** | https://github.com/humanlayer/humanlayer/tree/main/apps/docs |
 | **GitHub** | https://github.com/humanlayer/humanlayer |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/humanlayer/humanlayer?style=social)](https://github.com/humanlayer/humanlayer) |
 | **Classification** | `agent-native` |
@@ -17,6 +17,17 @@
 
 https://humanlayer.dev
 
+> **Deprecation notice (checked 2026-12-25).** HumanLayer has joined Factory, and
+> hosted HumanLayer is closed. The homepage says the web app, the API, and desktop
+> sync are off, and that customer data and backups will be deleted by the end of
+> the year. The [shutdown page](https://www.humanlayer.dev/shutdown), updated
+> December 2, 2026, dates the hosted closure to Friday, December 4, 2026, and says
+> billing is off and new signups are closed. `https://humanlayer.dev/docs` now
+> lands on that notice. The repository docs are at [apps/docs](https://github.com/humanlayer/humanlayer/tree/main/apps/docs). HumanLayer stays open source under Apache 2.0 at
+> [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer); to run the
+> stack yourself, open that repository and ask an agent to run
+> `/self-host-humanlayer`. This listing is kept, with the hosted path marked closed.
+
 ---
 
 ## Official Repo
@@ -27,9 +38,19 @@ https://github.com/humanlayer/humanlayer
 
 ## How to Use (Agent Onboarding)
 
+**Status:** ⚠️ The hosted approval service is closed. Do not treat the former
+hosted quick start as a live path.
+
 **Quickest verified path:**
 
-`pip install humanlayer` then decorate high-risk functions with `@hl.require_approval()`
+Self-host the open-source stack: open https://github.com/humanlayer/humanlayer and ask an agent to run `/self-host-humanlayer` (skill at `.claude/skills/self-host-humanlayer/`).
+
+Historical only: the hosted quick start was `pip install humanlayer`, then
+decorate high-risk functions with `@hl.require_approval()`. The hosted API that
+served that approval flow is off. The last PyPI release of `humanlayer` is 0.7.9
+(2025-06-03). The current repository describes itself as a multiplayer coding
+agent workspace, so do not assume a self-hosted deploy still offers that
+decorator against a hosted API.
 
 ---
 
@@ -47,7 +68,7 @@ npx clawhub@latest search humanlayer
 npx clawhub@latest search human-approval
 ```
 
-> If you want to contribute a skill, see the [AgentSkills specification](https://agentskills.io/specification) and the [HumanLayer SDK docs](https://humanlayer.dev/docs).
+> If you want to contribute a skill, see the [AgentSkills specification](https://agentskills.io/specification) and the [HumanLayer repository](https://github.com/humanlayer/humanlayer). The former hosted SDK docs now show the shutdown notice.
 
 ---
 
@@ -59,7 +80,7 @@ HumanLayer does not currently publish a dedicated MCP server. However, the Pytho
 
 | Detail | Value |
 |---|---|
-| **SDK Docs** | https://humanlayer.dev/docs |
+| **SDK Docs** | Former hosted docs at https://humanlayer.dev/docs now show the shutdown notice; see https://github.com/humanlayer/humanlayer |
 | **GitHub** | https://github.com/humanlayer/humanlayer |
 | **Framework Support** | LangChain, CrewAI, OpenAI, Claude, ControlFlow, Vercel AI SDK, Mastra |
 
@@ -173,6 +194,8 @@ This **is** the product. HumanLayer is purpose-built for structured, auditable, 
 ---
 
 ## Pricing (2025)
+
+Historical hosted pricing. The shutdown page says billing is off, paid subscriptions are cancelled, and new signups are closed.
 
 | Tier | Price | Volume |
 |---|---|---|
