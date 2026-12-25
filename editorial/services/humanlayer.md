@@ -1,3 +1,5 @@
+> **Deprecation notice.** Hosted HumanLayer is closed. [humanlayer.dev](https://www.humanlayer.dev/) says the team joined Factory and that the web app, the API, and desktop sync are off. The [shutdown page](https://www.humanlayer.dev/shutdown) dates that closure to December 4, 2026. The code stays open under Apache 2.0: open [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) and ask an agent to run `/self-host-humanlayer`. The listing is kept.
+
 [withHuman](/services/withhuman/) calls itself the approval layer for AI agents, and HumanLayer works on the same ground. What the HumanLayer dossier adds is a specific mechanism: a decorator on the risky function, an asynchronous pause, and the human's answer written back into the agent's context window.
 
 ### Pausing at a decorated function
@@ -10,7 +12,7 @@ Agent webhooks reverse the direction: an incoming human message can launch an ag
 
 ### SDKs first
 
-The quickest documented path is `pip install humanlayer` and decorating functions with `@hl.require_approval()`. A TypeScript SDK offers the equivalent, a REST API manages the approval lifecycle, and webhooks deliver human responses. The [HumanLayer docs](https://humanlayer.dev/docs) cover framework support, which the dossier lists as LangChain, CrewAI, OpenAI, Claude, ControlFlow, Vercel AI SDK, and Mastra.
+The former hosted quick start was `pip install humanlayer` and decorating functions with `@hl.require_approval()`. That path depended on the hosted API, which is now off, so it is not a live onboarding route. A TypeScript SDK offered the equivalent, a REST API managed the approval lifecycle, and webhooks delivered human responses. The former [HumanLayer docs](https://humanlayer.dev/docs) now show the shutdown notice; they covered framework support, which the dossier lists as LangChain, CrewAI, OpenAI, Claude, ControlFlow, Vercel AI SDK, and Mastra.
 
 No standalone MCP server is published, and no official Agent Skill. The dossier says the SDKs work inside MCP-orchestrated agent loops, which means the gate lives in your code around a function, not in the MCP client.
 
