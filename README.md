@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**419 services across 16 categories.**
+**420 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 63 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 43 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 25 | LLM-optimized web search and content retrieval |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 26 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
@@ -506,6 +506,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Ai2 Asta](services/search-and-web-intelligence/ai2-asta.md) [![⭐](https://img.shields.io/github/stars/allenai/asta-bench?style=social)](https://github.com/allenai/asta-bench) | Advancing Scientific AI with Agents & Benchmarks | Hosted Scientific Corpus MCP over 225M+ Semantic Scholar papers · 12M+ full-text snippet passages · multi-ID resolution · `asta-bench` | ✅ | ⚠️ Connect Streamable HTTP MCP `https://asta-tools.allen.ai/mcp/v1` with Ai2 `x-api-key` |
 | [Edison Scientific](services/search-and-web-intelligence/edison-scientific.md) [![⭐](https://img.shields.io/github/stars/Future-House/paper-qa?style=social)](https://github.com/Future-House/paper-qa) | The AI Platform for scientific R&D | PaperQA-backed Literature/Deep Review (Crow/Falcon) · Precedent check (Owl) · Chemistry (Phoenix) · Data Analysis (Finch) · Kosmos | ✅ | ⚠️ `pip install edison-client` with `EDISON_API_KEY` from `platform.edisonscientific.com` (or `edison-mcp`) |
 | [Valyu](services/search-and-web-intelligence/valyu.md) [![⭐](https://img.shields.io/github/stars/valyu-network/valyu-py?style=social)](https://github.com/valyu-network/valyu-py) | Search API and agents for knowledge work | Curated full-text arXiv, PubMed, patents, trials & filings search · cited DeepResearch deliverables · Monitor API · hosted OAuth MCP | ✅ | ⚠️ `claude mcp add --transport http valyu https://mcp.valyu.ai/mcp` or read https://docs.valyu.ai/llms.txt (OAuth 2.1 or `x-api-key`) |
+| [FetchDelta](services/search-and-web-intelligence/fetchdelta.md) | Data APIs for AI agents | URL previews, pinned Markdown, price comparisons and signed receipts | ✅ | ⭐ Read https://fetchdelta.com/llms.txt for a free preview. Paid results require an already authorized wallet and budget. |
 
 ---
 
