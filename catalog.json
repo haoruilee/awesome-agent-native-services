@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "b7b883c82f0e49496abd497994acdd4a9f9e74c139b68615b4ae09cd9420be6f",
+      "value": "8db6ceff5706234dcd5fa71cbdc4cf969c1eb8d2c33b608fa4d9e17bb04b3dd2",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -197,6 +197,7 @@
         "services/agent-runtime-and-infrastructure/layer-guard.md",
         "services/agent-runtime-and-infrastructure/letta.md",
         "services/agent-runtime-and-infrastructure/limrun.md",
+        "services/agent-runtime-and-infrastructure/lusor.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
         "services/agent-runtime-and-infrastructure/mario-radar.md",
         "services/agent-runtime-and-infrastructure/mobile-next.md",
@@ -454,7 +455,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 418
+    "services": 419
   },
   "categories": [
     {
@@ -497,7 +498,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 62
+      "service_count": 63
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6505,6 +6506,44 @@
       "verified_at": "2026-12-23",
       "verification_sources": [
         "https://limrun.com"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/lusor",
+      "slug": "lusor",
+      "name": "Lusor",
+      "tagline": "Mobile infrastructure for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://lusor.ai",
+      "repository": "https://github.com/lusor-ai/lusor",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/lusor.md",
+      "source_path": "services/agent-runtime-and-infrastructure/lusor.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local zero-account CLI (npx lusor-ai), TypeScript/Python SDK, and hosted Streamable HTTP MCP (https://mcp.lusor.ai/mcp). Not a one-URL join.",
+        "instruction": "# Open-source local runner (no Lusor account required)\nnpx lusor-ai doctor\nnpx lusor-ai state\n\n# Hosted remote MCP (Streamable HTTP, OAuth or bearer API key)\n# https://mcp.lusor.ai/mcp",
+        "url": "https://mcp.lusor.ai/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-24: homepage HTTP 200, H1 \"Mobile infrastructure for AI agents\"; docs index HTTP 200; MCP GET https://mcp.lusor.ai/mcp 401; repo MIT, 808 stars, pushed 2026-12-24T21:23:01Z, 30 app skills in skills/",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://lusor.ai",
+        "https://docs.lusor.ai/llms.txt",
+        "https://mcp.lusor.ai/mcp",
+        "https://github.com/lusor-ai/lusor"
       ]
     },
     {
