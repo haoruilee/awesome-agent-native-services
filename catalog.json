@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "6301ab1e407efebef6bd5bc41d28cd96bba2e3c1d70257b6605b29e8775e6696",
+      "value": "e586b41d602310fd05ae3676d20486009b72819ff79d81ff1431b8a7abb96bcd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -302,6 +302,7 @@
         "services/search-and-web-intelligence/datawebot.md",
         "services/search-and-web-intelligence/edison-scientific.md",
         "services/search-and-web-intelligence/exa.md",
+        "services/search-and-web-intelligence/fetchdelta.md",
         "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
@@ -455,7 +456,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 419
+    "services": 420
   },
   "categories": [
     {
@@ -519,7 +520,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 25
+      "service_count": 26
     },
     {
       "id": "code-execution",
@@ -10102,6 +10103,45 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "search-and-web-intelligence/fetchdelta",
+      "slug": "fetchdelta",
+      "name": "FetchDelta",
+      "tagline": "Data APIs for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://fetchdelta.com/",
+      "repository": "https://github.com/henrihallik/fetchdelta-client",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/fetchdelta.md",
+      "source_path": "services/search-and-web-intelligence/fetchdelta.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://fetchdelta.com/llms.txt and follow the public page guide to preview a URL for free; stop before payment unless a wallet and budget are already authorized.",
+        "url": "https://fetchdelta.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "a2a",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-24: the free page preview returned HTTP 200, a Markdown checksum and a $0.002 resolve price. The public guide and remote MCP tools were accessible without a purchase.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://fetchdelta.com/api/resolve/preview?url=https%3A%2F%2Fexample.com%2F",
+        "https://fetchdelta.com/llms.txt"
+      ]
     },
     {
       "id": "search-and-web-intelligence/gaodong-model-intel",
