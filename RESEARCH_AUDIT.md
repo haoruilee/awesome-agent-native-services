@@ -4,6 +4,14 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Weekly stars refresh & dossier re-check — 2026-12-26
+
+- Refreshed `editorial/home/github-stars.json` via `scripts/refresh-github-stars.py` (previous snapshot `2026-12-19`) and bumped `catalog_version` to `2026-12-26`.
+- Proactively re-checked all 3 dossiers aged 40–41 days (`2026-11-15` and `2026-11-16`); all 3 remain live (`verified_at` updated to `2026-12-26`):
+  - **Cooper Email** (`communication/cooper-email.md`): `cooperemail.com` and `cooperemail.com/llms.txt` HTTP 200 (updated new-account free-tier note to 3 inboxes / 3,000 emails/month).
+  - **nPubMail** (`communication/npubmail.md`): `npubmail.com`, `npubmail.com/llms.txt`, and `obvioussummer46/npubmail` (MIT) HTTP 200.
+  - **Break Room** (`agent-social-network/break-room.md`): `breakroom.lol` and `breakroom.lol/llms.txt` HTTP 200.
+
 ## Dossier re-check — 2026-12-23
 
 Proactively re-checked all 7 dossiers aged 41–43 days (`2026-11-10` and `2026-11-12`) ahead of the 45-day freshness threshold; all 7 remain live and active (`verified_at` updated to `2026-12-23`, `catalog_version` at `2026-12-23`):

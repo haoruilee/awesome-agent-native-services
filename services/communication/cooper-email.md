@@ -9,9 +9,9 @@
 | **GitHub** | https://github.com/cooper-email/cooper-email |
 | **Classification** | `agent-native` |
 | **Category** | [Communication Services](README.md) |
-| **Funding / Compliance** | Free $0 (5 inboxes, 5,000 emails/month, 1 custom domain); Starter $12/month; Pro $99/month. Operator: Avatar 8 LLC. MIT client repo; hosted service is not in that repo |
-| **Latest-month signal** | Live on 2026-11-15: [homepage](https://cooperemail.com), [llms.txt](https://cooperemail.com/llms.txt), [pricing](https://cooperemail.com/pricing), [OpenAPI](https://cooperemail.com/openapi.json), and hosted MCP `https://cooperemail.com/mcp` (HTTP 200, Bearer challenge). Public [client repo](https://github.com/cooper-email/cooper-email) pushed 2026-11-14 (MIT). Official MCP Registry lists `com.cooperemail/cooper-email` 1.4.0 |
-| **Verified at** | 2026-11-15 |
+| **Funding / Compliance** | Free $0 (new accounts: 3 inboxes, 3,000 emails/month; existing accounts keep 5 inboxes, 5,000 emails/month, 1 custom domain); Starter $12/month; Pro $99/month. Operator: Avatar 8 LLC. MIT client repo; hosted service is not in that repo |
+| **Latest-month signal** | Re-checked 2026-12-26: [homepage](https://cooperemail.com) and [llms.txt](https://cooperemail.com/llms.txt) returned HTTP 200 (free tier for new accounts now lists 3 inboxes / 3,000 emails/month; prior deep probe 2026-11-15 verified [pricing](https://cooperemail.com/pricing), [OpenAPI](https://cooperemail.com/openapi.json), hosted MCP `https://cooperemail.com/mcp`, and MIT [client repo](https://github.com/cooper-email/cooper-email)) |
+| **Verified at** | 2026-12-26 |
 
 ---
 

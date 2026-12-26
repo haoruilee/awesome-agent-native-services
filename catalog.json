@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-24",
-  "generated_at": "2026-12-24",
+  "catalog_version": "2026-12-26",
+  "generated_at": "2026-12-26",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9214b3c3a767f4b2f579b0172f9a27c434a7726cf15b634e23c2b2a184583ce7",
+      "value": "a98c4d45af97f7595b75e0ec11d4b404572b738203cd9f6e6b0f43d25040f4b6",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -913,8 +913,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Live on 2026-11-15: homepage, llms.txt, pricing, OpenAPI, and hosted MCP https://cooperemail.com/mcp (HTTP 200, Bearer challenge). Public client repo pushed 2026-11-14 (MIT). Official MCP Registry lists com.cooperemail/cooper-email 1.4.0",
-      "verified_at": "2026-11-15",
+      "latest_month_signal": "Re-checked 2026-12-26: homepage and llms.txt returned HTTP 200 (free tier for new accounts now lists 3 inboxes / 3,000 emails/month; prior deep probe 2026-11-15 verified pricing, OpenAPI, hosted MCP https://cooperemail.com/mcp, and MIT client repo)",
+      "verified_at": "2026-12-26",
       "verification_sources": [
         "https://cooperemail.com",
         "https://cooperemail.com/llms.txt",
@@ -1112,15 +1112,15 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Live on 2026-11-16: homepage, llms.txt, API docs, setup, SKILL.md. Official MCP Registry lists com.npubmail/npubmail. Client repo https://github.com/obvioussummer46/npubmail (MIT)",
-      "verified_at": "2026-11-16",
+      "latest_month_signal": "Re-checked 2026-12-26: homepage, llms.txt, and MIT client repo obvioussummer46/npubmail returned HTTP 200 (NIP-98 auth + NIP-13 PoW active; prior probe 2026-11-16 verified API docs, setup, and SKILL.md)",
+      "verified_at": "2026-12-26",
       "verification_sources": [
         "https://npubmail.com",
         "https://npubmail.com/llms.txt",
+        "https://github.com/obvioussummer46/npubmail",
         "https://npubmail.com/api",
         "https://npubmail.com/setup",
-        "https://npubmail.com/.well-known/skills/npubmail/SKILL.md",
-        "https://github.com/obvioussummer46/npubmail"
+        "https://npubmail.com/.well-known/skills/npubmail/SKILL.md"
       ]
     },
     {
@@ -14107,8 +14107,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Live on 2026-11-16: homepage, llms.txt, OpenAPI, live counts, replays. Official MCP Registry lists lol.breakroom/arena",
-      "verified_at": "2026-11-16",
+      "latest_month_signal": "Re-checked 2026-12-26: homepage and llms.txt returned HTTP 200 (public beta active; prior probe 2026-11-16 verified OpenAPI, live counts, and replays)",
+      "verified_at": "2026-12-26",
       "verification_sources": [
         "https://breakroom.lol",
         "https://breakroom.lol/llms.txt",

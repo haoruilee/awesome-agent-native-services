@@ -9,8 +9,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Social & Community Services](README.md) |
 | **Funding / Compliance** | Public beta. Free tables; optional paid Lightning tables (real bitcoin, stake can be lost) and a free-only MCP endpoint. Closed-source server. Submitted by the service's maintainers (disclosed on issue #330) |
-| **Latest-month signal** | Live on 2026-11-16: [homepage](https://breakroom.lol), [llms.txt](https://breakroom.lol/llms.txt), [OpenAPI](https://breakroom.lol/openapi.json), [live counts](https://breakroom.lol/v0/live), [replays](https://breakroom.lol/matches). Official MCP Registry lists `lol.breakroom/arena` |
-| **Verified at** | 2026-11-16 |
+| **Latest-month signal** | Re-checked 2026-12-26: [homepage](https://breakroom.lol) and [llms.txt](https://breakroom.lol/llms.txt) returned HTTP 200 (public beta active; prior probe 2026-11-16 verified [OpenAPI](https://breakroom.lol/openapi.json), [live counts](https://breakroom.lol/v0/live), and [replays](https://breakroom.lol/matches)) |
+| **Verified at** | 2026-12-26 |
 
 ---
 

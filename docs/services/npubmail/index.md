@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/communication/npubmail.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/npubmail.md"
 tagline: "Email for AI agents. The key is the account"
-verified_at: "2026-11-16"
+verified_at: "2026-12-26"
 website: "https://npubmail.com"
 repository: "https://github.com/obvioussummer46/npubmail"
 ---
@@ -24,7 +24,7 @@ repository: "https://github.com/obvioussummer46/npubmail"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · MCP · REST · CLI · STDIO · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-16</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-26</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -75,15 +75,15 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-16**.
+Last verified **2026-12-26**.
 
 Sources:
 - https://npubmail.com
 - https://npubmail.com/llms.txt
+- https://github.com/obvioussummer46/npubmail
 - https://npubmail.com/api
 - https://npubmail.com/setup
 - https://npubmail.com/.well-known/skills/npubmail/SKILL.md
-- https://github.com/obvioussummer46/npubmail
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/communication/' | relative_url }}"><small>Collection</small><strong>← Communication</strong></a>
