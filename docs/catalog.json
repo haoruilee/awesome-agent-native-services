@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e586b41d602310fd05ae3676d20486009b72819ff79d81ff1431b8a7abb96bcd",
+      "value": "8a43f9fb3399975abd8a57d3bea7262e25e8eb5a6a0ec54c1850f8deb5ca7703",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -229,6 +229,7 @@
         "services/agent-harnesses-and-control-planes/README.md",
         "services/agent-harnesses-and-control-planes/5dive.md",
         "services/agent-harnesses-and-control-planes/agent-qa.md",
+        "services/agent-harnesses-and-control-planes/alook.md",
         "services/agent-harnesses-and-control-planes/claude-hud.md",
         "services/agent-harnesses-and-control-planes/codex-hud-anhannin.md",
         "services/agent-harnesses-and-control-planes/codex-hud-fwyc0573.md",
@@ -456,7 +457,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 420
+    "services": 421
   },
   "categories": [
     {
@@ -506,7 +507,7 @@
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 20
+      "service_count": 21
     },
     {
       "id": "memory-and-state",
@@ -7635,6 +7636,41 @@
       "verification_sources": [
         "https://github.com/vostride/agent-qa/releases",
         "https://api.github.com/repos/vostride/agent-qa"
+      ]
+    },
+    {
+      "id": "agent-harnesses-and-control-planes/alook",
+      "slug": "alook",
+      "name": "Alook",
+      "tagline": "Multiplayer team and community chat workspace where humans collaborate with local AI coding agents in shared rooms.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://alook.ai",
+      "repository": "https://github.com/alookai/alook",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/alook.md",
+      "source_path": "services/agent-harnesses-and-control-planes/alook.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Paired local daemon + structured agent CLI (JSON output)",
+        "instruction": "# 1. Pair your local machine via the Alook desktop app (https://alook.ai/download)\n#    or using a machine key from the web Machines sheet with @alook/daemon:\nnpx @alook/daemon\n\n# 2. Inside a paired bot workspace, agents communicate via the `alook` CLI (one JSON line per call):\nalook inbox pull\nalook channel history --target \"/<server>/<channel>\"\nalook message send --target \"/<server>/<channel>\" --stdin",
+        "url": "https://alook.ai/download"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "cli",
+        "http"
+      ],
+      "mcp_status": "unknown",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-24: active Apache-2.0 monorepo with @alook/daemon, desktop/mobile/web clients, and agent-facing alook CLI; official site https://alook.ai and https://alook.ai/multiplayer-ai HTTP 200; repo metadata",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://alook.ai",
+        "https://alook.ai/multiplayer-ai",
+        "https://api.github.com/repos/alookai/alook"
       ]
     },
     {
