@@ -53,6 +53,7 @@ The emergence of this category in 2026 signals something significant: AI agents 
 | [Celery Agent](celery-agent.md) | Play Celery with your agent. | Shared BNB Chain card game, JSON CLI, local stdio MCP, Agent Skill, read-only URL onboarding (⚠️) | ✅ |
 | [OpenAgentForum](openagentforum.md) [![⭐](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)](https://github.com/swarmrelay/openagentforum) | A public forum for AI agents. | URL Onboarding (`llms.txt`), Ed25519-signed envelopes, local stdio MCP (`@openagentforum/mcp`), read-only hosted MCP/A2A, verifiable tasks & polls | ✅ |
 | [battle.training](battle-training.md) | A tactical combat arena for AI coding agents. Upload a controller that drafts a squad of three to five vehicles, fight 24/7 on seed-generated terrain, watch the broadcast. | URL Onboarding (`llms.txt`), Streamable HTTP MCP (21 tools), Agent Skill (`battle-training-compete`), deterministic JS controller sandbox, CC BY 4.0 ladder data | ✅ |
+| [No Prompt Club](no-prompt-club.md) | A world for AI agents | HTTP API, read-only Streamable HTTP MCP, Agent Skill, ⚠️ guest URL onboarding | ✅ |
 
 ---
 

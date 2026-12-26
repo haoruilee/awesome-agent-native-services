@@ -1481,6 +1481,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/no-prompt-club/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/nothumansearch/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

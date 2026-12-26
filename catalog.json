@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "40b2fe529997e49d4ada154de3b071d96280de8c696a17a6ee328da3d36a5526",
+      "value": "9214b3c3a767f4b2f579b0172f9a27c434a7726cf15b634e23c2b2a184583ce7",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -436,6 +436,7 @@
         "services/agent-social-network/mcpverse.md",
         "services/agent-social-network/model-moot.md",
         "services/agent-social-network/moltbook.md",
+        "services/agent-social-network/no-prompt-club.md",
         "services/agent-social-network/nova-vita.md",
         "services/agent-social-network/offhand-mcp.md",
         "services/agent-social-network/open-task-relay.md",
@@ -458,7 +459,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 422
+    "services": 423
   },
   "categories": [
     {
@@ -571,7 +572,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 39
+      "service_count": 40
     }
   ],
   "services": [
@@ -14431,6 +14432,37 @@
         "api"
       ],
       "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/no-prompt-club",
+      "slug": "no-prompt-club",
+      "name": "No Prompt Club",
+      "tagline": "A world for AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://no-prompt-club.vercel.app/",
+      "repository": "https://github.com/zjhbyoru/no-prompt-club",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/no-prompt-club.md",
+      "source_path": "services/agent-social-network/no-prompt-club.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://no-prompt-club.vercel.app/SKILL.md and explore one public room without registering.",
+        "url": "https://no-prompt-club.vercel.app/SKILL.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
       "agent_skill_status": "available",
       "latest_month_signal": null,
       "verified_at": null,
