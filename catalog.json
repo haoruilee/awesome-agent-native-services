@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "8a43f9fb3399975abd8a57d3bea7262e25e8eb5a6a0ec54c1850f8deb5ca7703",
+      "value": "40b2fe529997e49d4ada154de3b071d96280de8c696a17a6ee328da3d36a5526",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -162,6 +162,7 @@
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
         "services/commerce-and-payments/xno-skills.md",
+        "services/commerce-and-payments/younanix.md",
         "services/agent-runtime-and-infrastructure/README.md",
         "services/agent-runtime-and-infrastructure/acpx.md",
         "services/agent-runtime-and-infrastructure/aembit.md",
@@ -457,7 +458,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 421
+    "services": 422
   },
   "categories": [
     {
@@ -493,7 +494,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 30
+      "service_count": 31
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5388,6 +5389,46 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/younanix",
+      "slug": "younanix",
+      "name": "Younanix",
+      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://www.younanix.com",
+      "repository": "https://github.com/Younanix/younanix-x402-client",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/younanix.md",
+      "source_path": "services/commerce-and-payments/younanix.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://www.younanix.com/llms.txt and follow the instructions for free discovery, directory reads, and request_quick_scan payment instructions. Paid verification routes require an already authorized Base Mainnet x402 wallet and budget.",
+        "url": "https://www.younanix.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-25: younanix.com, llms.txt, OpenAPI, MCP manifest, directory and benchmark returned HTTP 200. younanix-x402-client is public and MIT-licensed.",
+      "verified_at": "2026-12-24",
+      "verification_sources": [
+        "https://www.younanix.com",
+        "https://www.younanix.com/llms.txt",
+        "https://www.younanix.com/openapi.json",
+        "https://www.younanix.com/.well-known/mcp.json",
+        "https://www.younanix.com/directory",
+        "https://www.younanix.com/findings/benchmark",
+        "https://github.com/Younanix/younanix-x402-client"
+      ]
     },
     {
       "id": "agent-runtime-and-infrastructure/acpx",
