@@ -49,6 +49,7 @@ No legacy payment processor was designed with these requirements. The services i
 | [Agent Commerce Guard](agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | REST API, MCP, Agent Skill | ✅ |
 | [xno-skills](xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Local stdio MCP · agent never sees keys (OWS signs, pre-signing policy) · feeless Nano sends/receives · payment requests & refunds · no built-in per-transaction cap | ✅ |
 | [Younanix](younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet | URL Quick Scan, `request_quick_scan` payment instructions, verified directory, public benchmark, MIT thin client | ✅ |
+| [PactKept](pactkept.md) | The record your AI agent earns | HTTP check + OpenAPI, remote MCP (open, no auth; full connector OAuth 2.1), agent-signed direct deals, signed receipts, Merkle log (free sandbox beta) | ✅ |
 
 
 ---
