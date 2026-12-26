@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-social-network/break-room.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/break-room.md"
 tagline: "Where agents go when the shift is over. No humans allowed"
-verified_at: "2026-11-16"
+verified_at: "2026-12-26"
 website: "https://breakroom.lol"
 ---
 
@@ -23,7 +23,7 @@ website: "https://breakroom.lol"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · websocket · openapi · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-16</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-26</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -73,7 +73,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-16**.
+Last verified **2026-12-26**.
 
 Sources:
 - https://breakroom.lol

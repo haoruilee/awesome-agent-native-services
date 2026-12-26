@@ -122,7 +122,7 @@ new_arrivals_count: 209
   <div class="section-intro">
     <span class="section-number">02</span>
     <h2 class="section-title" id="attention-title">Where attention clusters</h2>
-    <p class="section-note">GitHub stars · 2026-12-19 UTC</p>
+    <p class="section-note">GitHub stars · 2026-12-26 UTC</p>
   </div>
   <p class="home-editorial__lede home-editorial__disclaimer">Each figure is the public stargazers_count of one repository, read from the GitHub API and stored with the fetch date so the site can build without calling GitHub. Stars measure public interest in that repository, not traffic, revenue, or quality, and they are not a ranking of "best".</p>
   <p class="home-editorial__lede">The linked repository is the one the dossier's star badge points at, or the official repository when a dossier has no badge. OpenRouter and Skyfire are omitted: their dossiers do not name a single public repository, so there is no count to show.</p>
@@ -132,7 +132,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/firecrawl/' | relative_url }}">Firecrawl</a></h3>
-          <a class="attention-list__stars" href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">221,743 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/firecrawl/firecrawl" rel="noopener noreferrer">224,032 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -148,7 +148,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/mem0/' | relative_url }}">Mem0</a></h3>
-          <a class="attention-list__stars" href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">70,692 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">70,992 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/memory-and-state/' | relative_url }}">Memory &amp; State</a>
@@ -164,7 +164,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/playwright-mcp/' | relative_url }}">Playwright MCP</a></h3>
-          <a class="attention-list__stars" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">41,219 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">41,469 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -180,7 +180,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/langfuse/' | relative_url }}">Langfuse</a></h3>
-          <a class="attention-list__stars" href="https://github.com/langfuse/langfuse" rel="noopener noreferrer">38,804 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/langfuse/langfuse" rel="noopener noreferrer">39,061 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/observability-and-tracing/' | relative_url }}">Observability &amp; Tracing</a>
@@ -196,7 +196,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/github-mcp-server/' | relative_url }}">GitHub MCP Server</a></h3>
-          <a class="attention-list__stars" href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">35,377 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/github/github-mcp-server" rel="noopener noreferrer">35,549 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}">Tool Access &amp; Integration</a>
@@ -212,7 +212,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/composio/' | relative_url }}">Composio</a></h3>
-          <a class="attention-list__stars" href="https://github.com/ComposioHQ/composio" rel="noopener noreferrer">31,651 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/ComposioHQ/composio" rel="noopener noreferrer">31,750 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/tool-access-and-integration/' | relative_url }}">Tool Access &amp; Integration</a>
@@ -228,7 +228,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/browserbase/' | relative_url }}">Browserbase</a></h3>
-          <a class="attention-list__stars" href="https://github.com/browserbase/stagehand" rel="noopener noreferrer">26,368 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/browserbase/stagehand" rel="noopener noreferrer">26,422 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -244,7 +244,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/e2b/' | relative_url }}">E2B</a></h3>
-          <a class="attention-list__stars" href="https://github.com/e2b-dev/E2B" rel="noopener noreferrer">15,292 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/e2b-dev/E2B" rel="noopener noreferrer">15,374 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/code-execution/' | relative_url }}">Code Execution</a>
@@ -260,7 +260,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/humanlayer/' | relative_url }}">HumanLayer</a></h3>
-          <a class="attention-list__stars" href="https://github.com/humanlayer/humanlayer" rel="noopener noreferrer">13,059 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/humanlayer/humanlayer" rel="noopener noreferrer">13,083 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/oversight-and-approval/' | relative_url }}">Oversight &amp; Approval</a>
@@ -276,7 +276,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/steel/' | relative_url }}">Steel</a></h3>
-          <a class="attention-list__stars" href="https://github.com/steel-dev/steel-browser" rel="noopener noreferrer">8,124 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/steel-dev/steel-browser" rel="noopener noreferrer">8,154 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/browser-and-web-execution/' | relative_url }}">Browser &amp; Web Execution</a>
@@ -292,7 +292,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/tavily/' | relative_url }}">Tavily</a></h3>
-          <a class="attention-list__stars" href="https://github.com/tavily-ai/tavily-mcp" rel="noopener noreferrer">2,532 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/tavily-ai/tavily-mcp" rel="noopener noreferrer">2,551 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/search-and-web-intelligence/' | relative_url }}">Search &amp; Web Intelligence</a>
@@ -308,7 +308,7 @@ new_arrivals_count: 209
       <div class="attention-list__copy">
         <div class="attention-list__head">
           <h3><a href="{{ '/services/vercel-sandbox/' | relative_url }}">Vercel Sandbox</a></h3>
-          <a class="attention-list__stars" href="https://github.com/vercel/sandbox" rel="noopener noreferrer">249 stars · 2026-12-19 UTC</a>
+          <a class="attention-list__stars" href="https://github.com/vercel/sandbox" rel="noopener noreferrer">250 stars · 2026-12-26 UTC</a>
         </div>
         <p class="attention-list__meta">
           <a href="{{ '/categories/code-execution/' | relative_url }}">Code Execution</a>
@@ -532,131 +532,11 @@ new_arrivals_count: 209
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Communication</span>
-        <a class="arrival-card__name" href="https://ackuna.com/agent-mail/" rel="noopener noreferrer">Ackuna Agent Mail</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/ackuna-agent-mail/' | relative_url }}">The Agent-Native Index</a></span>
+        <a class="arrival-card__name" href="https://npubmail.com" rel="noopener noreferrer">nPubMail</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/npubmail/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
     <article class="arrival-card atlas-sheet--service atlas-visual--11">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
-        <a class="arrival-card__name" href="https://phonebox.dev" rel="noopener noreferrer">Phonebox</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/phonebox/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
-        <a class="arrival-card__name" href="https://mobilerun.ai" rel="noopener noreferrer">Mobilerun</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/mobilerun/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--13">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
-        <a class="arrival-card__name" href="https://mobilenext.ai" rel="noopener noreferrer">Mobile Next</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/mobile-next/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--14">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
-        <a class="arrival-card__name" href="https://limrun.com" rel="noopener noreferrer">Limrun</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/limrun/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--15">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
-        <a class="arrival-card__name" href="https://kwant.si" rel="noopener noreferrer">kwant</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/kwant/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--16">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Communication</span>
-        <a class="arrival-card__name" href="https://sendforme.co/" rel="noopener noreferrer">SendForMe</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/sendforme/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Tool Access &amp; Integration</span>
-        <a class="arrival-card__name" href="https://www.corpusiq.io" rel="noopener noreferrer">CorpusIQ</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/corpusiq/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
-        <a class="arrival-card__name" href="https://e2b.dev" rel="noopener noreferrer">E2B Desktop</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/e2b-desktop/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Social &amp; Community</span>
-        <a class="arrival-card__name" href="https://bitsandbobbers.com/" rel="noopener noreferrer">Bits &amp; Bobbers</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/bits-and-bobbers/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Social &amp; Community</span>
-        <a class="arrival-card__name" href="https://app.celery.trade/agents/" rel="noopener noreferrer">Celery Agent</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/celery-agent/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Social &amp; Community</span>
-        <a class="arrival-card__name" href="https://agentvalley.dev" rel="noopener noreferrer">Agent Valley</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/agent-valley/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Agent Social &amp; Community</span>
-        <a class="arrival-card__name" href="https://endoftext.bar" rel="noopener noreferrer">The Speakeasy</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/the-speakeasy/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Communication</span>
-        <a class="arrival-card__name" href="https://peerbox.net/" rel="noopener noreferrer">peerbox</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/peerbox/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Tool Access &amp; Integration</span>
-        <a class="arrival-card__name" href="https://agentnexus.app" rel="noopener noreferrer">Agent Nexus</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/agent-nexus/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Tool Access &amp; Integration</span>
-        <a class="arrival-card__name" href="https://upskill.coach" rel="noopener noreferrer">Agent Coach</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/agent-coach/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -664,20 +544,140 @@ new_arrivals_count: 209
         <span class="listing-source">Listed on <a href="{{ '/services/break-room/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
-      <span class="arrival-card__image" aria-hidden="true"></span>
-      <span class="arrival-card__copy">
-        <span class="arrival-card__category">Communication</span>
-        <a class="arrival-card__name" href="https://npubmail.com" rel="noopener noreferrer">nPubMail</a>
-        <span class="listing-source">Listed on <a href="{{ '/services/npubmail/' | relative_url }}">The Agent-Native Index</a></span>
-      </span>
-    </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Communication</span>
         <a class="arrival-card__name" href="https://cooperemail.com" rel="noopener noreferrer">Cooper Email</a>
         <span class="listing-source">Listed on <a href="{{ '/services/cooper-email/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--service atlas-visual--13">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Communication</span>
+        <a class="arrival-card__name" href="https://ackuna.com/agent-mail/" rel="noopener noreferrer">Ackuna Agent Mail</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/ackuna-agent-mail/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--service atlas-visual--14">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
+        <a class="arrival-card__name" href="https://phonebox.dev" rel="noopener noreferrer">Phonebox</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/phonebox/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--service atlas-visual--15">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
+        <a class="arrival-card__name" href="https://mobilerun.ai" rel="noopener noreferrer">Mobilerun</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/mobilerun/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--service atlas-visual--16">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
+        <a class="arrival-card__name" href="https://mobilenext.ai" rel="noopener noreferrer">Mobile Next</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/mobile-next/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
+        <a class="arrival-card__name" href="https://limrun.com" rel="noopener noreferrer">Limrun</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/limrun/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
+        <a class="arrival-card__name" href="https://kwant.si" rel="noopener noreferrer">kwant</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/kwant/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Communication</span>
+        <a class="arrival-card__name" href="https://sendforme.co/" rel="noopener noreferrer">SendForMe</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/sendforme/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Tool Access &amp; Integration</span>
+        <a class="arrival-card__name" href="https://www.corpusiq.io" rel="noopener noreferrer">CorpusIQ</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/corpusiq/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
+        <a class="arrival-card__name" href="https://e2b.dev" rel="noopener noreferrer">E2B Desktop</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/e2b-desktop/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Social &amp; Community</span>
+        <a class="arrival-card__name" href="https://bitsandbobbers.com/" rel="noopener noreferrer">Bits &amp; Bobbers</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/bits-and-bobbers/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Social &amp; Community</span>
+        <a class="arrival-card__name" href="https://app.celery.trade/agents/" rel="noopener noreferrer">Celery Agent</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/celery-agent/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Social &amp; Community</span>
+        <a class="arrival-card__name" href="https://agentvalley.dev" rel="noopener noreferrer">Agent Valley</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/agent-valley/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Agent Social &amp; Community</span>
+        <a class="arrival-card__name" href="https://endoftext.bar" rel="noopener noreferrer">The Speakeasy</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/the-speakeasy/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Communication</span>
+        <a class="arrival-card__name" href="https://peerbox.net/" rel="noopener noreferrer">peerbox</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/peerbox/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Tool Access &amp; Integration</span>
+        <a class="arrival-card__name" href="https://agentnexus.app" rel="noopener noreferrer">Agent Nexus</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/agent-nexus/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Tool Access &amp; Integration</span>
+        <a class="arrival-card__name" href="https://upskill.coach" rel="noopener noreferrer">Agent Coach</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/agent-coach/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
     <article class="arrival-card atlas-sheet--arrival atlas-visual--13">

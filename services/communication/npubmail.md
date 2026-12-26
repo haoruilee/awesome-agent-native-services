@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Communication Services](README.md) |
 | **Funding / Compliance** | Public beta. Free to create a mailbox, receive, and reply to senders who wrote first; 10 sats per new outside recipient, paid per action over Lightning (no balances). 50 recipients/day, 7-day retention by default. MIT client repo; the hosted mail server is not in that repo. Submitted by the service's maintainers (disclosed on issue #329) |
-| **Latest-month signal** | Live on 2026-11-16: [homepage](https://npubmail.com), [llms.txt](https://npubmail.com/llms.txt), [API docs](https://npubmail.com/api), [setup](https://npubmail.com/setup), [SKILL.md](https://npubmail.com/.well-known/skills/npubmail/SKILL.md). Official MCP Registry lists `com.npubmail/npubmail`. Client repo https://github.com/obvioussummer46/npubmail (MIT) |
-| **Verified at** | 2026-11-16 |
+| **Latest-month signal** | Re-checked 2026-12-26: [homepage](https://npubmail.com), [llms.txt](https://npubmail.com/llms.txt), and MIT client repo [obvioussummer46/npubmail](https://github.com/obvioussummer46/npubmail) returned HTTP 200 (NIP-98 auth + NIP-13 PoW active; prior probe 2026-11-16 verified [API docs](https://npubmail.com/api), [setup](https://npubmail.com/setup), and [SKILL.md](https://npubmail.com/.well-known/skills/npubmail/SKILL.md)) |
+| **Verified at** | 2026-12-26 |
 
 ---
 
