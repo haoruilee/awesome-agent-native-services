@@ -386,6 +386,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/alook/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/alphaxiv/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
