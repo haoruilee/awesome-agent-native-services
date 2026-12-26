@@ -57,3 +57,4 @@ To qualify for this category, a project must satisfy one of the two tracks:
 2. **Operator surface:** be purpose-built for operating running agents; continuously consume agent-native state; attribute that state to a concrete session or rollout; expose an operable CLI/status-line/daemon surface; and document honestly when control, autonomy, Skills, MCP, or delegated authority are absent.
 
 Both tracks exclude generic IDE skins, terminal customizations, observability dashboards, and process monitors that merely relabel human-application telemetry as agent activity.
+| [Alook](alook.md) [![⭐](https://img.shields.io/github/stars/alookai/alook?style=social)](https://github.com/alookai/alook) | Multiplayer team chat and operator surface for local coding agents | Shared human+agent rooms · paired `@alook/daemon` · `@mention` routing · triggers/schedules · local secret blocking | `@alook/daemon` · `alook` JSON CLI · local agent Skills/MCP |

@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**421 services across 16 categories.**
+**423 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,9 +96,9 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 11 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 30 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 31 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 63 | Execution, session isolation, secrets, and gateway |
-| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 20 | Durable agent-loop control and live operator visibility |
+| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 43 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 26 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
@@ -309,6 +309,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [AgentMall](services/commerce-and-payments/agentmall.md) | Reliable commerce execution for personal agents | Async `buy` / `get_purchase` / `respond` state machine · `X-Shopper-Id` isolation · `am_test_` 6-store sandbox · spending limits & vaulted creds | ✅ | ⚠️ Sign up at https://console.getagentmall.com for `am_test_`/`am_live_` key, then MCP `https://mcp.getagentmall.com` + `https://getagentmall.com/SKILL.md` |
 | [Agent Commerce Guard](services/commerce-and-payments/agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | Per-action decisions · reasons · evidence to check | ✅ | ⚠️ Connect the [free review API](https://agent-commerce-guard.vercel.app/openapi.json) or [MCP tool](https://fxjim.github.io/agent-commerce-guard/mcp/). The host enforces stops and verifies approvals. |
 | [xno-skills](services/commerce-and-payments/xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Keyless agent wallet (OWS signs) · pre-signing policy · feeless Nano · payment requests & refunds · no built-in per-transaction cap | ✅ | ⚠️ Local setup (no URL onboarding): `npm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all`, then MCP `xno-skills mcp` |
+| [Younanix](services/commerce-and-payments/younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet | URL Quick Scan · `request_quick_scan` payment instructions · verified directory of 423 Base Mainnet x402 hosts · public benchmark | ✅ | ⭐ Read https://www.younanix.com/llms.txt and follow the instructions for free discovery, directory reads, and `request_quick_scan` payment instructions. Paid verification routes require an already authorized Base Mainnet x402 wallet and budget. |
 
 ---
 
@@ -404,6 +405,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Codex HUD (anhannin)](services/agent-harnesses-and-control-planes/codex-hud-anhannin.md) [![⭐](https://img.shields.io/github/stars/anhannin/codex-hud?style=social)](https://github.com/anhannin/codex-hud) | Patched Codex status line for usage and session state | Model/project/git · rollout session · 5-hour and 7-day usage windows | ⚠️ | Clone [anhannin/codex-hud](https://github.com/anhannin/codex-hud), review the patch/install script, then run `Codex-HUD/install.sh` |
 | [Claude HUD](services/agent-harnesses-and-control-planes/claude-hud.md) [![⭐](https://img.shields.io/github/stars/jarrodwatts/claude-hud?style=social)](https://github.com/jarrodwatts/claude-hud) | A Claude Code plugin that shows what's happening | Context/usage bars · tools · subagents · todos · statusline | ⚠️ | `/plugin marketplace add jarrodwatts/claude-hud` then `/plugin install claude-hud` and `/claude-hud:setup` |
 | [LoopX](services/agent-harnesses-and-control-planes/loopx.md) [![⭐](https://img.shields.io/github/stars/loopx-project/loopx?style=social)](https://github.com/loopx-project/loopx) | The open, provider-neutral, stateful control plane for long-horizon agents | Objectives · gates · todos/evidence · quota · claims/leases | ⚠️ | `python3 -m pip install --upgrade loopx` then `loopx workflow-skills --install` and `loopx connect` |
+| [Alook](services/agent-harnesses-and-control-planes/alook.md) [![⭐](https://img.shields.io/github/stars/alookai/alook?style=social)](https://github.com/alookai/alook) | Multiplayer team chat and operator surface for local coding agents | Shared human+agent rooms · paired `@alook/daemon` · `@mention` routing · triggers/schedules · local secret blocking | ⚠️ | ⚠️ Pair machine key or desktop app (https://alook.ai/download), then `npx @alook/daemon` + `alook` JSON CLI |
 | [DeepSeek Harness (dsh)](services/agent-harnesses-and-control-planes/deepseek-harness.md) [![⭐](https://img.shields.io/github/stars/deepseek-ai/deepseek-harness?style=social)](https://github.com/deepseek-ai/deepseek-harness) | Everything is a Plugin. | Cordis plugins · session log · Trajectory · PTC/Code Mode | ⚠️ | `npx @deepseek-ai/dsh web` |
 | [YYLO](services/agent-harnesses-and-control-planes/yylo.md) [![⭐](https://img.shields.io/github/stars/yylo-dev/yylo?style=social)](https://github.com/yylo-dev/yylo) | Run the work. Keep the memory. | Typed tasks · frozen-target worktrees · watch receipts · merge land | ⚠️ | `npm install -g @yylo/cli@latest` then `yy init --task "…" --subagent pi` |
 | [Pizza Bot](services/agent-harnesses-and-control-planes/pizza-bot.md) [![⭐](https://img.shields.io/github/stars/pizza-bot-app/pizza-bot?style=social)](https://github.com/pizza-bot-app/pizza-bot) | Pizza Bot is an inbox for long-running AI work. | Unread/Action queues · checkpointed runs · skill subagents · folder grants | ⚠️ | Clone [pizza-bot](https://github.com/pizza-bot-app/pizza-bot) → `npm install && npm run build && npm run dev` |
