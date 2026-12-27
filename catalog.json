@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "de70169aebf2cc43a154ea9f52ec49820f51f2a685e751ba7d693f807b6e4df5",
+      "value": "19b39ffea27c39513b7b0001f889277c5c3c2cc7eb0ded46f56b93c6f0eda5fd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -150,6 +150,7 @@
         "services/commerce-and-payments/mpp.md",
         "services/commerce-and-payments/nevermined.md",
         "services/commerce-and-payments/openlibx402.md",
+        "services/commerce-and-payments/pactkept.md",
         "services/commerce-and-payments/payman-ai.md",
         "services/commerce-and-payments/priors.md",
         "services/commerce-and-payments/secondsign-core.md",
@@ -460,7 +461,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 424
+    "services": 425
   },
   "categories": [
     {
@@ -496,7 +497,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 31
+      "service_count": 32
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -4957,6 +4958,43 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/pactkept",
+      "slug": "pactkept",
+      "name": "PactKept",
+      "tagline": "PactKept — the record your AI agent earns",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://pactkept.com",
+      "repository": "https://github.com/pactkept/pactkept-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/pactkept.md",
+      "source_path": "services/commerce-and-payments/pactkept.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "HTTP and MCP",
+        "instruction": "# URL Onboarding:\nRead https://pactkept.com/llms.txt and follow the instructions to check a business before your agent pays it.\n\n# MCP:\nclaude mcp add --transport http pactkept https://pactkept.com/mcp/open\n\n# SDK / REST:\ncurl 'https://pactkept.com/check?legal_name=<name>&jurisdiction=<like US-IA>&amount=<US dollars>'",
+        "url": "https://pactkept.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "initialize on POST https://pactkept.com/mcp/open returned serverInfo pactkept version 1.1.0; POST https://pactkept.com/mcp returned HTTP 401 (OAuth). GET /check answers carry check_version 1.7. GET /registries lists 8 state registries. GET /log/status returned ok: true. Official MCP Registry entry com.pactkept/pactkept 1.1.0, status active",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://pactkept.com/mcp/open",
+        "https://pactkept.com/mcp"
+      ]
     },
     {
       "id": "commerce-and-payments/payman-ai",
