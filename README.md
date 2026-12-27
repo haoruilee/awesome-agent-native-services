@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**425 services across 16 categories.**
+**426 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 63 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 43 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 26 | LLM-optimized web search and content retrieval |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 27 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
@@ -510,6 +510,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Edison Scientific](services/search-and-web-intelligence/edison-scientific.md) [![⭐](https://img.shields.io/github/stars/Future-House/paper-qa?style=social)](https://github.com/Future-House/paper-qa) | The AI Platform for scientific R&D | PaperQA-backed Literature/Deep Review (Crow/Falcon) · Precedent check (Owl) · Chemistry (Phoenix) · Data Analysis (Finch) · Kosmos | ✅ | ⚠️ `pip install edison-client` with `EDISON_API_KEY` from `platform.edisonscientific.com` (or `edison-mcp`) |
 | [Valyu](services/search-and-web-intelligence/valyu.md) [![⭐](https://img.shields.io/github/stars/valyu-network/valyu-py?style=social)](https://github.com/valyu-network/valyu-py) | Search API and agents for knowledge work | Curated full-text arXiv, PubMed, patents, trials & filings search · cited DeepResearch deliverables · Monitor API · hosted OAuth MCP | ✅ | ⚠️ `claude mcp add --transport http valyu https://mcp.valyu.ai/mcp` or read https://docs.valyu.ai/llms.txt (OAuth 2.1 or `x-api-key`) |
 | [FetchDelta](services/search-and-web-intelligence/fetchdelta.md) | Data APIs for AI agents | URL previews, pinned Markdown, price comparisons and signed receipts | ✅ | ⭐ Read https://fetchdelta.com/llms.txt for a free preview. Paid results require an already authorized wallet and budget. |
+| [sharp-poly-cli](services/search-and-web-intelligence/sharp-poly-cli.md) [![⭐](https://img.shields.io/github/stars/adityawirawan002/sharp-poly-cli?style=social)](https://github.com/adityawirawan002/sharp-poly-cli) | Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server | Whale & cluster scans · 89 Perps funding/OI · UMA disputes · CLOB V2 VWAP/Kelly sizing · dry-run order builder | ✅ | ⚠️ Local stdio MCP (`npx -y @moni73/sharp-poly-cli mcp`) or `--json` CLI; zero API keys for read-only scans, dry-run by default |
 
 ---
 

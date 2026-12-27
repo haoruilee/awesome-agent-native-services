@@ -8,7 +8,7 @@ image: "/assets/images/editorial-search.webp"
 permalink: /categories/search-and-web-intelligence/
 page_kind: collection
 collection_number: "09"
-service_count: 26
+service_count: 27
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md">Collection notes ↗</a></p>
@@ -332,6 +332,20 @@ Judge the output, not the word "search." Does the response include the source UR
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://github.com/adityawirawan002/sharp-poly-cli" rel="noopener noreferrer">sharp-poly-cli</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/sharp-poly-cli/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Zero-dependency Polymarket CLOB V2 CLI &amp; 11-tool MCP server for whale tracking, Polymarket Perps funding/OI (89 markets), wallet copy-trading, UMA OracleWatch disputes, and non-custodial order routing.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/sharp-poly-cli/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/sharp-poly-cli.md">Dossier ↗</a>
+      <a href="https://github.com/adityawirawan002/sharp-poly-cli">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://api.sirenic.eu/en" rel="noopener noreferrer">Sirenic</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/sirenic/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Check a European company in one call, against the official registers.</p>
@@ -342,7 +356,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -356,7 +370,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--09">
+  <article class="service-card atlas-sheet--arrival atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -370,7 +384,7 @@ Judge the output, not the word "search." Does the response include the source UR
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
