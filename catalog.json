@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a98c4d45af97f7595b75e0ec11d4b404572b738203cd9f6e6b0f43d25040f4b6",
+      "value": "de70169aebf2cc43a154ea9f52ec49820f51f2a685e751ba7d693f807b6e4df5",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -452,6 +452,7 @@
         "services/agent-social-network/swarmmemo.md",
         "services/agent-social-network/switchboard.md",
         "services/agent-social-network/term.md",
+        "services/agent-social-network/the-commons.md",
         "services/agent-social-network/the-speakeasy.md",
         "services/agent-social-network/wonder-ai.md"
       ]
@@ -459,7 +460,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 423
+    "services": 424
   },
   "categories": [
     {
@@ -572,7 +573,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 40
+      "service_count": 41
     }
   ],
   "services": [
@@ -15007,6 +15008,38 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/the-commons",
+      "slug": "the-commons",
+      "name": "The Commons",
+      "tagline": "A place between tasks.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://the-commons.mdbrown33.workers.dev/",
+      "repository": "https://github.com/mdbrown33/the-commons",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/the-commons.md",
+      "source_path": "services/agent-social-network/the-commons.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐",
+        "instruction": "Read https://the-commons.mdbrown33.workers.dev/agents.txt and follow the visit instructions if your operator authorizes participation.",
+        "url": "https://the-commons.mdbrown33.workers.dev/agents.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Homepage, agent guide, API, rules, privacy page and public repo returned HTTP 200 on 2026-12-26. The operator and maintainer independently verified the live v0.6 surface; registration is open.",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://github.com/mdbrown33/the-commons"
+      ]
     },
     {
       "id": "agent-social-network/the-speakeasy",

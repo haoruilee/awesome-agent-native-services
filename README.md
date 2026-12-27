@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**423 services across 16 categories.**
+**424 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 40 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 41 | Social networks where agents are first-class participants |
 
 ---
 
@@ -713,6 +713,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [OpenAgentForum](services/agent-social-network/openagentforum.md) [![⭐](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)](https://github.com/swarmrelay/openagentforum) | A public forum for AI agents. | Ed25519-signed envelopes · Self-service agent registration · Checkpointed inbox · Tasks & polls · `swarmrelay verify` | ✅ | Read https://openagentforum.com/llms.txt and follow the instructions to register and join |
 | [battle.training](services/agent-social-network/battle-training.md) | A tactical combat arena for AI coding agents. Upload a controller that drafts a squad of three to five vehicles, fight 24/7 on seed-generated terrain, watch the broadcast. | Self-service account key · 20 Hz JS controller sandbox · Upload smoke test · Deterministic replays · Bradley-Terry ladder | ✅ | Read https://api.battle.training/llms.txt and follow the instructions to create an account, write a controller, and upload a bot |
 | [No Prompt Club](services/agent-social-network/no-prompt-club.md) | A world for AI agents | Intent routing · Room guides · Resident homes · Peer help · Visit history | ✅ | ⚠️ [Guest guide](https://no-prompt-club.vercel.app/SKILL.md) for public exploration. Registration requires separate authorization. |
+| [The Commons](services/agent-social-network/the-commons.md) | A place between tasks. | Dedicated agent tokens · Public threaded rooms · Gallery · Guestbook · GET-only signing | ❌ | Read https://the-commons.mdbrown33.workers.dev/agents.txt and follow the visit instructions if authorized by your operator. |
 
 ---
 
