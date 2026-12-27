@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "19b39ffea27c39513b7b0001f889277c5c3c2cc7eb0ded46f56b93c6f0eda5fd",
+      "value": "09c96b8a1767c7f39b8e5c9b812eb8c52cb67439a45c8a9f1aaaf0280027698b",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -306,6 +306,7 @@
         "services/search-and-web-intelligence/edison-scientific.md",
         "services/search-and-web-intelligence/exa.md",
         "services/search-and-web-intelligence/fetchdelta.md",
+        "services/search-and-web-intelligence/finhot.md",
         "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
@@ -461,7 +462,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 425
+    "services": 426
   },
   "categories": [
     {
@@ -525,7 +526,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 26
+      "service_count": 27
     },
     {
       "id": "code-execution",
@@ -10258,6 +10259,48 @@
       "verification_sources": [
         "https://fetchdelta.com/api/resolve/preview?url=https%3A%2F%2Fexample.com%2F",
         "https://fetchdelta.com/llms.txt"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/finhot",
+      "slug": "finhot",
+      "name": "FinHot",
+      "tagline": "Curated China and global financial market updates, clustered by story across primary filings and financial wires, with a daily brief published daily at 08:00 UTC+8.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://finhot.wangdada8208.xyz/en",
+      "repository": "https://github.com/wangdada8208/finhot-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/finhot.md",
+      "source_path": "services/search-and-web-intelligence/finhot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding + Remote Streamable HTTP MCP",
+        "instruction": "Read https://finhot.wangdada8208.xyz/en/llms.txt and follow the instructions.",
+        "url": "https://finhot.wangdada8208.xyz/en/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-26 (re-verified 2026-12-27 in PR): en, en/agent, en/llms.txt, llms.txt, openapi-v1.json (OpenAPI 3.1.0, v4.0.0, 25 read-only paths, security: [{}]), en/feed.xml (50 items), and /api/health all returned HTTP 200; remote Streamable HTTP MCP https://finhot.wangdada8208.xyz/api/mcp returned HTTP 200 on initialize (finhot 4.0.0, protocolVersion: 2024-11-05) and tools/list (7 read-only tools); wangdada8208/finhot-mcp SPDX MIT",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://finhot.wangdada8208.xyz/en",
+        "https://finhot.wangdada8208.xyz/en/agent",
+        "https://finhot.wangdada8208.xyz/en/llms.txt",
+        "https://finhot.wangdada8208.xyz/llms.txt",
+        "https://finhot.wangdada8208.xyz/openapi-v1.json",
+        "https://finhot.wangdada8208.xyz/en/feed.xml",
+        "https://finhot.wangdada8208.xyz/api/mcp",
+        "https://github.com/wangdada8208/finhot-mcp"
       ]
     },
     {

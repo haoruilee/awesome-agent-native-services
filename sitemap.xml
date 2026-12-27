@@ -916,6 +916,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/finhot/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/firecrawl/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
