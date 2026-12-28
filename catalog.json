@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "497133d98aad1345e687536c55b83a46406b3cf882c64865d8818eb94a68e28f",
+      "value": "1bf50efadf0a378227ea85d39c7d2ddc803b60c9a57020055b5599f3ddc07f33",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -5477,7 +5477,7 @@
       "id": "commerce-and-payments/younanix",
       "slug": "younanix",
       "name": "Younanix",
-      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet.",
+      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
