@@ -460,7 +460,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://www.younanix.com" rel="noopener noreferrer">Younanix</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/younanix/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Independent post-settlement verification of real paid x402 API calls on Base Mainnet.</p>
+    <p class="service-card__tagline">Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/younanix/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/younanix.md">Dossier ↗</a>
