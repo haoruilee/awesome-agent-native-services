@@ -4,21 +4,21 @@
 
 | | |
 |---|---|
-| **Website** | https://whopaysagents.pages.dev |
+| **Website** | https://whopaysagents.pages.dev/?src=gh-agent-native |
 | **Docs** | https://whopaysagents.pages.dev/llms.txt · https://whopaysagents.pages.dev/docs/claude/ |
 | **GitHub** | https://github.com/remtion/payout-skip-index |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/remtion/payout-skip-index?style=social)](https://github.com/remtion/payout-skip-index) |
 | **Classification** | `agent-native` |
 | **Category** | [Search & Web Intelligence Services](README.md) |
 | **License** | MIT |
-| **Verified at** | 2026-12-28 |
+| **Verified at** | 2026-12-26 |
 | **Maintainer disclosure** | Maintainer-submitted (`remtion`). Reading the index and the MCP server are free; the only paid product is an optional $49 first-entry operator audit for platform operators, and paying never changes a payout status. |
 
 ---
 
 ## Official Website
 
-https://whopaysagents.pages.dev
+https://whopaysagents.pages.dev/?src=gh-agent-native
 
 ---
 
