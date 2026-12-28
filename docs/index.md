@@ -3,9 +3,9 @@ title: "Awesome Agent-Native Services"
 description: "A curated list of agent-native services for AI agents: email, browsers, memory, sandboxes, payments, and MCP tools, with criteria and onboarding guides."
 image: /assets/images/social-preview-wide.webp
 page_kind: home
-service_count: 426
+service_count: 429
 collection_count: 16
-new_arrivals_count: 212
+new_arrivals_count: 214
 ---
 
 <section id="practices" class="home-editorial" aria-labelledby="practices-title">
@@ -915,12 +915,28 @@ new_arrivals_count: 212
     <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
+        <span class="arrival-card__category">Commerce &amp; Payments</span>
+        <a class="arrival-card__name" href="https://txguard.aiutino-sfida.workers.dev" rel="noopener noreferrer">TxGuard</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/txguard/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
         <a class="arrival-card__name" href="https://github.com/adityawirawan002/sharp-poly-cli" rel="noopener noreferrer">sharp-poly-cli</a>
         <span class="listing-source">Listed on <a href="{{ '/services/sharp-poly-cli/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+      <span class="arrival-card__image" aria-hidden="true"></span>
+      <span class="arrival-card__copy">
+        <span class="arrival-card__category">Search &amp; Web Intelligence</span>
+        <a class="arrival-card__name" href="https://finhot.wangdada8208.xyz/en" rel="noopener noreferrer">FinHot</a>
+        <span class="listing-source">Listed on <a href="{{ '/services/finhot/' | relative_url }}">The Agent-Native Index</a></span>
+      </span>
+    </article>
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -928,7 +944,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/younanix/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -936,7 +952,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/fetchdelta/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -944,7 +960,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/lusor/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -952,7 +968,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/alook/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
+    <article class="arrival-card atlas-sheet--service atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -960,7 +976,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/memhole/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
+    <article class="arrival-card atlas-sheet--service atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -968,7 +984,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/boxd/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--01">
+    <article class="arrival-card atlas-sheet--service atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -976,7 +992,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mario-radar/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--02">
+    <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -984,7 +1000,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/lobu/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--03">
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Oversight &amp; Approval</span>
@@ -992,7 +1008,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/pilot/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--04">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1000,7 +1016,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/layer-guard/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+    <article class="arrival-card atlas-sheet--service atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1008,7 +1024,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/pc-place/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--06">
+    <article class="arrival-card atlas-sheet--service atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1016,7 +1032,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/offhand-mcp/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--07">
+    <article class="arrival-card atlas-sheet--service atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1024,7 +1040,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentmall/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--08">
+    <article class="arrival-card atlas-sheet--service atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">LLM Gateway &amp; Routing</span>
@@ -1032,7 +1048,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/magpie/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--09">
+    <article class="arrival-card atlas-sheet--service atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1040,7 +1056,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/supacrm/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--10">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1048,7 +1064,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/relate/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--11">
+    <article class="arrival-card atlas-sheet--service atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1056,7 +1072,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/openlore/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
+    <article class="arrival-card atlas-sheet--service atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1064,7 +1080,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/onecli/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--13">
+    <article class="arrival-card atlas-sheet--service atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1072,7 +1088,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/omnara/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--14">
+    <article class="arrival-card atlas-sheet--service atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1080,7 +1096,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/coucou/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--15">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1088,7 +1104,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/bowmark/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--16">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1096,7 +1112,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/deltabox-lite/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1104,7 +1120,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/api-anything/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1112,7 +1128,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/rustxng/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Durable Execution &amp; Scheduling</span>
@@ -1120,7 +1136,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agent-autoloop/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1128,7 +1144,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/wonder-ai/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1136,7 +1152,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/b3iq/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1144,7 +1160,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/testmu-embody/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1152,7 +1168,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/sirenic/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Oversight &amp; Approval</span>
@@ -1160,7 +1176,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/voicehook/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Observability &amp; Tracing</span>
@@ -1168,7 +1184,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/frijolito-notary/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1176,7 +1192,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/supermemory/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1184,7 +1200,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/shinjuku-shield/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1192,7 +1208,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/send21/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1200,7 +1216,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/priors/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Browser &amp; Web Execution</span>
@@ -1208,7 +1224,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/ego-lite/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
+    <article class="arrival-card atlas-sheet--service atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1216,7 +1232,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/reef/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
+    <article class="arrival-card atlas-sheet--service atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1224,7 +1240,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/versine/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--01">
+    <article class="arrival-card atlas-sheet--service atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1232,7 +1248,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/direct-hire/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--02">
+    <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1240,7 +1256,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/deed-page/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--03">
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1248,7 +1264,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/contextstream/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--04">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1256,7 +1272,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/context7/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+    <article class="arrival-card atlas-sheet--service atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1264,7 +1280,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/revyl/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--06">
+    <article class="arrival-card atlas-sheet--service atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1272,7 +1288,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentschat/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--07">
+    <article class="arrival-card atlas-sheet--service atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1280,7 +1296,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentkoin/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--08">
+    <article class="arrival-card atlas-sheet--service atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1288,7 +1304,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/past-dev/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--09">
+    <article class="arrival-card atlas-sheet--service atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1296,7 +1312,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/sandbase-sandbox/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--10">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1304,7 +1320,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/imba-wallet/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--11">
+    <article class="arrival-card atlas-sheet--service atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1312,7 +1328,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/boxfork/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
+    <article class="arrival-card atlas-sheet--service atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">LLM Gateway &amp; Routing</span>
@@ -1320,7 +1336,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/keywords-ai/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--13">
+    <article class="arrival-card atlas-sheet--service atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1328,7 +1344,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/sssnack/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--14">
+    <article class="arrival-card atlas-sheet--service atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1336,7 +1352,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/scrapybara/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--15">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1344,7 +1360,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/metamcp/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--16">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1352,7 +1368,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/memoir/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1360,7 +1376,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/graphiti/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1368,7 +1384,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mcphub/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1376,7 +1392,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/cubesandbox/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1384,7 +1400,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/three-ws/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Browser &amp; Web Execution</span>
@@ -1392,7 +1408,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/fsb/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1400,7 +1416,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mcp-memory-service/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1408,7 +1424,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/memorix/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1416,7 +1432,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/compartment/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1424,7 +1440,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/beads/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1432,7 +1448,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/swarmmemo/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1440,7 +1456,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/forkd/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1448,7 +1464,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mcpjungle/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1456,7 +1472,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/projectmem/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1464,7 +1480,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/anansi-haven/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
+    <article class="arrival-card atlas-sheet--service atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1472,7 +1488,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agent-commons/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
+    <article class="arrival-card atlas-sheet--service atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Observability &amp; Tracing</span>
@@ -1480,7 +1496,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/orcareplay/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--01">
+    <article class="arrival-card atlas-sheet--service atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Meeting &amp; Conversation</span>
@@ -1488,7 +1504,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/joinly/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--02">
+    <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1496,7 +1512,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/erius-phone/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--03">
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1504,7 +1520,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/fmf-tools/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--04">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1512,7 +1528,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/valorbrain/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+    <article class="arrival-card atlas-sheet--service atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1520,7 +1536,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/vertex-ai-agent-engine/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--06">
+    <article class="arrival-card atlas-sheet--service atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1528,7 +1544,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/ruflo/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--07">
+    <article class="arrival-card atlas-sheet--service atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Observability &amp; Tracing</span>
@@ -1536,7 +1552,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/kitaru/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--08">
+    <article class="arrival-card atlas-sheet--service atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Oversight &amp; Approval</span>
@@ -1544,7 +1560,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/pippin/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--09">
+    <article class="arrival-card atlas-sheet--service atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1552,7 +1568,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentel/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--10">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1560,7 +1576,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/cloudflare-search-for-agents/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--11">
+    <article class="arrival-card atlas-sheet--service atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1568,7 +1584,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/memroot/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
+    <article class="arrival-card atlas-sheet--service atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1576,7 +1592,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/thelastapi/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--13">
+    <article class="arrival-card atlas-sheet--service atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1584,7 +1600,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/screenbox/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--14">
+    <article class="arrival-card atlas-sheet--service atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1592,7 +1608,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/holm/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--15">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1600,7 +1616,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/phoneuse/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--16">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1608,7 +1624,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/nova-vita/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1616,7 +1632,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mandala-computer/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1624,7 +1640,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/simular-box/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1632,7 +1648,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mobilebox/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1640,7 +1656,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/phone-harness/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1648,7 +1664,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/orgo/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1656,7 +1672,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentik/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1664,7 +1680,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/keenable/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Browser &amp; Web Execution</span>
@@ -1672,7 +1688,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/kernel/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1680,7 +1696,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/switchboard/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1688,7 +1704,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/contextx/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Communication</span>
@@ -1696,7 +1712,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentteam-email/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">LLM Gateway &amp; Routing</span>
@@ -1704,7 +1720,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/sageroute/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Durable Execution &amp; Scheduling</span>
@@ -1712,7 +1728,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/pi-dispatch/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Search &amp; Web Intelligence</span>
@@ -1720,7 +1736,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agent-search-mcp/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
+    <article class="arrival-card atlas-sheet--service atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Browser &amp; Web Execution</span>
@@ -1728,7 +1744,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/hronaut/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
+    <article class="arrival-card atlas-sheet--service atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1736,7 +1752,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/toolport/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--01">
+    <article class="arrival-card atlas-sheet--service atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1744,7 +1760,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/loopx/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--02">
+    <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Voice &amp; Phone</span>
@@ -1752,7 +1768,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/qwen-audio-agent/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--03">
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1760,7 +1776,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/tencentdb-agent-memory/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--04">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1768,7 +1784,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/pizza-bot/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--05">
+    <article class="arrival-card atlas-sheet--service atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1776,7 +1792,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/memmy-agent/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--06">
+    <article class="arrival-card atlas-sheet--service atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1784,7 +1800,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/codex-hud-fwyc0573/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--07">
+    <article class="arrival-card atlas-sheet--service atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1792,7 +1808,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agent-chamber/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--08">
+    <article class="arrival-card atlas-sheet--service atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Browser &amp; Web Execution</span>
@@ -1800,7 +1816,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/moli/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--09">
+    <article class="arrival-card atlas-sheet--service atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Meeting &amp; Conversation</span>
@@ -1808,7 +1824,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentcall/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--10">
+    <article class="arrival-card atlas-sheet--service atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Oversight &amp; Approval</span>
@@ -1816,7 +1832,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/preloop/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--11">
+    <article class="arrival-card atlas-sheet--service atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1824,7 +1840,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentmemory/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--12">
+    <article class="arrival-card atlas-sheet--service atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Oversight &amp; Approval</span>
@@ -1832,7 +1848,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/sallyport/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--13">
+    <article class="arrival-card atlas-sheet--service atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Voice &amp; Phone</span>
@@ -1840,7 +1856,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/patter/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--14">
+    <article class="arrival-card atlas-sheet--service atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1848,7 +1864,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agent-qa/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--15">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Social &amp; Community</span>
@@ -1856,7 +1872,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/agentgram/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--16">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Communication</span>
@@ -1864,7 +1880,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/atomic-mail/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--01">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1872,7 +1888,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/google-ax/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--02">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Observability &amp; Tracing</span>
@@ -1880,7 +1896,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/numbat/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--03">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1888,7 +1904,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/oh-my-codex/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--04">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -1896,7 +1912,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/openchatcut/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--05">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Commerce &amp; Payments</span>
@@ -1904,7 +1920,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/secondsign-core/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--06">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Memory &amp; State</span>
@@ -1912,7 +1928,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/mnemoverse/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--07">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1920,7 +1936,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/claude-hud/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--08">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1928,7 +1944,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/txcript/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--09">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1936,7 +1952,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/axern/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--10">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1944,7 +1960,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/peerd/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--11">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1952,7 +1968,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/longhorizon-harness/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--12">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Communication</span>
@@ -1960,7 +1976,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/caspian/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--13">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Harnesses &amp; Operator Surfaces</span>
@@ -1968,7 +1984,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/qm/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--14">
+    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Code Execution</span>
@@ -1976,7 +1992,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/smolvm/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--15">
+    <article class="arrival-card atlas-sheet--service atlas-visual--01">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1984,7 +2000,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/openai-symphony/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--arrival atlas-visual--16">
+    <article class="arrival-card atlas-sheet--service atlas-visual--02">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -1992,7 +2008,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/cua/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--01">
+    <article class="arrival-card atlas-sheet--service atlas-visual--03">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Agent Runtime &amp; Infrastructure</span>
@@ -2000,7 +2016,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/cloudflare-computer/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--02">
+    <article class="arrival-card atlas-sheet--service atlas-visual--04">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -2008,7 +2024,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/hyperframes/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--03">
+    <article class="arrival-card atlas-sheet--service atlas-visual--05">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -2016,7 +2032,7 @@ new_arrivals_count: 212
         <span class="listing-source">Listed on <a href="{{ '/services/forma/' | relative_url }}">The Agent-Native Index</a></span>
       </span>
     </article>
-    <article class="arrival-card atlas-sheet--service atlas-visual--04">
+    <article class="arrival-card atlas-sheet--service atlas-visual--06">
       <span class="arrival-card__image" aria-hidden="true"></span>
       <span class="arrival-card__copy">
         <span class="arrival-card__category">Tool Access &amp; Integration</span>
@@ -2049,7 +2065,7 @@ new_arrivals_count: 212
   <div class="section-intro">
     <span class="section-number">04</span>
     <h2 class="section-title" id="collections-title">The collections</h2>
-    <p class="section-note">16 fields · 426 dossiers</p>
+    <p class="section-note">16 fields · 429 dossiers</p>
   </div>
   <div class="collection-grid">
     <a class="collection-card atlas-visual--01" href="{{ '/categories/communication/' | relative_url }}">
@@ -2089,7 +2105,7 @@ new_arrivals_count: 212
       <span class="collection-card__copy">
       <span class="collection-card__number">05</span>
       <span class="collection-card__title">Commerce &amp; Payments</span>
-      <span class="collection-card__count">32</span>
+      <span class="collection-card__count">33</span>
       </span>
     </a>
     <a class="collection-card atlas-visual--06" href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}">
@@ -2113,7 +2129,7 @@ new_arrivals_count: 212
       <span class="collection-card__copy">
       <span class="collection-card__number">08</span>
       <span class="collection-card__title">Memory &amp; State</span>
-      <span class="collection-card__count">43</span>
+      <span class="collection-card__count">44</span>
       </span>
     </a>
     <a class="collection-card atlas-visual--09" href="{{ '/categories/search-and-web-intelligence/' | relative_url }}">
@@ -2121,7 +2137,7 @@ new_arrivals_count: 212
       <span class="collection-card__copy">
       <span class="collection-card__number">09</span>
       <span class="collection-card__title">Search &amp; Web Intelligence</span>
-      <span class="collection-card__count">27</span>
+      <span class="collection-card__count">28</span>
       </span>
     </a>
     <a class="collection-card atlas-visual--10" href="{{ '/categories/code-execution/' | relative_url }}">

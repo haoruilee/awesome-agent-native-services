@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9523ce55ebe4c8fe35cf1ed6806195d3dbc7eee1d422e22633efee87e6889427",
+      "value": "ddc91b97d044a952fd40eec28f9db94ebe1f76f314c9277cec4e039930a04c05",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -159,6 +159,7 @@
         "services/commerce-and-payments/sipiteno-agent-prechecks.md",
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
+        "services/commerce-and-payments/txguard.md",
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
@@ -288,6 +289,7 @@
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/relate.md",
+        "services/memory-and-state/solopup-memory.md",
         "services/memory-and-state/supacrm.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
@@ -306,6 +308,7 @@
         "services/search-and-web-intelligence/edison-scientific.md",
         "services/search-and-web-intelligence/exa.md",
         "services/search-and-web-intelligence/fetchdelta.md",
+        "services/search-and-web-intelligence/finhot.md",
         "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
@@ -462,7 +465,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 426
+    "services": 429
   },
   "categories": [
     {
@@ -498,7 +501,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -519,14 +522,14 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 43
+      "service_count": 44
     },
     {
       "id": "search-and-web-intelligence",
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 27
+      "service_count": 28
     },
     {
       "id": "code-execution",
@@ -5285,6 +5288,48 @@
       "verification_sources": []
     },
     {
+      "id": "commerce-and-payments/txguard",
+      "slug": "txguard",
+      "name": "TxGuard",
+      "tagline": "Know what a transaction or token will do before your agent signs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://txguard.aiutino-sfida.workers.dev",
+      "repository": "https://github.com/idioma/txguard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/txguard.md",
+      "source_path": "services/commerce-and-payments/txguard.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions to run the free pre-sign checks before your agent signs.",
+        "url": "https://txguard.aiutino-sfida.workers.dev/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-27: the homepage, /skill.md, /.well-known/x402, /llms.txt and OpenAPI returned HTTP 200. /health reported 2.44.0; unauthenticated MCP initialize on POST /mcp returned serverInfo txguard 2.44.0, and tools/list returned 21 tools. A free POST /v1/verdict call returned a BLOCK verdict with an EIP-191 attestation; unpaid POST /v1/preflight returned HTTP 402",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://txguard.aiutino-sfida.workers.dev/skill.md",
+        "https://txguard.aiutino-sfida.workers.dev/.well-known/x402",
+        "https://txguard.aiutino-sfida.workers.dev/llms.txt",
+        "https://txguard.aiutino-sfida.workers.dev/openapi.json"
+      ]
+    },
+    {
       "id": "commerce-and-payments/ucp",
       "slug": "ucp",
       "name": "Universal Commerce Protocol (UCP)",
@@ -5435,7 +5480,7 @@
       "id": "commerce-and-payments/younanix",
       "slug": "younanix",
       "name": "Younanix",
-      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet.",
+      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
@@ -9646,6 +9691,34 @@
       ]
     },
     {
+      "id": "memory-and-state/solopup-memory",
+      "slug": "solopup-memory",
+      "name": "SoloPup Memory",
+      "tagline": "Keep project decisions and preferences across DeepSeek Harness chats without repeating them.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "memory-and-state",
+      "website": "https://oakcoderx.github.io/solopup-memory/en/",
+      "repository": "https://github.com/OakcoderX/solopup-memory",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/solopup-memory.md",
+      "source_path": "services/memory-and-state/solopup-memory.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / native DeepSeek Harness plugin. Back up any existing memory store; choose one plugin with id: memory per DSH profile. On an existing desktop profile, install the pinned stable version:",
+        "instruction": "dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts",
+        "url": "https://github.com/OakcoderX/solopup-memory/blob/v0.32.0/README.en.md"
+      },
+      "protocols": [
+        "cli"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "memory-and-state/supacrm",
       "slug": "supacrm",
       "name": "supacrm",
@@ -10259,6 +10332,48 @@
       "verification_sources": [
         "https://fetchdelta.com/api/resolve/preview?url=https%3A%2F%2Fexample.com%2F",
         "https://fetchdelta.com/llms.txt"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/finhot",
+      "slug": "finhot",
+      "name": "FinHot",
+      "tagline": "Curated China and global financial market updates, clustered by story across primary filings and financial wires, with a daily brief published daily at 08:00 UTC+8.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://finhot.wangdada8208.xyz/en",
+      "repository": "https://github.com/wangdada8208/finhot-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/finhot.md",
+      "source_path": "services/search-and-web-intelligence/finhot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding + Remote Streamable HTTP MCP",
+        "instruction": "Read https://finhot.wangdada8208.xyz/en/llms.txt and follow the instructions.",
+        "url": "https://finhot.wangdada8208.xyz/en/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-26 (re-verified 2026-12-27 in PR): en, en/agent, en/llms.txt, llms.txt, openapi-v1.json (OpenAPI 3.1.0, v4.0.0, 25 read-only paths, security: [{}]), en/feed.xml (50 items), and /api/health all returned HTTP 200; remote Streamable HTTP MCP https://finhot.wangdada8208.xyz/api/mcp returned HTTP 200 on initialize (finhot 4.0.0, protocolVersion: 2024-11-05) and tools/list (7 read-only tools); wangdada8208/finhot-mcp SPDX MIT",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://finhot.wangdada8208.xyz/en",
+        "https://finhot.wangdada8208.xyz/en/agent",
+        "https://finhot.wangdada8208.xyz/en/llms.txt",
+        "https://finhot.wangdada8208.xyz/llms.txt",
+        "https://finhot.wangdada8208.xyz/openapi-v1.json",
+        "https://finhot.wangdada8208.xyz/en/feed.xml",
+        "https://finhot.wangdada8208.xyz/api/mcp",
+        "https://github.com/wangdada8208/finhot-mcp"
       ]
     },
     {
