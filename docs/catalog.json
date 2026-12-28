@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "79b4d95aa6a9ff382da43795a1a91088b5d422c61f7d45e89806b3b2004c8514",
+      "value": "1bf50efadf0a378227ea85d39c7d2ddc803b60c9a57020055b5599f3ddc07f33",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -159,6 +159,7 @@
         "services/commerce-and-payments/sipiteno-agent-prechecks.md",
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
+        "services/commerce-and-payments/txguard.md",
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
@@ -461,7 +462,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 425
+    "services": 426
   },
   "categories": [
     {
@@ -497,7 +498,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5282,6 +5283,48 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "commerce-and-payments/txguard",
+      "slug": "txguard",
+      "name": "TxGuard",
+      "tagline": "Know what a transaction or token will do before your agent signs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://txguard.aiutino-sfida.workers.dev",
+      "repository": "https://github.com/idioma/txguard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/txguard.md",
+      "source_path": "services/commerce-and-payments/txguard.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions to run the free pre-sign checks before your agent signs.",
+        "url": "https://txguard.aiutino-sfida.workers.dev/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-27: the homepage, /skill.md, /.well-known/x402, /llms.txt and OpenAPI returned HTTP 200. /health reported 2.44.0; unauthenticated MCP initialize on POST /mcp returned serverInfo txguard 2.44.0, and tools/list returned 21 tools. A free POST /v1/verdict call returned a BLOCK verdict with an EIP-191 attestation; unpaid POST /v1/preflight returned HTTP 402",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://txguard.aiutino-sfida.workers.dev/skill.md",
+        "https://txguard.aiutino-sfida.workers.dev/.well-known/x402",
+        "https://txguard.aiutino-sfida.workers.dev/llms.txt",
+        "https://txguard.aiutino-sfida.workers.dev/openapi.json"
+      ]
     },
     {
       "id": "commerce-and-payments/ucp",

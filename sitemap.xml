@@ -2161,6 +2161,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/txguard/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/ucp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

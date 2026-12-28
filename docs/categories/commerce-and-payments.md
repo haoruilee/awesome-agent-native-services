@@ -8,7 +8,7 @@ image: "/assets/images/editorial-commerce.webp"
 permalink: /categories/commerce-and-payments/
 page_kind: collection
 collection_number: "05"
-service_count: 32
+service_count: 33
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md">Collection notes ↗</a></p>
@@ -403,6 +403,20 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://txguard.aiutino-sfida.workers.dev" rel="noopener noreferrer">TxGuard</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/txguard/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Know what a transaction or token will do before your agent signs.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/txguard/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/txguard.md">Dossier ↗</a>
+      <a href="https://github.com/idioma/txguard">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://ucp.dev" rel="noopener noreferrer">Universal Commerce Protocol (UCP)</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/ucp/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">The common language for platforms, agents, and businesses.</p>
@@ -413,7 +427,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -426,7 +440,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--14">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -440,7 +454,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--15">
+  <article class="service-card atlas-sheet--arrival atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -454,7 +468,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--16">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
