@@ -50,6 +50,7 @@ Agent-native code execution services solve this with:
 | [DeltaBox Lite](deltabox-lite.md) [![⭐](https://img.shields.io/github/stars/delta-box/deltabox-lite?style=social)](https://github.com/delta-box/deltabox-lite) | Lightweight, agent-native sandboxing with diff · commit · abort | `deltabox` CLI, Native Node API, JSON-RPC over stdio, native Landlock/Seatbelt/WinFsp CB-CoW, Pi & DSH plugins | ⚠️ |
 | [Harmonic Aristotle](aristotle.md) [![⭐](https://img.shields.io/github/stars/harmonic-ai/aristotle?style=social)](https://github.com/harmonic-ai/aristotle) | Aristotle: AI that formally verifies your code | Hosted Streamable HTTP MCP (`aristotle.harmonic.fun/mcp`, OAuth), `aristotle` CLI, async `aristotlelib` Python SDK, `aristotle.toml` CI, `llms.txt` | ✅ |
 | [Kimina Lean Server](kimina-lean-server.md) [![⭐](https://img.shields.io/github/stars/project-numina/kimina-lean-server?style=social)](https://github.com/project-numina/kimina-lean-server) | Check Lean 4 code at scale | Self-hosted FastAPI + pooled Lean 4 REPL server, LRU Mathlib import cache, Docker, `kimina-client` Python SDK | ⚠️ |
+| [LumiCage](lumicage.md) | Sandboxes for AI agents, compatible with E2B's SDKs | E2B-compatible REST & SDKs (`E2B_DOMAIN=lumicage.dev`), hosted Streamable HTTP MCP, `@computesdk/lumicage`, persistent volumes, snapshots/forks, egress secret injection | ✅ |
 
 
 ---
