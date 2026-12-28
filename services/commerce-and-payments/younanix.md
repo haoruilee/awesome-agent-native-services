@@ -1,6 +1,6 @@
 # Younanix
 
-> **"Independent post-settlement verification of real paid x402 API calls on Base Mainnet."**
+> **"Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet."**
 
 | | |
 |---|---|
@@ -77,11 +77,13 @@ See: https://agentskills.io/specification to contribute one.
 
 ## What It Does
 
-Younanix checks whether a settled x402 payment on Base Mainnet returned a usable response, and whether that response matched the published listing and price. An agent can pay, receive HTTP 200, and still not get a usable response. Settlement shows that USDC moved. It does not show that the buyer received what it paid for.
+Younanix checks whether a settled x402 payment on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet returned a usable response, and whether that response matched the published listing and price. An agent can pay, receive HTTP 200, and still not get a usable response. Settlement shows that USDC or USDG moved. It does not show that the buyer received what it paid for.
 
-Buyer agents and sellers can request a paid URL Quick Scan over HTTP. The public directory lists 423 verified Base Mainnet x402 hosts from real paid calls, with a public verification record for each host.
+Buyer agents and sellers can request a paid URL Quick Scan over HTTP. The Paid Quick Scan and Paid Live Re-test verify endpoints on all four chains. The caller pays Younanix on Base Mainnet. The public directory lists 423 verified Base Mainnet x402 hosts from real paid calls, with a public verification record for each host.
 
-Public benchmark, Base Mainnet: 485 paid attempts. 436 settled and returned a usable response. 4 were served without debiting. 31 failed before settlement. 14 settled and returned nothing usable. 9.3% did not complete. 3.1% of 450 settled payments returned nothing usable. Results: https://www.younanix.com/findings/benchmark
+Public benchmark: 1,712 audited live paid attempts across 4 chains, with 0 atomic-unit discrepancy when reconciled on-chain (Arc Mainnet 96, Base Mainnet 485, Solana Mainnet 1,074, Robinhood Chain Mainnet 57). https://www.younanix.com/findings/benchmark
+
+Base Mainnet detail: 485 paid attempts. 436 settled and returned a usable response. 4 were served without debiting. 31 failed before settlement. 14 settled and returned nothing usable. 9.3% did not complete. 3.1% of 450 settled payments returned nothing usable. Results: https://www.younanix.com/findings/benchmark
 
 ---
 
@@ -89,7 +91,7 @@ Public benchmark, Base Mainnet: 485 paid attempts. 436 settled and returned a us
 
 | Criterion | Evidence |
 |---|---|
-| **Agent-first positioning** | "Independent post-settlement verification of real paid x402 API calls on Base Mainnet. We check whether a settled payment returned a usable response." https://www.younanix.com. The agent guide opens with "Why Younanix (for agents choosing a tool)". https://www.younanix.com/llms.txt |
+| **Agent-first positioning** | "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet." https://www.younanix.com/llms.txt. The agent guide opens with "Why Younanix (for agents choosing a tool)". https://www.younanix.com/llms.txt |
 | **Agent-specific primitive** | A callable check of whether a settled x402 payment returned a usable response, and whether that response matched the published listing and price. Buyer agents can request the URL Quick Scan, and `request_quick_scan` returns its payment instructions. |
 | **Autonomy-compatible control plane** | Agents can read the public docs, directory and benchmark without an account. Paid routes use standard x402 on Base Mainnet. An unpaid request returns HTTP 402 with the payment challenge, and the caller pays with its own wallet and retries. No account or API key is required for the public paid routes. |
 | **M2M integration surface** | HTTP API described in [OpenAPI](https://www.younanix.com/openapi.json), remote Streamable HTTP MCP (`mcp-server`), [MCP manifest](https://www.younanix.com/.well-known/mcp.json), [llms.txt](https://www.younanix.com/llms.txt), and the MIT [thin client](https://github.com/Younanix/younanix-x402-client). |
@@ -105,7 +107,7 @@ Public benchmark, Base Mainnet: 485 paid attempts. 436 settled and returned a us
 | **`request_quick_scan`** | Returns the Quick Scan endpoint, price and x402 payment instructions. Does not sign, pay, or run the scan. |
 | **Verified directory** | Public directory of 423 verified Base Mainnet x402 hosts, with a verification record per host. https://www.younanix.com/directory |
 | **Evidence receipt** | Each public directory record stores host, network, paid amount, HTTP status, transaction hash, content type, body length, JSON validity, verdict and UTC timestamp. |
-| **Public benchmark** | Audited aggregate results from 485 paid attempts on Base Mainnet. https://www.younanix.com/findings/benchmark |
+| **Public benchmark** | Audited aggregate results from 1,712 live paid attempts across Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet. https://www.younanix.com/findings/benchmark |
 
 ---
 
@@ -162,5 +164,5 @@ No account or human approval step is required to read the public docs, directory
 
 - **Check a paid call after settlement:** see whether a settled x402 payment returned a usable response that matched the listing and price.
 - **Choose a seller from public records:** read the verified directory before a buyer agent pays a Base Mainnet x402 host.
-- **Review aggregate outcomes:** use the public benchmark to see how often paid calls on Base Mainnet did not complete or returned nothing usable.
+- **Review aggregate outcomes:** use the public benchmark to see how often paid calls across the four chains did not complete or returned nothing usable.
 - **Get payment instructions without paying:** call `request_quick_scan` to receive the Quick Scan endpoint, price and x402 payment instructions.
