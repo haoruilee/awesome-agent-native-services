@@ -28,9 +28,9 @@ https://github.com/OakcoderX/solopup-memory
 
 ## How to Use (Agent Onboarding)
 
-**URL onboarding:** ⚠️ Requires an existing configured DeepSeek Harness desktop host; not single-URL autonomous registration.
+**Setup prerequisite:** ⚠️ Requires an existing configured DeepSeek Harness desktop host; no autonomous enrollment from a link.
 
-**Interaction pattern:** native coding-agent plugin. Back up any existing memory store; choose one plugin with `id: memory` per DSH profile. On an existing desktop profile, install the pinned stable version:
+**Interaction pattern:** CLI / native DeepSeek Harness plugin. Back up any existing memory store; choose one plugin with `id: memory` per DSH profile. On an existing desktop profile, install the pinned stable version:
 
 ```bash
 dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts
