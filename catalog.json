@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "1bf50efadf0a378227ea85d39c7d2ddc803b60c9a57020055b5599f3ddc07f33",
+      "value": "92a634d521ab1709bfe6089052112bcb9777e142cd34d4b49b1738b2d62b90dc",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -289,6 +289,7 @@
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/relate.md",
+        "services/memory-and-state/solopup-memory.md",
         "services/memory-and-state/supacrm.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
@@ -462,7 +463,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 426
+    "services": 427
   },
   "categories": [
     {
@@ -519,7 +520,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 43
+      "service_count": 44
     },
     {
       "id": "search-and-web-intelligence",
@@ -9686,6 +9687,34 @@
         "https://relatedb.ai/.well-known/agent-skills/index.json",
         "https://github.com/relatedb/relate"
       ]
+    },
+    {
+      "id": "memory-and-state/solopup-memory",
+      "slug": "solopup-memory",
+      "name": "SoloPup Memory",
+      "tagline": "Keep project decisions and preferences across DeepSeek Harness chats without repeating them.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "memory-and-state",
+      "website": "https://oakcoderx.github.io/solopup-memory/en/",
+      "repository": "https://github.com/OakcoderX/solopup-memory",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/solopup-memory.md",
+      "source_path": "services/memory-and-state/solopup-memory.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / native DeepSeek Harness plugin. Back up any existing memory store; choose one plugin with id: memory per DSH profile. On an existing desktop profile, install the pinned stable version:",
+        "instruction": "dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts",
+        "url": "https://github.com/OakcoderX/solopup-memory/blob/v0.32.0/README.en.md"
+      },
+      "protocols": [
+        "cli"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "memory-and-state/supacrm",

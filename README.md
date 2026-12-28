@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**426 services across 16 categories.**
+**427 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
