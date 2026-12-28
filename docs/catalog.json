@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "51502a0db6619063e85162387af458e01c0868add25116b011f28b055b4ec7b7",
+      "value": "ddc91b97d044a952fd40eec28f9db94ebe1f76f314c9277cec4e039930a04c05",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -320,6 +320,7 @@
         "services/search-and-web-intelligence/releaselog.md",
         "services/search-and-web-intelligence/rustxng.md",
         "services/search-and-web-intelligence/serpkite.md",
+        "services/search-and-web-intelligence/sharp-poly-cli.md",
         "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
@@ -464,7 +465,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 428
+    "services": 429
   },
   "categories": [
     {
@@ -528,7 +529,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 27
+      "service_count": 28
     },
     {
       "id": "code-execution",
@@ -10743,6 +10744,38 @@
       "verification_sources": [
         "https://serpkite.com/llms.txt",
         "https://api.serpkite.com/v1/mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/sharp-poly-cli",
+      "slug": "sharp-poly-cli",
+      "name": "sharp-poly-cli",
+      "tagline": "Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server for whale tracking, Polymarket Perps funding/OI (89 markets), wallet copy-trading, UMA OracleWatch disputes, and non-custodial order routing.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "repository": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/sharp-poly-cli.md",
+      "source_path": "services/search-and-web-intelligence/sharp-poly-cli.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (local stdio server) + structured JSON CLI",
+        "instruction": "# Run structured read-only market scans directly via npx\nnpx -y @moni73/sharp-poly-cli whales --min-usd 5000 --limit 10 --json\nnpx -y @moni73/sharp-poly-cli perps --symbol OPENAI-USD --json\nnpx -y @moni73/sharp-poly-cli uma --status disputed --json\n\n# MCP: add to mcp_servers\n\"command\": \"npx\", \"args\": [\"-y\", \"@moni73/sharp-poly-cli\", \"mcp\"]",
+        "url": null
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-26: @moni73/sharp-poly-cli@1.4.2 published on npm with zero runtime dependencies, MIT license, and 11 stdio JSON-RPC 2.0 MCP tools.",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://github.com/adityawirawan002/sharp-poly-cli"
       ]
     },
     {
