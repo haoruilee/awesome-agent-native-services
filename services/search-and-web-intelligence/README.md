@@ -61,3 +61,4 @@ To qualify for this category, a service must:
 3. Support **structured extraction** or **schema-based output** as a first-class feature.
 4. Provide **configurable depth** — surface search, deep extraction, or multi-step research.
 5. Have a **machine-to-machine API** as the primary interface.
+| [Arcmira](arcmira.md) | YouTube transcript search and monitoring for your AI | Exact quotes · timestamped transcript windows · speakers · mentions · sponsors · monitor alerts | ✅ |

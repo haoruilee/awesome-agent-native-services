@@ -843,3 +843,4 @@ Thank you to everyone who has reviewed services, fixed entries, and improved thi
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+| [Arcmira](services/search-and-web-intelligence/arcmira.md) | YouTube transcript search and monitoring for your AI | Exact quotes · timestamped transcript windows · speakers · mentions · sponsors · monitor alerts | ✅ | Add hosted MCP `mcp.arcmira.com/mcp`; overview: https://arcmira.com/mcp |
