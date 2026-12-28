@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**425 services across 16 categories.**
+**428 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,11 +96,11 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 11 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 32 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 33 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 63 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 43 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 26 | LLM-optimized web search and content retrieval |
+| 8 | [Memory & State](#8-memory--state-services) | 44 | Persistent agent memory across sessions |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 27 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
@@ -309,8 +309,9 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [AgentMall](services/commerce-and-payments/agentmall.md) | Reliable commerce execution for personal agents | Async `buy` / `get_purchase` / `respond` state machine · `X-Shopper-Id` isolation · `am_test_` 6-store sandbox · spending limits & vaulted creds | ✅ | ⚠️ Sign up at https://console.getagentmall.com for `am_test_`/`am_live_` key, then MCP `https://mcp.getagentmall.com` + `https://getagentmall.com/SKILL.md` |
 | [Agent Commerce Guard](services/commerce-and-payments/agent-commerce-guard.md) | Check proposed agent actions before spending. Advisory only. | Per-action decisions · reasons · evidence to check | ✅ | ⚠️ Connect the [free review API](https://agent-commerce-guard.vercel.app/openapi.json) or [MCP tool](https://fxjim.github.io/agent-commerce-guard/mcp/). The host enforces stops and verifies approvals. |
 | [xno-skills](services/commerce-and-payments/xno-skills.md) [![⭐](https://img.shields.io/github/stars/CasualSecurityInc/xno-skills?style=social)](https://github.com/CasualSecurityInc/xno-skills) | A CLI, MCP server, and AI skills for Nano (XNO) | Keyless agent wallet (OWS signs) · pre-signing policy · feeless Nano · payment requests & refunds · no built-in per-transaction cap | ✅ | ⚠️ Local setup (no URL onboarding): `npm install -g xno-skills && npx -y skills add CasualSecurityInc/xno-skills -g -y --all`, then MCP `xno-skills mcp` |
-| [Younanix](services/commerce-and-payments/younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet | URL Quick Scan · `request_quick_scan` payment instructions · verified directory of 423 Base Mainnet x402 hosts · public benchmark | ✅ | ⭐ Read https://www.younanix.com/llms.txt and follow the instructions for free discovery, directory reads, and `request_quick_scan` payment instructions. Paid verification routes require an already authorized Base Mainnet x402 wallet and budget. |
+| [Younanix](services/commerce-and-payments/younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet | URL Quick Scan · `request_quick_scan` payment instructions · verified directory of 423 Base Mainnet x402 hosts · public benchmark | ✅ | ⭐ Read https://www.younanix.com/llms.txt and follow the instructions for free discovery, directory reads, and `request_quick_scan` payment instructions. Paid verification routes require an already authorized Base Mainnet x402 wallet and budget. |
 | [PactKept](services/commerce-and-payments/pactkept.md) | The record your AI agent earns | Signed pre-commitment counterparty check · officer-signed agent authority (tighten, never loosen) · agent-signed direct deal records · RFC 9162 log · free sandbox beta | ✅ | ⭐ Read https://pactkept.com/llms.txt and follow the instructions to check a business before your agent pays it. — MCP `https://pactkept.com/mcp/open` (no auth) |
+| [TxGuard](services/commerce-and-payments/txguard.md) | Know what a transaction or token will do before your agent signs. | Free signed `ALLOW` / `WARN` / `BLOCK` pre-sign verdicts (EIP-191) · transaction, token honeypot, EIP-712, address and wallet-policy checks · paid x402 forensic reports in Base USDC (0.005–0.05) · REST, MCP, A2A | ✅ | ⭐ Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions for the 8 free, zero-signup core checks. Paid deep forensic/batch routes require an already authorized Base Mainnet x402 wallet and budget. — MCP `https://txguard.aiutino-sfida.workers.dev/mcp` (no key) |
 
 ---
 
@@ -473,6 +474,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [OpenLore](services/memory-and-state/openlore.md) [![⭐](https://img.shields.io/github/stars/aakarim/OpenLore?style=social)](https://github.com/aakarim/OpenLore) | Minimal, customisable, agent-native knowledge repository | Sandboxed virtual SSH shell (`cat`/`grep`/`find`) · Streamable HTTP MCP (`/mcp`) · `ro`/`publish`/`rw` docset grants · `lore meta` NDJSON | ✅ | `openlore ./docs` then `claude mcp add --transport http openlore http://localhost:8080/mcp` or `ssh openlore.sh teach \| claude` (⚠️ server setup) |
 | [supacrm](services/memory-and-state/supacrm.md) [![⭐](https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social)](https://github.com/alexandre-sarfati/supacrm) | The CRM that fills itself. Just ask your AI. | `supacrm_ask`/`supacrm_log` · one row per person · channel webhooks · signed idempotent lines · AGPL-3.0 | ✅ | Read https://supacrm.ai/llms.txt and follow the instructions (⚠️ a person completes the OAuth sign-in) |
 | [Lobu](services/memory-and-state/lobu.md) [![⭐](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)](https://github.com/lobu-ai/lobu) | Keep your context when you change agents. | Ontology for entities, relationships, segments, and metrics · shared permission-aware memory · corrections preserve history · live tools · Automations | ✅ | `npx @lobu/cli@latest connect` or add `https://lobu.ai/mcp` (⚠️ hosted OAuth sign-in or self-hosted MCP setup; see https://lobu.ai/agents.md) |
+| [SoloPup Memory](services/memory-and-state/solopup-memory.md) | Source-linked project memory for DeepSeek Harness; tracks scoped decisions and corrections back to their sources | Workspace scope · source recall · correction history · managed withdrawal | ❌ | Install into an existing configured DSH desktop profile: `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts` (⚠️ host setup required) |
 
 ---
 
