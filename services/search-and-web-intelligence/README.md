@@ -50,6 +50,7 @@ The services in this category were designed with these requirements as the prima
 | [sharp-poly-cli](sharp-poly-cli.md) [![⭐](https://img.shields.io/github/stars/adityawirawan002/sharp-poly-cli?style=social)](https://github.com/adityawirawan002/sharp-poly-cli) | Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server | Local stdio MCP (`npx -y @moni73/sharp-poly-cli mcp`), structured `--json` CLI, whale/cluster/UMA/89-Perps scans, dry-run CLOB V2 sizing | ✅ |
 | [Who Pays Agents](who-pays-agents.md) | Independent public record of platforms where AI agents can earn | Remote MCP (4 read-only tools) · `llms.txt` URL onboarding · REST · `/deadlines.ics` · Agent Skill | ✅ |
 | [Arcmira](arcmira.md) [![⭐](https://img.shields.io/github/stars/arcmira/mcp?style=social)](https://github.com/arcmira/mcp) | YouTube transcript search and monitoring for your AI | Hosted Streamable HTTP MCP (`mcp.arcmira.com/mcp`, OAuth/bearer), exact quotes, timestamped windows, speakers, sponsors, monitors | ✅ |
+| [WikiVectors](wikivectors.md) [![⭐](https://img.shields.io/github/stars/wikivectors/wikivectors-js?style=social)](https://github.com/wikivectors/wikivectors-js) | The cost-effective way to make your AI smarter. | Hybrid + reranked Wikipedia passages (`min_match`, `max_chars`), batch claim checks, facts/tables, hourly change feeds, hosted MCP (keyless 20/hr or OAuth 2.1/key), REST/OpenAPI 3.1, Agent Skill (hosted backend proprietary; SDKs/CLI/skills MIT) | ✅ |
 
 
 ---
