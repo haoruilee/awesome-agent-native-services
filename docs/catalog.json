@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c1ca2c3e1b1947d500de74f3b4b902d91ab4613af8111e6d46289e812e07ba03",
+      "value": "eb305e2bc01edba951fa45eda1345e9c0adef76747db57c7a45ee67e0cc17764",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -153,6 +153,7 @@
         "services/commerce-and-payments/pactkept.md",
         "services/commerce-and-payments/payman-ai.md",
         "services/commerce-and-payments/priors.md",
+        "services/commerce-and-payments/safetocall.md",
         "services/commerce-and-payments/secondsign-core.md",
         "services/commerce-and-payments/send21.md",
         "services/commerce-and-payments/shinjuku-shield.md",
@@ -472,7 +473,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 436
+    "services": 437
   },
   "categories": [
     {
@@ -508,7 +509,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 33
+      "service_count": 34
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5079,6 +5080,50 @@
         "https://mcp.priors.trade/mcp",
         "https://github.com/priors-agents/priors",
         "https://github.com/priors-agents/priors/tree/main/skills/priors"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/safetocall",
+      "slug": "safetocall",
+      "name": "SafeToCall",
+      "tagline": "SafeToCall checks a token or contract before an AI agent sends money to it",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://safetocall.xyz",
+      "repository": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/safetocall.md",
+      "source_path": "services/commerce-and-payments/safetocall.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://safetocall.xyz/llms.txt and follow the instructions to check a contract before you send to it.",
+        "url": "https://safetocall.xyz/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked by the publisher on 2026-12-29 after 06:12 UTC: the homepage, /llms.txt, /openapi.json, /.well-known/x402, /.well-known/agent-card.json and /accuracy returned HTTP 200. Unauthenticated MCP initialize on POST /mcp returned serverInfo safetocall 0.1.1, and tools/list returned 1 tool. The newest changelog entry is dated 2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://safetocall.xyz/llms.txt",
+        "https://safetocall.xyz/openapi.json",
+        "https://safetocall.xyz/.well-known/x402",
+        "https://safetocall.xyz/.well-known/agent-card.json",
+        "https://safetocall.xyz/accuracy",
+        "https://safetocall.xyz/changelog"
       ]
     },
     {

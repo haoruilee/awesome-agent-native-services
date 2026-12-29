@@ -1901,6 +1901,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/safetocall/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/sageroute/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
