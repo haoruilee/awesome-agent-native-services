@@ -10,6 +10,7 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **Latest-month signal** | Checked 2026-12-28. The [desktop guide](https://gpyou.ai/guides/linux-desktop-for-ai-agents-mcp) and [MCP guide](https://gpyou.ai/mcp) returned HTTP 200. |
+| **Verified at** | 2026-12-28 |
 
 Submitted by GPYou, which has a financial interest in the service. This entry covers the desktop only.
 

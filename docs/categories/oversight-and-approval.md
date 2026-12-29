@@ -88,10 +88,11 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://pippin.chat" rel="noopener noreferrer">Pippin</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/pippin/' | relative_url }}">The Agent-Native Index</a></p>
-    <p class="service-card__tagline">Group chats with your friends and your own AI agent. Your agent lives here, so it&#39;s always on.</p>
+    <p class="service-card__tagline">People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free.</p>
     <div class="service-card__actions">
       <a href="{{ '/services/pippin/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md">Dossier ↗</a>
+      <a href="https://github.com/cw12574/pippin-skill">Official repo ↗</a>
     </div>
     </div>
   </article>
