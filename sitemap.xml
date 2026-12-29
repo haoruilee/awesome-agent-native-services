@@ -911,6 +911,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/everos/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/exa/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

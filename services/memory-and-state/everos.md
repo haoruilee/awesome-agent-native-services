@@ -33,7 +33,7 @@ https://github.com/EverMind-AI/EverOS/tree/main/plugins/mcp — Official MCP ser
 
 ## How to Use (Agent Onboarding)
 
-**URL onboarding:** ⚠️ Not a single-URL setup. It requires either an API key for EverOS Cloud, or a self-hosted instance (`EVEROS_BASE_URL`), plus a local `uvx everos-mcp` setup.
+**Setup prerequisite:** ⚠️ Not a single-URL setup. It requires either an API key for EverOS Cloud, or a self-hosted instance (`EVEROS_BASE_URL`), plus a local `uvx everos-mcp` setup.
 
 **Quickest verified path:**
 
@@ -133,7 +133,7 @@ Optional. Because memory is plain Markdown, a human can open, edit, diff, or del
 
 ---
 
-## Known Boundaries
+### Known Boundaries
 
 These limits are documented in the MCP README and are listed here for accuracy:
 
@@ -143,6 +143,15 @@ These limits are documented in the MCP README and are listed here for accuracy:
 - **Case threshold:** a trajectory needs more than 3 tool-call rounds before it produces a case.
 - **Profile lag:** `delete_memories` does not update the profile immediately.
 - **Delete tools** require EverOS 1.6.0 or later.
+
+---
+
+## Why Generic Alternatives Do Not Qualify
+
+| Alternative | Why It Fails |
+|---|---|
+| **Generic vector databases / raw RAG stores** | Store opaque text chunks without separating user episodes/profiles from agent Run → Case → Skill trajectory distillation, native Claude Code/Codex capture hooks, credential guards, or prompt-injection fencing |
+| **Plain local Markdown notes** | Lack automated session capture, asynchronous trajectory distillation into reusable cases/skills, hybrid SQLite/LanceDB retrieval, and scoped MCP deletion/recall tools |
 
 ---
 

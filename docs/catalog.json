@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "165a40b830ee2f666781d15dc2598713fc88afd16b2b3f0a3d14b05c2dca96d0",
+      "value": "f58095559c3a1a10f2d0ae438f65f05ac744d2b0385653c5bd694fa582ca32b0",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -262,6 +262,7 @@
         "services/memory-and-state/dexio.md",
         "services/memory-and-state/engram.md",
         "services/memory-and-state/ensue.md",
+        "services/memory-and-state/everos.md",
         "services/memory-and-state/goodmem.md",
         "services/memory-and-state/graphiti.md",
         "services/memory-and-state/hindsight.md",
@@ -469,7 +470,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 433
+    "services": 434
   },
   "categories": [
     {
@@ -526,7 +527,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 44
+      "service_count": 45
     },
     {
       "id": "search-and-web-intelligence",
@@ -8757,6 +8758,38 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "memory-and-state/everos",
+      "slug": "everos",
+      "name": "EverOS",
+      "tagline": "Open-source memory OS for AI agents: editable Markdown memory, with an MCP server and native agent plugins.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "memory-and-state",
+      "website": "https://evermind.ai/everos",
+      "repository": "https://github.com/EverMind-AI/EverOS",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/everos.md",
+      "source_path": "services/memory-and-state/everos.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": null,
+        "instruction": "uvx everos-mcp with EVEROS_API_KEY set (cloud), or EVEROS_BASE_URL pointed at a self-hosted EverOS (no key needed for non-evermind.ai hosts).",
+        "url": null
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
