@@ -1766,6 +1766,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/platinum/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/playwright-mcp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

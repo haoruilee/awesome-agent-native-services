@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "52af47b7f84fdc5a8732e7bd8d2623db6de10d9c09932a8b5915293684454866",
+      "value": "04ea47841f41dbe5b025cc6401fe785c924cb3367703078452bd55e394c07130",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -354,6 +354,7 @@
         "services/code-execution/lumicage.md",
         "services/code-execution/opensandbox.md",
         "services/code-execution/parallelpreview.md",
+        "services/code-execution/platinum.md",
         "services/code-execution/riza.md",
         "services/code-execution/runloop.md",
         "services/code-execution/sandbase-sandbox.md",
@@ -471,7 +472,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 435
+    "services": 436
   },
   "categories": [
     {
@@ -542,7 +543,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 31
+      "service_count": 32
     },
     {
       "id": "observability-and-tracing",
@@ -11887,6 +11888,46 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/platinum",
+      "slug": "platinum",
+      "name": "Platinum",
+      "tagline": "The full-stack agent cloud.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://www.platinum.dev",
+      "repository": "https://github.com/kortix-ai/platinum",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/platinum.md",
+      "source_path": "services/code-execution/platinum.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "REST API, TypeScript & Python SDKs, pt CLI, and hosted Streamable HTTP MCP (https://api.platinum.dev/mcp with OAuth 2.1 or scoped Bearer API key).",
+        "instruction": "# Authenticate via CLI or scoped Bearer API key, then manage microVM sandboxes\n# Hosted MCP endpoint (OAuth 2.1 or Bearer API key):\n# https://api.platinum.dev/mcp\n\n# Read machine-readable docs and auth contract:\n# https://www.platinum.dev/llms.txt\n# https://www.platinum.dev/auth.md",
+        "url": "https://api.platinum.dev/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-29: homepage, llms.txt, auth.md, and kortix-ai/platinum (Elastic License 2.0) returned HTTP 200. Unauthenticated POST https://api.platinum.dev/mcp returned HTTP 401 (unauthorized), confirming the live authenticated MCP endpoint",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://www.platinum.dev",
+        "https://www.platinum.dev/llms.txt",
+        "https://www.platinum.dev/auth.md",
+        "https://github.com/kortix-ai/platinum",
+        "https://api.platinum.dev/mcp"
+      ]
     },
     {
       "id": "code-execution/riza",
