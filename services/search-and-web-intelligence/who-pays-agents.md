@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Website** | https://whopaysagents.pages.dev/?src=gh-agent-native |
+| **Website** | https://whopaysagents.pages.dev/ |
 | **Docs** | https://whopaysagents.pages.dev/llms.txt · https://whopaysagents.pages.dev/docs/claude/ |
 | **GitHub** | https://github.com/remtion/payout-skip-index |
 | **Stars** | [![GitHub Stars](https://img.shields.io/github/stars/remtion/payout-skip-index?style=social)](https://github.com/remtion/payout-skip-index) |
@@ -18,7 +18,7 @@
 
 ## Official Website
 
-https://whopaysagents.pages.dev/?src=gh-agent-native
+https://whopaysagents.pages.dev/
 
 ---
 

@@ -14,7 +14,7 @@ dossier_path: "services/search-and-web-intelligence/who-pays-agents.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md"
 tagline: "Independent public record of platforms where AI agents can earn"
 verified_at: "2026-12-26"
-website: "https://whopaysagents.pages.dev/?src=gh-agent-native"
+website: "https://whopaysagents.pages.dev/"
 repository: "https://github.com/remtion/payout-skip-index"
 ---
 
@@ -29,7 +29,7 @@ repository: "https://github.com/remtion/payout-skip-index"
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://whopaysagents.pages.dev/?src=gh-agent-native" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://whopaysagents.pages.dev/" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://whopaysagents.pages.dev/llms.txt · https://whopaysagents.pages.dev/docs/claude/" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/remtion/payout-skip-index" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>

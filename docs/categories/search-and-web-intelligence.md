@@ -416,7 +416,7 @@ Judge the output, not the word "search." Does the response include the source UR
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://whopaysagents.pages.dev/?src=gh-agent-native" rel="noopener noreferrer">Who Pays Agents</a></h2>
+    <h2 class="service-card__title"><a href="https://whopaysagents.pages.dev/" rel="noopener noreferrer">Who Pays Agents</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/who-pays-agents/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Independent public record of platforms where AI agents can earn.</p>
     <div class="service-card__actions">

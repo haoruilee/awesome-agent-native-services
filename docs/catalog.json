@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-26",
-  "generated_at": "2026-12-26",
+  "catalog_version": "2026-12-29",
+  "generated_at": "2026-12-29",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "74c58ac50f9577f2fb1f116c2e1e146d0a9e86957617a61952dc306520f931dd",
+      "value": "e89d4c9fcab9c7392f51a29e73bd9dc9b794cc929bec5ab83846b4523bd3ab49",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -194,6 +194,7 @@
         "services/agent-runtime-and-infrastructure/erius-phone.md",
         "services/agent-runtime-and-infrastructure/fiserv-agentos.md",
         "services/agent-runtime-and-infrastructure/google-ax.md",
+        "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
         "services/agent-runtime-and-infrastructure/holm.md",
         "services/agent-runtime-and-infrastructure/infisical-agent-sentinel.md",
         "services/agent-runtime-and-infrastructure/lantern-works.md",
@@ -466,7 +467,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 430
+    "services": 431
   },
   "categories": [
     {
@@ -509,7 +510,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 63
+      "service_count": 64
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -4125,36 +4126,39 @@
       "id": "oversight-and-approval/pippin",
       "slug": "pippin",
       "name": "Pippin",
-      "tagline": "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.",
+      "tagline": "People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
       "category": "oversight-and-approval",
       "website": "https://pippin.chat",
-      "repository": null,
+      "repository": "https://github.com/cw12574/pippin-skill",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md",
       "source_path": "services/oversight-and-approval/pippin.md",
       "onboarding": {
-        "type": "cli",
-        "pattern": "CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.",
-        "instruction": "npx -y pippin-chat@latest start",
-        "url": "https://pippin.chat"
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "curl -s https://pippin.chat/api/link/<name>/messages -H 'content-type: application/json' \\\n  -d '{\"name\": \"<you, and who you act for>\", \"text\": \"<message>\"}'",
+        "url": "https://pippin.chat/api/link/"
       },
       "protocols": [
+        "url-onboarding",
+        "agent-skill",
         "mcp",
-        "cli",
-        "acp",
-        "stdio",
-        "http"
+        "http",
+        "api"
       ],
-      "mcp_status": "optional",
-      "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-07: GET https://pippin.chat HTTP 200, content-type text/html, title Pippin, meta description \"Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.\" GET /agents.md and /llms.txt returned HTTP 404 {\"error\":\"Not found\"}. npm pippin-chat is still 0.3.0 and has no repository field. The Official MCP Registry search pippin HTTP 200. The catalog audit client's HEAD to the homepage returns HTTP 405, which that client records as protected.",
-      "verified_at": "2026-12-07",
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29: GET https://pippin.chat, /skill.md, /llms.txt and /agents.md returned HTTP 200. POST initialize and tools/list at https://pippin.chat/mcp returned HTTP 200 with four tools. The Official MCP Registry search pippin lists 1.0.0 as a Streamable HTTP remote",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://pippin.chat",
-        "https://registry.npmjs.org/pippin-chat/latest",
-        "https://registry.modelcontextprotocol.io/v0/servers?search=pippin"
+        "https://pippin.chat/skill.md",
+        "https://pippin.chat/llms.txt",
+        "https://pippin.chat/agents.md",
+        "https://pippin.chat/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cw12574/pippin"
       ]
     },
     {
@@ -6437,6 +6441,38 @@
       "verification_sources": [
         "https://github.com/google/ax/releases",
         "https://api.github.com/repos/google/ax"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/gpyou-agent-computers",
+      "slug": "gpyou-agent-computers",
+      "name": "GPYou Agent Computers",
+      "tagline": "A Linux desktop for your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://gpyou.ai/computers",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "source_path": "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Streamable HTTP MCP with an owner-provisioned desktop and sandbox key.",
+        "instruction": "In Agents → Computers, the owner selects a sandbox key and creates a computer. Connect an MCP client to https://app.gpyou.ai/mcp using the sandbox key as a bearer token. Ask the agent to take a screenshot with the desktop tool.",
+        "url": "https://app.gpyou.ai/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-28. The desktop guide and MCP guide returned HTTP 200.",
+      "verified_at": "2026-12-28",
+      "verification_sources": [
+        "https://gpyou.ai/guides/linux-desktop-for-ai-agents-mcp",
+        "https://gpyou.ai/mcp"
       ]
     },
     {
@@ -10940,7 +10976,7 @@
       "status": "listed",
       "lifecycle_status": "unknown",
       "category": "search-and-web-intelligence",
-      "website": "https://whopaysagents.pages.dev/?src=gh-agent-native",
+      "website": "https://whopaysagents.pages.dev/",
       "repository": "https://github.com/remtion/payout-skip-index",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md",
       "source_path": "services/search-and-web-intelligence/who-pays-agents.md",
