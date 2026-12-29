@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ddc91b97d044a952fd40eec28f9db94ebe1f76f314c9277cec4e039930a04c05",
+      "value": "6561a63bf267956f4f7f334f67d0b3b02b8bcb335da58df9d8b9e82ee55f4ddd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -194,6 +194,7 @@
         "services/agent-runtime-and-infrastructure/erius-phone.md",
         "services/agent-runtime-and-infrastructure/fiserv-agentos.md",
         "services/agent-runtime-and-infrastructure/google-ax.md",
+        "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
         "services/agent-runtime-and-infrastructure/holm.md",
         "services/agent-runtime-and-infrastructure/infisical-agent-sentinel.md",
         "services/agent-runtime-and-infrastructure/lantern-works.md",
@@ -465,7 +466,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 429
+    "services": 430
   },
   "categories": [
     {
@@ -508,7 +509,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 63
+      "service_count": 64
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6437,6 +6438,35 @@
         "https://github.com/google/ax/releases",
         "https://api.github.com/repos/google/ax"
       ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/gpyou-agent-computers",
+      "slug": "gpyou-agent-computers",
+      "name": "GPYou Agent Computers",
+      "tagline": "A Linux desktop for your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://gpyou.ai/computers",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "source_path": "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Streamable HTTP MCP with an owner-provisioned desktop and sandbox key.",
+        "instruction": "In Agents → Computers, the owner selects a sandbox key and creates a computer. Connect an MCP client to https://app.gpyou.ai/mcp using the sandbox key as a bearer token. Ask the agent to take a screenshot with the desktop tool.",
+        "url": "https://app.gpyou.ai/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-28. The desktop guide and MCP guide returned HTTP 200.",
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "agent-runtime-and-infrastructure/holm",
