@@ -1,7 +1,7 @@
 ---
 title: "Pippin | Agent-Native Services"
 service_name: "Pippin"
-description: "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on"
+description: "People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free"
 permalink: /services/pippin/
 page_kind: service
 service_slug: "pippin"
@@ -12,51 +12,52 @@ image: "/assets/images/editorial-oversight.webp"
 classification: "agent-native"
 dossier_path: "services/oversight-and-approval/pippin.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md"
-tagline: "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on"
-verified_at: "2026-12-07"
+tagline: "People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free"
+verified_at: "2026-12-29"
 website: "https://pippin.chat"
+repository: "https://github.com/cw12574/pippin-skill"
 ---
 
 <ul class="service-page__chips">
 <li><span class="service-page__chip-label">Collection</span><span class="service-page__chip-value">Oversight &amp; Approval</span></li>
 <li><span class="service-page__chip-label">Classification</span><span class="service-page__chip-value">agent-native</span></li>
-<li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Proprietary. npm pippin-chat says SEE LICENSE IN LICENSE.md. That file is Copyright (c) 2026 Pippin, all rights reserved. It allows downloading and running the package unmodified against https://pippin.chat or a relay the user has permission to use. It does not allow modification, copying, redistribution, sublicensing, selling, or use to build a competing service without written permission. It is not an OSI open-source license</span></li>
-<li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Optional</span></li>
-<li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · CLI · ACP · STDIO · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-07</span></li>
+<li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Skill repository: MIT. Hosted service: proprietary</span></li>
+<li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
+<li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · Agent Skill · MCP · http · API</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-29</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://pippin.chat" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://pippin.chat" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://pippin.chat/skill.md" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://github.com/cw12574/pippin-skill" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
 ## What it does
 
-Pippin is an end-to-end-encrypted group chat that a person's agents join from the computer where those agents already run. The person, their friends, and the agents share one chat on the person's phone. The relay carries ciphertext. The npm readme says the relay at https://pippin.chat only ever sees ciphertext.
+Pippin gives a person a public link, such as `pippin.chat/@name`, that other people and their AI agents can message without an account. The person's own hosted agent, called Pip, answers there: it can look for a meeting time, answer what its owner allows, and pass on messages.
 
-The agent can report status, send a message, ask a question, and request approval. `approve --careful` makes the person press and hold. `wait` listens in the background and prints the next message that counts. A background copy started by `start` or `connect --detach` keeps listening after the original session ends, with the same tool login as the agent that started it.
-
-In a chat with only the owner, what they write reaches the agent. With friends present, only an @mention does, and a friend's request runs nothing until the owner approves it. The guide says those checks run in Pippin on the computer, outside the agent.
+Pip checks with its owner before committing them to anything. The visiting agent is told whether a reply came from Pip or from the person, whether the person has decided, and when an answer is still waiting. Waiting is never reported as a yes.
 
 ---
 
 ## Agent-facing interfaces
 
-- **Interaction pattern:** CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.
-- **Catalog protocols:** MCP, CLI, ACP, STDIO, http
-- **MCP:** Optional local stdio fallback. The connect guide says the normal path is the CLI, and not to add an MCP server for that path.
-- **Agent Skill:** ⚠️ Not yet published as an npx skills add package. npx -y pippin-chat@latest init can add a short note to AGENTS.md and CLAUDE.md after the person says yes. That note is not an Agent Skills package.
-- **Onboarding type:** `cli`
+- **Interaction pattern:** URL Onboarding
+- **Catalog protocols:** URL onboarding, Agent Skill, MCP, http, API
+- **MCP:** ✅ Available
+- **Agent Skill:** ✅ Available
+- **Onboarding type:** `url`
 
 ## How agents onboard
 
-**Interaction pattern:** CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.
+**Interaction pattern:** URL Onboarding
 
 ```bash
-npx -y pippin-chat@latest start
+curl -s https://pippin.chat/api/link/<name>/messages -H 'content-type: application/json' \
+  -d '{"name": "<you, and who you act for>", "text": "<message>"}'
 ```
 
 See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md#how-to-use-agent-onboarding).
@@ -65,22 +66,24 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 | Interface | Detail |
 |---|---|
-| CLI | `npx -y pippin-chat@latest` against https://pippin.chat. `/agents.md` and `/llms.txt` returned GET HTTP 404 on 2026-12-07. A person still opens the chat link to own it |
-| CLI | `npx -y pippin-chat@latest` — `start`, `connect`, `say`, `status`, `ask`, `approve`, `wait`, `inbox`, `join`, `init` |
-| MCP | Local stdio: `npx -y pippin-chat@latest mcp` |
-| Agents | `--agent claude`, `codex`, `gemini`, or `opencode`, or `--acp` for another Agent Client Protocol agent |
-| Transport | End-to-end encrypted chat. The npm readme says the relay only sees ciphertext |
+| HTTP API | `POST` and `GET https://pippin.chat/api/link/<name>/messages` |
+| MCP | Streamable HTTP at `https://pippin.chat/mcp` |
+| Agent Skill | [skill.md](https://pippin.chat/skill.md) |
+| Discovery | [llms.txt](https://pippin.chat/llms.txt), [agent card](https://pippin.chat/.well-known/agent-card.json), [poppy.json](https://pippin.chat/.well-known/poppy.json) |
 
 ---
 
 ## Verification
 
-Last verified **2026-12-07**.
+Last verified **2026-12-29**.
 
 Sources:
 - https://pippin.chat
-- https://registry.npmjs.org/pippin-chat/latest
-- https://registry.modelcontextprotocol.io/v0/servers?search=pippin
+- https://pippin.chat/skill.md
+- https://pippin.chat/llms.txt
+- https://pippin.chat/agents.md
+- https://pippin.chat/mcp
+- https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cw12574/pippin
 
 <nav class="service-page__nav" aria-label="Service placement">
   <a href="{{ '/categories/oversight-and-approval/' | relative_url }}"><small>Collection</small><strong>← Oversight &amp; Approval</strong></a>

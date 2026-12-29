@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-26",
-  "generated_at": "2026-12-26",
+  "catalog_version": "2026-12-29",
+  "generated_at": "2026-12-29",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ddc91b97d044a952fd40eec28f9db94ebe1f76f314c9277cec4e039930a04c05",
+      "value": "e19073db0f9274022f4bdb36f79e4757805999c81a7ead3db41c690b7ab9ec82",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -4124,36 +4124,39 @@
       "id": "oversight-and-approval/pippin",
       "slug": "pippin",
       "name": "Pippin",
-      "tagline": "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.",
+      "tagline": "People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
       "category": "oversight-and-approval",
       "website": "https://pippin.chat",
-      "repository": null,
+      "repository": "https://github.com/cw12574/pippin-skill",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md",
       "source_path": "services/oversight-and-approval/pippin.md",
       "onboarding": {
-        "type": "cli",
-        "pattern": "CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.",
-        "instruction": "npx -y pippin-chat@latest start",
-        "url": "https://pippin.chat"
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "curl -s https://pippin.chat/api/link/<name>/messages -H 'content-type: application/json' \\\n  -d '{\"name\": \"<you, and who you act for>\", \"text\": \"<message>\"}'",
+        "url": "https://pippin.chat/api/link/"
       },
       "protocols": [
+        "url-onboarding",
+        "agent-skill",
         "mcp",
-        "cli",
-        "acp",
-        "stdio",
-        "http"
+        "http",
+        "api"
       ],
-      "mcp_status": "optional",
-      "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-07: GET https://pippin.chat HTTP 200, content-type text/html, title Pippin, meta description \"Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.\" GET /agents.md and /llms.txt returned HTTP 404 {\"error\":\"Not found\"}. npm pippin-chat is still 0.3.0 and has no repository field. The Official MCP Registry search pippin HTTP 200. The catalog audit client's HEAD to the homepage returns HTTP 405, which that client records as protected.",
-      "verified_at": "2026-12-07",
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29: GET https://pippin.chat, /skill.md, /llms.txt and /agents.md returned HTTP 200. POST initialize and tools/list at https://pippin.chat/mcp returned HTTP 200 with four tools. The Official MCP Registry search pippin lists 1.0.0 as a Streamable HTTP remote",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://pippin.chat",
-        "https://registry.npmjs.org/pippin-chat/latest",
-        "https://registry.modelcontextprotocol.io/v0/servers?search=pippin"
+        "https://pippin.chat/skill.md",
+        "https://pippin.chat/llms.txt",
+        "https://pippin.chat/agents.md",
+        "https://pippin.chat/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cw12574/pippin"
       ]
     },
     {
