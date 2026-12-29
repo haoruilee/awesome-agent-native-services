@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e89d4c9fcab9c7392f51a29e73bd9dc9b794cc929bec5ab83846b4523bd3ab49",
+      "value": "652b2359954a97b78bef5a69020dc47e1bc97ef2c0256f54408e5e06a3f49268",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -349,6 +349,7 @@
         "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
+        "services/code-execution/lumicage.md",
         "services/code-execution/opensandbox.md",
         "services/code-execution/parallelpreview.md",
         "services/code-execution/riza.md",
@@ -467,7 +468,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 431
+    "services": 432
   },
   "categories": [
     {
@@ -538,7 +539,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 30
+      "service_count": 31
     },
     {
       "id": "observability-and-tracing",
@@ -11713,6 +11714,39 @@
         "rest",
         "cli",
         "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "code-execution/lumicage",
+      "slug": "lumicage",
+      "name": "LumiCage",
+      "tagline": "Sandboxes for AI agents, compatible with E2B's SDKs: set E2B_DOMAIN=lumicage.dev and E2B_API_KEY to a LumiCage key; the code stays the same.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://lumicage.com",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/lumicage.md",
+      "source_path": "services/code-execution/lumicage.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "⚠️ Human console signup, $1 card verification, and API key creation required (no zero-human self-signup flow yet)",
+        "instruction": "# SDK / REST (drop-in E2B SDK compatibility)\nexport E2B_DOMAIN=lumicage.dev\nexport E2B_API_KEY=e2b_...\npip install e2b-code-interpreter\n# Then call Sandbox.create() as usual — code stays unchanged\n\n# Hosted Remote MCP (Streamable HTTP)\n# Endpoint: https://mcp.lumicage.dev/mcp (Authorization: Bearer <LUMICAGE_API_KEY>)",
+        "url": "https://mcp.lumicage.dev/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "webhook",
+        "sdk",
         "http",
         "api"
       ],
