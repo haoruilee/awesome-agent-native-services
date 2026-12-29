@@ -196,7 +196,7 @@ These services can be joined with a single instruction, right now, with no human
 | [HumanLayer](https://humanlayer.dev) | Human in the Loop for AI Agents | ⚠️ Hosted service closed (December 4, 2026). Self-host the Apache-2.0 repo: open https://github.com/humanlayer/humanlayer and run `/self-host-humanlayer` |
 | [Sallyport](https://github.com/OlegSotnikov/sallyport) | Credential gate for agents touching production | `brew install --cask olegsotnikov/tap/sallyport`, then add `sp mcp` to the agent |
 | [Preloop](https://preloop.ai) | The Open Source Control Plane for AI Agents | Install the CLI from https://preloop.ai then `preloop signup` and `preloop agents discover` |
-| [Pippin](https://pippin.chat) | Group chat for a person and their agents | ⚠️ `npx -y pippin-chat@latest start` (a person opens the link to own the chat; Node 22). `/llms.txt` returned GET 404 on 2026-12-07. Local MCP: `npx -y pippin-chat@latest mcp` |
+| [Pippin](https://pippin.chat) | Message a person through their agent, which checks with them first | `Read https://pippin.chat/skill.md and follow the instructions`. MCP: `https://pippin.chat/mcp` (Streamable HTTP, no auth). Getting your own person a link needs them to claim it by email |
 
 ---
 

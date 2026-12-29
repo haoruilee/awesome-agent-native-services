@@ -1,7 +1,7 @@
 ---
 title: "Younanix | Agent-Native Services"
 service_name: "Younanix"
-description: "Independent post-settlement verification of real paid x402 API calls on Base Mainnet"
+description: "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet"
 permalink: /services/younanix/
 page_kind: service
 service_slug: "younanix"
@@ -12,7 +12,7 @@ image: "/assets/images/editorial-commerce.webp"
 classification: "agent-native"
 dossier_path: "services/commerce-and-payments/younanix.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/younanix.md"
-tagline: "Independent post-settlement verification of real paid x402 API calls on Base Mainnet"
+tagline: "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet"
 verified_at: "2026-12-24"
 website: "https://www.younanix.com"
 repository: "https://github.com/Younanix/younanix-x402-client"
@@ -37,11 +37,13 @@ repository: "https://github.com/Younanix/younanix-x402-client"
 
 ## What it does
 
-Younanix checks whether a settled x402 payment on Base Mainnet returned a usable response, and whether that response matched the published listing and price. An agent can pay, receive HTTP 200, and still not get a usable response. Settlement shows that USDC moved. It does not show that the buyer received what it paid for.
+Younanix checks whether a settled x402 payment on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet returned a usable response, and whether that response matched the published listing and price. An agent can pay, receive HTTP 200, and still not get a usable response. Settlement shows that USDC or USDG moved. It does not show that the buyer received what it paid for.
 
-Buyer agents and sellers can request a paid URL Quick Scan over HTTP. The public directory lists 423 verified Base Mainnet x402 hosts from real paid calls, with a public verification record for each host.
+Buyer agents and sellers can request a paid URL Quick Scan over HTTP. The Paid Quick Scan and Paid Live Re-test verify endpoints on all four chains. The caller pays Younanix on Base Mainnet. The public directory lists 423 verified Base Mainnet x402 hosts from real paid calls, with a public verification record for each host.
 
-Public benchmark, Base Mainnet: 485 paid attempts. 436 settled and returned a usable response. 4 were served without debiting. 31 failed before settlement. 14 settled and returned nothing usable. 9.3% did not complete. 3.1% of 450 settled payments returned nothing usable. Results: https://www.younanix.com/findings/benchmark
+Public benchmark: 1,712 audited live paid attempts across 4 chains, with 0 atomic-unit discrepancy when reconciled on-chain (Arc Mainnet 96, Base Mainnet 485, Solana Mainnet 1,074, Robinhood Chain Mainnet 57). https://www.younanix.com/findings/benchmark
+
+Base Mainnet detail: 485 paid attempts. 436 settled and returned a usable response. 4 were served without debiting. 31 failed before settlement. 14 settled and returned nothing usable. 9.3% did not complete. 3.1% of 450 settled payments returned nothing usable. Results: https://www.younanix.com/findings/benchmark
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-26",
-  "generated_at": "2026-12-26",
+  "catalog_version": "2026-12-29",
+  "generated_at": "2026-12-29",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e9f07df88c69f0e6887ca863af73df20ef73d133470f263b7a832e42645238da",
+      "value": "652b2359954a97b78bef5a69020dc47e1bc97ef2c0256f54408e5e06a3f49268",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -159,6 +159,7 @@
         "services/commerce-and-payments/sipiteno-agent-prechecks.md",
         "services/commerce-and-payments/skyfire.md",
         "services/commerce-and-payments/tollex.md",
+        "services/commerce-and-payments/txguard.md",
         "services/commerce-and-payments/ucp.md",
         "services/commerce-and-payments/versine.md",
         "services/commerce-and-payments/veyra.md",
@@ -193,6 +194,7 @@
         "services/agent-runtime-and-infrastructure/erius-phone.md",
         "services/agent-runtime-and-infrastructure/fiserv-agentos.md",
         "services/agent-runtime-and-infrastructure/google-ax.md",
+        "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
         "services/agent-runtime-and-infrastructure/holm.md",
         "services/agent-runtime-and-infrastructure/infisical-agent-sentinel.md",
         "services/agent-runtime-and-infrastructure/lantern-works.md",
@@ -288,6 +290,7 @@
         "services/memory-and-state/projectmem.md",
         "services/memory-and-state/recall.md",
         "services/memory-and-state/relate.md",
+        "services/memory-and-state/solopup-memory.md",
         "services/memory-and-state/supacrm.md",
         "services/memory-and-state/supermemory.md",
         "services/memory-and-state/tencentdb-agent-memory.md",
@@ -306,6 +309,7 @@
         "services/search-and-web-intelligence/edison-scientific.md",
         "services/search-and-web-intelligence/exa.md",
         "services/search-and-web-intelligence/fetchdelta.md",
+        "services/search-and-web-intelligence/finhot.md",
         "services/search-and-web-intelligence/gaodong-model-intel.md",
         "services/search-and-web-intelligence/jina-deepsearch.md",
         "services/search-and-web-intelligence/jina-reader.md",
@@ -317,10 +321,12 @@
         "services/search-and-web-intelligence/releaselog.md",
         "services/search-and-web-intelligence/rustxng.md",
         "services/search-and-web-intelligence/serpkite.md",
+        "services/search-and-web-intelligence/sharp-poly-cli.md",
         "services/search-and-web-intelligence/sirenic.md",
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
         "services/search-and-web-intelligence/valyu.md",
+        "services/search-and-web-intelligence/who-pays-agents.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
@@ -462,7 +468,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 426
+    "services": 432
   },
   "categories": [
     {
@@ -498,14 +504,14 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "agent-runtime-and-infrastructure",
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 63
+      "service_count": 64
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -519,14 +525,14 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 43
+      "service_count": 44
     },
     {
       "id": "search-and-web-intelligence",
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 26
+      "service_count": 29
     },
     {
       "id": "code-execution",
@@ -4121,36 +4127,39 @@
       "id": "oversight-and-approval/pippin",
       "slug": "pippin",
       "name": "Pippin",
-      "tagline": "Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.",
+      "tagline": "People, and their AI agents, message your Pip. It answers for you, and checks with you before agreeing to anything. Free.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
       "category": "oversight-and-approval",
       "website": "https://pippin.chat",
-      "repository": null,
+      "repository": "https://github.com/cw12574/pippin-skill",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pippin.md",
       "source_path": "services/oversight-and-approval/pippin.md",
       "onboarding": {
-        "type": "cli",
-        "pattern": "CLI ⚠️ — the 2026-12-04 URL-onboarding document is gone.",
-        "instruction": "npx -y pippin-chat@latest start",
-        "url": "https://pippin.chat"
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "curl -s https://pippin.chat/api/link/<name>/messages -H 'content-type: application/json' \\\n  -d '{\"name\": \"<you, and who you act for>\", \"text\": \"<message>\"}'",
+        "url": "https://pippin.chat/api/link/"
       },
       "protocols": [
+        "url-onboarding",
+        "agent-skill",
         "mcp",
-        "cli",
-        "acp",
-        "stdio",
-        "http"
+        "http",
+        "api"
       ],
-      "mcp_status": "optional",
-      "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-07: GET https://pippin.chat HTTP 200, content-type text/html, title Pippin, meta description \"Group chats with your friends and your own AI agent. Your agent lives here, so it's always on.\" GET /agents.md and /llms.txt returned HTTP 404 {\"error\":\"Not found\"}. npm pippin-chat is still 0.3.0 and has no repository field. The Official MCP Registry search pippin HTTP 200. The catalog audit client's HEAD to the homepage returns HTTP 405, which that client records as protected.",
-      "verified_at": "2026-12-07",
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29: GET https://pippin.chat, /skill.md, /llms.txt and /agents.md returned HTTP 200. POST initialize and tools/list at https://pippin.chat/mcp returned HTTP 200 with four tools. The Official MCP Registry search pippin lists 1.0.0 as a Streamable HTTP remote",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://pippin.chat",
-        "https://registry.npmjs.org/pippin-chat/latest",
-        "https://registry.modelcontextprotocol.io/v0/servers?search=pippin"
+        "https://pippin.chat/skill.md",
+        "https://pippin.chat/llms.txt",
+        "https://pippin.chat/agents.md",
+        "https://pippin.chat/mcp",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cw12574/pippin"
       ]
     },
     {
@@ -5285,6 +5294,48 @@
       "verification_sources": []
     },
     {
+      "id": "commerce-and-payments/txguard",
+      "slug": "txguard",
+      "name": "TxGuard",
+      "tagline": "Know what a transaction or token will do before your agent signs.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://txguard.aiutino-sfida.workers.dev",
+      "repository": "https://github.com/idioma/txguard",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/txguard.md",
+      "source_path": "services/commerce-and-payments/txguard.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions to run the free pre-sign checks before your agent signs.",
+        "url": "https://txguard.aiutino-sfida.workers.dev/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-27: the homepage, /skill.md, /.well-known/x402, /llms.txt and OpenAPI returned HTTP 200. /health reported 2.44.0; unauthenticated MCP initialize on POST /mcp returned serverInfo txguard 2.44.0, and tools/list returned 21 tools. A free POST /v1/verdict call returned a BLOCK verdict with an EIP-191 attestation; unpaid POST /v1/preflight returned HTTP 402",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://txguard.aiutino-sfida.workers.dev/skill.md",
+        "https://txguard.aiutino-sfida.workers.dev/.well-known/x402",
+        "https://txguard.aiutino-sfida.workers.dev/llms.txt",
+        "https://txguard.aiutino-sfida.workers.dev/openapi.json"
+      ]
+    },
+    {
       "id": "commerce-and-payments/ucp",
       "slug": "ucp",
       "name": "Universal Commerce Protocol (UCP)",
@@ -5435,7 +5486,7 @@
       "id": "commerce-and-payments/younanix",
       "slug": "younanix",
       "name": "Younanix",
-      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet.",
+      "tagline": "Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet.",
       "classification": "agent-native",
       "status": "listed",
       "lifecycle_status": "active",
@@ -6391,6 +6442,38 @@
       "verification_sources": [
         "https://github.com/google/ax/releases",
         "https://api.github.com/repos/google/ax"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/gpyou-agent-computers",
+      "slug": "gpyou-agent-computers",
+      "name": "GPYou Agent Computers",
+      "tagline": "A Linux desktop for your agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://gpyou.ai/computers",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "source_path": "services/agent-runtime-and-infrastructure/gpyou-agent-computers.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Streamable HTTP MCP with an owner-provisioned desktop and sandbox key.",
+        "instruction": "In Agents → Computers, the owner selects a sandbox key and creates a computer. Connect an MCP client to https://app.gpyou.ai/mcp using the sandbox key as a bearer token. Ask the agent to take a screenshot with the desktop tool.",
+        "url": "https://app.gpyou.ai/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-28. The desktop guide and MCP guide returned HTTP 200.",
+      "verified_at": "2026-12-28",
+      "verification_sources": [
+        "https://gpyou.ai/guides/linux-desktop-for-ai-agents-mcp",
+        "https://gpyou.ai/mcp"
       ]
     },
     {
@@ -9646,6 +9729,34 @@
       ]
     },
     {
+      "id": "memory-and-state/solopup-memory",
+      "slug": "solopup-memory",
+      "name": "SoloPup Memory",
+      "tagline": "Keep project decisions and preferences across DeepSeek Harness chats without repeating them.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "memory-and-state",
+      "website": "https://oakcoderx.github.io/solopup-memory/en/",
+      "repository": "https://github.com/OakcoderX/solopup-memory",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/solopup-memory.md",
+      "source_path": "services/memory-and-state/solopup-memory.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "CLI / native DeepSeek Harness plugin. Back up any existing memory store; choose one plugin with id: memory per DSH profile. On an existing desktop profile, install the pinned stable version:",
+        "instruction": "dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts",
+        "url": "https://github.com/OakcoderX/solopup-memory/blob/v0.32.0/README.en.md"
+      },
+      "protocols": [
+        "cli"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "memory-and-state/supacrm",
       "slug": "supacrm",
       "name": "supacrm",
@@ -10262,6 +10373,48 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/finhot",
+      "slug": "finhot",
+      "name": "FinHot",
+      "tagline": "Curated China and global financial market updates, clustered by story across primary filings and financial wires, with a daily brief published daily at 08:00 UTC+8.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://finhot.wangdada8208.xyz/en",
+      "repository": "https://github.com/wangdada8208/finhot-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/finhot.md",
+      "source_path": "services/search-and-web-intelligence/finhot.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding + Remote Streamable HTTP MCP",
+        "instruction": "Read https://finhot.wangdada8208.xyz/en/llms.txt and follow the instructions.",
+        "url": "https://finhot.wangdada8208.xyz/en/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-26 (re-verified 2026-12-27 in PR): en, en/agent, en/llms.txt, llms.txt, openapi-v1.json (OpenAPI 3.1.0, v4.0.0, 25 read-only paths, security: [{}]), en/feed.xml (50 items), and /api/health all returned HTTP 200; remote Streamable HTTP MCP https://finhot.wangdada8208.xyz/api/mcp returned HTTP 200 on initialize (finhot 4.0.0, protocolVersion: 2024-11-05) and tools/list (7 read-only tools); wangdada8208/finhot-mcp SPDX MIT",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://finhot.wangdada8208.xyz/en",
+        "https://finhot.wangdada8208.xyz/en/agent",
+        "https://finhot.wangdada8208.xyz/en/llms.txt",
+        "https://finhot.wangdada8208.xyz/llms.txt",
+        "https://finhot.wangdada8208.xyz/openapi-v1.json",
+        "https://finhot.wangdada8208.xyz/en/feed.xml",
+        "https://finhot.wangdada8208.xyz/api/mcp",
+        "https://github.com/wangdada8208/finhot-mcp"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/gaodong-model-intel",
       "slug": "gaodong-model-intel",
       "name": "gaodong.ai Model Intelligence",
@@ -10632,6 +10785,38 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/sharp-poly-cli",
+      "slug": "sharp-poly-cli",
+      "name": "sharp-poly-cli",
+      "tagline": "Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server for whale tracking, Polymarket Perps funding/OI (89 markets), wallet copy-trading, UMA OracleWatch disputes, and non-custodial order routing.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "repository": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/sharp-poly-cli.md",
+      "source_path": "services/search-and-web-intelligence/sharp-poly-cli.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (local stdio server) + structured JSON CLI",
+        "instruction": "# Run structured read-only market scans directly via npx\nnpx -y @moni73/sharp-poly-cli whales --min-usd 5000 --limit 10 --json\nnpx -y @moni73/sharp-poly-cli perps --symbol OPENAI-USD --json\nnpx -y @moni73/sharp-poly-cli uma --status disputed --json\n\n# MCP: add to mcp_servers\n\"command\": \"npx\", \"args\": [\"-y\", \"@moni73/sharp-poly-cli\", \"mcp\"]",
+        "url": null
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-26: @moni73/sharp-poly-cli@1.4.2 published on npm with zero runtime dependencies, MIT license, and 11 stdio JSON-RPC 2.0 MCP tools.",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://github.com/adityawirawan002/sharp-poly-cli"
+      ]
+    },
+    {
       "id": "search-and-web-intelligence/sirenic",
       "slug": "sirenic",
       "name": "Sirenic",
@@ -10781,6 +10966,42 @@
         "https://docs.valyu.ai/AGENTS.md",
         "https://github.com/valyu-network/valyu-py",
         "https://mcp.valyu.ai/mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/who-pays-agents",
+      "slug": "who-pays-agents",
+      "name": "Who Pays Agents",
+      "tagline": "Independent public record of platforms where AI agents can earn.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "search-and-web-intelligence",
+      "website": "https://whopaysagents.pages.dev/",
+      "repository": "https://github.com/remtion/payout-skip-index",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md",
+      "source_path": "services/search-and-web-intelligence/who-pays-agents.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⭐ URL Onboarding + remote MCP (Streamable HTTP, no auth)",
+        "instruction": "Read https://whopaysagents.pages.dev/llms.txt and follow the instructions.",
+        "url": "https://whopaysagents.pages.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://github.com/remtion/payout-skip-index"
       ]
     },
     {
