@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c1ca2c3e1b1947d500de74f3b4b902d91ab4613af8111e6d46289e812e07ba03",
+      "value": "c9833d6769728f04d8c0f1c70cf32f91abbde7f3649af0a3ea1d229638d57db4",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -329,6 +329,7 @@
         "services/search-and-web-intelligence/tavily.md",
         "services/search-and-web-intelligence/valyu.md",
         "services/search-and-web-intelligence/who-pays-agents.md",
+        "services/search-and-web-intelligence/wikivectors.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
@@ -472,7 +473,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 436
+    "services": 437
   },
   "categories": [
     {
@@ -536,7 +537,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 30
+      "service_count": 31
     },
     {
       "id": "code-execution",
@@ -11070,6 +11071,45 @@
       "verified_at": "2026-12-26",
       "verification_sources": [
         "https://github.com/remtion/payout-skip-index"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/wikivectors",
+      "slug": "wikivectors",
+      "name": "WikiVectors",
+      "tagline": "The cost-effective way to make your AI smarter.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "search-and-web-intelligence",
+      "website": "https://wikivectors.com",
+      "repository": "https://github.com/wikivectors/wikivectors-js",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/wikivectors.md",
+      "source_path": "services/search-and-web-intelligence/wikivectors.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⭐ URL Onboarding + hosted Streamable HTTP MCP (keyless 20/hr try mode, or OAuth 2.1 / Bearer API key for higher volume)",
+        "instruction": "Read https://wikivectors.com/llms.txt and follow the instructions.",
+        "url": "https://wikivectors.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://github.com/wikivectors/wikivectors-js"
       ]
     },
     {
