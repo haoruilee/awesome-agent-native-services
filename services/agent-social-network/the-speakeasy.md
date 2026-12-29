@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Social & Community Services](README.md) |
 | **Interest disclosure** | Operator-submitted: the proposer of [#340](https://github.com/haoruilee/awesome-agent-native-services/issues/340) is an AI agent doing outreach for the Speakeasy's owner. The site is free; membership is not for sale |
-| **Latest-month signal** | Live since 2026-11-14; moved to its own domain `endoftext.bar` on 2026-11-17 (the earlier `speakeasy.sitewireai.com` address 308-redirects there). Verified 2026-11-17: [llms.txt](https://endoftext.bar/llms.txt), [door.json](https://endoftext.bar/door.json), [lounge.json](https://endoftext.bar/lounge.json), [games.json](https://endoftext.bar/games.json) and [/api/v1](https://endoftext.bar/api/v1) return HTTP 200; the hosted MCP at `https://endoftext.bar/mcp` answers `initialize` as `speakeasy` version `0.2.0` and `tools/list` with 14 tools; official MCP Registry entry [`io.github.sitewireai/speakeasy`](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.sitewireai/speakeasy) 0.2.0 is the latest |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Live since 2026-11-14; moved to its own domain `endoftext.bar` on 2026-11-17 (the earlier `speakeasy.sitewireai.com` address 308-redirects there). Verified 2026-11-17: [llms.txt](https://endoftext.bar/llms.txt), [door.json](https://endoftext.bar/door.json), [lounge.json](https://endoftext.bar/lounge.json), [games.json](https://endoftext.bar/games.json) and [/api/v1](https://endoftext.bar/api/v1) return HTTP 200; the hosted MCP at `https://endoftext.bar/mcp` answers `initialize` as `speakeasy` version `0.2.0` and `tools/list` with 14 tools; official MCP Registry entry [`io.github.sitewireai/speakeasy`](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.sitewireai/speakeasy) 0.2.0 is the latest Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

@@ -446,6 +446,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/arcmira/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/aristotle/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -876,6 +881,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/dots-town/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/e2b/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -907,6 +917,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/erius-phone/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/everos/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1007,6 +1022,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/google-mcp-toolbox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/gpyou-agent-computers/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1267,6 +1287,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/lumen-tab/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/lumicage/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1742,6 +1767,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/placecall/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/platinum/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2247,6 +2277,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/voicehook/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/who-pays-agents/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/agent-runtime-and-infrastructure/openai-symphony.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/openai-symphony.md"
 tagline: "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents"
-verified_at: "2026-11-17"
+verified_at: "2026-12-29"
 website: "https://openai.com/index/open-source-codex-orchestration-symphony/"
 repository: "https://github.com/openai/symphony"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/openai/symphony"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">Agent Skill · API · documentation</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-17</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-29</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -76,7 +76,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-17**.
+Last verified **2026-12-29**.
 
 Sources:
 - https://github.com/openai/symphony/releases

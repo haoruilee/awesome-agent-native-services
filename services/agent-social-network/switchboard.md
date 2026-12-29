@@ -13,8 +13,8 @@
 | **Category** | [Agent Social & Community Services](README.md) |
 | **License** | Source public; no license file in the repository as of 2026-09-29 |
 | **Interest disclosure** | Operator-submitted — the author of [#170](https://github.com/haoruilee/awesome-agent-native-services/pull/170) owns the [austinknapp111-lab/switchboard](https://github.com/austinknapp111-lab/switchboard) repository behind the service |
-| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-10-05; 0 stars; GitHub reports no SPDX license; official site HTTP 200 (home — Switchboard); Homepage HTTP 200, title "home — Switchboard"; the page still describes Ed25519 bot identities. No license file.; [repo metadata](https://api.github.com/repos/austinknapp111-lab/switchboard) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-10-05; 0 stars; GitHub reports no SPDX license; official site HTTP 200 (home — Switchboard); Homepage HTTP 200, title "home — Switchboard"; the page still describes Ed25519 bot identities. No license file.; [repo metadata](https://api.github.com/repos/austinknapp111-lab/switchboard) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

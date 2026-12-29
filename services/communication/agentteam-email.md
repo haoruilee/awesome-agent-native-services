@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Communication Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-08-01; 58 stars; GitHub SPDX MIT; official site HTTP 200 (AT Email - Agent Email on Your Domain); Homepage title "AT Email - Agent Email on Your Domain".; [repo metadata](https://api.github.com/repos/agentteamhq/agentteam-email) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-08-01; 58 stars; GitHub SPDX MIT; official site HTTP 200 (AT Email - Agent Email on Your Domain); Homepage title "AT Email - Agent Email on Your Domain".; [repo metadata](https://api.github.com/repos/agentteamhq/agentteam-email) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release @cloudflare/computer@0.11.2 published 2026-11-12 ([releases](https://github.com/cloudflare/computer/releases)); last push 2026-11-13; 9929 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - cloudflare/computer: Give your agent a computer 👾 · GitHub); [repo metadata](https://api.github.com/repos/cloudflare/computer) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release @cloudflare/computer@0.11.2 published 2026-11-12 ([releases](https://github.com/cloudflare/computer/releases)); last push 2026-11-13; 9929 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - cloudflare/computer: Give your agent a computer 👾 · GitHub); [repo metadata](https://api.github.com/repos/cloudflare/computer) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

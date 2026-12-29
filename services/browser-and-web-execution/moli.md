@@ -10,8 +10,8 @@
 | **Stars** | [2,403 stars (snapshot: 2026-09-26)](https://github.com/lexmount/moli) |
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution](README.md) |
-| **Latest-month signal** | Checked 2026-11-17: latest release v1.1.25 published 2026-11-15 ([releases](https://github.com/lexmount/moli/releases)); last push 2026-11-16; 23879 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Cloud Browser API for AI Agents & Web Fetch / Lexmount); [repo metadata](https://api.github.com/repos/lexmount/moli) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v1.1.25 published 2026-11-15 ([releases](https://github.com/lexmount/moli/releases)); last push 2026-11-16; 23879 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Cloud Browser API for AI Agents & Web Fetch / Lexmount); [repo metadata](https://api.github.com/repos/lexmount/moli) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 | **Status** | Open-source engine; Apache-2.0 or MIT at the user's option; managed Lexmount Browser control plane is separate |
 
 ---

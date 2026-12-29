@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/code-execution/smolvm.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/smolvm.md"
 tagline: "SmolVM: secure microVM sandboxes for AI agents"
-verified_at: "2026-11-17"
+verified_at: "2026-12-29"
 website: "https://docs.celesto.ai/smolvm"
 repository: "https://github.com/CelestoAI/celesto"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/CelestoAI/celesto"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">CLI · SDK · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-17</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-29</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -85,7 +85,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-17**.
+Last verified **2026-12-29**.
 
 Sources:
 - https://github.com/CelestoAI/celesto/releases
