@@ -1346,6 +1346,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/mcp-redact/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/mcpgateway/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
