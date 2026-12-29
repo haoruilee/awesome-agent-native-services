@@ -1006,6 +1006,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/gpyou-agent-computers/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/graphiti/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1262,6 +1267,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/lumen-tab/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/lumicage/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2242,6 +2252,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/voicehook/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/who-pays-agents/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
