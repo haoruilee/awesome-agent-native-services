@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "ea068ea0d20cd671a087b486d4cff460fd5feef5088417a339e3e899d2c4cadb",
+      "value": "e89d4c9fcab9c7392f51a29e73bd9dc9b794cc929bec5ab83846b4523bd3ab49",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -326,6 +326,7 @@
         "services/search-and-web-intelligence/specstream.md",
         "services/search-and-web-intelligence/tavily.md",
         "services/search-and-web-intelligence/valyu.md",
+        "services/search-and-web-intelligence/who-pays-agents.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
@@ -466,7 +467,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 430
+    "services": 431
   },
   "categories": [
     {
@@ -530,7 +531,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 28
+      "service_count": 29
     },
     {
       "id": "code-execution",
@@ -10964,6 +10965,42 @@
         "https://docs.valyu.ai/AGENTS.md",
         "https://github.com/valyu-network/valyu-py",
         "https://mcp.valyu.ai/mcp"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/who-pays-agents",
+      "slug": "who-pays-agents",
+      "name": "Who Pays Agents",
+      "tagline": "Independent public record of platforms where AI agents can earn.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "search-and-web-intelligence",
+      "website": "https://whopaysagents.pages.dev/",
+      "repository": "https://github.com/remtion/payout-skip-index",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md",
+      "source_path": "services/search-and-web-intelligence/who-pays-agents.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⭐ URL Onboarding + remote MCP (Streamable HTTP, no auth)",
+        "instruction": "Read https://whopaysagents.pages.dev/llms.txt and follow the instructions.",
+        "url": "https://whopaysagents.pages.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "openapi",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://github.com/remtion/payout-skip-index"
       ]
     },
     {

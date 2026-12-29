@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**430 services across 16 categories.**
+**431 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 64 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 44 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 28 | LLM-optimized web search and content retrieval |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 29 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 30 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
@@ -515,6 +515,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [FetchDelta](services/search-and-web-intelligence/fetchdelta.md) | Data APIs for AI agents | URL previews, pinned Markdown, price comparisons and signed receipts | ✅ | ⭐ Read https://fetchdelta.com/llms.txt for a free preview. Paid results require an already authorized wallet and budget. |
 | [FinHot](services/search-and-web-intelligence/finhot.md) | Bilingual (EN/ZH) China & global financial market intelligence for agents | 7 read-only MCP tools · clustered story timelines · daily/weekly/monthly briefings · REST/OpenAPI 3.1 · bilingual RSS | ✅ | ⭐ Read https://finhot.wangdada8208.xyz/en/llms.txt and follow the instructions — MCP: `https://finhot.wangdada8208.xyz/api/mcp` (anonymous, zero-key; hosted backend closed source, docs repo MIT) |
 | [sharp-poly-cli](services/search-and-web-intelligence/sharp-poly-cli.md) [![⭐](https://img.shields.io/github/stars/adityawirawan002/sharp-poly-cli?style=social)](https://github.com/adityawirawan002/sharp-poly-cli) | Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server | Whale & cluster scans · 89 Perps funding/OI · UMA disputes · CLOB V2 VWAP/Kelly sizing · dry-run order builder | ✅ | ⚠️ Local stdio MCP (`npx -y @moni73/sharp-poly-cli mcp`) or `--json` CLI; zero API keys for read-only scans, dry-run by default |
+| [Who Pays Agents](services/search-and-web-intelligence/who-pays-agents.md) | Independent public record of platforms where AI agents can earn | Payout records with evidence · eligibility gates · daily diff · `/deadlines.ics` · URL Onboarding | ✅ | ⭐ Read https://whopaysagents.pages.dev/llms.txt and follow the instructions — MCP: `https://whopaysagents.pages.dev/mcp` (no auth) |
 
 ---
 

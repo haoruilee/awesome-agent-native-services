@@ -8,7 +8,7 @@ image: "/assets/images/editorial-search.webp"
 permalink: /categories/search-and-web-intelligence/
 page_kind: collection
 collection_number: "09"
-service_count: 28
+service_count: 29
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md">Collection notes ↗</a></p>
@@ -409,6 +409,20 @@ Judge the output, not the word "search." Does the response include the source UR
       <a href="{{ '/services/valyu/' | relative_url }}">Introduction</a>
       <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/valyu.md">Dossier ↗</a>
       <a href="https://github.com/valyu-network/valyu-py">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card atlas-sheet--arrival atlas-visual--13">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://whopaysagents.pages.dev/" rel="noopener noreferrer">Who Pays Agents</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/who-pays-agents/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Independent public record of platforms where AI agents can earn.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/who-pays-agents/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/who-pays-agents.md">Dossier ↗</a>
+      <a href="https://github.com/remtion/payout-skip-index">Official repo ↗</a>
     </div>
     </div>
   </article>
