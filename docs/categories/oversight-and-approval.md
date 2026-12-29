@@ -8,7 +8,7 @@ image: "/assets/images/editorial-oversight.webp"
 permalink: /categories/oversight-and-approval/
 page_kind: collection
 collection_number: "04"
-service_count: 11
+service_count: 12
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md">Collection notes ↗</a></p>
@@ -110,7 +110,21 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--07">
+  <article class="service-card atlas-sheet--arrival atlas-visual--07">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://pushary.com" rel="noopener noreferrer">Pushary</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/pushary/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">Your agent froze, waiting for your yes.</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/pushary/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pushary.md">Dossier ↗</a>
+      <a href="https://github.com/Pushary">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -124,7 +138,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -138,7 +152,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--09">
+  <article class="service-card atlas-sheet--arrival atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -152,7 +166,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--10">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -166,7 +180,7 @@ How the index draws that line is in [What makes a service agent-native](/guides/
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--11">
+  <article class="service-card atlas-sheet--arrival atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>

@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c1ca2c3e1b1947d500de74f3b4b902d91ab4613af8111e6d46289e812e07ba03",
+      "value": "32c8f6422a94dea0c2c85901708d90a0d734c6b60f7bd686631e3da48b936680",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -126,6 +126,7 @@
         "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
         "services/oversight-and-approval/preloop.md",
+        "services/oversight-and-approval/pushary.md",
         "services/oversight-and-approval/sallyport.md",
         "services/oversight-and-approval/sondera-coding-agent-hooks.md",
         "services/oversight-and-approval/tracekit.md",
@@ -472,7 +473,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 436
+    "services": 437
   },
   "categories": [
     {
@@ -501,7 +502,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 11
+      "service_count": 12
     },
     {
       "id": "commerce-and-payments",
@@ -4198,6 +4199,44 @@
       "verification_sources": [
         "https://github.com/preloop/preloop/releases",
         "https://api.github.com/repos/preloop/preloop"
+      ]
+    },
+    {
+      "id": "oversight-and-approval/pushary",
+      "slug": "pushary",
+      "name": "Pushary",
+      "tagline": "Your agent froze, waiting for your yes.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "oversight-and-approval",
+      "website": "https://pushary.com",
+      "repository": "https://github.com/Pushary",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/pushary.md",
+      "source_path": "services/oversight-and-approval/pushary.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (remote, OAuth 2.1 or API key), plus a CLI for coding agents and SDKs for products.",
+        "instruction": "npx -y pushary@latest setup",
+        "url": "https://pushary.com/api/mcp/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "webhook",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://github.com/Pushary"
       ]
     },
     {
