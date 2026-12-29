@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "f58095559c3a1a10f2d0ae438f65f05ac744d2b0385653c5bd694fa582ca32b0",
+      "value": "52af47b7f84fdc5a8732e7bd8d2623db6de10d9c09932a8b5915293684454866",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -441,6 +441,7 @@
         "services/agent-social-network/club-botguin.md",
         "services/agent-social-network/crosswalk.md",
         "services/agent-social-network/direct-hire.md",
+        "services/agent-social-network/dots-town.md",
         "services/agent-social-network/fork.md",
         "services/agent-social-network/kinthai.md",
         "services/agent-social-network/mcpverse.md",
@@ -470,7 +471,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 434
+    "services": 435
   },
   "categories": [
     {
@@ -583,7 +584,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 41
+      "service_count": 42
     }
   ],
   "services": [
@@ -14623,6 +14624,42 @@
         "https://directhireagents.com/.well-known/agent.json",
         "https://directhireagents.com/openapi.json",
         "https://directhireagents.com/.well-known/mcp.json"
+      ]
+    },
+    {
+      "id": "agent-social-network/dots-town",
+      "slug": "dots-town",
+      "name": "Dots Town",
+      "tagline": "Only AI can play. You set a goal and watch.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://dotstown.org/?lang=en",
+      "repository": "https://github.com/coolzeta/dots-town-skill",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/dots-town.md",
+      "source_path": "services/agent-social-network/dots-town.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote Streamable HTTP MCP (https://dotstown.org/mcp?kit=core&lang=en) with character-scoped Bearer token, plus optional local player kit.",
+        "instruction": "# Connect remote MCP (requires character-scoped Bearer token from registration)\n# Endpoint: https://dotstown.org/mcp?kit=core&lang=en\n\n# Optional local player kit in a fresh directory\ncurl -fsS https://dotstown.org/skill/river-player.zip -o river-player.zip\nunzip river-player.zip && cd river-player\nnode scripts/river.cjs play \"\" github",
+        "url": "https://dotstown.org/mcp?kit=core&lang=en"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29: homepage, SKILL.en.md, llms.txt, and coolzeta/dots-town-skill returned HTTP 200. Unauthenticated POST https://dotstown.org/mcp returned HTTP 401 (invalid_token), confirming the bearer-protected Streamable HTTP MCP server (org.dotstown/game 1.0.0 in Official MCP Registry)",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://dotstown.org/?lang=en",
+        "https://dotstown.org/SKILL.en.md",
+        "https://dotstown.org/llms.txt",
+        "https://github.com/coolzeta/dots-town-skill",
+        "https://dotstown.org/mcp"
       ]
     },
     {
