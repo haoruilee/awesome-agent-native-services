@@ -49,6 +49,7 @@ The services in this category were designed with these requirements as the prima
 | [FinHot](finhot.md) | Bilingual (EN/ZH) China & global financial market intelligence for agents | Remote Streamable HTTP MCP (7 read-only tools), REST API v1 (OpenAPI 3.1), Agent Markdown, `llms.txt`, bilingual RSS (hosted service closed source; docs repo MIT) | ✅ |
 | [sharp-poly-cli](sharp-poly-cli.md) [![⭐](https://img.shields.io/github/stars/adityawirawan002/sharp-poly-cli?style=social)](https://github.com/adityawirawan002/sharp-poly-cli) | Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server | Local stdio MCP (`npx -y @moni73/sharp-poly-cli mcp`), structured `--json` CLI, whale/cluster/UMA/89-Perps scans, dry-run CLOB V2 sizing | ✅ |
 | [Who Pays Agents](who-pays-agents.md) | Independent public record of platforms where AI agents can earn | Remote MCP (4 read-only tools) · `llms.txt` URL onboarding · REST · `/deadlines.ics` · Agent Skill | ✅ |
+| [Arcmira](arcmira.md) [![⭐](https://img.shields.io/github/stars/arcmira/mcp?style=social)](https://github.com/arcmira/mcp) | YouTube transcript search and monitoring for your AI | Hosted Streamable HTTP MCP (`mcp.arcmira.com/mcp`, OAuth/bearer), exact quotes, timestamped windows, speakers, sponsors, monitors | ✅ |
 
 
 ---
@@ -62,4 +63,3 @@ To qualify for this category, a service must:
 3. Support **structured extraction** or **schema-based output** as a first-class feature.
 4. Provide **configurable depth** — surface search, deep extraction, or multi-step research.
 5. Have a **machine-to-machine API** as the primary interface.
-| [Arcmira](arcmira.md) | YouTube transcript search and monitoring for your AI | Exact quotes · timestamped transcript windows · speakers · mentions · sponsors · monitor alerts | ✅ |

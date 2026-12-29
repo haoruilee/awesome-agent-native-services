@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "652b2359954a97b78bef5a69020dc47e1bc97ef2c0256f54408e5e06a3f49268",
+      "value": "165a40b830ee2f666781d15dc2598713fc88afd16b2b3f0a3d14b05c2dca96d0",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -301,6 +301,7 @@
         "services/search-and-web-intelligence/agent-search-mcp.md",
         "services/search-and-web-intelligence/ai2-asta.md",
         "services/search-and-web-intelligence/alphaxiv.md",
+        "services/search-and-web-intelligence/arcmira.md",
         "services/search-and-web-intelligence/bowmark.md",
         "services/search-and-web-intelligence/cloudflare-search-for-agents.md",
         "services/search-and-web-intelligence/context7.md",
@@ -468,7 +469,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 432
+    "services": 433
   },
   "categories": [
     {
@@ -532,7 +533,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 29
+      "service_count": 30
     },
     {
       "id": "code-execution",
@@ -10073,6 +10074,39 @@
         "https://www.alphaxiv.org/",
         "https://www.alphaxiv.org/docs/mcp",
         "https://api.alphaxiv.org/mcp/v1"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/arcmira",
+      "slug": "arcmira",
+      "name": "Arcmira",
+      "tagline": "YouTube transcript search and monitoring for your AI.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://arcmira.com/mcp",
+      "repository": "https://github.com/arcmira/mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/arcmira.md",
+      "source_path": "services/search-and-web-intelligence/arcmira.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Hosted Streamable HTTP MCP with OAuth or bearer credentials.",
+        "instruction": "Add mcp.arcmira.com/mcp as a Streamable HTTP MCP server, then complete the host's sign-in flow when prompted.",
+        "url": "https://arcmira.com/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-28: https://arcmira.com/mcp, https://arcmira.com/docs/mcp-server, and https://github.com/arcmira/mcp responded with status 200. The hosted Streamable HTTP MCP endpoint is mcp.arcmira.com/mcp; an unauthenticated GET responded with status 401 with its OAuth resource metadata, as expected for a protected machine endpoint.",
+      "verified_at": "2026-12-26",
+      "verification_sources": [
+        "https://arcmira.com/mcp",
+        "https://arcmira.com/docs/mcp-server",
+        "https://github.com/arcmira/mcp"
       ]
     },
     {
