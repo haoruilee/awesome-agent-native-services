@@ -7,8 +7,8 @@
 | **Website** | https://axern.cofy-x.space |
 | **Docs** | https://axern.cofy-x.space/getting-started/ |
 | **GitHub** | https://github.com/cofy-x/axern |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.13.0 published 2026-11-08 ([releases](https://github.com/cofy-x/axern/releases)); last push 2026-11-13; 65 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Axern — Self-hosted execution for AI agents); [repo metadata](https://api.github.com/repos/cofy-x/axern) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.13.0 published 2026-11-08 ([releases](https://github.com/cofy-x/axern/releases)); last push 2026-11-13; 65 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Axern — Self-hosted execution for AI agents); [repo metadata](https://api.github.com/repos/cofy-x/axern) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 | **Classification** | `agent-native` |
 | **Category** | [Code Execution Services](README.md) |
 | **License** | Apache-2.0 |

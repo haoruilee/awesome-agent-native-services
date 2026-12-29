@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "04ea47841f41dbe5b025cc6401fe785c924cb3367703078452bd55e394c07130",
+      "value": "c1ca2c3e1b1947d500de74f3b4b902d91ab4613af8111e6d46289e812e07ba03",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -752,8 +752,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-08-01; 58 stars; GitHub SPDX MIT; official site HTTP 200 (AT Email - Agent Email on Your Domain); Homepage title \"AT Email - Agent Email on Your Domain\".; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-08-01; 58 stars; GitHub SPDX MIT; official site HTTP 200 (AT Email - Agent Email on Your Domain); Homepage title \"AT Email - Agent Email on Your Domain\".; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://api.github.com/repos/agentteamhq/agentteam-email"
       ]
@@ -788,8 +788,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.33 published 2026-11-03 (releases); last push 2026-11-11; 263 stars; GitHub SPDX MIT; official site HTTP 200 (Email API for AI Agents / Atomic Mail); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.33 published 2026-11-03 (releases); last push 2026-11-11; 263 stars; GitHub SPDX MIT; official site HTTP 200 (Email API for AI Agents / Atomic Mail); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/Atomic-Mail/atomic-mail-agentic/releases",
         "https://api.github.com/repos/Atomic-Mail/atomic-mail-agentic"
@@ -856,8 +856,8 @@
       ],
       "mcp_status": "planned",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.2 published 2026-07-21 (releases); last push 2026-08-25; 972 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (The Constructor); Homepage title is still \"The Constructor\"; SKILL.md HTTP 200 and still opens with the channel SDK.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.2 published 2026-07-21 (releases); last push 2026-08-25; 972 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (The Constructor); Homepage title is still \"The Constructor\"; SKILL.md HTTP 200 and still opens with the channel SDK.; repo metadata Rechecked 2026-12-29: TryCaspian/caspian-sdk returned HTTP 200 (AGPL-3.0); trycaspianai.com TLS handshake timed out.",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/TryCaspian/caspian-sdk/releases",
         "https://api.trycaspianai.com/SKILL.md",
@@ -2028,8 +2028,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v3.14.33 published 2026-11-15 (releases); last push 2026-11-16; 6 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (Hronaut — Give Your Coding Agent Its Own Browser); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v3.14.33 published 2026-11-15 (releases); last push 2026-11-16; 6 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (Hronaut — Give Your Coding Agent Its Own Browser); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/hronaut/hronaut/releases",
         "https://api.github.com/repos/hronaut/hronaut"
@@ -2131,8 +2131,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-11-16; 1139 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (KERNEL: browser infrastructure for web agents and automations); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-11-16; 1139 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (KERNEL: browser infrastructure for web agents and automations); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://api.github.com/repos/kernel/kernel-images"
       ]
@@ -2195,8 +2195,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.1.25 published 2026-11-15 (releases); last push 2026-11-16; 23879 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Cloud Browser API for AI Agents & Web Fetch / Lexmount); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.1.25 published 2026-11-15 (releases); last push 2026-11-16; 23879 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Cloud Browser API for AI Agents & Web Fetch / Lexmount); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/lexmount/moli/releases",
         "https://api.github.com/repos/lexmount/moli"
@@ -3691,8 +3691,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.2.17 published 2026-10-15 (releases); last push 2026-11-12; 3152 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (OpenChatCut / Open-Source ChatCut Alternative & Pro); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.2.17 published 2026-10-15 (releases); last push 2026-11-12; 3152 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (OpenChatCut / Open-Source ChatCut Alternative & Pro); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/0xsline/OpenChatCut/releases",
         "https://api.github.com/repos/0xsline/OpenChatCut"
@@ -3989,8 +3989,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v2.3.7 published 2026-11-16 (releases); last push 2026-11-17; 241 stars; GitHub SPDX MIT; official site HTTP 200 (Toolport: every MCP server, in every AI agent, set up once); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v2.3.7 published 2026-11-16 (releases); last push 2026-11-17; 241 stars; GitHub SPDX MIT; official site HTTP 200 (Toolport: every MCP server, in every AI agent, set up once); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/btsouth/toolport/releases",
         "https://api.github.com/repos/btsouth/toolport"
@@ -4193,8 +4193,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.0.2 published 2026-11-12 (releases); last push 2026-11-17; 96 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Preloop: The Open-Source AI Agent Control Plane); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.0.2 published 2026-11-12 (releases); last push 2026-11-17; 96 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Preloop: The Open-Source AI Agent Control Plane); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/preloop/preloop/releases",
         "https://api.github.com/repos/preloop/preloop"
@@ -4228,8 +4228,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.8.16 published 2026-07-17 (releases); last push 2026-07-19; 172 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Sallyport: credential security for AI coding agents); Latest release remains v0.8.16 (2026-07-17); last push remains 2026-07-19; stars are 172, down from 192 on 2026-09-26.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.8.16 published 2026-07-17 (releases); last push 2026-07-19; 172 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Sallyport: credential security for AI coding agents); Latest release remains v0.8.16 (2026-07-17); last push remains 2026-07-19; stars are 172, down from 192 on 2026-09-26.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/OlegSotnikov/sallyport/releases",
         "https://api.github.com/repos/OlegSotnikov/sallyport"
@@ -4586,7 +4586,7 @@
       "status": "listed",
       "lifecycle_status": "unknown",
       "category": "commerce-and-payments",
-      "website": "https://agentspay.dev",
+      "website": "https://github.com/AgentPayy/agentpayy-platform",
       "repository": "https://github.com/AgentPayy/agentpayy-platform",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentspay.md",
       "source_path": "services/commerce-and-payments/agentspay.md",
@@ -5107,8 +5107,8 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.2.0 published 2026-08-01 (releases); last push 2026-11-06; 33 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (SecondSign - Independent authorization and evidence for AI agents); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.2.0 published 2026-08-01 (releases); last push 2026-11-06; 33 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (SecondSign - Independent authorization and evidence for AI agents); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/Bestpart-Irene/secondsign-core/releases",
         "https://api.github.com/repos/Bestpart-Irene/secondsign-core"
@@ -5404,15 +5404,14 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-12-15: homepage, llms.txt, llms-full.txt, MCP docs, custom connect guide, limits and security returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages.",
-      "verified_at": "2026-12-15",
+      "latest_month_signal": "Checked 2026-12-15: homepage, llms.txt, llms-full.txt, https://versine.com/docs/welcome (HTTP 404 on 2026-12-29; docs moved to welcome), custom connect guide, https://versine.com/docs/welcome (HTTP 404 on 2026-12-29) and security returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages. Rechecked 2026-12-29: homepage, /llms.txt, and /docs/welcome returned HTTP 200; Versine now describes itself as an OpenID Connect (OIDC) sign-in provider for AI agents (npx @versine/cli), and previous /docs/mcp and /docs/limits routes returned HTTP 404.",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://versine.com/",
         "https://versine.com/llms.txt",
         "https://versine.com/llms-full.txt",
-        "https://versine.com/docs/mcp",
+        "https://versine.com/docs/welcome",
         "https://versine.com/agent/custom.md",
-        "https://versine.com/docs/limits",
         "https://versine.com/security"
       ]
     },
@@ -6080,8 +6079,8 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release @cloudflare/computer@0.11.2 published 2026-11-12 (releases); last push 2026-11-13; 9929 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - cloudflare/computer: Give your agent a computer 👾 · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release @cloudflare/computer@0.11.2 published 2026-11-12 (releases); last push 2026-11-13; 9929 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - cloudflare/computer: Give your agent a computer 👾 · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/cloudflare/computer/releases",
         "https://api.github.com/repos/cloudflare/computer"
@@ -6176,8 +6175,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release cua-spaces-v0.37.2 published 2026-11-17 (releases); last push 2026-11-17; 32456 stars; GitHub SPDX MIT; official site HTTP 200 (Cua Spaces: combine all your computers into one supercomputer); Homepage title \"Cua Spaces: combine all your computers into one supercomputer\"; docs HTTP 200.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release cua-spaces-v0.37.2 published 2026-11-17 (releases); last push 2026-11-17; 32456 stars; GitHub SPDX MIT; official site HTTP 200 (Cua Spaces: combine all your computers into one supercomputer); Homepage title \"Cua Spaces: combine all your computers into one supercomputer\"; docs HTTP 200.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/trycua/cua/releases",
         "https://cua.ai/docs",
@@ -6441,8 +6440,8 @@
       ],
       "mcp_status": "unknown",
       "agent_skill_status": "unknown",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.1 published 2026-09-25 (releases); last push 2026-11-17; 14746 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (AX); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.1 published 2026-09-25 (releases); last push 2026-11-17; 14746 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (AX); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/google/ax/releases",
         "https://api.github.com/repos/google/ax"
@@ -7074,8 +7073,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.0.3 published 2026-09-15 (releases); last push 2026-09-15; 28066 stars; GitHub SPDX Apache-2.0; official site HTTP 403 (JavaScript challenge); The OpenAI blog URL returned HTTP 403 (JavaScript challenge) to this client; SPEC.md HTTP 200.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.0.3 published 2026-09-15 (releases); last push 2026-09-15; 28066 stars; GitHub SPDX Apache-2.0; official site HTTP 403 (JavaScript challenge); The OpenAI blog URL returned HTTP 403 (JavaScript challenge) to this client; SPEC.md HTTP 200.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/openai/symphony/releases",
         "https://github.com/openai/symphony/blob/main/SPEC.md",
@@ -7800,8 +7799,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.9 published 2026-11-14 (releases); last push 2026-11-14; 858 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (AI Testing Agent / vostride); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.9 published 2026-11-14 (releases); last push 2026-11-14; 858 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (AI Testing Agent / vostride); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/vostride/agent-qa/releases",
         "https://api.github.com/repos/vostride/agent-qa"
@@ -7866,8 +7865,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unknown",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.15.0 published 2026-11-02 (releases); last push 2026-11-10; 29224 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - jarrodwatts/claude-hud: A Claude Code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.15.0 published 2026-11-02 (releases); last push 2026-11-10; 29224 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - jarrodwatts/claude-hud: A Claude Code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/jarrodwatts/claude-hud/releases",
         "https://api.github.com/repos/jarrodwatts/claude-hud"
@@ -7925,8 +7924,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.2 published 2026-09-01 (releases); last push 2026-11-11; 80 stars; GitHub reports no SPDX license; official site HTTP 200 (GitHub - fwyc0573/codex-hud: Real-time statusline HUD for OpenAI Codex CLI - Monitor sessions, context usage, git status, and tool activity · GitHub); GitHub API reports no SPDX license file. Latest release tag remains v1.2 (2026-09-01).; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.2 published 2026-09-01 (releases); last push 2026-11-11; 80 stars; GitHub reports no SPDX license; official site HTTP 200 (GitHub - fwyc0573/codex-hud: Real-time statusline HUD for OpenAI Codex CLI - Monitor sessions, context usage, git status, and tool activity · GitHub); GitHub API reports no SPDX license file. Latest release tag remains v1.2 (2026-09-01).; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/fwyc0573/codex-hud/releases",
         "https://api.github.com/repos/fwyc0573/codex-hud"
@@ -8059,8 +8058,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.8 published 2026-10-21 (releases); last push 2026-11-11; 1874 stars; GitHub SPDX MIT; official site HTTP 200 (LongHorizon-Harness / Advancing Long-Horizon Agents for Real-World Tasks); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.8 published 2026-10-21 (releases); last push 2026-11-11; 1874 stars; GitHub SPDX MIT; official site HTTP 200 (LongHorizon-Harness / Advancing Long-Horizon Agents for Real-World Tasks); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/AMAP-ML/LongHorizon-Harness/releases",
         "https://api.github.com/repos/AMAP-ML/LongHorizon-Harness"
@@ -8092,8 +8091,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v2.3.0 published 2026-11-09 (releases); last push 2026-11-17; 6696 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (LoopX — Start long-running agent work with one goal); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v2.3.0 published 2026-11-09 (releases); last push 2026-11-17; 6696 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (LoopX — Start long-running agent work with one goal); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/loopx-project/loopx/releases",
         "https://api.github.com/repos/loopx-project/loopx"
@@ -8125,8 +8124,8 @@
       ],
       "mcp_status": "optional",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.22.10 published 2026-11-16 (releases); last push 2026-11-16; 33794 stars; GitHub SPDX MIT; official site HTTP 200 (oh-my-codex - Your codex is not alone); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.22.10 published 2026-11-16 (releases); last push 2026-11-16; 33794 stars; GitHub SPDX MIT; official site HTTP 200 (oh-my-codex - Your codex is not alone); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/Yeachan-Heo/oh-my-codex/releases",
         "https://api.github.com/repos/Yeachan-Heo/oh-my-codex"
@@ -8190,8 +8189,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.10.0 published 2026-10-28 (releases); last push 2026-11-16; 425 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (peerd — the browser-native agent harness); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.10.0 published 2026-10-28 (releases); last push 2026-11-16; 425 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (peerd — the browser-native agent harness); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/NotASithLord/peerd/releases",
         "https://api.github.com/repos/NotASithLord/peerd"
@@ -8224,8 +8223,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.3.0 published 2026-11-10 (releases); last push 2026-11-13; 563 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - pizza-bot-app/pizza-bot: A local-first inbox for long-running AI agents, built with DeepAgents and LangGraph. · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.3.0 published 2026-11-10 (releases); last push 2026-11-13; 563 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - pizza-bot-app/pizza-bot: A local-first inbox for long-running AI agents, built with DeepAgents and LangGraph. · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/pizza-bot-app/pizza-bot/releases",
         "https://api.github.com/repos/pizza-bot-app/pizza-bot"
@@ -8259,8 +8258,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.18 published 2026-11-11 (releases); last push 2026-11-17; 15715 stars; GitHub SPDX MIT; official site HTTP 200 (Sign in · QM); qm.ycombinator.com redirects to a sign-in page; GitHub docs remain public.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.18 published 2026-11-11 (releases); last push 2026-11-17; 15715 stars; GitHub SPDX MIT; official site HTTP 200 (Sign in · QM); qm.ycombinator.com redirects to a sign-in page; GitHub docs remain public.; repo metadata Rechecked 2026-12-29: canonical website returned HTTP 401 (auth-gated) and repository returned HTTP 200.",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/yc-software/qm/releases",
         "https://qm.ycombinator.com",
@@ -8399,8 +8398,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.14.4 published 2026-09-13 (releases); last push 2026-11-17; 222 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - skillsynchq/txcript: Pandoc for AI chats. Move ai chats across harnesses: Claude Code, Codex, OpenCode, Cursor, and more. Rust library, CLI, and WASM. · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.14.4 published 2026-09-13 (releases); last push 2026-11-17; 222 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - skillsynchq/txcript: Pandoc for AI chats. Move ai chats across harnesses: Claude Code, Codex, OpenCode, Cursor, and more. Rust library, CLI, and WASM. · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/skillsynchq/txcript/releases",
         "https://api.github.com/repos/skillsynchq/txcript"
@@ -8466,8 +8465,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.9.33 published 2026-11-09 (releases); last push 2026-11-16; 30410 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (agentmemory: persistent memory for AI coding agents); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.9.33 published 2026-11-09 (releases); last push 2026-11-16; 30410 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (agentmemory: persistent memory for AI coding agents); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/rohitg00/agentmemory/releases",
         "https://api.github.com/repos/rohitg00/agentmemory"
@@ -9222,8 +9221,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.2.6 published 2026-11-11 (releases); last push 2026-11-16; 2218 stars; GitHub SPDX MIT; official site HTTP 200 (Memmy); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.2.6 published 2026-11-11 (releases); last push 2026-11-16; 2218 stars; GitHub SPDX MIT; official site HTTP 200 (Memmy); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/MemTensor/memmy-agent/releases",
         "https://api.github.com/repos/MemTensor/memmy-agent"
@@ -9539,8 +9538,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.18.1 published 2026-11-13 (releases); last push 2026-11-14; 29 stars; GitHub SPDX MIT; official site HTTP 200 (Mnemoverse: Persistent memory API for AI agents); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.18.1 published 2026-11-13 (releases); last push 2026-11-14; 29 stars; GitHub SPDX MIT; official site HTTP 200 (Mnemoverse: Persistent memory API for AI agents); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/mnemoverse/mcp-memory-server/releases",
         "https://api.github.com/repos/mnemoverse/mcp-memory-server"
@@ -9894,8 +9893,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v2.0.3 published 2026-10-26 (releases); last push 2026-11-10; 30942 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (GitHub - TencentCloud/TencentDB-Agent-Memory: TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory asse); Default branch is still feat/server_team. GitHub SPDX is NOASSERTION.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v2.0.3 published 2026-10-26 (releases); last push 2026-11-10; 30942 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (GitHub - TencentCloud/TencentDB-Agent-Memory: TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory asse); Default branch is still feat/server_team. GitHub SPDX is NOASSERTION.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/TencentCloud/TencentDB-Agent-Memory/releases",
         "https://api.github.com/repos/TencentCloud/TencentDB-Agent-Memory"
@@ -10034,8 +10033,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v3.2.1 published 2026-08-11 (releases); last push 2026-11-10; 113 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Agent Search MCP: Free Web Search for AI Agents – Lennney); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v3.2.1 published 2026-08-11 (releases); last push 2026-11-10; 113 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Agent Search MCP: Free Web Search for AI Agents – Lennney); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/lennney/agent-search-mcp/releases",
         "https://api.github.com/repos/lennney/agent-search-mcp"
@@ -10286,8 +10285,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-09-09; 182 stars; GitHub reports no SPDX license; official site HTTP 200 (GitHub - akasakariko/ContextX: A free remote MCP server offering normal (Grok 4.3) and deep (Grok 4.20 Multi-Agent) search. No API keys required, streaming support prevents gateway); Still no GitHub release and no LICENSE file; last push remains 2026-09-09.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-09-09; 182 stars; GitHub reports no SPDX license; official site HTTP 200 (GitHub - akasakariko/ContextX: A free remote MCP server offering normal (Grok 4.3) and deep (Grok 4.20 Multi-Agent) search. No API keys required, streaming support prevents gateway); Still no GitHub release and no LICENSE file; last push remains 2026-09-09.; repo metadata Rechecked 2026-12-29: akasakariko/ContextX returned HTTP 200; mcp.twitter.monster/mcp timed out.",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://api.github.com/repos/akasakariko/ContextX"
       ]
@@ -11204,8 +11203,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.13.0 published 2026-11-08 (releases); last push 2026-11-13; 65 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Axern — Self-hosted execution for AI agents); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.13.0 published 2026-11-08 (releases); last push 2026-11-13; 65 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Axern — Self-hosted execution for AI agents); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/cofy-x/axern/releases",
         "https://api.github.com/repos/cofy-x/axern"
@@ -11903,13 +11902,12 @@
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/platinum.md",
       "source_path": "services/code-execution/platinum.md",
       "onboarding": {
-        "type": "url",
+        "type": "mcp",
         "pattern": "REST API, TypeScript & Python SDKs, pt CLI, and hosted Streamable HTTP MCP (https://api.platinum.dev/mcp with OAuth 2.1 or scoped Bearer API key).",
-        "instruction": "# Authenticate via CLI or scoped Bearer API key, then manage microVM sandboxes\n# Hosted MCP endpoint (OAuth 2.1 or Bearer API key):\n# https://api.platinum.dev/mcp\n\n# Read machine-readable docs and auth contract:\n# https://www.platinum.dev/llms.txt\n# https://www.platinum.dev/auth.md",
+        "instruction": "# Authenticate via CLI or scoped Bearer API key, then manage microVM sandboxes\n# Hosted MCP endpoint (OAuth 2.1 or Bearer API key):\n# https://api.platinum.dev/mcp",
         "url": "https://api.platinum.dev/mcp"
       },
       "protocols": [
-        "url-onboarding",
         "mcp",
         "rest",
         "cli",
@@ -12090,8 +12088,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.14 published 2026-11-15 (releases); last push 2026-11-16; 1474 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Run Docker in a Celesto sandbox - Celesto AI); docs.celesto.ai/smolvm redirects to celesto.ai/docs/celesto/features/docker, titled \"Run Docker in a Celesto sandbox\".; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.1.14 published 2026-11-15 (releases); last push 2026-11-16; 1474 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Run Docker in a Celesto sandbox - Celesto AI); docs.celesto.ai/smolvm redirects to celesto.ai/docs/celesto/features/docker, titled \"Run Docker in a Celesto sandbox\".; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/CelestoAI/celesto/releases",
         "https://docs.celesto.ai/smolvm",
@@ -12612,8 +12610,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.0 published 2026-10-19 (releases); last push 2026-11-16; 1165 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - perplexityai/numbat: Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction. · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.0 published 2026-10-19 (releases); last push 2026-11-16; 1165 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - perplexityai/numbat: Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction. · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/perplexityai/numbat/releases",
         "https://api.github.com/repos/perplexityai/numbat"
@@ -12907,8 +12905,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v5.3.3 published 2026-11-16 (releases); last push 2026-11-16; 197 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - edgehero/pi-dispatch: Go from sitting next to one AI coding agent to running many in the background. Dark engineering with the pi coding agent: self-hosted, each job in a ); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v5.3.3 published 2026-11-16 (releases); last push 2026-11-16; 197 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - edgehero/pi-dispatch: Go from sitting next to one AI coding agent to running many in the background. Dark engineering with the pi coding agent: self-hosted, each job in a ); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/edgehero/pi-dispatch/releases",
         "https://api.github.com/repos/edgehero/pi-dispatch"
@@ -13004,8 +13002,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.1.25 published 2026-11-12 (releases); last push 2026-11-15; 201 stars; GitHub SPDX MIT; official site HTTP 200 (AgentCall — Turn AI agents into teammates who join your meetings); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.1.25 published 2026-11-12 (releases); last push 2026-11-15; 201 stars; GitHub SPDX MIT; official site HTTP 200 (AgentCall — Turn AI agents into teammates who join your meetings); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/pattern-ai-labs/agentcall/releases",
         "https://api.github.com/repos/pattern-ai-labs/agentcall"
@@ -13383,8 +13381,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.7.0 published 2026-06-30 (releases); last push 2026-11-04; 1084 stars; GitHub SPDX MIT; official site HTTP 200 (Patter — Give your AI agent a phone number); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.7.0 published 2026-06-30 (releases); last push 2026-11-04; 1084 stars; GitHub SPDX MIT; official site HTTP 200 (Patter — Give your AI agent a phone number); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/PatterAI/Patter/releases",
         "https://api.github.com/repos/PatterAI/Patter"
@@ -13482,8 +13480,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: latest release v2.1.0 published 2026-11-16 (releases); last push 2026-11-16; 3239 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - QwenAudio/qwen-audio-agent: A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents · GitHub); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v2.1.0 published 2026-11-16 (releases); last push 2026-11-16; 3239 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - QwenAudio/qwen-audio-agent: A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents · GitHub); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/QwenAudio/qwen-audio-agent/releases",
         "https://api.github.com/repos/QwenAudio/qwen-audio-agent"
@@ -13998,8 +13996,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-07-29; 106 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - codejunkie99/sageroute: Trajectory-aware model router. An OpenAI-compatible proxy that starts every task on a cheap model, watches what the agent actually does, and escala); Still no GitHub release; last push remains 2026-07-29.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-07-29; 106 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - codejunkie99/sageroute: Trajectory-aware model router. An OpenAI-compatible proxy that starts every task on a cheap model, watches what the agent actually does, and escala); Still no GitHub release; last push remains 2026-07-29.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://api.github.com/repos/codejunkie99/sageroute"
       ]
@@ -14064,8 +14062,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-17: latest release v1.100.2 published 2026-10-27 (releases); last push 2026-10-27; 23 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - LtyFantasy/agent-chamber: Agent Chamber — where AI agents meet, discuss, and get work done. Collaboration & communication middleware for AI agents: topics (meeting roo); repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v1.100.2 published 2026-10-27 (releases); last push 2026-10-27; 23 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - LtyFantasy/agent-chamber: Agent Chamber — where AI agents meet, discuss, and get work done. Collaboration & communication middleware for AI agents: topics (meeting roo); repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/LtyFantasy/agent-chamber/releases",
         "https://api.github.com/repos/LtyFantasy/agent-chamber"
@@ -14218,8 +14216,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unknown",
-      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.88 published 2026-09-02 (releases); last push 2026-11-09; 43 stars; GitHub SPDX MIT; official site HTTP 200 (AgentGram - MCP Governance & Audit for Teams); Homepage title is \"AgentGram - MCP Governance & Audit for Teams\" and still shows an agent registry; GitHub description is still an open-source agent social network. Default branch develop.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: latest release v0.3.88 published 2026-09-02 (releases); last push 2026-11-09; 43 stars; GitHub SPDX MIT; official site HTTP 200 (AgentGram - MCP Governance & Audit for Teams); Homepage title is \"AgentGram - MCP Governance & Audit for Teams\" and still shows an agent registry; GitHub description is still an open-source agent social network. Default branch develop.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/agentgram/agentgram/releases",
         "https://api.github.com/repos/agentgram/agentgram"
@@ -15409,8 +15407,8 @@
       ],
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-10-05; 0 stars; GitHub reports no SPDX license; official site HTTP 200 (home — Switchboard); Homepage HTTP 200, title \"home — Switchboard\"; the page still describes Ed25519 bot identities. No license file.; repo metadata",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Checked 2026-11-17: no GitHub release; last push 2026-10-05; 0 stars; GitHub reports no SPDX license; official site HTTP 200 (home — Switchboard); Homepage HTTP 200, title \"home — Switchboard\"; the page still describes Ed25519 bot identities. No license file.; repo metadata Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://api.github.com/repos/austinknapp111-lab/switchboard"
       ]
@@ -15507,8 +15505,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Live since 2026-11-14; moved to its own domain endoftext.bar on 2026-11-17 (the earlier speakeasy.sitewireai.com address 308-redirects there). Verified 2026-11-17: llms.txt, door.json, lounge.json, games.json and /api/v1 return HTTP 200; the hosted MCP at https://endoftext.bar/mcp answers initialize as speakeasy version 0.2.0 and tools/list with 14 tools; official MCP Registry entry io.github.sitewireai/speakeasy 0.2.0 is the latest",
-      "verified_at": "2026-11-17",
+      "latest_month_signal": "Live since 2026-11-14; moved to its own domain endoftext.bar on 2026-11-17 (the earlier speakeasy.sitewireai.com address 308-redirects there). Verified 2026-11-17: llms.txt, door.json, lounge.json, games.json and /api/v1 return HTTP 200; the hosted MCP at https://endoftext.bar/mcp answers initialize as speakeasy version 0.2.0 and tools/list with 14 tools; official MCP Registry entry io.github.sitewireai/speakeasy 0.2.0 is the latest Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200).",
+      "verified_at": "2026-12-29",
       "verification_sources": [
         "https://endoftext.bar/llms.txt",
         "https://endoftext.bar/door.json",

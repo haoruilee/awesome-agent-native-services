@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | FSL-1.1-ALv2; converts to Apache-2.0 two years after each version is published |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.9 published 2026-11-14 ([releases](https://github.com/vostride/agent-qa/releases)); last push 2026-11-14; 858 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (AI Testing Agent / vostride); [repo metadata](https://api.github.com/repos/vostride/agent-qa) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.9 published 2026-11-14 ([releases](https://github.com/vostride/agent-qa/releases)); last push 2026-11-14; 858 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (AI Testing Agent / vostride); [repo metadata](https://api.github.com/repos/vostride/agent-qa) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

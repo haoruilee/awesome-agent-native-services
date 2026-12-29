@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Memory & State Services](README.md) |
 | **License** | MCP server MIT, Python SDK MIT; the memory engine they call is a proprietary hosted service with a free tier. No self-hostable build of the engine is published; Enterprise customers can self-host it by agreement |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.18.1 published 2026-11-13 ([releases](https://github.com/mnemoverse/mcp-memory-server/releases)); last push 2026-11-14; 29 stars; GitHub SPDX MIT; official site HTTP 200 (Mnemoverse: Persistent memory API for AI agents); [repo metadata](https://api.github.com/repos/mnemoverse/mcp-memory-server) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.18.1 published 2026-11-13 ([releases](https://github.com/mnemoverse/mcp-memory-server/releases)); last push 2026-11-14; 29 stars; GitHub SPDX MIT; official site HTTP 200 (Mnemoverse: Persistent memory API for AI agents); [repo metadata](https://api.github.com/repos/mnemoverse/mcp-memory-server) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Voice & Phone Services](README.md) |
 | **License** | Apache 2.0 |
-| **Latest-month signal** | Checked 2026-11-17: latest release v2.1.0 published 2026-11-16 ([releases](https://github.com/QwenAudio/qwen-audio-agent/releases)); last push 2026-11-16; 3239 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - QwenAudio/qwen-audio-agent: A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents · GitHub); [repo metadata](https://api.github.com/repos/QwenAudio/qwen-audio-agent) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v2.1.0 published 2026-11-16 ([releases](https://github.com/QwenAudio/qwen-audio-agent/releases)); last push 2026-11-16; 3239 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - QwenAudio/qwen-audio-agent: A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents · GitHub); [repo metadata](https://api.github.com/repos/QwenAudio/qwen-audio-agent) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

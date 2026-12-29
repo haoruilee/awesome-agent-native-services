@@ -7,8 +7,8 @@
 | **Website** | https://github.com/perplexityai/numbat |
 | **Docs** | https://github.com/perplexityai/numbat/tree/main/docs |
 | **GitHub** | https://github.com/perplexityai/numbat |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.0 published 2026-10-19 ([releases](https://github.com/perplexityai/numbat/releases)); last push 2026-11-16; 1165 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - perplexityai/numbat: Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction. · GitHub); [repo metadata](https://api.github.com/repos/perplexityai/numbat) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.0 published 2026-10-19 ([releases](https://github.com/perplexityai/numbat/releases)); last push 2026-11-16; 1165 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (GitHub - perplexityai/numbat: Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction. · GitHub); [repo metadata](https://api.github.com/repos/perplexityai/numbat) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 | **Classification** | `agent-native` |
 | **Category** | [Observability & Tracing Services](README.md) |
 | **License** | Apache-2.0 |

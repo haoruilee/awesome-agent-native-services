@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Oversight & Approval Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Checked 2026-11-17: latest release v1.0.2 published 2026-11-12 ([releases](https://github.com/preloop/preloop/releases)); last push 2026-11-17; 96 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Preloop: The Open-Source AI Agent Control Plane); [repo metadata](https://api.github.com/repos/preloop/preloop) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v1.0.2 published 2026-11-12 ([releases](https://github.com/preloop/preloop/releases)); last push 2026-11-17; 96 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Preloop: The Open-Source AI Agent Control Plane); [repo metadata](https://api.github.com/repos/preloop/preloop) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

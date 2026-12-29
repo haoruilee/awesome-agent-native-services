@@ -41,11 +41,9 @@ https://github.com/kortix-ai/platinum (source-available under the Elastic Licens
 # Authenticate via CLI or scoped Bearer API key, then manage microVM sandboxes
 # Hosted MCP endpoint (OAuth 2.1 or Bearer API key):
 # https://api.platinum.dev/mcp
-
-# Read machine-readable docs and auth contract:
-# https://www.platinum.dev/llms.txt
-# https://www.platinum.dev/auth.md
 ```
+
+Machine-readable reference: https://www.platinum.dev/llms.txt · https://www.platinum.dev/auth.md
 
 ---
 

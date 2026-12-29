@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution Services](README.md) |
 | **License** | Apache-2.0 (`kernel/kernel-images`, `kernel/cli`) |
-| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-11-16; 1139 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (KERNEL: browser infrastructure for web agents and automations); [repo metadata](https://api.github.com/repos/kernel/kernel-images) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: no GitHub release; last push 2026-11-16; 1139 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (KERNEL: browser infrastructure for web agents and automations); [repo metadata](https://api.github.com/repos/kernel/kernel-images) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

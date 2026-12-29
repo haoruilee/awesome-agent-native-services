@@ -10,8 +10,8 @@
 | **Stars** | [973 stars (snapshot: 2026-09-26)](https://github.com/TryCaspian/caspian-sdk) |
 | **Classification** | `agent-native` |
 | **Category** | [Communication Services](README.md) |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.2 published 2026-07-21 ([releases](https://github.com/TryCaspian/caspian-sdk/releases)); last push 2026-08-25; 972 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (The Constructor); Homepage title is still "The Constructor"; [SKILL.md](https://api.trycaspianai.com/SKILL.md) HTTP 200 and still opens with the channel SDK.; [repo metadata](https://api.github.com/repos/TryCaspian/caspian-sdk) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.2 published 2026-07-21 ([releases](https://github.com/TryCaspian/caspian-sdk/releases)); last push 2026-08-25; 972 stars; GitHub SPDX AGPL-3.0; official site HTTP 200 (The Constructor); Homepage title is still "The Constructor"; [SKILL.md](https://api.trycaspianai.com/SKILL.md) HTTP 200 and still opens with the channel SDK.; [repo metadata](https://api.github.com/repos/TryCaspian/caspian-sdk) Rechecked 2026-12-29: `TryCaspian/caspian-sdk` returned HTTP 200 (AGPL-3.0); `trycaspianai.com` TLS handshake timed out. |
+| **Verified at** | 2026-12-29 |
 | **License** | **The root repository is AGPL-3.0 according to its actual [`LICENSE`](https://github.com/TryCaspian/caspian-sdk/blob/main/LICENSE) and GitHub metadata, despite the root README's Apache-2.0 badge/text.** The [Python](https://github.com/TryCaspian/caspian-sdk/blob/main/sdks/python/LICENSE) and [TypeScript](https://github.com/TryCaspian/caspian-sdk/blob/main/sdks/typescript/LICENSE) SDK subdirectories separately carry MIT license files; verify the scope of the artifact you use. |
 
 ---

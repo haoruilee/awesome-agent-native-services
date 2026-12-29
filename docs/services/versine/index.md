@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/versine.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/versine.md"
 tagline: "Let your agent send and receive money for you"
-verified_at: "2026-12-15"
+verified_at: "2026-12-29"
 website: "https://versine.com/"
 ---
 
@@ -24,12 +24,12 @@ website: "https://versine.com/"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-15</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-29</span></li>
 </ul>
 
 <ul class="service-page__links">
 <li><a href="https://versine.com/" rel="noopener noreferrer">Website ↗</a></li>
-<li><a href="https://versine.com/docs/mcp" rel="noopener noreferrer">Docs ↗</a></li>
+<li><a href="https://versine.com/docs/welcome · https://versine.com/llms.txt" rel="noopener noreferrer">Docs ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/versine.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>
 
@@ -74,15 +74,14 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-12-15**.
+Last verified **2026-12-29**.
 
 Sources:
 - https://versine.com/
 - https://versine.com/llms.txt
 - https://versine.com/llms-full.txt
-- https://versine.com/docs/mcp
+- https://versine.com/docs/welcome
 - https://versine.com/agent/custom.md
-- https://versine.com/docs/limits
 - https://versine.com/security
 
 <nav class="service-page__nav" aria-label="Service placement">

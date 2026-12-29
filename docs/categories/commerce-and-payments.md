@@ -127,7 +127,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
-    <h2 class="service-card__title"><a href="https://agentspay.dev" rel="noopener noreferrer">AgentsPay</a></h2>
+    <h2 class="service-card__title"><a href="https://github.com/AgentPayy/agentpayy-platform" rel="noopener noreferrer">AgentsPay</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/agentspay/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">Crypto identity and embedded wallets for AI agents.</p>
     <div class="service-card__actions">

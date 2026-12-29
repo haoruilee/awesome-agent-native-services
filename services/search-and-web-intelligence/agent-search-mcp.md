@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Search & Web Intelligence Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Checked 2026-11-17: latest release v3.2.1 published 2026-08-11 ([releases](https://github.com/lennney/agent-search-mcp/releases)); last push 2026-11-10; 113 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Agent Search MCP: Free Web Search for AI Agents – Lennney); [repo metadata](https://api.github.com/repos/lennney/agent-search-mcp) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v3.2.1 published 2026-08-11 ([releases](https://github.com/lennney/agent-search-mcp/releases)); last push 2026-11-10; 113 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Agent Search MCP: Free Web Search for AI Agents – Lennney); [repo metadata](https://api.github.com/repos/lennney/agent-search-mcp) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

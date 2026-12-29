@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.15.0 published 2026-11-02 ([releases](https://github.com/jarrodwatts/claude-hud/releases)); last push 2026-11-10; 29224 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - jarrodwatts/claude-hud: A Claude Code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress · GitHub); [repo metadata](https://api.github.com/repos/jarrodwatts/claude-hud) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.15.0 published 2026-11-02 ([releases](https://github.com/jarrodwatts/claude-hud/releases)); last push 2026-11-10; 29224 stars; GitHub SPDX MIT; official site HTTP 200 (GitHub - jarrodwatts/claude-hud: A Claude Code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress · GitHub); [repo metadata](https://api.github.com/repos/jarrodwatts/claude-hud) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 
