@@ -67,6 +67,7 @@ The services in this category were purpose-built to fill this gap.
 | [Lusor](lusor.md) [![⭐](https://img.shields.io/github/stars/lusor-ai/lusor?style=social)](https://github.com/lusor-ai/lusor) | Mobile infrastructure for AI agents. | MIT local CLI (`npx lusor-ai`) · SDK · hosted MCP (`mcp.lusor.ai/mcp`) · `scrape`/`map`/`crawl` | ✅ |
 | [ERIUS PHONE](erius-phone.md) [![⭐](https://img.shields.io/github/stars/Protremix/erius-phone-mcp?style=social)](https://github.com/Protremix/erius-phone-mcp) | Give your AI agent its own Android phone. | stdio MCP (`uvx erius-phone-mcp`) · MIT server; hosted site timed out 2026-12-07 | ✅ |
 | [Orgo](orgo.md) | Computers for Agents. | URL Onboarding (`orgo.md`) · REST agent signup · hosted MCP · closed-source computers | ✅ |
+| [GPYou Agent Computers](gpyou-agent-computers.md) | A Linux desktop for your agent. | Streamable HTTP MCP · owner-provisioned sandbox key · shared Ubuntu desktop | ✅ |
 | [PC Place](pc-place.md) | A full cloud PC for your AI agent. | URL Onboarding (`llms.txt`) · no-signup REST starter (`POST /v1/start`) · REST · `pc` CLI · local MCP · E2B-, Daytona-, Vercel Sandbox- and Modal-compatible APIs · MPP prepaid credit (`POST /v1/credit`) · closed-source VMs | ✅ |
 | [box by Simular](simular-box.md) | Give your agents a computer. | One hosted Ubuntu desktop · Streamable HTTP MCP · OAuth or `cb_` key · sleeps when idle | ✅ |
 | [Mandala Computer](mandala-computer.md) | Computers for AI Agents. | Persistent Linux desktop · HTTP API · hosted MCP · local `npx mandala-computer-mcp` | ✅ |
