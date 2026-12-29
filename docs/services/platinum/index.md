@@ -24,7 +24,7 @@ repository: "https://github.com/kortix-ai/platinum"
 <li><span class="service-page__chip-label">License</span><span class="service-page__chip-value">Source-available under Elastic License 2.0 (kortix-ai/platinum)</span></li>
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
-<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · REST · CLI · SDK · http · API</span></li>
+<li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">MCP · REST · CLI · SDK · http · API</span></li>
 <li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-29</span></li>
 </ul>
 
@@ -46,10 +46,10 @@ Each sandbox starts in under a second from a template and persists its disk unti
 ## Agent-facing interfaces
 
 - **Interaction pattern:** REST API, TypeScript & Python SDKs, pt CLI, and hosted Streamable HTTP MCP (https://api.platinum.dev/mcp with OAuth 2.1 or scoped Bearer API key).
-- **Catalog protocols:** URL onboarding, MCP, REST, CLI, SDK, http, API
+- **Catalog protocols:** MCP, REST, CLI, SDK, http, API
 - **MCP:** ✅ Available
 - **Agent Skill:** ⚠️ Not yet published
-- **Onboarding type:** `url`
+- **Onboarding type:** `mcp`
 
 ## How agents onboard
 
@@ -59,10 +59,6 @@ Each sandbox starts in under a second from a template and persists its disk unti
 # Authenticate via CLI or scoped Bearer API key, then manage microVM sandboxes
 # Hosted MCP endpoint (OAuth 2.1 or Bearer API key):
 # https://api.platinum.dev/mcp
-
-# Read machine-readable docs and auth contract:
-# https://www.platinum.dev/llms.txt
-# https://www.platinum.dev/auth.md
 ```
 
 See the [full onboarding section in the dossier](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/platinum.md#how-to-use-agent-onboarding).

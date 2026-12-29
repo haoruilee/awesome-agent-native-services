@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Runtime & Infrastructure Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release cua-spaces-v0.37.2 published 2026-11-17 ([releases](https://github.com/trycua/cua/releases)); last push 2026-11-17; 32456 stars; GitHub SPDX MIT; official site HTTP 200 (Cua Spaces: combine all your computers into one supercomputer); Homepage title "Cua Spaces: combine all your computers into one supercomputer"; [docs](https://cua.ai/docs) HTTP 200.; [repo metadata](https://api.github.com/repos/trycua/cua) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release cua-spaces-v0.37.2 published 2026-11-17 ([releases](https://github.com/trycua/cua/releases)); last push 2026-11-17; 32456 stars; GitHub SPDX MIT; official site HTTP 200 (Cua Spaces: combine all your computers into one supercomputer); Homepage title "Cua Spaces: combine all your computers into one supercomputer"; [docs](https://cua.ai/docs) HTTP 200.; [repo metadata](https://api.github.com/repos/trycua/cua) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

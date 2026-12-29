@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Checked 2026-11-17: latest release v2.3.0 published 2026-11-09 ([releases](https://github.com/loopx-project/loopx/releases)); last push 2026-11-17; 6696 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (LoopX — Start long-running agent work with one goal); [repo metadata](https://api.github.com/repos/loopx-project/loopx) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v2.3.0 published 2026-11-09 ([releases](https://github.com/loopx-project/loopx/releases)); last push 2026-11-17; 6696 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (LoopX — Start long-running agent work with one goal); [repo metadata](https://api.github.com/repos/loopx-project/loopx) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

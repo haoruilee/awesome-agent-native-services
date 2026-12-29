@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Harnesses & Operator Surfaces](README.md) |
 | **License** | MIT, except where noted upstream |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.18 published 2026-11-11 ([releases](https://github.com/yc-software/qm/releases)); last push 2026-11-17; 15715 stars; GitHub SPDX MIT; official site HTTP 200 (Sign in · QM); [qm.ycombinator.com](https://qm.ycombinator.com) redirects to a sign-in page; GitHub docs remain public.; [repo metadata](https://api.github.com/repos/yc-software/qm) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.18 published 2026-11-11 ([releases](https://github.com/yc-software/qm/releases)); last push 2026-11-17; 15715 stars; GitHub SPDX MIT; official site HTTP 200 (Sign in · QM); [qm.ycombinator.com](https://qm.ycombinator.com) redirects to a sign-in page; GitHub docs remain public.; [repo metadata](https://api.github.com/repos/yc-software/qm) Rechecked 2026-12-29: canonical website returned HTTP 401 (auth-gated) and repository returned HTTP 200. |
+| **Verified at** | 2026-12-29 |
 
 ---
 

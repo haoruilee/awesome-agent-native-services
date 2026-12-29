@@ -4,6 +4,17 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Dossier freshness batch & broken-link repairs — 2026-12-29
+
+- Proactively re-checked all **43** dossiers with `verified_at: 2026-11-17` (42 days old, ahead of the 45-day threshold on 2027-01-01) and updated `verified_at` to `2026-12-29` (`catalog_version` advanced to `2026-12-29` via PR #625):
+  - 42 of 43 services returned live canonical HTTP 200 (or expected 401 auth-gated on `qm`).
+  - **Caspian** (`communication/caspian.md`): `TryCaspian/caspian-sdk` returned HTTP 200 (AGPL-3.0), while `trycaspianai.com` timed out during TLS handshake on `2026-12-29` (noted honestly in dossier).
+  - **contextX** (`search-and-web-intelligence/contextx.md`): `akasakariko/ContextX` returned HTTP 200, while `mcp.twitter.monster/mcp` timed out on `2026-12-29` (noted in dossier).
+- Repaired confirmed HTTP 404 canonical links flagged by scheduled `Catalog freshness and links` run `52336761311`:
+  - **Versine** (`commerce-and-payments/versine.md`): replaced 404 `/docs/mcp` and `/docs/limits` links with live `https://versine.com/docs/welcome` and `https://versine.com/llms.txt`, documenting Versine's pivot to OIDC sign-in for AI agents (`verified_at: 2026-12-29`).
+  - **AgentsPay** (`commerce-and-payments/agentspay.md`): replaced dead Vercel 404 (`DEPLOYMENT_NOT_FOUND`) `agentspay.dev` canonical link with the live public repository `https://github.com/AgentPayy/agentpayy-platform`.
+- Polished `code-execution/platinum.md` `How to Use` block so `catalog.json` classifies onboarding as `mcp` rather than `url`.
+
 ## Weekly stars refresh & dossier re-check — 2026-12-26
 
 - Refreshed `editorial/home/github-stars.json` via `scripts/refresh-github-stars.py` (previous snapshot `2026-12-19`) and bumped `catalog_version` to `2026-12-26`.

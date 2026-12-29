@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Website** | https://agentspay.dev |
+| **Website** | https://github.com/AgentPayy/agentpayy-platform (former `agentspay.dev` returned Vercel HTTP 404 `DEPLOYMENT_NOT_FOUND` on 2026-12-29) |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **Chain** | Base L2 (Ethereum L2) |
@@ -14,7 +14,9 @@
 
 ## Official Website
 
-https://agentspay.dev
+https://github.com/AgentPayy/agentpayy-platform
+
+> **Status note (2026-12-29):** The former hosted domain `agentspay.dev` returned Vercel HTTP 404 (`DEPLOYMENT_NOT_FOUND`). The public platform repository remains live.
 
 ---
 

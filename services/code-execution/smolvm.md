@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Code Execution Services](README.md) |
 | **License** | Apache-2.0 |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.14 published 2026-11-15 ([releases](https://github.com/CelestoAI/celesto/releases)); last push 2026-11-16; 1474 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Run Docker in a Celesto sandbox - Celesto AI); [docs.celesto.ai/smolvm](https://docs.celesto.ai/smolvm) redirects to [celesto.ai/docs/celesto/features/docker](https://celesto.ai/docs/celesto/features/docker), titled "Run Docker in a Celesto sandbox".; [repo metadata](https://api.github.com/repos/CelestoAI/celesto) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.1.14 published 2026-11-15 ([releases](https://github.com/CelestoAI/celesto/releases)); last push 2026-11-16; 1474 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Run Docker in a Celesto sandbox - Celesto AI); [docs.celesto.ai/smolvm](https://docs.celesto.ai/smolvm) redirects to [celesto.ai/docs/celesto/features/docker](https://celesto.ai/docs/celesto/features/docker), titled "Run Docker in a Celesto sandbox".; [repo metadata](https://api.github.com/repos/CelestoAI/celesto) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

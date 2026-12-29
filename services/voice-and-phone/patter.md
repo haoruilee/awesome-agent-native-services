@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Voice & Phone Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.7.0 published 2026-06-30 ([releases](https://github.com/PatterAI/Patter/releases)); last push 2026-11-04; 1084 stars; GitHub SPDX MIT; official site HTTP 200 (Patter — Give your AI agent a phone number); [repo metadata](https://api.github.com/repos/PatterAI/Patter) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.7.0 published 2026-06-30 ([releases](https://github.com/PatterAI/Patter/releases)); last push 2026-11-04; 1084 stars; GitHub SPDX MIT; official site HTTP 200 (Patter — Give your AI agent a phone number); [repo metadata](https://api.github.com/repos/PatterAI/Patter) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Browser & Web Execution](README.md) |
 | **Terms** | Proprietary source-available; paid after a 10-day trial |
-| **Latest-month signal** | Checked 2026-11-17: latest release v3.14.33 published 2026-11-15 ([releases](https://github.com/hronaut/hronaut/releases)); last push 2026-11-16; 6 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (Hronaut — Give Your Coding Agent Its Own Browser); [repo metadata](https://api.github.com/repos/hronaut/hronaut) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v3.14.33 published 2026-11-15 ([releases](https://github.com/hronaut/hronaut/releases)); last push 2026-11-16; 6 stars; GitHub SPDX NOASSERTION; official site HTTP 200 (Hronaut — Give Your Coding Agent Its Own Browser); [repo metadata](https://api.github.com/repos/hronaut/hronaut) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

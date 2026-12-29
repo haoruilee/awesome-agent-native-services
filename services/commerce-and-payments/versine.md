@@ -5,14 +5,14 @@
 | | |
 |---|---|
 | **Website** | https://versine.com/ |
-| **Docs** | https://versine.com/docs/mcp |
+| **Docs** | https://versine.com/docs/welcome · https://versine.com/llms.txt |
 | **GitHub** | No public source repository |
 | **Classification** | `agent-native` |
 | **Category** | [Commerce & Payment Services](README.md) |
 | **License** | No public source repository and no software license was found on versine.com, `llms.txt`, or `llms-full.txt` on 2026-12-04. Treat the service as proprietary |
 | **Publisher** | Oversine, Inc. The connect guide says it is a Delaware corporation and that it is backed by Y Combinator. US residents 18 and older. Balances are dollars held as USDC and are not FDIC-insured |
-| **Latest-month signal** | Checked 2026-12-15: [homepage](https://versine.com/), [llms.txt](https://versine.com/llms.txt), [llms-full.txt](https://versine.com/llms-full.txt), [MCP docs](https://versine.com/docs/mcp), [custom connect guide](https://versine.com/agent/custom.md), [limits](https://versine.com/docs/limits) and [security](https://versine.com/security) returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages. |
-| **Verified at** | 2026-12-15 |
+| **Latest-month signal** | Checked 2026-12-15: [homepage](https://versine.com/), [llms.txt](https://versine.com/llms.txt), [llms-full.txt](https://versine.com/llms-full.txt), `https://versine.com/docs/welcome` (HTTP 404 on 2026-12-29; docs moved to [welcome](https://versine.com/docs/welcome)), [custom connect guide](https://versine.com/agent/custom.md), `https://versine.com/docs/welcome` (HTTP 404 on 2026-12-29) and [security](https://versine.com/security) returned HTTP 200. Versine's MCP docs still name connector host mcp.versine.com. On 2026-12-15 that host, authorization host clerk.versine.com, and api.versine.com did not resolve (NXDOMAIN on Google Public DNS and Cloudflare DNS). No replacement MCP endpoint is documented on those pages. Rechecked 2026-12-29: homepage, `/llms.txt`, and `/docs/welcome` returned HTTP 200; Versine now describes itself as an OpenID Connect (OIDC) sign-in provider for AI agents (`npx @versine/cli`), and previous `/docs/mcp` and `/docs/limits` routes returned HTTP 404. |
+| **Verified at** | 2026-12-29 |
 
 ---
 
@@ -126,7 +126,7 @@ The developer platform (a REST API, webhooks, and a sandbox for building payment
 | **Standing rule / routine** | One recipient and a maximum the user already signed. The assistant may propose or pause a scheduled payment. Only the user sets up, resumes, or stops a repeating one |
 | **`settle_up` / `settle_up_group`** | Pay one person, or up to 100 in one approval for the ones that wait. Someone not on Versine gets a claim link |
 | **`list_my_actions`** | What this assistant attempted, and whether it was allowed, waited for the user, or was refused |
-| **Assistant caps** | On top of account limits: each assistant, 30 payments or $1,000 an hour, 100 or $2,500 in 24 hours, 300 or $7,500 in 7 days. All assistants together are twice that. Declined and refused attempts count. From the [limits page](https://versine.com/docs/limits), last updated 17 November 2026 |
+| **Assistant caps** | On top of account limits: each assistant, 30 payments or $1,000 an hour, 100 or $2,500 in 24 hours, 300 or $7,500 in 7 days. All assistants together are twice that. Declined and refused attempts count. From the [limits page](https://versine.com/docs/welcome), last updated 17 November 2026 |
 
 ---
 

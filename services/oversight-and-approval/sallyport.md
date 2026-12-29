@@ -10,8 +10,8 @@
 | **Stars** | [192 stars (snapshot: 2026-09-26)](https://github.com/OlegSotnikov/sallyport) |
 | **Classification** | `agent-native` |
 | **Category** | [Oversight & Approval Services](README.md) |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.8.16 published 2026-07-17 ([releases](https://github.com/OlegSotnikov/sallyport/releases)); last push 2026-07-19; 172 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Sallyport: credential security for AI coding agents); Latest release remains v0.8.16 (2026-07-17); last push remains 2026-07-19; stars are 172, down from 192 on 2026-09-26.; [repo metadata](https://api.github.com/repos/OlegSotnikov/sallyport) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.8.16 published 2026-07-17 ([releases](https://github.com/OlegSotnikov/sallyport/releases)); last push 2026-07-19; 172 stars; GitHub SPDX Apache-2.0; official site HTTP 200 (Sallyport: credential security for AI coding agents); Latest release remains v0.8.16 (2026-07-17); last push remains 2026-07-19; stars are 172, down from 192 on 2026-09-26.; [repo metadata](https://api.github.com/repos/OlegSotnikov/sallyport) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 | **Status** | Free Apache-2.0 Mac app; Apple Silicon and macOS 14+ only |
 
 ---

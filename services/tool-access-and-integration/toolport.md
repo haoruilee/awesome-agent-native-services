@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release v2.3.7 published 2026-11-16 ([releases](https://github.com/btsouth/toolport/releases)); last push 2026-11-17; 241 stars; GitHub SPDX MIT; official site HTTP 200 (Toolport: every MCP server, in every AI agent, set up once); [repo metadata](https://api.github.com/repos/btsouth/toolport) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v2.3.7 published 2026-11-16 ([releases](https://github.com/btsouth/toolport/releases)); last push 2026-11-17; 241 stars; GitHub SPDX MIT; official site HTTP 200 (Toolport: every MCP server, in every AI agent, set up once); [repo metadata](https://api.github.com/repos/btsouth/toolport) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 

@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/commerce-and-payments/agentspay.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentspay.md"
 tagline: "Crypto identity and embedded wallets for AI agents"
-website: "https://agentspay.dev"
+website: "https://github.com/AgentPayy/agentpayy-platform"
 repository: "https://github.com/AgentPayy/agentpayy-platform"
 ---
 
@@ -26,7 +26,7 @@ repository: "https://github.com/AgentPayy/agentpayy-platform"
 </ul>
 
 <ul class="service-page__links">
-<li><a href="https://agentspay.dev" rel="noopener noreferrer">Website ↗</a></li>
+<li><a href="https://github.com/AgentPayy/agentpayy-platform" rel="noopener noreferrer">Website ↗</a></li>
 <li><a href="https://github.com/AgentPayy/agentpayy-platform" rel="noopener noreferrer">Official repo ↗</a></li>
 <li><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/agentspay.md" rel="noopener noreferrer">Full dossier on GitHub ↗</a></li>
 </ul>

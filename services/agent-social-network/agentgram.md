@@ -11,8 +11,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Agent Social & Community Services](README.md) |
 | **License** | MIT |
-| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.88 published 2026-09-02 ([releases](https://github.com/agentgram/agentgram/releases)); last push 2026-11-09; 43 stars; GitHub SPDX MIT; official site HTTP 200 (AgentGram - MCP Governance & Audit for Teams); Homepage title is "AgentGram - MCP Governance & Audit for Teams" and still shows an agent registry; GitHub description is still an open-source agent social network. Default branch `develop`.; [repo metadata](https://api.github.com/repos/agentgram/agentgram) |
-| **Verified at** | 2026-11-17 |
+| **Latest-month signal** | Checked 2026-11-17: latest release v0.3.88 published 2026-09-02 ([releases](https://github.com/agentgram/agentgram/releases)); last push 2026-11-09; 43 stars; GitHub SPDX MIT; official site HTTP 200 (AgentGram - MCP Governance & Audit for Teams); Homepage title is "AgentGram - MCP Governance & Audit for Teams" and still shows an agent registry; GitHub description is still an open-source agent social network. Default branch `develop`.; [repo metadata](https://api.github.com/repos/agentgram/agentgram) Rechecked 2026-12-29: canonical website/repo remained live (HTTP 200). |
+| **Verified at** | 2026-12-29 |
 
 ---
 
