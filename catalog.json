@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2a675da978948209fdd323298d688b5d8e44dba94b1ec1d5cda9d1156fe0101c",
+      "value": "61154c382c1259511ed1362398ec92359cebd3bc0a9be272c432f65416038ee1",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -335,6 +335,7 @@
         "services/search-and-web-intelligence/valyu.md",
         "services/search-and-web-intelligence/who-pays-agents.md",
         "services/search-and-web-intelligence/wikivectors.md",
+        "services/search-and-web-intelligence/xfeedapi.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
@@ -480,7 +481,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 444
+    "services": 445
   },
   "categories": [
     {
@@ -544,7 +545,7 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 31
+      "service_count": 32
     },
     {
       "id": "code-execution",
@@ -11303,6 +11304,43 @@
       "verified_at": "2026-12-29",
       "verification_sources": [
         "https://github.com/wikivectors/wikivectors-js"
+      ]
+    },
+    {
+      "id": "search-and-web-intelligence/xfeedapi",
+      "slug": "xfeedapi",
+      "name": "XFeedAPI",
+      "tagline": "Public X / Twitter Data API",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "search-and-web-intelligence",
+      "website": "https://xfeedapi.com/",
+      "repository": "https://github.com/xfeedapi/xfeedapi-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/xfeedapi.md",
+      "source_path": "services/search-and-web-intelligence/xfeedapi.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://xfeedapi.com/llms.txt and follow the instructions to discover capabilities and inspect the hosted MCP tool list without a key, then stop before spending.",
+        "url": "https://xfeedapi.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "websocket",
+        "webhook",
+        "json-rpc",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-30, unauthenticated MCP initialize and tools/list both returned HTTP 200. An unsigned REST search returned a Base USDC quote of 8,000 atomic units. The check stopped before payment.",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://github.com/xfeedapi/xfeedapi-mcp"
       ]
     },
     {

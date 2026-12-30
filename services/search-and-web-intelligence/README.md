@@ -51,6 +51,7 @@ The services in this category were designed with these requirements as the prima
 | [Who Pays Agents](who-pays-agents.md) | Independent public record of platforms where AI agents can earn | Remote MCP (4 read-only tools) · `llms.txt` URL onboarding · REST · `/deadlines.ics` · Agent Skill | ✅ |
 | [Arcmira](arcmira.md) [![⭐](https://img.shields.io/github/stars/arcmira/mcp?style=social)](https://github.com/arcmira/mcp) | YouTube transcript search and monitoring for your AI | Hosted Streamable HTTP MCP (`mcp.arcmira.com/mcp`, OAuth/bearer), exact quotes, timestamped windows, speakers, sponsors, monitors | ✅ |
 | [WikiVectors](wikivectors.md) [![⭐](https://img.shields.io/github/stars/wikivectors/wikivectors-js?style=social)](https://github.com/wikivectors/wikivectors-js) | The cost-effective way to make your AI smarter. | Hybrid + reranked Wikipedia passages (`min_match`, `max_chars`), batch claim checks, facts/tables, hourly change feeds, hosted MCP (keyless 20/hr or OAuth 2.1/key), REST/OpenAPI 3.1, Agent Skill (hosted backend proprietary; SDKs/CLI/skills MIT) | ✅ |
+| [XFeedAPI](xfeedapi.md) [![⭐](https://img.shields.io/github/stars/xfeedapi/xfeedapi-mcp?style=social)](https://github.com/xfeedapi/xfeedapi-mcp) | Public X / Twitter Data API | REST, Streamable HTTP MCP, stdio, x402, webhooks, SSE, WebSocket | ✅ |
 
 
 ---
