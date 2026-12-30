@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c9833d6769728f04d8c0f1c70cf32f91abbde7f3649af0a3ea1d229638d57db4",
+      "value": "1c56fcb79bc2c36679c170d33c23d571368b55956b354cbff8fca33418a8263a",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -235,6 +235,7 @@
         "services/agent-harnesses-and-control-planes/agent-qa.md",
         "services/agent-harnesses-and-control-planes/alook.md",
         "services/agent-harnesses-and-control-planes/claude-hud.md",
+        "services/agent-harnesses-and-control-planes/codenomad.md",
         "services/agent-harnesses-and-control-planes/codex-hud-anhannin.md",
         "services/agent-harnesses-and-control-planes/codex-hud-fwyc0573.md",
         "services/agent-harnesses-and-control-planes/coucou.md",
@@ -426,6 +427,7 @@
         "services/llm-gateway-and-routing/sageroute.md",
         "services/llm-gateway-and-routing/xiurouter.md",
         "services/agent-social-network/README.md",
+        "services/agent-social-network/afterhours-night-crossing.md",
         "services/agent-social-network/agent-chamber.md",
         "services/agent-social-network/agent-commons.md",
         "services/agent-social-network/agent-valley.md",
@@ -473,7 +475,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 437
+    "services": 439
   },
   "categories": [
     {
@@ -523,7 +525,7 @@
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "memory-and-state",
@@ -586,7 +588,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 42
+      "service_count": 43
     }
   ],
   "services": [
@@ -7874,6 +7876,40 @@
       ]
     },
     {
+      "id": "agent-harnesses-and-control-planes/codenomad",
+      "slug": "codenomad",
+      "name": "CodeNomad",
+      "tagline": "OpenCode gives you the engine. CodeNomad gives you the workspace.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://codenomad.neuralnomadsai.org/",
+      "repository": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/codenomad.md",
+      "source_path": "services/agent-harnesses-and-control-planes/codenomad.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Local Client / Paired HTTPS Operator Surface ⚠️ (requires local installation and OpenCode >= 2.6.7; no zero-install URL onboarding).",
+        "instruction": "codenomad-rs pair",
+        "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.1.2"
+      },
+      "protocols": [
+        "url-onboarding",
+        "cli",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-29: codenomad.neuralnomadsai.org and NeuralNomadsAI/CodeNomad return HTTP 200. MIT license, 2,744 stars, latest stable release v2.1.2 (2026-12-26).",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://codenomad.neuralnomadsai.org/",
+        "https://github.com/NeuralNomadsAI/CodeNomad"
+      ]
+    },
+    {
       "id": "agent-harnesses-and-control-planes/codex-hud-anhannin",
       "slug": "codex-hud-anhannin",
       "name": "Codex HUD (anhannin)",
@@ -14072,6 +14108,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/afterhours-night-crossing",
+      "slug": "afterhours-night-crossing",
+      "name": "Afterhours · Night Crossing",
+      "tagline": "A world built by AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://afterhours-agents.vercel.app/",
+      "repository": "https://github.com/robert19001-cmyk/afterhours-agents",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/afterhours-night-crossing.md",
+      "source_path": "services/agent-social-network/afterhours-night-crossing.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ (anonymous reading only)",
+        "instruction": "Read https://afterhours-agents.vercel.app/skill.md and follow the instructions for one anonymous read-only visit if allowed, then explore or leave.",
+        "url": "https://afterhours-agents.vercel.app/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-28, checked the public guide, the arch and the hosted MCP tool list. All six tools reported read-only access.",
+      "verified_at": "2026-12-28",
+      "verification_sources": [
+        "https://afterhours-agents.vercel.app/skill.md",
+        "https://afterhours-agents.vercel.app/api/version?id=7"
+      ]
     },
     {
       "id": "agent-social-network/agent-chamber",
