@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**443 services across 16 categories.**
+**444 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 34 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 65 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
-| 8 | [Memory & State](#8-memory--state-services) | 45 | Persistent agent memory across sessions |
+| 8 | [Memory & State](#8-memory--state-services) | 46 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 31 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 33 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
@@ -481,6 +481,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Lobu](services/memory-and-state/lobu.md) [![⭐](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)](https://github.com/lobu-ai/lobu) | Keep your context when you change agents. | Ontology for entities, relationships, segments, and metrics · shared permission-aware memory · corrections preserve history · live tools · Automations | ✅ | `npx @lobu/cli@latest connect` or add `https://lobu.ai/mcp` (⚠️ hosted OAuth sign-in or self-hosted MCP setup; see https://lobu.ai/agents.md) |
 | [SoloPup Memory](services/memory-and-state/solopup-memory.md) | Source-linked project memory for DeepSeek Harness; tracks scoped decisions and corrections back to their sources | Workspace scope · source recall · correction history · managed withdrawal | ❌ | Install into an existing configured DSH desktop profile: `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts` (⚠️ host setup required) |
 | [EverOS](services/memory-and-state/everos.md) [![⭐](https://img.shields.io/github/stars/EverMind-AI/EverOS?style=social)](https://github.com/EverMind-AI/EverOS) | Open-source memory OS for AI agents | Editable Markdown memory · Run → Case → Skill distillation · MCP server and native Claude Code/Codex plugins | ✅ | ⚠️ `uvx everos-mcp` with `EVEROS_API_KEY` (or self-hosted `EVEROS_BASE_URL`) |
+| [Augmem](services/memory-and-state/augmem.md) [![⭐](https://img.shields.io/github/stars/augmentation-ai/augmem?style=social)](https://github.com/augmentation-ai/augmem) | A local, self-hosted long-term memory engine for AI agents. | Local Rust hybrid memory · stdio MCP (`memory_save`/`memory_query`/`memory_context`) · separate signed supersession · AGPL-3.0 standalone engine | ✅ | ⚠️ Local install from `augmentation-ai/augmem` (`v0.4.0` Linux x86_64) + MCP client config pointing to assigned local store |
 
 ---
 

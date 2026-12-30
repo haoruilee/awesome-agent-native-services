@@ -471,6 +471,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/augmem/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/auten/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
