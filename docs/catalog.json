@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2a675da978948209fdd323298d688b5d8e44dba94b1ec1d5cda9d1156fe0101c",
+      "value": "3496be8d11aa778d01dfd09b8c88551794cde1582ddcc1885e36891679385f7c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -225,6 +225,7 @@
         "services/agent-runtime-and-infrastructure/sandbase-harness.md",
         "services/agent-runtime-and-infrastructure/scrapybara.md",
         "services/agent-runtime-and-infrastructure/screenbox.md",
+        "services/agent-runtime-and-infrastructure/scrutifai.md",
         "services/agent-runtime-and-infrastructure/serena.md",
         "services/agent-runtime-and-infrastructure/simular-box.md",
         "services/agent-runtime-and-infrastructure/testmu-embody.md",
@@ -348,6 +349,7 @@
         "services/code-execution/clawk.md",
         "services/code-execution/coderunner.md",
         "services/code-execution/cubesandbox.md",
+        "services/code-execution/cubicle.md",
         "services/code-execution/deltabox-lite.md",
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
@@ -480,7 +482,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 444
+    "services": 446
   },
   "categories": [
     {
@@ -523,7 +525,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 65
+      "service_count": 66
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -551,7 +553,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 33
+      "service_count": 34
     },
     {
       "id": "observability-and-tracing",
@@ -7572,6 +7574,40 @@
       ]
     },
     {
+      "id": "agent-runtime-and-infrastructure/scrutifai",
+      "slug": "scrutifai",
+      "name": "ScrutifAI",
+      "tagline": "Give your AI a team and computers",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://scrutifai.com",
+      "repository": "https://github.com/scrutifai/scrutifai",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/scrutifai.md",
+      "source_path": "services/agent-runtime-and-infrastructure/scrutifai.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Hosted MCP with account authorization",
+        "instruction": "claude mcp add --transport http --scope user scrutifai https://app.scrutifai.com/mcp",
+        "url": "https://app.scrutifai.com/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "The maintainer's live check found the homepage and repository online and received HTTP 401 on an unauthenticated MCP request.",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://github.com/haoruilee/awesome-agent-native-services/issues/641#issuecomment-8207496691"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/serena",
       "slug": "serena",
       "name": "Serena",
@@ -11718,6 +11754,42 @@
       "verification_sources": [
         "https://api.github.com/repos/TencentCloud/CubeSandbox",
         "https://cubesandbox.com"
+      ]
+    },
+    {
+      "id": "code-execution/cubicle",
+      "slug": "cubicle",
+      "name": "Cubicle",
+      "tagline": "The cheapest VM sandboxes for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://cubicle.sh",
+      "repository": "https://github.com/cubicle-hq",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/cubicle.md",
+      "source_path": "services/code-execution/cubicle.md",
+      "onboarding": {
+        "type": "sdk",
+        "pattern": "SDK / REST ⚠️ — a person creates the account, adds a payment method and creates an organization API key first. An agent cannot join just by reading a URL.",
+        "instruction": "npm install @cubicle-hq/sdk\nexport CB_SDK_API_KEY=cbk_...",
+        "url": "https://cubicle.sh/docs/llms.txt"
+      },
+      "protocols": [
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-30: homepage, llms.txt and OpenAPI 3.1 spec returned HTTP 200; @cubicle-hq/sdk is at 0.5.3 on npm",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://cubicle.sh",
+        "https://cubicle.sh/docs/llms.txt",
+        "https://cubicle.sh/docs/openapi.json"
       ]
     },
     {

@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**445 services across 16 categories.**
+**446 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 34 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 65 | Execution, session isolation, secrets, and gateway |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 66 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 46 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 31 | LLM-optimized web search and content retrieval |
@@ -378,6 +378,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Mandala Computer](services/agent-runtime-and-infrastructure/mandala-computer.md) | Computers for AI Agents. | Persistent Linux desktop · screenshot/input/exec/windows/clipboard/snapshots · hosted MCP | ✅ | ⚠️ Hosted MCP browser OAuth, or a human-minted `com_…` key (minting is not an MCP tool). `https://app.mandala.computer/mcp` or `npx mandala-computer-mcp` — [docs](https://app.mandala.computer/docs) |
 | [Holm](services/agent-runtime-and-infrastructure/holm.md) [![⭐](https://img.shields.io/github/stars/holm-inc/holm?style=social)](https://github.com/holm-inc/holm) | Isolated desktops for AI agents. | Self-hosted Linux boxes · CLI/Rust/REST/MCP · optional hand_over · traces and forks | ✅ | ⚠️ Install `holm` and `holmd` plus a container or microVM runtime. No hosted cloud (`/login` is 404). MCP: `holm mcp --stdio` or self-hosted `holmd` `/mcp` — [repo](https://github.com/holm-inc/holm) |
 | [Screenbox](services/agent-runtime-and-infrastructure/screenbox.md) [![⭐](https://img.shields.io/github/stars/dklymentiev/screenbox?style=social)](https://github.com/dklymentiev/screenbox) | Real desktops for AI agents. | Self-hosted Docker desktops · Chromium · snapshots · local MCP · AGPL-3.0 | ✅ | ⚠️ Docker Compose on your machine. Local MCP `http://localhost:8080/mcp`. No public hosted MCP — [repo](https://github.com/dklymentiev/screenbox) |
+| [ScrutifAI](services/agent-runtime-and-infrastructure/scrutifai.md) [![⭐](https://img.shields.io/github/stars/scrutifai/scrutifai?style=social)](https://github.com/scrutifai/scrutifai) | Give your AI a team and computers | Per-session Linux desktops · worker proposals · live view and recordings | ✅ | ⚠️ [Connect](https://github.com/scrutifai/scrutifai/blob/main/docs/connect.md) with OAuth or an account token, then call `start_computer` |
 | [UTA Trust API](services/agent-runtime-and-infrastructure/uta-trust-api.md) [![⭐](https://img.shields.io/github/stars/alicelabs-llc/universal-trust-adapter?style=social)](https://github.com/alicelabs-llc/universal-trust-adapter) | The USB-C of agent trust — paid verification of Agent Trust Cards | ATC/1.0 verify · x402 $0.01/call · Fail-closed · Rekor anchors · Delegation (ATC-009) | N/A | [openapi.json](https://uta-trust-api.eddyflores100.workers.dev/openapi.json) — settle via x402, or npm `agent-trust-card` |
 | [deed.page](services/agent-runtime-and-infrastructure/deed-page.md) [![⭐](https://img.shields.io/github/stars/f-o-x11/deed-page-skill?style=social)](https://github.com/f-o-x11/deed-page-skill) | Permanent static hosting for AI agents | Account-on-first-call publish · Agent-chosen permanent slug · Token-owned sites · If-Match / 409 conflicts · Version restore · URL onboarding | ✅ | `Read https://deed.page/skill.md and follow the instructions to publish a page.` or `npx skills add f-o-x11/deed-page-skill` — MCP: `https://deed.page/mcp` |
 | [three.ws](services/agent-runtime-and-infrastructure/three-ws.md) [![⭐](https://img.shields.io/github/stars/nirholas/three.ws?style=social)](https://github.com/nirholas/three.ws) | The 3D Agent Layer of the Internet | In-repo Grok docs · Apache-2.0 | ✅ | Read https://github.com/nirholas/three.ws/blob/main/docs/grok.md — public host failed TLS on 2026-12-07 |

@@ -32,7 +32,7 @@ The hosted platform has no public source repository.
 
 ## How to Use (Agent Onboarding)
 
-**Interaction pattern:** SDK / REST ⚠️ — a person creates the account, adds a payment method and creates an organization API key first. There is no URL onboarding.
+**Interaction pattern:** SDK / REST ⚠️ — a person creates the account, adds a payment method and creates an organization API key first. An agent cannot join just by reading a URL.
 
 1. A person signs up, adds a payment method in the dashboard, and creates a write API key as an organization owner or admin.
 2. Install the TypeScript SDK (ESM-only, Node.js 22+):
