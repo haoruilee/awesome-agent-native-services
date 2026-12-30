@@ -28,6 +28,7 @@ No general-purpose approval workflow (Jira tickets, email threads, ServiceNow) w
 | [voicehook](voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | Remote MCP, HTTPS bridge (curl), CLI, Decision Board with typed answer events | ✅ |
 | [Pilot](pilot.md) [![⭐](https://img.shields.io/github/stars/rozetyp/pilot?style=social)](https://github.com/rozetyp/pilot) | When your agent gets stuck, a person steps in | Agent-initiated live browser handoff over CDP, Node SDK, Browser Use plugin, local stdio MCP, HTTP API | ✅ |
 | [Oversia](oversia.md) [![⭐](https://img.shields.io/github/stars/sentinel-governance/oversia-mcp?style=social)](https://github.com/sentinel-governance/oversia-mcp) | Your AI can spend and sign for you. Oversia makes it ask you first. | Remote MCP (OAuth 2.1): ask before acting, wait for the answer; HTTP API and OpenAPI for business decisions | ✅ |
+| [Pushary](pushary.md) [![⭐](https://img.shields.io/github/stars/Pushary/pushary-skill?style=social)](https://github.com/Pushary/pushary-skill) | Your agent froze, waiting for your yes. | Remote MCP (OAuth 2.1 or key), REST API, TypeScript and Python SDKs, coding-agent hooks, signed webhooks | ✅ |
 
 
 ---
