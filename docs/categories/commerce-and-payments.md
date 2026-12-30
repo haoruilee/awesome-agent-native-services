@@ -8,7 +8,7 @@ image: "/assets/images/editorial-commerce.webp"
 permalink: /categories/commerce-and-payments/
 page_kind: collection
 collection_number: "05"
-service_count: 33
+service_count: 34
 ---
 
 <p class="collection-source"><a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md">Collection notes ↗</a></p>
@@ -320,6 +320,20 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
+    <h2 class="service-card__title"><a href="https://safetocall.xyz" rel="noopener noreferrer">SafeToCall</a></h2>
+    <p class="listing-source">Listed on <a href="{{ '/services/safetocall/' | relative_url }}">The Agent-Native Index</a></p>
+    <p class="service-card__tagline">SafeToCall checks a token or contract before an AI agent sends money to it</p>
+    <div class="service-card__actions">
+      <a href="{{ '/services/safetocall/' | relative_url }}">Introduction</a>
+      <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/safetocall.md">Dossier ↗</a>
+      <a href="https://github.com/AvrahamAdvisory/safetocall-mcp">Official repo ↗</a>
+    </div>
+    </div>
+  </article>
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--07">
+    <span class="service-card__image" aria-hidden="true"></span>
+    <div class="service-card__copy">
+    <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
     <h2 class="service-card__title"><a href="https://secondsignruntime.com" rel="noopener noreferrer">SecondSign Core</a></h2>
     <p class="listing-source">Listed on <a href="{{ '/services/secondsign-core/' | relative_url }}">The Agent-Native Index</a></p>
     <p class="service-card__tagline">An independent transaction co-signer for AI agents that manage other people&#39;s money.</p>
@@ -330,7 +344,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--07">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -344,7 +358,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--08">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--09">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -358,7 +372,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--09">
+  <article class="service-card atlas-sheet--arrival atlas-visual--10">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -372,7 +386,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--10">
+  <article class="service-card atlas-sheet--arrival atlas-visual--11">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -385,7 +399,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--11">
+  <article class="service-card atlas-sheet--arrival atlas-visual--12">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -399,7 +413,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--12">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -413,7 +427,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--13">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--14">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -427,7 +441,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--14">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--15">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -440,7 +454,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--15">
+  <article class="service-card service-card--new atlas-sheet--arrival atlas-visual--16">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>
@@ -454,7 +468,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card atlas-sheet--arrival atlas-visual--16">
+  <article class="service-card atlas-sheet--service atlas-visual--01">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>Curated dossier</span><span>agent-native</span></div>
@@ -468,7 +482,7 @@ Those layers are mapped in [Payments for autonomous agents](/guides/payments-for
     </div>
     </div>
   </article>
-  <article class="service-card service-card--new atlas-sheet--service atlas-visual--01">
+  <article class="service-card service-card--new atlas-sheet--service atlas-visual--02">
     <span class="service-card__image" aria-hidden="true"></span>
     <div class="service-card__copy">
     <div class="service-card__overline"><span>New · Last 30 days</span><span>agent-native</span></div>

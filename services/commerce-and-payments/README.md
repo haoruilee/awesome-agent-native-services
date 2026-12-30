@@ -51,6 +51,7 @@ No legacy payment processor was designed with these requirements. The services i
 | [Younanix](younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet | URL Quick Scan, `request_quick_scan` payment instructions, verified directory, public benchmark, MIT thin client | ✅ |
 | [PactKept](pactkept.md) | The record your AI agent earns | HTTP check + OpenAPI, remote MCP (open, no auth; full connector OAuth 2.1), agent-signed direct deals, signed receipts, Merkle log (free sandbox beta) | ✅ |
 | [TxGuard](txguard.md) | Know what a transaction or token will do before your agent signs. | URL onboarding (`/skill.md`), REST + OpenAPI, remote Streamable HTTP MCP (21 tools, no key), A2A JSON-RPC, Agent Skills, free signed verdicts, paid x402 reports in Base USDC | ✅ |
+| [SafeToCall](safetocall.md) | SafeToCall checks a token or contract before an AI agent sends money to it | URL onboarding (`/llms.txt`), remote Streamable HTTP MCP (1 tool, free, no key), REST + OpenAPI over x402 in Base USDC, A2A JSON-RPC, Agent Skill, npm/PyPI client packages, signed advisory verdicts with `not_checked[]` | ✅ |
 
 
 ---
