@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "18cf3f03e6c89da7b0d86babda2b75d1f232e34023a82899e63fb61201636bfc",
+      "value": "0d6ed3cb19a6e974835a091d6cb955ec6f145bc01b9980956b910eead00c0e52",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -338,6 +338,7 @@
         "services/code-execution/aristotle.md",
         "services/code-execution/axern.md",
         "services/code-execution/bead.md",
+        "services/code-execution/blazebox.md",
         "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
@@ -476,7 +477,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 440
+    "services": 441
   },
   "categories": [
     {
@@ -547,7 +548,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "observability-and-tracing",
@@ -11364,6 +11365,44 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/blazebox",
+      "slug": "blazebox",
+      "name": "BlazeBox",
+      "tagline": "Fast, isolated computers for your AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://blazebox.ai",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/blazebox.md",
+      "source_path": "services/code-execution/blazebox.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "OpenSandbox SDK or CLI ⚠️ — a person signs up and creates a project API key first",
+        "instruction": "pip install opensandbox\nexport OPEN_SANDBOX_DOMAIN=api-in.blazebox.ai\nexport OPEN_SANDBOX_API_KEY=bbin_...",
+        "url": "https://console.blazebox.ai/sign-up"
+      },
+      "protocols": [
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-29: homepage, features, quickstart and llms.txt returned HTTP 200. GET https://api-in.blazebox.ai/v1/sandboxes without a key returned HTTP 401 Missing API key",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://blazebox.ai",
+        "https://blazebox.ai/features",
+        "https://blazebox.ai/docs/quickstart",
+        "https://blazebox.ai/llms.txt",
+        "https://api-in.blazebox.ai/v1/sandboxes"
+      ]
     },
     {
       "id": "code-execution/boxfork",

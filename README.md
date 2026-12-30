@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**440 services across 16 categories.**
+**441 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -101,7 +101,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 45 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 31 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 32 | Secure sandboxes for AI-generated code |
+| 10 | [Code Execution](#10-code-execution-services) | 33 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
@@ -564,6 +564,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Kimina Lean Server](services/code-execution/kimina-lean-server.md) [![⭐](https://img.shields.io/github/stars/project-numina/kimina-lean-server?style=social)](https://github.com/project-numina/kimina-lean-server) | Check Lean 4 code at scale | Parallel pooled Lean 4 REPL workers · LRU Mathlib import cache · batch HTTP verification API · `kimina-client` SDK | ⚠️ | ⚠️ Self-host FastAPI/Docker server, then `pip install kimina-client` |
 | [LumiCage](services/code-execution/lumicage.md) | Sandboxes for AI agents, compatible with E2B's SDKs | Firecracker microVMs in Singapore (`sg1`) · 143 ms create / 145 ms resume · Pause/resume, persistent volumes & forks · Egress allowlists with header secret injection · Hosted remote MCP | ✅ | ⚠️ Human console signup, $1 card verification & API key required — then `E2B_DOMAIN=lumicage.dev` or MCP `https://mcp.lumicage.dev/mcp` ([llms.txt](https://lumicage.com/llms.txt)) |
 | [Platinum](services/code-execution/platinum.md) [![⭐](https://img.shields.io/github/stars/kortix-ai/platinum?style=social)](https://github.com/kortix-ai/platinum) | The full-stack agent cloud. | Bare-metal Cloud Hypervisor microVMs · memory-preserving stop/start · `?resume=true` · disk snapshots/forks · egress-proxy secrets · Elastic License 2.0 | ✅ | ⚠️ Dashboard scoped key, `pt login`, or OAuth 2.1 browser sign-in required (`https://api.platinum.dev/mcp`, [llms.txt](https://www.platinum.dev/llms.txt)) |
+| [BlazeBox](services/code-execution/blazebox.md) | Fast, isolated computers for your AI agents. | Firecracker microVMs from templates · Kata Containers from container images · Warm start · Pause/resume with memory · Credential Vault · Per-domain outbound rules | ⚠️ | ⚠️ A person signs up and creates a project API key, then `pip install opensandbox` and set `OPEN_SANDBOX_DOMAIN=api-in.blazebox.ai` ([quickstart](https://blazebox.ai/docs/quickstart)) |
 
 ---
 

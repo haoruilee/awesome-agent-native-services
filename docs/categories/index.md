@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 440 agent-native services across 16 curated infrastructure collections."
+description: "Browse 441 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -83,7 +83,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">10</span>
     <span class="collection-card__title">Code Execution</span>
-    <span class="collection-card__count">32</span>
+    <span class="collection-card__count">33</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--11" href="{{ '/categories/observability-and-tracing/' | relative_url }}">
