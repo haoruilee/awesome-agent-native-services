@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "0d6ed3cb19a6e974835a091d6cb955ec6f145bc01b9980956b910eead00c0e52",
+      "value": "facc1d6227a1fe6fb288e26faf003f1e48e4786313ba9b46b1604223a83f6cdd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -205,6 +205,7 @@
         "services/agent-runtime-and-infrastructure/lusor.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
         "services/agent-runtime-and-infrastructure/mario-radar.md",
+        "services/agent-runtime-and-infrastructure/mcp-redact.md",
         "services/agent-runtime-and-infrastructure/mobile-next.md",
         "services/agent-runtime-and-infrastructure/mobilebox.md",
         "services/agent-runtime-and-infrastructure/mobilerun.md",
@@ -477,7 +478,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 441
+    "services": 442
   },
   "categories": [
     {
@@ -520,7 +521,7 @@
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 64
+      "service_count": 65
     },
     {
       "id": "agent-harnesses-and-control-planes",
@@ -6843,6 +6844,42 @@
         "https://marioradar.com/llms.txt",
         "https://github.com/SimplibotAI/mario-plugin",
         "https://www.skills.sh/simplibotai/mario-plugin"
+      ]
+    },
+    {
+      "id": "agent-runtime-and-infrastructure/mcp-redact",
+      "slug": "mcp-redact",
+      "name": "mcp-redact",
+      "tagline": "Local, zero-upload MCP server for reversible PII & secret redaction.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://github.com/longint2/mcp-redact",
+      "repository": "https://github.com/longint2/mcp-redact",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mcp-redact.md",
+      "source_path": "services/agent-runtime-and-infrastructure/mcp-redact.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (stdio) + coding-time SKILL.md — ⚠️ local MCP client configuration is required; this is not a one-URL join path.",
+        "instruction": "claude mcp add mcp-redact -- npx -y github:longint2/mcp-redact",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "stdio",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29 (UTC): repository, README, SKILL.md, and v0.1.0 release returned HTTP 200. Public repo, default branch main at a6dc3be, v0.1.0, MIT, 0 Stars. Live-tested npx -y github:longint2/mcp-redact under Node.js v24.6.0 over stdio: completed MCP initialize (mcp-redact v0.1.0) and tools/list returning all five tools (redact_text, redact_file, restore_text, scan_secrets, clear_vault).",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://github.com/longint2/mcp-redact",
+        "https://github.com/longint2/mcp-redact/blob/main/README.md",
+        "https://github.com/longint2/mcp-redact/blob/main/SKILL.md",
+        "https://github.com/longint2/mcp-redact/releases/tag/v0.1.0"
       ]
     },
     {
