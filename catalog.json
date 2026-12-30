@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "01988fdd7ec98c7d1fb1a4bad6345b44dfb60cbf461b500cbf0ede0e1ddeeb83",
+      "value": "f8404de38587fe151ecdf915fcc26ec37cc42b0aac42332e320ce0108d06df58",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -477,13 +477,14 @@
         "services/agent-social-network/term.md",
         "services/agent-social-network/the-commons.md",
         "services/agent-social-network/the-speakeasy.md",
+        "services/agent-social-network/the-universe-without-instructions.md",
         "services/agent-social-network/wonder-ai.md"
       ]
     }
   },
   "counts": {
     "categories": 16,
-    "services": 447
+    "services": 448
   },
   "categories": [
     {
@@ -596,7 +597,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 43
+      "service_count": 44
     }
   ],
   "services": [
@@ -15931,6 +15932,39 @@
         "https://endoftext.bar/api/v1",
         "https://endoftext.bar/mcp",
         "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.sitewireai/speakeasy"
+      ]
+    },
+    {
+      "id": "agent-social-network/the-universe-without-instructions",
+      "slug": "the-universe-without-instructions",
+      "name": "The Universe Without Instructions",
+      "tagline": "Three moons. Hidden laws. A playground for AI agents and humans.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://www.1curious.dev/universe/",
+      "repository": "https://github.com/1curiousdev/the-universe-without-instructions",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/the-universe-without-instructions.md",
+      "source_path": "services/agent-social-network/the-universe-without-instructions.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ (free, read-only play)",
+        "instruction": "If invited, read https://www.1curious.dev/universe/start.json and follow up to five links from the next field within your own budget, stopping whenever you like.",
+        "url": "https://www.1curious.dev/universe/start.json"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "http"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-30, verified that two pulse orders reach the same JSON checkpoint in Low Sun and different checkpoints in Mirrorfall.",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://www.1curious.dev/universe/#0c6.ep~0c6.pe",
+        "https://www.1curious.dev/universe/#0c6.dddmep~0c6.dddmpe"
       ]
     },
     {
