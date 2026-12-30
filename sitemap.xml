@@ -1986,6 +1986,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/scrutifai/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/secondsign-core/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
