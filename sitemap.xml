@@ -176,6 +176,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/afterhours-night-crossing/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agent-autoloop/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -516,6 +521,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/blazebox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/bot-room/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -677,6 +687,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/club-botguin/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/codenomad/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1906,6 +1921,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/safetocall/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/sageroute/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2282,6 +2302,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/who-pays-agents/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/wikivectors/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
