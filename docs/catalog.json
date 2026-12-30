@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-29",
-  "generated_at": "2026-12-29",
+  "catalog_version": "2026-12-30",
+  "generated_at": "2026-12-30",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "81a279edb699c6e223de1c903fd97d3f01302b730a0688831db4cd47cc765d2f",
+      "value": "2a675da978948209fdd323298d688b5d8e44dba94b1ec1d5cda9d1156fe0101c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -258,6 +258,7 @@
         "services/agent-harnesses-and-control-planes/yylo.md",
         "services/memory-and-state/README.md",
         "services/memory-and-state/agentmemory.md",
+        "services/memory-and-state/augmem.md",
         "services/memory-and-state/beads.md",
         "services/memory-and-state/claude-mem.md",
         "services/memory-and-state/cognee.md",
@@ -479,7 +480,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 443
+    "services": 444
   },
   "categories": [
     {
@@ -536,7 +537,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 45
+      "service_count": 46
     },
     {
       "id": "search-and-web-intelligence",
@@ -8629,6 +8630,40 @@
       "verification_sources": [
         "https://github.com/rohitg00/agentmemory/releases",
         "https://api.github.com/repos/rohitg00/agentmemory"
+      ]
+    },
+    {
+      "id": "memory-and-state/augmem",
+      "slug": "augmem",
+      "name": "Augmem",
+      "tagline": "A local, self-hosted long-term memory engine for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://github.com/augmentation-ai/augmem",
+      "repository": "https://github.com/augmentation-ai/augmem",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/augmem.md",
+      "source_path": "services/memory-and-state/augmem.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local stdio MCP server (memory_save, memory_query, memory_context) backed by a local Rust memory store, plus Python and scriptable CLI interfaces.",
+        "instruction": "# Example workflow after configuring the local stdio MCP server:\n# 1. Agent calls memory_save to record a project decision\n# 2. Session exits; a fresh session opens the same local store\n# 3. Fresh agent calls memory_query / memory_context to recall it",
+        "url": "https://github.com/augmentation-ai/augmem/releases/tag/v0.4.0"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-30: augmentation-ai/augmem (AGPL-3.0, 3 stars), v0.4.0 release (Linux x86_64 build), and augmentationai.com all returned HTTP 200",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://github.com/augmentation-ai/augmem",
+        "https://github.com/augmentation-ai/augmem/releases/tag/v0.4.0",
+        "https://augmentationai.com/"
       ]
     },
     {
