@@ -2341,6 +2341,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/xfeedapi/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/xiurouter/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
