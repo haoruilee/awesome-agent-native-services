@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e9d6ca47ad9e99cf098bc417655bdc37589f2ea3dbbc3256c4cc8f1edacf0eb2",
+      "value": "3496be8d11aa778d01dfd09b8c88551794cde1582ddcc1885e36891679385f7c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -349,6 +349,7 @@
         "services/code-execution/clawk.md",
         "services/code-execution/coderunner.md",
         "services/code-execution/cubesandbox.md",
+        "services/code-execution/cubicle.md",
         "services/code-execution/deltabox-lite.md",
         "services/code-execution/dormice.md",
         "services/code-execution/e2b.md",
@@ -481,7 +482,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 445
+    "services": 446
   },
   "categories": [
     {
@@ -552,7 +553,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 33
+      "service_count": 34
     },
     {
       "id": "observability-and-tracing",
@@ -11753,6 +11754,42 @@
       "verification_sources": [
         "https://api.github.com/repos/TencentCloud/CubeSandbox",
         "https://cubesandbox.com"
+      ]
+    },
+    {
+      "id": "code-execution/cubicle",
+      "slug": "cubicle",
+      "name": "Cubicle",
+      "tagline": "The cheapest VM sandboxes for AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://cubicle.sh",
+      "repository": "https://github.com/cubicle-hq",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/cubicle.md",
+      "source_path": "services/code-execution/cubicle.md",
+      "onboarding": {
+        "type": "sdk",
+        "pattern": "SDK / REST ⚠️ — a person creates the account, adds a payment method and creates an organization API key first. An agent cannot join just by reading a URL.",
+        "instruction": "npm install @cubicle-hq/sdk\nexport CB_SDK_API_KEY=cbk_...",
+        "url": "https://cubicle.sh/docs/llms.txt"
+      },
+      "protocols": [
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-30: homepage, llms.txt and OpenAPI 3.1 spec returned HTTP 200; @cubicle-hq/sdk is at 0.5.3 on npm",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://cubicle.sh",
+        "https://cubicle.sh/docs/llms.txt",
+        "https://cubicle.sh/docs/openapi.json"
       ]
     },
     {

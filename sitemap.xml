@@ -821,6 +821,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/cubicle/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/cx/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
