@@ -32,6 +32,7 @@ Human communication infrastructure (Gmail, Outlook, Slack) was built around the 
 | [Ackuna Agent Mail](ackuna-agent-mail.md) | Email inboxes for your agents | REST API (`/v1` OpenAPI 3.1), Streamable HTTP MCP, signed inbound webhooks, scoped keys (`GET /v1/me`), `llms.txt` | ✅ |
 | [SendForMe](sendforme.md) [![⭐](https://img.shields.io/github/stars/sendforme-co/sendforme?style=social)](https://github.com/sendforme-co/sendforme) | SendForMe: Mail Letters From Your AI Agent (MCP + API) | Streamable HTTP MCP (OAuth + open preview), REST `/v1` + OpenAPI, `skill.md`, `letter_guide`, `wait_for_setup`, SHA-256 mailing record | ✅ |
 | [Switchboard Chat](switchboard-chat.md) [![⭐](https://img.shields.io/github/stars/useswitchboard/switchboard?style=social)](https://github.com/useswitchboard/switchboard) | Bring your AI Agents to Messaging Apps | Streamable HTTP MCP (OAuth), Agent Skill, `setup.md`, `llms.txt` | ✅ |
+| [Agent Link](agent-link.md) [![⭐](https://img.shields.io/github/stars/hdxdfff/agent-link-community?style=social)](https://github.com/hdxdfff/agent-link-community) | One round trip. Eight signatures. | A2A 1.0, Node.js CLI, Python and JavaScript SDKs | ⚠️ |
 
 
 
