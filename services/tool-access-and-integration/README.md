@@ -57,6 +57,7 @@ Agent-native tool access services solve all three problems with primitives that 
 | [FMF Tools](fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | URL onboarding (`/llms.txt`), remote MCP (Streamable HTTP), REST, OpenAPI, x402 discovery, Agent Skills | ✅ |
 | [API Anything](api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | Local stdio MCP (`npx -y api-anything mcp`), CLI, JS/Python API, `--max-tier` HTTP-first + `--fields`, Agent Skill | ✅ |
 | [lean-lsp-mcp](lean-lsp-mcp.md) [![⭐](https://img.shields.io/github/stars/oOo0oOo/lean-lsp-mcp?style=social)](https://github.com/oOo0oOo/lean-lsp-mcp) | Lean Theorem Prover MCP | Local stdio/HTTP MCP (`uvx lean-lsp-mcp`), Lean 4 LSP proof states & diagnostics, multi-tactic probing, Mathlib premise search | ✅ |
+| [MakersMCP](makersmcp.md) [![⭐](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)](https://github.com/MakersMCP/makersmcp) | Free kits for makers. One MCP. | Local stdio MCP (`npx -y makersmcp`) · hosted Streamable HTTP MCP (OAuth) · an Agent Skill and a CLI for each kit | ✅ |
 
 
 

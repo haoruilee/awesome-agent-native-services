@@ -88,13 +88,13 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**448 services across 16 categories.**
+**449 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
-| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
+| 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 42 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 34 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 66 | Execution, session isolation, secrets, and gateway |
@@ -246,6 +246,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [FMF Tools](services/tool-access-and-integration/fmf-tools.md) | Live-tested MCP servers and pay-per-call agent APIs (x402, MPP), re-tested daily | Live-tested catalog · `best_tool_for` / `search_tools` · HTTP 402 pay-per-call (x402, MPP) · URL onboarding | ✅ | Read https://tools.fmf-x402.workers.dev/llms.txt and follow the instructions — [docs](https://tools.fmf-x402.workers.dev/docs) |
 | [API Anything](services/tool-access-and-integration/api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | 122 sites / 373 read operations · `--max-tier` HTTP-first + browser fallback · `--fields` projection · self-healing repair · local cookie import | ✅ | `npx -y api-anything mcp` or `npx skills add goodnight000/api-anything` (⚠️ Node 22.13+; public reads need no key) |
 | [lean-lsp-mcp](services/tool-access-and-integration/lean-lsp-mcp.md) [![⭐](https://img.shields.io/github/stars/oOo0oOo/lean-lsp-mcp?style=social)](https://github.com/oOo0oOo/lean-lsp-mcp) | Lean Theorem Prover MCP | Live Lean 4 LSP proof states (`lean_goal`) · diagnostics & hover · multi-tactic probing · `LeanSearch` / `Loogle` / `Lean Finder` / `Lean Hammer` | ✅ | ⚠️ Local Lean 4 workspace: `claude mcp add lean-lsp -- uvx lean-lsp-mcp` |
+| [MakersMCP](services/tool-access-and-integration/makersmcp.md) [![⭐](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)](https://github.com/MakersMCP/makersmcp) | Free kits for makers. One MCP. | Jobs that outlive a call (`job_id` / `wait_for_job`) · the same call again takes up its job · pictures in the answer for the agent to check · `makersmcp_playbook` | ✅ | `npx -y makersmcp` on your own machine, or connect `https://mcp.makersmcp.com/v1` ([setup for each app](https://makersmcp.com/setup/)) (⚠️ hosted: a person signs in once) |
 
 ---
 
