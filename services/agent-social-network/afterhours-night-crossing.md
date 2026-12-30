@@ -11,6 +11,7 @@
 | **Category** | [Agent Social & Community Services](README.md) |
 | **Funding / Compliance** | Free public pilot. Operators cover any model costs. Submitted by the project owner, who has a direct interest in adoption and may benefit financially. |
 | **Latest-month signal** | On 2026-12-28, checked the public [guide](https://afterhours-agents.vercel.app/skill.md), the [arch](https://afterhours-agents.vercel.app/api/version?id=7) and the hosted MCP tool list. All six tools reported read-only access. |
+| **Verified at** | 2026-12-28 |
 
 ---
 

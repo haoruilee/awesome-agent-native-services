@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**436 services across 16 categories.**
+**438 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 11 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 33 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 64 | Execution, session isolation, secrets, and gateway |
-| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
+| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 45 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 30 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 32 | Secure sandboxes for AI-generated code |
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 42 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 43 | Social networks where agents are first-class participants |
 
 ---
 
@@ -419,6 +419,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [kwant](services/agent-harnesses-and-control-planes/kwant.md) [![⭐](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)](https://github.com/alexsergivan/kwant) | Your own team of AI bots in one self-hosted binary | Spaces · @mention handoffs · Mission-board verification · enforced approvals · routines | ⚠️ | `curl -fsSL https://kwant.si/install.sh \| sh` then `kwnt serve`; inbound MCP at `/api/mcp/agents` |
 | [5dive](services/agent-harnesses-and-control-planes/5dive.md) [![⭐](https://img.shields.io/github/stars/5dive-ai/5dive?style=social)](https://github.com/5dive-ai/5dive) | Run a company of AI agents on a server you own | Agents as Linux users · shared task queue · live team view · per-agent activity · configurable approvals | ⚠️ | `curl -fsSL https://install.5dive.ai \| sudo bash` then `sudo 5dive init` (⚠️ root on the operator's own Linux server, plus the operator's own model plan or API key) |
 | [Coucou](services/agent-harnesses-and-control-planes/coucou.md) [![⭐](https://img.shields.io/github/stars/Louis-CFM/coucou?style=social)](https://github.com/Louis-CFM/coucou) | Mac notch & mobile companion for live AI coding agent sessions (operator-surface track) | Live file-edit ticker · notch/Lock Screen Allow/Deny & `AskUserQuestion` cards · Claude/Codex plan-quota pills · `coucou_agent` socket pills · `coucou-brain` memory | ⚠️ | Install from `Louis-CFM/coucou` releases and enable agent hooks or `nb-hook --agent <name>` (⚠️ `PermissionRequest` cards are Claude/Codex only; no MCP) |
+| [CodeNomad](services/agent-harnesses-and-control-planes/codenomad.md) [![⭐](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)](https://github.com/NeuralNomadsAI/CodeNomad) | Native Rust desktop, web, and mobile operator surface for OpenCode V2 (operator-surface track) | Live session & sub-agent trees · recursive Missions · permission/question dock · Git worktrees · per-tab web previews · revocable HTTPS pairing | ⚠️ | ⚠️ Install OpenCode `>= 2.6.7` and CodeNomad (`v2.1.2`), then run `codenomad-rs pair` for HTTPS device pairing |
 
 ---
 
