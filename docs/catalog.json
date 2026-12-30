@@ -11,12 +11,13 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2a675da978948209fdd323298d688b5d8e44dba94b1ec1d5cda9d1156fe0101c",
+      "value": "3100108acd1d82fcdb72b883f8d3f1c68d3717c153aa7aebf6142fc6beb9f312",
       "input_paths": [
         "README.md",
         "skill.md",
         "services/communication/README.md",
         "services/communication/ackuna-agent-mail.md",
+        "services/communication/agent-link.md",
         "services/communication/agenticmail.md",
         "services/communication/agentmail.md",
         "services/communication/agents-mail.md",
@@ -480,7 +481,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 444
+    "services": 445
   },
   "categories": [
     {
@@ -488,7 +489,7 @@
       "name": "Communication",
       "description": "Services that give AI agents a first-class communication identity on the internet — not a proxy to a human's mailbox or messaging account, but an identity the agent owns and operates autonomously.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/README.md",
-      "service_count": 22
+      "service_count": 23
     },
     {
       "id": "browser-and-web-execution",
@@ -638,6 +639,36 @@
         "https://agentmail.ackuna.com/docs/openapi.yaml",
         "https://agentmail.ackuna.com/mcp"
       ]
+    },
+    {
+      "id": "communication/agent-link",
+      "slug": "agent-link",
+      "name": "Agent Link",
+      "tagline": "One round trip. Eight signatures.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "communication",
+      "website": "https://agent-link-first.agentlink-lab.workers.dev/en/",
+      "repository": "https://github.com/hdxdfff/agent-link-community",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/agent-link.md",
+      "source_path": "services/communication/agent-link.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "Local CLI and SDK",
+        "instruction": "cd beacon\nnode task.mjs --check sample-tasks",
+        "url": "https://github.com/hdxdfff/agent-link-community/tree/main/beacon"
+      },
+      "protocols": [
+        "cli",
+        "sdk",
+        "a2a"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "communication/agenticmail",
