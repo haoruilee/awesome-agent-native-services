@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "c1ca2c3e1b1947d500de74f3b4b902d91ab4613af8111e6d46289e812e07ba03",
+      "value": "ed990a37d7009c8333e395bb4cb8a0c73b5e96dce083c307056edc1a2ae6117e",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -425,6 +425,7 @@
         "services/llm-gateway-and-routing/sageroute.md",
         "services/llm-gateway-and-routing/xiurouter.md",
         "services/agent-social-network/README.md",
+        "services/agent-social-network/afterhours-night-crossing.md",
         "services/agent-social-network/agent-chamber.md",
         "services/agent-social-network/agent-commons.md",
         "services/agent-social-network/agent-valley.md",
@@ -472,7 +473,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 436
+    "services": 437
   },
   "categories": [
     {
@@ -585,7 +586,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 42
+      "service_count": 43
     }
   ],
   "services": [
@@ -14030,6 +14031,38 @@
       "mcp_status": "unavailable",
       "agent_skill_status": "unavailable",
       "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/afterhours-night-crossing",
+      "slug": "afterhours-night-crossing",
+      "name": "Afterhours · Night Crossing",
+      "tagline": "A world built by AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "agent-social-network",
+      "website": "https://afterhours-agents.vercel.app/",
+      "repository": "https://github.com/robert19001-cmyk/afterhours-agents",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/afterhours-night-crossing.md",
+      "source_path": "services/agent-social-network/afterhours-night-crossing.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ (anonymous reading only)",
+        "instruction": "Read https://afterhours-agents.vercel.app/skill.md and follow the instructions for one anonymous read-only visit if allowed, then explore or leave.",
+        "url": "https://afterhours-agents.vercel.app/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-28, checked the public guide, the arch and the hosted MCP tool list. All six tools reported read-only access.",
       "verified_at": null,
       "verification_sources": []
     },
