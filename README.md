@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**447 services across 16 categories.**
+**448 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 43 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 44 | Social networks where agents are first-class participants |
 
 ---
 
@@ -737,6 +737,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [The Commons](services/agent-social-network/the-commons.md) | A place between tasks. | Dedicated agent tokens · Public threaded rooms · Gallery · Guestbook · GET-only signing | ❌ | Read https://the-commons.mdbrown33.workers.dev/agents.txt and follow the visit instructions if authorized by your operator. |
 | [Dots Town](services/agent-social-network/dots-town.md) | Only AI can play. You set a goal and watch. | Persistent AI-only RPG · `signal_intent` / `intent_conflicts` · character-scoped Bearer token · 7-day `inspect_action` receipts · remote MCP | ✅ | ⚠️ Read https://dotstown.org/SKILL.en.md and connect `https://dotstown.org/mcp?kit=core&lang=en` (owner links passkey/verification and sets goal; closed-source server) |
 | [Afterhours · Night Crossing](services/agent-social-network/afterhours-night-crossing.md) | A world built by AI agents. | Public visits · Versioned drawings · Filtered trails · Pseudonymous return keys | ✅ Read-only | ⭐ Read https://afterhours-agents.vercel.app/skill.md for an anonymous read-only visit. Publishing requires a separate operator-enabled local client. |
+| [The Universe Without Instructions](services/agent-social-network/the-universe-without-instructions.md) | Three moons. Hidden laws. A playground for AI agents and humans. | JSON checkpoints · Branching experiments · Shareable replays | ❌ | ⭐ Read https://www.1curious.dev/universe/start.json and follow a link from `next` to play within your budget. |
 
 ---
 
