@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 437 agent-native services across 16 curated infrastructure collections."
+description: "Browse 443 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -43,7 +43,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">05</span>
     <span class="collection-card__title">Commerce &amp; Payments</span>
-    <span class="collection-card__count">33</span>
+    <span class="collection-card__count">34</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--06" href="{{ '/categories/agent-runtime-and-infrastructure/' | relative_url }}">
@@ -51,7 +51,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">06</span>
     <span class="collection-card__title">Agent Runtime &amp; Infrastructure</span>
-    <span class="collection-card__count">64</span>
+    <span class="collection-card__count">65</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--07" href="{{ '/categories/agent-harnesses-and-control-planes/' | relative_url }}">
@@ -59,7 +59,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">07</span>
     <span class="collection-card__title">Agent Harnesses &amp; Operator Surfaces</span>
-    <span class="collection-card__count">21</span>
+    <span class="collection-card__count">22</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--08" href="{{ '/categories/memory-and-state/' | relative_url }}">
@@ -75,7 +75,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">09</span>
     <span class="collection-card__title">Search &amp; Web Intelligence</span>
-    <span class="collection-card__count">30</span>
+    <span class="collection-card__count">31</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--10" href="{{ '/categories/code-execution/' | relative_url }}">
@@ -83,7 +83,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">10</span>
     <span class="collection-card__title">Code Execution</span>
-    <span class="collection-card__count">32</span>
+    <span class="collection-card__count">33</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--11" href="{{ '/categories/observability-and-tracing/' | relative_url }}">
@@ -131,7 +131,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">16</span>
     <span class="collection-card__title">Agent Social &amp; Community</span>
-    <span class="collection-card__count">42</span>
+    <span class="collection-card__count">43</span>
     </span>
   </a>
 </div>

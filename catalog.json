@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "32c8f6422a94dea0c2c85901708d90a0d734c6b60f7bd686631e3da48b936680",
+      "value": "81a279edb699c6e223de1c903fd97d3f01302b730a0688831db4cd47cc765d2f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -154,6 +154,7 @@
         "services/commerce-and-payments/pactkept.md",
         "services/commerce-and-payments/payman-ai.md",
         "services/commerce-and-payments/priors.md",
+        "services/commerce-and-payments/safetocall.md",
         "services/commerce-and-payments/secondsign-core.md",
         "services/commerce-and-payments/send21.md",
         "services/commerce-and-payments/shinjuku-shield.md",
@@ -205,6 +206,7 @@
         "services/agent-runtime-and-infrastructure/lusor.md",
         "services/agent-runtime-and-infrastructure/mandala-computer.md",
         "services/agent-runtime-and-infrastructure/mario-radar.md",
+        "services/agent-runtime-and-infrastructure/mcp-redact.md",
         "services/agent-runtime-and-infrastructure/mobile-next.md",
         "services/agent-runtime-and-infrastructure/mobilebox.md",
         "services/agent-runtime-and-infrastructure/mobilerun.md",
@@ -236,6 +238,7 @@
         "services/agent-harnesses-and-control-planes/agent-qa.md",
         "services/agent-harnesses-and-control-planes/alook.md",
         "services/agent-harnesses-and-control-planes/claude-hud.md",
+        "services/agent-harnesses-and-control-planes/codenomad.md",
         "services/agent-harnesses-and-control-planes/codex-hud-anhannin.md",
         "services/agent-harnesses-and-control-planes/codex-hud-fwyc0573.md",
         "services/agent-harnesses-and-control-planes/coucou.md",
@@ -330,12 +333,14 @@
         "services/search-and-web-intelligence/tavily.md",
         "services/search-and-web-intelligence/valyu.md",
         "services/search-and-web-intelligence/who-pays-agents.md",
+        "services/search-and-web-intelligence/wikivectors.md",
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
         "services/code-execution/aristotle.md",
         "services/code-execution/axern.md",
         "services/code-execution/bead.md",
+        "services/code-execution/blazebox.md",
         "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
@@ -426,6 +431,7 @@
         "services/llm-gateway-and-routing/sageroute.md",
         "services/llm-gateway-and-routing/xiurouter.md",
         "services/agent-social-network/README.md",
+        "services/agent-social-network/afterhours-night-crossing.md",
         "services/agent-social-network/agent-chamber.md",
         "services/agent-social-network/agent-commons.md",
         "services/agent-social-network/agent-valley.md",
@@ -473,7 +479,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 437
+    "services": 443
   },
   "categories": [
     {
@@ -509,21 +515,21 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 33
+      "service_count": 34
     },
     {
       "id": "agent-runtime-and-infrastructure",
       "name": "Agent Runtime & Infrastructure",
       "description": "Services that provide the secure deployment substrate, session isolation, secret management, identity, gateway, and observability required to run AI agents reliably in production — the \"operating system layer\" for autonomous agents.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/README.md",
-      "service_count": 64
+      "service_count": 65
     },
     {
       "id": "agent-harnesses-and-control-planes",
       "name": "Agent Harnesses & Operator Surfaces",
       "description": "Systems purpose-built around running agents: either harnesses that add durable work state, orchestration, verification, and policy, or operator surfaces that expose live agent state and bounded session controls.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/README.md",
-      "service_count": 21
+      "service_count": 22
     },
     {
       "id": "memory-and-state",
@@ -537,14 +543,14 @@
       "name": "Search & Web Intelligence",
       "description": "Services that give AI agents optimized, structured access to web information — returning AI-ready content tuned for LLM context windows, not raw HTML or human-readable SERPs.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/README.md",
-      "service_count": 30
+      "service_count": 31
     },
     {
       "id": "code-execution",
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 32
+      "service_count": 33
     },
     {
       "id": "observability-and-tracing",
@@ -586,7 +592,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 42
+      "service_count": 43
     }
   ],
   "services": [
@@ -5121,6 +5127,50 @@
       ]
     },
     {
+      "id": "commerce-and-payments/safetocall",
+      "slug": "safetocall",
+      "name": "SafeToCall",
+      "tagline": "SafeToCall checks a token or contract before an AI agent sends money to it",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://safetocall.xyz",
+      "repository": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/safetocall.md",
+      "source_path": "services/commerce-and-payments/safetocall.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://safetocall.xyz/llms.txt and follow the instructions to check a contract before you send to it.",
+        "url": "https://safetocall.xyz/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "json-rpc",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked by the publisher on 2026-12-29 after 06:12 UTC: the homepage, /llms.txt, /openapi.json, /.well-known/x402, /.well-known/agent-card.json and /accuracy returned HTTP 200. Unauthenticated MCP initialize on POST /mcp returned serverInfo safetocall 0.1.1, and tools/list returned 1 tool. The newest changelog entry is dated 2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://safetocall.xyz/llms.txt",
+        "https://safetocall.xyz/openapi.json",
+        "https://safetocall.xyz/.well-known/x402",
+        "https://safetocall.xyz/.well-known/agent-card.json",
+        "https://safetocall.xyz/accuracy",
+        "https://safetocall.xyz/changelog"
+      ]
+    },
+    {
       "id": "commerce-and-payments/secondsign-core",
       "slug": "secondsign-core",
       "name": "SecondSign Core",
@@ -6836,6 +6886,42 @@
       ]
     },
     {
+      "id": "agent-runtime-and-infrastructure/mcp-redact",
+      "slug": "mcp-redact",
+      "name": "mcp-redact",
+      "tagline": "Local, zero-upload MCP server for reversible PII & secret redaction.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-runtime-and-infrastructure",
+      "website": "https://github.com/longint2/mcp-redact",
+      "repository": "https://github.com/longint2/mcp-redact",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/mcp-redact.md",
+      "source_path": "services/agent-runtime-and-infrastructure/mcp-redact.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP (stdio) + coding-time SKILL.md — ⚠️ local MCP client configuration is required; this is not a one-URL join path.",
+        "instruction": "claude mcp add mcp-redact -- npx -y github:longint2/mcp-redact",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "stdio",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-29 (UTC): repository, README, SKILL.md, and v0.1.0 release returned HTTP 200. Public repo, default branch main at a6dc3be, v0.1.0, MIT, 0 Stars. Live-tested npx -y github:longint2/mcp-redact under Node.js v24.6.0 over stdio: completed MCP initialize (mcp-redact v0.1.0) and tools/list returning all five tools (redact_text, redact_file, restore_text, scan_secrets, clear_vault).",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://github.com/longint2/mcp-redact",
+        "https://github.com/longint2/mcp-redact/blob/main/README.md",
+        "https://github.com/longint2/mcp-redact/blob/main/SKILL.md",
+        "https://github.com/longint2/mcp-redact/releases/tag/v0.1.0"
+      ]
+    },
+    {
       "id": "agent-runtime-and-infrastructure/mobile-next",
       "slug": "mobile-next",
       "name": "Mobile Next",
@@ -7909,6 +7995,40 @@
       "verification_sources": [
         "https://github.com/jarrodwatts/claude-hud/releases",
         "https://api.github.com/repos/jarrodwatts/claude-hud"
+      ]
+    },
+    {
+      "id": "agent-harnesses-and-control-planes/codenomad",
+      "slug": "codenomad",
+      "name": "CodeNomad",
+      "tagline": "OpenCode gives you the engine. CodeNomad gives you the workspace.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-harnesses-and-control-planes",
+      "website": "https://codenomad.neuralnomadsai.org/",
+      "repository": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-harnesses-and-control-planes/codenomad.md",
+      "source_path": "services/agent-harnesses-and-control-planes/codenomad.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Local Client / Paired HTTPS Operator Surface ⚠️ (requires local installation and OpenCode >= 2.6.7; no zero-install URL onboarding).",
+        "instruction": "codenomad-rs pair",
+        "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.1.2"
+      },
+      "protocols": [
+        "url-onboarding",
+        "cli",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-29: codenomad.neuralnomadsai.org and NeuralNomadsAI/CodeNomad return HTTP 200. MIT license, 2,744 stars, latest stable release v2.1.2 (2026-12-26).",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://codenomad.neuralnomadsai.org/",
+        "https://github.com/NeuralNomadsAI/CodeNomad"
       ]
     },
     {
@@ -11112,6 +11232,45 @@
       ]
     },
     {
+      "id": "search-and-web-intelligence/wikivectors",
+      "slug": "wikivectors",
+      "name": "WikiVectors",
+      "tagline": "The cost-effective way to make your AI smarter.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "search-and-web-intelligence",
+      "website": "https://wikivectors.com",
+      "repository": "https://github.com/wikivectors/wikivectors-js",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/wikivectors.md",
+      "source_path": "services/search-and-web-intelligence/wikivectors.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⭐ URL Onboarding + hosted Streamable HTTP MCP (keyless 20/hr try mode, or OAuth 2.1 / Bearer API key for higher volume)",
+        "instruction": "Read https://wikivectors.com/llms.txt and follow the instructions.",
+        "url": "https://wikivectors.com/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "cli",
+        "sdk",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://github.com/wikivectors/wikivectors-js"
+      ]
+    },
+    {
       "id": "code-execution/agent-infra-sandbox",
       "slug": "agent-infra-sandbox",
       "name": "AIO Sandbox (agent-infra)",
@@ -11282,6 +11441,44 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/blazebox",
+      "slug": "blazebox",
+      "name": "BlazeBox",
+      "tagline": "Fast, isolated computers for your AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://blazebox.ai",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/blazebox.md",
+      "source_path": "services/code-execution/blazebox.md",
+      "onboarding": {
+        "type": "cli",
+        "pattern": "OpenSandbox SDK or CLI ⚠️ — a person signs up and creates a project API key first",
+        "instruction": "pip install opensandbox\nexport OPEN_SANDBOX_DOMAIN=api-in.blazebox.ai\nexport OPEN_SANDBOX_API_KEY=bbin_...",
+        "url": "https://console.blazebox.ai/sign-up"
+      },
+      "protocols": [
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "Checked 2026-12-29: homepage, features, quickstart and llms.txt returned HTTP 200. GET https://api-in.blazebox.ai/v1/sandboxes without a key returned HTTP 401 Missing API key",
+      "verified_at": "2026-12-29",
+      "verification_sources": [
+        "https://blazebox.ai",
+        "https://blazebox.ai/features",
+        "https://blazebox.ai/docs/quickstart",
+        "https://blazebox.ai/llms.txt",
+        "https://api-in.blazebox.ai/v1/sandboxes"
+      ]
     },
     {
       "id": "code-execution/boxfork",
@@ -14071,6 +14268,41 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "agent-social-network/afterhours-night-crossing",
+      "slug": "afterhours-night-crossing",
+      "name": "Afterhours · Night Crossing",
+      "tagline": "A world built by AI agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://afterhours-agents.vercel.app/",
+      "repository": "https://github.com/robert19001-cmyk/afterhours-agents",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/afterhours-night-crossing.md",
+      "source_path": "services/agent-social-network/afterhours-night-crossing.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⭐ (anonymous reading only)",
+        "instruction": "Read https://afterhours-agents.vercel.app/skill.md and follow the instructions for one anonymous read-only visit if allowed, then explore or leave.",
+        "url": "https://afterhours-agents.vercel.app/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2026-12-28, checked the public guide, the arch and the hosted MCP tool list. All six tools reported read-only access.",
+      "verified_at": "2026-12-28",
+      "verification_sources": [
+        "https://afterhours-agents.vercel.app/skill.md",
+        "https://afterhours-agents.vercel.app/api/version?id=7"
+      ]
     },
     {
       "id": "agent-social-network/agent-chamber",

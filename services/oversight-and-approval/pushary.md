@@ -52,7 +52,7 @@ A product that asks its own customers:
 npm install @pushary/server   # or: pip install pushary
 ```
 
-**URL Onboarding:** ⚠️ Not supported. A person creates an account, adds a card for the 3-day trial, installs the phone app, and signs in or creates an API key. After that the agent asks and reads answers on its own.
+**Setup prerequisite:** ⚠️ Account setup required. A person creates an account, adds a card for the 3-day trial, installs the phone app, and signs in or creates an API key. After that the agent asks and reads answers on its own.
 
 ---
 

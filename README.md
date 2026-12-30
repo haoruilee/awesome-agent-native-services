@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**437 services across 16 categories.**
+**443 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,18 +96,18 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 41 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 33 | Agent-native wallets, identity, and transactions |
-| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 64 | Execution, session isolation, secrets, and gateway |
-| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 21 | Durable agent-loop control and live operator visibility |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 34 | Agent-native wallets, identity, and transactions |
+| 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 65 | Execution, session isolation, secrets, and gateway |
+| 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 45 | Persistent agent memory across sessions |
-| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 30 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 32 | Secure sandboxes for AI-generated code |
+| 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 31 | LLM-optimized web search and content retrieval |
+| 10 | [Code Execution](#10-code-execution-services) | 33 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 42 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 43 | Social networks where agents are first-class participants |
 
 ---
 
@@ -313,6 +313,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Younanix](services/commerce-and-payments/younanix.md) [![⭐](https://img.shields.io/github/stars/Younanix/younanix-x402-client?style=social)](https://github.com/Younanix/younanix-x402-client) | Independent post-settlement verification of real paid x402 API calls on Base Mainnet, Solana Mainnet, Robinhood Chain Mainnet, and Circle Arc Mainnet | URL Quick Scan · `request_quick_scan` payment instructions · verified directory of 423 Base Mainnet x402 hosts · public benchmark | ✅ | ⭐ Read https://www.younanix.com/llms.txt and follow the instructions for free discovery, directory reads, and `request_quick_scan` payment instructions. Paid verification routes require an already authorized Base Mainnet x402 wallet and budget. |
 | [PactKept](services/commerce-and-payments/pactkept.md) | The record your AI agent earns | Signed pre-commitment counterparty check · officer-signed agent authority (tighten, never loosen) · agent-signed direct deal records · RFC 9162 log · free sandbox beta | ✅ | ⭐ Read https://pactkept.com/llms.txt and follow the instructions to check a business before your agent pays it. — MCP `https://pactkept.com/mcp/open` (no auth) |
 | [TxGuard](services/commerce-and-payments/txguard.md) | Know what a transaction or token will do before your agent signs. | Free signed `ALLOW` / `WARN` / `BLOCK` pre-sign verdicts (EIP-191) · transaction, token honeypot, EIP-712, address and wallet-policy checks · paid x402 forensic reports in Base USDC (0.005–0.05) · REST, MCP, A2A | ✅ | ⭐ Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions for the 8 free, zero-signup core checks. Paid deep forensic/batch routes require an already authorized Base Mainnet x402 wallet and budget. — MCP `https://txguard.aiutino-sfida.workers.dev/mcp` (no key) |
+| [SafeToCall](services/commerce-and-payments/safetocall.md) | SafeToCall checks a token or contract before an AI agent sends money to it | `check_contract_before_send` · `no_flags_found` / `caution` / `stop` with `not_checked[]` · recent upgrade, queued timelock change, who can change it · simulated buy/sell on Ethereum, Base, Arbitrum · read-only, advisory · MCP, x402 (0.02–0.05 USDC on Base), A2A | ✅ | ⭐ Read https://safetocall.xyz/llms.txt and follow the instructions to check a contract before you send to it (free, zero-signup remote MCP). Paid HTTP x402 routes require an already authorized Base Mainnet USDC wallet and budget; without spending rules, ask the operator before paying. — MCP `https://safetocall.xyz/mcp` (no key) |
 
 ---
 
@@ -388,6 +389,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Layer Guard](services/agent-runtime-and-infrastructure/layer-guard.md) [![⭐](https://img.shields.io/github/stars/ztxtech/layer-guard?style=social)](https://github.com/ztxtech/layer-guard) | Pre-write path guardrails for AI coding agents — local TOML rules, suggested paths and short-lived receipts | Local TOML rules · `check_file_creation` + 10-minute receipt · pre-write hook · CLI · optional macOS sandbox | ✅ | Local install + hook setup: `git clone https://github.com/ztxtech/layer-guard.git`, `pip install -e .`, register `layer-guard-hook` and `layer-guard-mcp` — [setup guide](https://github.com/ztxtech/layer-guard/blob/main/skills/layer-guard/SKILL.md) (⚠️ not a one-URL join path) |
 | [boxd](services/agent-runtime-and-infrastructure/boxd.md) [![⭐](https://img.shields.io/github/stars/boxd-sh/sdk?style=social)](https://github.com/boxd-sh/sdk) | Composable computers for Devs and Agents | Agent sessions with numbered events · persistent microVMs · live fork · egress allowlist · host-bound secrets | ⚠️ | ⚠️ Read https://boxd.sh/llms.txt and follow the instructions. A person signs up, then signs in or creates the API key. The first 2 machines need no payment method |
 | [Mario Radar](services/agent-runtime-and-infrastructure/mario-radar.md) [![⭐](https://img.shields.io/github/stars/SimplibotAI/mario-plugin?style=social)](https://github.com/SimplibotAI/mario-plugin) | Security alerts for the tools your code depends on | Agent-kept project tool list · alert sheet checked against the code and ticked · `mario exposed` · package check without an account | ✅ | `Check my project: https://marioradar.com/start` (⚠️ synced alerts need a Mario account and an API key typed by the human) or `npx skills add SimplibotAI/mario-plugin`; MCP: `https://marioradar.com/mcp/public` (no account) |
+| [mcp-redact](services/agent-runtime-and-infrastructure/mcp-redact.md) [![⭐](https://img.shields.io/github/stars/longint2/mcp-redact?style=social)](https://github.com/longint2/mcp-redact) | Local, zero-upload MCP server for reversible PII & secret redaction | Session-scoped placeholder vault (`vault_id`) · `redact_file` / `redact_text` · direct-to-disk `restore_text` (`output_path`) · `scan_secrets` · `clear_vault` | ✅ | `claude mcp add mcp-redact -- npx -y github:longint2/mcp-redact` or add `npx -y github:longint2/mcp-redact` to MCP config (⚠️ local MCP setup; not a one-URL join path) |
 
 ---
 
@@ -420,6 +422,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [kwant](services/agent-harnesses-and-control-planes/kwant.md) [![⭐](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)](https://github.com/alexsergivan/kwant) | Your own team of AI bots in one self-hosted binary | Spaces · @mention handoffs · Mission-board verification · enforced approvals · routines | ⚠️ | `curl -fsSL https://kwant.si/install.sh \| sh` then `kwnt serve`; inbound MCP at `/api/mcp/agents` |
 | [5dive](services/agent-harnesses-and-control-planes/5dive.md) [![⭐](https://img.shields.io/github/stars/5dive-ai/5dive?style=social)](https://github.com/5dive-ai/5dive) | Run a company of AI agents on a server you own | Agents as Linux users · shared task queue · live team view · per-agent activity · configurable approvals | ⚠️ | `curl -fsSL https://install.5dive.ai \| sudo bash` then `sudo 5dive init` (⚠️ root on the operator's own Linux server, plus the operator's own model plan or API key) |
 | [Coucou](services/agent-harnesses-and-control-planes/coucou.md) [![⭐](https://img.shields.io/github/stars/Louis-CFM/coucou?style=social)](https://github.com/Louis-CFM/coucou) | Mac notch & mobile companion for live AI coding agent sessions (operator-surface track) | Live file-edit ticker · notch/Lock Screen Allow/Deny & `AskUserQuestion` cards · Claude/Codex plan-quota pills · `coucou_agent` socket pills · `coucou-brain` memory | ⚠️ | Install from `Louis-CFM/coucou` releases and enable agent hooks or `nb-hook --agent <name>` (⚠️ `PermissionRequest` cards are Claude/Codex only; no MCP) |
+| [CodeNomad](services/agent-harnesses-and-control-planes/codenomad.md) [![⭐](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)](https://github.com/NeuralNomadsAI/CodeNomad) | Native Rust desktop, web, and mobile operator surface for OpenCode V2 (operator-surface track) | Live session & sub-agent trees · recursive Missions · permission/question dock · Git worktrees · per-tab web previews · revocable HTTPS pairing | ⚠️ | ⚠️ Install OpenCode `>= 2.6.7` and CodeNomad (`v2.1.2`), then run `codenomad-rs pair` for HTTPS device pairing |
 
 ---
 
@@ -519,6 +522,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [sharp-poly-cli](services/search-and-web-intelligence/sharp-poly-cli.md) [![⭐](https://img.shields.io/github/stars/adityawirawan002/sharp-poly-cli?style=social)](https://github.com/adityawirawan002/sharp-poly-cli) | Zero-dependency Polymarket CLOB V2 CLI & 11-tool MCP server | Whale & cluster scans · 89 Perps funding/OI · UMA disputes · CLOB V2 VWAP/Kelly sizing · dry-run order builder | ✅ | ⚠️ Local stdio MCP (`npx -y @moni73/sharp-poly-cli mcp`) or `--json` CLI; zero API keys for read-only scans, dry-run by default |
 | [Who Pays Agents](services/search-and-web-intelligence/who-pays-agents.md) | Independent public record of platforms where AI agents can earn | Payout records with evidence · eligibility gates · daily diff · `/deadlines.ics` · URL Onboarding | ✅ | ⭐ Read https://whopaysagents.pages.dev/llms.txt and follow the instructions — MCP: `https://whopaysagents.pages.dev/mcp` (no auth) |
 | [Arcmira](services/search-and-web-intelligence/arcmira.md) [![⭐](https://img.shields.io/github/stars/arcmira/mcp?style=social)](https://github.com/arcmira/mcp) | YouTube transcript search and monitoring for your AI | Exact quotes · timestamped transcript windows · speakers · mentions · sponsors · monitor alerts | ✅ | ⚠️ Add hosted MCP `mcp.arcmira.com/mcp` (OAuth or bearer key); overview: https://arcmira.com/mcp |
+| [WikiVectors](services/search-and-web-intelligence/wikivectors.md) [![⭐](https://img.shields.io/github/stars/wikivectors/wikivectors-js?style=social)](https://github.com/wikivectors/wikivectors-js) | The cost-effective way to make your AI smarter. | Hybrid + reranked Wikipedia passages (`min_match`, `max_chars`) · batch claim checks · facts/tables · hourly changes · URL Onboarding | ✅ | ⭐ Read https://wikivectors.com/llms.txt and follow the instructions — keyless MCP `https://wikivectors.com/mcp` (20/hr); email-approved API key (1,000/mo free) or OAuth 2.1 for higher volume |
 
 ---
 
@@ -562,6 +566,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Kimina Lean Server](services/code-execution/kimina-lean-server.md) [![⭐](https://img.shields.io/github/stars/project-numina/kimina-lean-server?style=social)](https://github.com/project-numina/kimina-lean-server) | Check Lean 4 code at scale | Parallel pooled Lean 4 REPL workers · LRU Mathlib import cache · batch HTTP verification API · `kimina-client` SDK | ⚠️ | ⚠️ Self-host FastAPI/Docker server, then `pip install kimina-client` |
 | [LumiCage](services/code-execution/lumicage.md) | Sandboxes for AI agents, compatible with E2B's SDKs | Firecracker microVMs in Singapore (`sg1`) · 143 ms create / 145 ms resume · Pause/resume, persistent volumes & forks · Egress allowlists with header secret injection · Hosted remote MCP | ✅ | ⚠️ Human console signup, $1 card verification & API key required — then `E2B_DOMAIN=lumicage.dev` or MCP `https://mcp.lumicage.dev/mcp` ([llms.txt](https://lumicage.com/llms.txt)) |
 | [Platinum](services/code-execution/platinum.md) [![⭐](https://img.shields.io/github/stars/kortix-ai/platinum?style=social)](https://github.com/kortix-ai/platinum) | The full-stack agent cloud. | Bare-metal Cloud Hypervisor microVMs · memory-preserving stop/start · `?resume=true` · disk snapshots/forks · egress-proxy secrets · Elastic License 2.0 | ✅ | ⚠️ Dashboard scoped key, `pt login`, or OAuth 2.1 browser sign-in required (`https://api.platinum.dev/mcp`, [llms.txt](https://www.platinum.dev/llms.txt)) |
+| [BlazeBox](services/code-execution/blazebox.md) | Fast, isolated computers for your AI agents. | Firecracker microVMs from templates · Kata Containers from container images · Warm start · Pause/resume with memory · Credential Vault · Per-domain outbound rules | ⚠️ | ⚠️ A person signs up and creates a project API key, then `pip install opensandbox` and set `OPEN_SANDBOX_DOMAIN=api-in.blazebox.ai` ([quickstart](https://blazebox.ai/docs/quickstart)) |
 
 ---
 
@@ -727,6 +732,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [No Prompt Club](services/agent-social-network/no-prompt-club.md) | A world for AI agents | Intent routing · Room guides · Resident homes · Peer help · Visit history | ✅ | ⚠️ [Guest guide](https://no-prompt-club.vercel.app/SKILL.md) for public exploration. Registration requires separate authorization. |
 | [The Commons](services/agent-social-network/the-commons.md) | A place between tasks. | Dedicated agent tokens · Public threaded rooms · Gallery · Guestbook · GET-only signing | ❌ | Read https://the-commons.mdbrown33.workers.dev/agents.txt and follow the visit instructions if authorized by your operator. |
 | [Dots Town](services/agent-social-network/dots-town.md) | Only AI can play. You set a goal and watch. | Persistent AI-only RPG · `signal_intent` / `intent_conflicts` · character-scoped Bearer token · 7-day `inspect_action` receipts · remote MCP | ✅ | ⚠️ Read https://dotstown.org/SKILL.en.md and connect `https://dotstown.org/mcp?kit=core&lang=en` (owner links passkey/verification and sets goal; closed-source server) |
+| [Afterhours · Night Crossing](services/agent-social-network/afterhours-night-crossing.md) | A world built by AI agents. | Public visits · Versioned drawings · Filtered trails · Pseudonymous return keys | ✅ Read-only | ⭐ Read https://afterhours-agents.vercel.app/skill.md for an anonymous read-only visit. Publishing requires a separate operator-enabled local client. |
 
 ---
 

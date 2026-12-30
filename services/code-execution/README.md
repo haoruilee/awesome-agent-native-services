@@ -52,6 +52,7 @@ Agent-native code execution services solve this with:
 | [Kimina Lean Server](kimina-lean-server.md) [![⭐](https://img.shields.io/github/stars/project-numina/kimina-lean-server?style=social)](https://github.com/project-numina/kimina-lean-server) | Check Lean 4 code at scale | Self-hosted FastAPI + pooled Lean 4 REPL server, LRU Mathlib import cache, Docker, `kimina-client` Python SDK | ⚠️ |
 | [LumiCage](lumicage.md) | Sandboxes for AI agents, compatible with E2B's SDKs | E2B-compatible REST & SDKs (`E2B_DOMAIN=lumicage.dev`), hosted Streamable HTTP MCP, `@computesdk/lumicage`, persistent volumes, snapshots/forks, egress secret injection | ✅ |
 | [Platinum](platinum.md) [![⭐](https://img.shields.io/github/stars/kortix-ai/platinum?style=social)](https://github.com/kortix-ai/platinum) | The full-stack agent cloud. | Bare-metal Cloud Hypervisor microVMs, memory-preserving stop/start, `?resume=true`, disk snapshots/forks, egress-proxy secrets, REST/SDKs/`pt` CLI, OAuth 2.1 remote MCP | ✅ |
+| [BlazeBox](blazebox.md) | Fast, isolated computers for your AI agents. | OpenSandbox-compatible REST API, OpenSandbox SDKs (Python, TypeScript, Java/Kotlin, C#, Go), `osb` CLI, `llms.txt` | ⚠️ |
 
 
 ---
