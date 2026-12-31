@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**455 services across 16 categories.**
+**456 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 32 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 34 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
-| 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
+| 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 8 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |

@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a77bd5e1cfefde5818fe6275cc915a59dc17fe4f6af81de2e86f6df669261499",
+      "value": "3855376012d23ae9ff4c59525833ab6f8365aa0f85c6f8e7af5f115f7f382700",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -400,6 +400,7 @@
         "services/observability-and-tracing/traceroot.md",
         "services/durable-execution-and-scheduling/README.md",
         "services/durable-execution-and-scheduling/agent-autoloop.md",
+        "services/durable-execution-and-scheduling/heartbell.md",
         "services/durable-execution-and-scheduling/inferable.md",
         "services/durable-execution-and-scheduling/inngest.md",
         "services/durable-execution-and-scheduling/mcp-cloud-mcp-agent.md",
@@ -491,7 +492,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 455
+    "services": 456
   },
   "categories": [
     {
@@ -576,7 +577,7 @@
       "name": "Durable Execution & Scheduling",
       "description": "Services that let AI agents run long-horizon, fault-tolerant workflows with automatic state checkpointing, intelligent retries, and first-class human-in-the-loop pause/resume primitives.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/durable-execution-and-scheduling/README.md",
-      "service_count": 7
+      "service_count": 8
     },
     {
       "id": "meeting-and-conversation",
@@ -13432,6 +13433,48 @@
       "verified_at": "2026-12-18",
       "verification_sources": [
         "https://github.com/KKKKhazix/agent-autoloop"
+      ]
+    },
+    {
+      "id": "durable-execution-and-scheduling/heartbell",
+      "slug": "heartbell",
+      "name": "Heartbell",
+      "tagline": "Cron job monitoring your agent sets up itself.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "durable-execution-and-scheduling",
+      "website": "https://heartbell.dev/?ref=agent-native-services",
+      "repository": "https://github.com/jarbaslabs/heartbell",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/durable-execution-and-scheduling/heartbell.md",
+      "source_path": "services/durable-execution-and-scheduling/heartbell.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding ⚠️ + MCP — the agent reads one URL and creates its own anonymous account with its first call (no form, no key). A person is still needed to get alerts (they open the returned alert_url once and turn on Telegram, email or push), and to keep the account past 14 days (a passkey claim).",
+        "instruction": "Read https://heartbell.dev/llms.txt and follow the instructions.",
+        "url": "https://heartbell.dev/llms.txt"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "webhook",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-31: heartbell.dev, llms.txt, AGENTS.md, skill.md and openapi.json return HTTP 200; jarbaslabs/heartbell is MIT, pushed 2026-12-31.",
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://heartbell.dev",
+        "https://heartbell.dev/llms.txt",
+        "https://heartbell.dev/AGENTS.md",
+        "https://heartbell.dev/skill.md",
+        "https://heartbell.dev/openapi.json",
+        "https://github.com/jarbaslabs/heartbell"
       ]
     },
     {
