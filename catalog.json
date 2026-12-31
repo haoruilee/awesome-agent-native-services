@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a7f6479731a45f068465d5312b29f01507d2032805abe1bf1ce4454e25d4d2c6",
+      "value": "0a40040c37a0c0c8dfd3824c7b4aa471dcf62ce2bea61b4e64c1d936bab89737",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -102,6 +102,7 @@
         "services/tool-access-and-integration/hyperframes.md",
         "services/tool-access-and-integration/lean-lsp-mcp.md",
         "services/tool-access-and-integration/makersmcp.md",
+        "services/tool-access-and-integration/maraca.md",
         "services/tool-access-and-integration/mcp-gateway-registry.md",
         "services/tool-access-and-integration/mcpgateway.md",
         "services/tool-access-and-integration/mcphub.md",
@@ -485,7 +486,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 449
+    "services": 450
   },
   "categories": [
     {
@@ -507,7 +508,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 42
+      "service_count": 43
     },
     {
       "id": "oversight-and-approval",
@@ -3441,6 +3442,47 @@
         "https://github.com/MakersMCP/makersmcp",
         "https://mcp.makersmcp.com/v1",
         "https://mcp.makersmcp.com/.well-known/oauth-protected-resource/v1"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/maraca",
+      "slug": "maraca",
+      "name": "Maraca",
+      "tagline": "Only Formally Verified Build System & Registry for Rattle + AnTT",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://maraca.dev",
+      "repository": "https://github.com/apenugon/maraca",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/maraca.md",
+      "source_path": "services/tool-access-and-integration/maraca.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "Remote MCP (Streamable HTTP) + URL Onboarding + Local MCP (stdio) + Agent Skill",
+        "instruction": "{\n  \"mcpServers\": {\n    \"maraca\": {\n      \"url\": \"https://maraca.dev/mcp\"\n    }\n  }\n}",
+        "url": "https://maraca.dev/mcp"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Verified 2026-12-31: maraca v0.1.35 released 2026-12-30 (releases). https://maraca.dev, https://maraca.dev/llms.txt, https://maraca.dev/skill.md, and https://github.com/apenugon/maraca returned HTTP 200. Unauthenticated MCP initialize and tools/list on https://maraca.dev/mcp succeeded and returned 13 read-only tools (maraca_get_score, check_advisories, diff_versions, etc.).",
+      "verified_at": "2026-12-30",
+      "verification_sources": [
+        "https://github.com/apenugon/maraca/releases",
+        "https://maraca.dev",
+        "https://maraca.dev/llms.txt",
+        "https://maraca.dev/skill.md",
+        "https://github.com/apenugon/maraca",
+        "https://maraca.dev/mcp"
       ]
     },
     {
