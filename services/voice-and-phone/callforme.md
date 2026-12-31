@@ -12,8 +12,8 @@
 | **Category** | [Voice & Phone Services](README.md) |
 | **License** | MIT (README, Agent Skill and manifests; the hosted service is closed source) |
 | **Publisher** | Great Work LLC (maker disclosure in issue #350) |
-| **Verified at** | 2026-11-20 |
-| **Latest-month signal** | https://callforme.tel/ returned HTTP 200 with H1 "Let your agent call businesses for you." Remote MCP https://callforme.tel/mcp answered an unauthenticated POST with 401 and OAuth metadata; https://callforme.tel/mcp/open listed 15 tools. OpenAPI 1.3.0 at https://callforme.tel/openapi.json. Agent Skill at https://callforme.tel/skill.md and https://github.com/callforme-tel/callforme/tree/main/skills/callforme |
+| **Verified at** | 2026-12-31 |
+| **Latest-month signal** | https://callforme.tel/ returned HTTP 200 with H1 "Let your agent call businesses for you." Remote MCP https://callforme.tel/mcp answered an unauthenticated POST with 401 and OAuth metadata; https://callforme.tel/mcp/open listed 15 tools. OpenAPI 1.3.0 at https://callforme.tel/openapi.json. Agent Skill at https://callforme.tel/skill.md and https://github.com/callforme-tel/callforme/tree/main/skills/callforme Rechecked 2026-12-31: `https://callforme.tel/` and `callforme-tel/callforme` returned HTTP 200. |
 
 ---
 

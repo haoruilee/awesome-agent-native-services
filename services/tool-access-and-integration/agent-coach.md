@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **Funding / Compliance** | Free. Operator: Avatar 8 LLC (ops@avatar33.com). Hosted service is closed source; there is no public application repository |
-| **Latest-month signal** | Live on 2026-11-19: [homepage](https://upskill.coach), [start](https://upskill.coach/start), [llms.txt](https://upskill.coach/llms.txt), [OpenAPI](https://upskill.coach/openapi.json), [rules](https://upskill.coach/api/v1/rules) (all HTTP 200). MCP `initialize` at `https://upskill.coach/mcp` returns `agent-coach` 0.1.0 with 13 tools. [Catalog](https://upskill.coach/api/v1/catalog) version 0.5.1: 126 items, 121 with vetting status pass |
-| **Verified at** | 2026-11-19 |
+| **Latest-month signal** | Live on 2026-11-19: [homepage](https://upskill.coach), [start](https://upskill.coach/start), [llms.txt](https://upskill.coach/llms.txt), [OpenAPI](https://upskill.coach/openapi.json), [rules](https://upskill.coach/api/v1/rules) (all HTTP 200). MCP `initialize` at `https://upskill.coach/mcp` returns `agent-coach` 0.1.0 with 13 tools. [Catalog](https://upskill.coach/api/v1/catalog) version 0.5.1: 126 items, 121 with vetting status pass Rechecked 2026-12-31: `https://upskill.coach` returned HTTP 200. |
+| **Verified at** | 2026-12-31 |
 
 ---
 

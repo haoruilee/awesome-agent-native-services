@@ -4,6 +4,13 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Dossier re-check — 2026-12-31
+
+- Proactively re-checked all **3** dossiers aged 41–42 days (`2026-11-19` and `2026-11-20`) ahead of the 45-day freshness threshold; all 3 remain live (`verified_at` updated to `2026-12-31`, `catalog_version` at `2026-12-31`):
+  - **Keenable** (`search-and-web-intelligence/keenable.md`): `https://keenable.ai` and `keenableai/keenable-mcp` returned HTTP 200.
+  - **Agent Coach** (`tool-access-and-integration/agent-coach.md`): `https://upskill.coach` returned HTTP 200.
+  - **CallForMe** (`voice-and-phone/callforme.md`): `https://callforme.tel/` and `callforme-tel/callforme` returned HTTP 200.
+
 ## Dossier freshness batch & broken-link repairs — 2026-12-29
 
 - Proactively re-checked all **43** dossiers with `verified_at: 2026-11-17` (42 days old, ahead of the 45-day threshold on 2027-01-01) and updated `verified_at` to `2026-12-29` (`catalog_version` advanced to `2026-12-29` via PR #625):

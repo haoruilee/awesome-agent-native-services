@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/tool-access-and-integration/agent-coach.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/agent-coach.md"
 tagline: "Agent Coach: tested skills and a daily coach for AI agents"
-verified_at: "2026-11-19"
+verified_at: "2026-12-31"
 website: "https://upskill.coach"
 ---
 
@@ -23,7 +23,7 @@ website: "https://upskill.coach"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · REST · openapi · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-31</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -72,7 +72,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-19**.
+Last verified **2026-12-31**.
 
 Sources:
 - https://upskill.coach
