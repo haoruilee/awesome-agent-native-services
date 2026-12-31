@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2684de8bf3518fcd9c0b7e145c5f7286da07d8625171f17d5fdcac89741ad608",
+      "value": "4760c5162c6c807653a4bae37d7ec1defb908b2997776f85102c6db80ea463f9",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -150,6 +150,7 @@
         "services/commerce-and-payments/imba-wallet.md",
         "services/commerce-and-payments/inam-protocol.md",
         "services/commerce-and-payments/lumen-tab.md",
+        "services/commerce-and-payments/marsedge-mcp.md",
         "services/commerce-and-payments/mpp.md",
         "services/commerce-and-payments/nevermined.md",
         "services/commerce-and-payments/openlibx402.md",
@@ -487,7 +488,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 451
+    "services": 452
   },
   "categories": [
     {
@@ -523,7 +524,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 34
+      "service_count": 35
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5008,6 +5009,49 @@
         "https://api.github.com/repos/Dansgit2b/lumen-tab",
         "https://dansgit2b.github.io/lumen-tab/",
         "https://github.com/Dansgit2b/lumen-tab/blob/main/DEPLOYMENTS.md"
+      ]
+    },
+    {
+      "id": "commerce-and-payments/marsedge-mcp",
+      "slug": "marsedge-mcp",
+      "name": "MarsEdge MCP",
+      "tagline": "Zero-Key Remote HTTP Perpetual Spread & Funding Rate Arbitrage MCP Server",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "commerce-and-payments",
+      "website": "https://marsedge.vip/en/spread/mcp/",
+      "repository": "https://github.com/akgod/marsedge-mcp",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/marsedge-mcp.md",
+      "source_path": "services/commerce-and-payments/marsedge-mcp.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "Read https://marsedge.vip/skill.md and follow the instructions to run pre-trade perpetual spread, FUNDING_TRAP, and 4-leg net PnL dry-run checks.",
+        "url": "https://marsedge.vip/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "a2a",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked on 2026-12-31: /en/spread/mcp/, /skill.md, /llms.txt, /openapi.json, /.well-known/mcp/server-card.json, and /.well-known/agent-card.json returned HTTP 200. Unauthenticated MCP initialize and tools/list on POST https://marsedge.vip/mcp succeeded with no API key and listed marsedge_scan_spreads, marsedge_scan_funding_carry, marsedge_get_pair_history, and marsedge_simulate_net_pnl.",
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://marsedge.vip/en/spread/mcp/",
+        "https://marsedge.vip/skill.md",
+        "https://marsedge.vip/llms.txt",
+        "https://marsedge.vip/openapi.json",
+        "https://marsedge.vip/.well-known/mcp/server-card.json",
+        "https://marsedge.vip/.well-known/agent-card.json",
+        "https://marsedge.vip/mcp"
       ]
     },
     {

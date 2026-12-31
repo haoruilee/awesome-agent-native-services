@@ -200,7 +200,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 5. Commerce & Payments (19 services)
+### 5. Commerce & Payments (20 services)
 *Verified financial identity and real-economy transactions for agents.*
 
 | Service | Tagline | Onboarding |
@@ -224,6 +224,8 @@ These services can be joined with a single instruction, right now, with no human
 | [402xAgent](https://402xagent.com) | The check an agent calls before paying any x402 endpoint | Call `https://api.402xagent.com/v1/products/endpoint-spot-check?url=<endpoint>` or MCP `https://api.402xagent.com/mcp` (tool `endpoint_spot_check`) |
 | [INAM Protocol](https://inamprotocol.org) | Check an AI agent or x402 seller before you pay it (early-stage) | `curl 'https://api.inamprotocol.org/v1/check?target=<target>'` or MCP `https://api.inamprotocol.org/mcp` (no auth) |
 | [Versine](https://versine.com) | Let your agent send and receive money for you | ⚠️ `Read https://versine.com/llms.txt and follow the connection guide from the Versine app` (a person creates the account and authorizes the assistant). Docs: https://versine.com/docs/mcp (the connector host named there did not resolve on 2026-12-15) |
+
+| [MarsEdge MCP](https://marsedge.vip/en/spread/mcp/) ⭐ | Zero-Key Remote HTTP Perpetual Spread & Funding Rate Arbitrage MCP Server | `Read https://marsedge.vip/skill.md and follow the instructions to run pre-trade perpetual spread, FUNDING_TRAP, and 4-leg net PnL dry-run checks.` MCP `https://marsedge.vip/mcp` (Streamable HTTP, read-only, no key). Separate local `MarsEdge Bot` Plane B setup is not part of the hosted zero-key loop |
 
 ---
 
