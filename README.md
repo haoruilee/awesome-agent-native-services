@@ -88,12 +88,12 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**456 services across 16 categories.**
+**457 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
-| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 39 | Remote browser and web data extraction for agents |
+| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 40 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 44 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 36 | Agent-native wallets, identity, and transactions |
@@ -193,6 +193,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [bdg (Browser Debugger CLI)](services/browser-and-web-execution/browser-debugger-cli.md) [![⭐](https://img.shields.io/github/stars/szymdzum/browser-debugger-cli?style=social)](https://github.com/szymdzum/browser-debugger-cli) | Give your AI agent a real browser and DevTools from the shell | Background session · DOM/network/console commands · raw CDP · `--help --json` · agent skill | ❌ | `npm install -g browser-debugger-cli` → `bdg localhost:3000` → `bdg install-skill` |
 | [TinyFish](services/browser-and-web-execution/tinyfish.md) [![⭐](https://img.shields.io/github/stars/tinyfish-io/tinyfish-cookbook?style=social)](https://github.com/tinyfish-io/tinyfish-cookbook) | The web stack for AI agents. | Goal → typed JSON web agent runs · Remote browser sessions (CDP) · Search + fetch · Per-step run records · Scoped vault logins | ✅ | ⚠️ Remote MCP `https://agent.tinyfish.ai/mcp` (a person completes OAuth once) or API key → [docs.tinyfish.ai/llms.txt](https://docs.tinyfish.ai/llms.txt); skills: `npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish` |
 | [StaticBox](services/browser-and-web-execution/staticbox.md) [![⭐](https://img.shields.io/github/stars/staticbox-co/staticbox?style=social)](https://github.com/staticbox-co/staticbox) | A real browser for your AI agent. | Persistent Chrome profile · page snapshots with element refs · saved logins · human handoff · one-use CDP tickets | ✅ | Read https://staticbox.co/agents.md and follow the instructions (⚠️ an unclaimed box runs for five minutes until the owner confirms an email) |
+| [LeanTab](services/browser-and-web-execution/leantab.md) | Let your AI agent use your real Chrome, as text instead of screenshots | Text snapshot with refs, iframes included · actions return a diff · one pinned tab per agent | ✅ | ⚠️ A person installs the Chrome extension and pairs it once: `claude mcp add leantab -- npx -y leantab-mcp@latest`, then `npx leantab-mcp pair` |
 
 ---
 
