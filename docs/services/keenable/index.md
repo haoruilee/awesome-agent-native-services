@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/search-and-web-intelligence/keenable.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/search-and-web-intelligence/keenable.md"
 tagline: "Independent Web Search API for AI"
-verified_at: "2026-11-19"
+verified_at: "2026-12-31"
 website: "https://keenable.ai"
 repository: "https://github.com/keenableai/keenable-mcp"
 ---
@@ -25,7 +25,7 @@ repository: "https://github.com/keenableai/keenable-mcp"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · Agent Skill · MCP · REST · SDK · openapi · STDIO · http · API</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-19</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-12-31</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -79,7 +79,7 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-19**.
+Last verified **2026-12-31**.
 
 Sources:
 - https://keenable.ai

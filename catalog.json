@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "4760c5162c6c807653a4bae37d7ec1defb908b2997776f85102c6db80ea463f9",
+      "value": "528b9b1fc4f7993e1e9f1e3bb41900586c60ad28c251060fd3ef87ff8c3998cd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -2669,8 +2669,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "unavailable",
-      "latest_month_signal": "Live on 2026-11-19: homepage, start, llms.txt, OpenAPI, rules (all HTTP 200). MCP initialize at https://upskill.coach/mcp returns agent-coach 0.1.0 with 13 tools. Catalog version 0.5.1: 126 items, 121 with vetting status pass",
-      "verified_at": "2026-11-19",
+      "latest_month_signal": "Live on 2026-11-19: homepage, start, llms.txt, OpenAPI, rules (all HTTP 200). MCP initialize at https://upskill.coach/mcp returns agent-coach 0.1.0 with 13 tools. Catalog version 0.5.1: 126 items, 121 with vetting status pass Rechecked 2026-12-31: https://upskill.coach returned HTTP 200.",
+      "verified_at": "2026-12-31",
       "verification_sources": [
         "https://upskill.coach",
         "https://upskill.coach/start",
@@ -11000,8 +11000,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "Checked 2026-11-19: keenable.ai HTTP 200, page title “Keenable.ai — Independent Web Search API for AI”; docs and llms.txt HTTP 200; public MCP https://api.keenable.ai/mcp-public initialize HTTP 200 as keenable-mcp-server 0.2.1, title “Keenable Web Search”; tools/list includes search_web_pages and fetch_page_content; OpenAPI 0.1.37; POST /v1/search with no key HTTP 401; POST /v1/search/public with X-Keenable-Title HTTP 200; keenable-mcp SPDX MIT, 7 stars, last push 2026-11-18; keenable-sdk SPDX MIT, last push 2026-11-18; keenable-cli has no license file",
-      "verified_at": "2026-11-19",
+      "latest_month_signal": "Checked 2026-11-19: keenable.ai HTTP 200, page title “Keenable.ai — Independent Web Search API for AI”; docs and llms.txt HTTP 200; public MCP https://api.keenable.ai/mcp-public initialize HTTP 200 as keenable-mcp-server 0.2.1, title “Keenable Web Search”; tools/list includes search_web_pages and fetch_page_content; OpenAPI 0.1.37; POST /v1/search with no key HTTP 401; POST /v1/search/public with X-Keenable-Title HTTP 200; keenable-mcp SPDX MIT, 7 stars, last push 2026-11-18; keenable-sdk SPDX MIT, last push 2026-11-18; keenable-cli has no license file Rechecked 2026-12-31: https://keenable.ai and keenableai/keenable-mcp returned HTTP 200.",
+      "verified_at": "2026-12-31",
       "verification_sources": [
         "https://keenable.ai",
         "https://docs.keenable.ai",
@@ -13775,8 +13775,8 @@
       ],
       "mcp_status": "available",
       "agent_skill_status": "available",
-      "latest_month_signal": "https://callforme.tel/ returned HTTP 200 with H1 \"Let your agent call businesses for you.\" Remote MCP https://callforme.tel/mcp answered an unauthenticated POST with 401 and OAuth metadata; https://callforme.tel/mcp/open listed 15 tools. OpenAPI 1.3.0 at https://callforme.tel/openapi.json. Agent Skill at https://callforme.tel/skill.md and https://github.com/callforme-tel/callforme/tree/main/skills/callforme",
-      "verified_at": "2026-11-20",
+      "latest_month_signal": "https://callforme.tel/ returned HTTP 200 with H1 \"Let your agent call businesses for you.\" Remote MCP https://callforme.tel/mcp answered an unauthenticated POST with 401 and OAuth metadata; https://callforme.tel/mcp/open listed 15 tools. OpenAPI 1.3.0 at https://callforme.tel/openapi.json. Agent Skill at https://callforme.tel/skill.md and https://github.com/callforme-tel/callforme/tree/main/skills/callforme Rechecked 2026-12-31: https://callforme.tel/ and callforme-tel/callforme returned HTTP 200.",
+      "verified_at": "2026-12-31",
       "verification_sources": [
         "https://callforme.tel/",
         "https://callforme.tel/mcp",
