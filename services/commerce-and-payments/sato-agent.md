@@ -34,11 +34,11 @@ The [practice guide](https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/pr
 
 **Status:** ✅ Available
 
-The [Sato Agent skill](https://github.com/satohubai/sato-agent/blob/v0.8.0/skills/sato-agent/SKILL.md) describes the CLI. A skills client can select it with `npx skills add satohubai/sato-agent --skill sato-agent`. The skill and the executable are separate.
+The [published skill](https://github.com/satohubai/sato-agent/blob/v0.8.0/skills/sato-agent/SKILL.md#L45-L46) is separate from the CLI. Version 0.8.0 mentions a restore path through chat. **Never paste a wallet backup, recovery phrase or private key into chat.** A backup contains signing keys. Only the owner should restore it, outside the agent session, from a local file in a private terminal. The read-only MCP setup above needs neither a skill nor a wallet backup.
 
 | Skill | What It Teaches the Agent |
 |---|---|
-| `sato-agent` | Inspect capabilities, use payment commands and report outcomes to the operator. |
+| `sato-agent` | Inspect capabilities and report results. Leave recovery to the owner. |
 
 ## MCP
 
