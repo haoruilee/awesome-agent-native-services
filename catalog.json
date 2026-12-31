@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "0a40040c37a0c0c8dfd3824c7b4aa471dcf62ce2bea61b4e64c1d936bab89737",
+      "value": "a43fd0f2161244c766a03e2025765773491369a2fef524660554f421a234377e",
       "input_paths": [
         "README.md",
         "skill.md",
