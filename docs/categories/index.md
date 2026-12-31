@@ -1,6 +1,6 @@
 ---
 title: "Agent-Native Collections"
-description: "Browse 455 agent-native services across 16 curated infrastructure collections."
+description: "Browse 456 agent-native services across 16 curated infrastructure collections."
 permalink: /categories/
 page_kind: document
 ---
@@ -99,7 +99,7 @@ page_kind: document
     <span class="collection-card__copy">
     <span class="collection-card__number">12</span>
     <span class="collection-card__title">Durable Execution &amp; Scheduling</span>
-    <span class="collection-card__count">7</span>
+    <span class="collection-card__count">8</span>
     </span>
   </a>
   <a class="collection-card atlas-visual--13" href="{{ '/categories/meeting-and-conversation/' | relative_url }}">

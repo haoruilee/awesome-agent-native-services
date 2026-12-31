@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**455 services across 16 categories.**
+**456 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 32 | LLM-optimized web search and content retrieval |
 | 10 | [Code Execution](#10-code-execution-services) | 34 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
-| 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 7 | Fault-tolerant long-running agent workflows |
+| 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 8 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
@@ -625,6 +625,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Inferable](services/durable-execution-and-scheduling/inferable.md) [![⭐](https://img.shields.io/github/stars/inferablehq/inferable?style=social)](https://github.com/inferablehq/inferable) | Reliable AI workflows with humans in the loop, structured outputs, durable execution | Durable steps · `human_approval()` Slack/email · Structured outputs · Versioned workflows | ⚠️ | Use the [official repository](https://github.com/inferablehq/inferable); former hosted docs are offline |
 | [pi-dispatch](services/durable-execution-and-scheduling/pi-dispatch.md) [![⭐](https://img.shields.io/github/stars/edgehero/pi-dispatch?style=social)](https://github.com/edgehero/pi-dispatch) | Run the pi coding agent as a durable, triggerable service | Queue · cron/webhook triggers · container workers · spend cap · admin panel | ⚠️ | In pi run `/dispatch`, or start headlessly with `npx @edgehero/pi-dispatch up` |
 | [Agent Autoloop](services/durable-execution-and-scheduling/agent-autoloop.md) [![⭐](https://img.shields.io/github/stars/KKKKhazix/agent-autoloop?style=social)](https://github.com/KKKKhazix/agent-autoloop) | Background loop for CLI coding agents with decision cards | Zero-idle suspend/resume · `ask`/`later`/`events` receipts · quota `limitedUntil` fallback · cron & GitHub/GitLab plugins | ⚠️ | `curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh \| sh` then `agent-autoloop try` (`npx skills add KKKKhazix/agent-autoloop`) |
+| [Heartbell](services/durable-execution-and-scheduling/heartbell.md) [![⭐](https://img.shields.io/github/stars/jarbaslabs/heartbell?style=social)](https://github.com/jarbaslabs/heartbell) | Cron job monitoring your agent sets up itself | Self-created account · heartbeats · wake-up timers · ask a human · event inbox · remote MCP | ✅ | Read https://heartbell.dev/llms.txt and follow the instructions (⚠️ alerts need a person to open the returned `alert_url` once; keeping the account past 14 days needs a passkey claim) |
 
 ---
 

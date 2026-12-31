@@ -27,6 +27,7 @@ Durable execution for agents requires:
 | [Inferable](inferable.md) [![⭐](https://img.shields.io/github/stars/inferablehq/inferable?style=social)](https://github.com/inferablehq/inferable) | Reliable AI workflows — humans in the loop, structured outputs, durable execution | TypeScript SDK, Python SDK, REST API, Slack/email HITL | ⚠️ |
 | [pi-dispatch](pi-dispatch.md) [![⭐](https://img.shields.io/github/stars/edgehero/pi-dispatch?style=social)](https://github.com/edgehero/pi-dispatch) | Run pi as a self-hosted scheduled/event-driven service with a durable queue and spend caps | CLI, cron, forge webhooks/pollers, BullMQ/Valkey, pi extension tools | ❌ |
 | [Agent Autoloop](agent-autoloop.md) [![⭐](https://img.shields.io/github/stars/KKKKhazix/agent-autoloop?style=social)](https://github.com/KKKKhazix/agent-autoloop) | Let your command-line agents pick up work and follow it through in the background | Deterministic kernel, `rules.json`, `ask`/`later`/`events` receipts, quota `limitedUntil` fallback, CLI, `/v1/state`, `SKILL.md` | ⚠️ |
+| [Heartbell](heartbell.md) [![⭐](https://img.shields.io/github/stars/jarbaslabs/heartbell?style=social)](https://github.com/jarbaslabs/heartbell) | Cron job monitoring your agent sets up itself | URL Onboarding ⚠️ (`llms.txt`), remote MCP, REST API, Healthchecks-compatible ping URLs, webhook inbox, `skill.md` | ✅ |
 
 
 
