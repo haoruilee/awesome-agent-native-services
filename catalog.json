@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "59be6e832281b6c884f224f4faa412cd83a4eba4d9b71bde14914cb3d5538190",
+      "value": "777c1e8bc4fad22b23246d08c057c6882115828fe66f01ae13690b1feaa50f30",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -159,6 +159,7 @@
         "services/commerce-and-payments/payman-ai.md",
         "services/commerce-and-payments/priors.md",
         "services/commerce-and-payments/safetocall.md",
+        "services/commerce-and-payments/sato-agent.md",
         "services/commerce-and-payments/secondsign-core.md",
         "services/commerce-and-payments/send21.md",
         "services/commerce-and-payments/shinjuku-shield.md",
@@ -489,7 +490,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 453
+    "services": 454
   },
   "categories": [
     {
@@ -525,7 +526,7 @@
       "name": "Commerce & Payments",
       "description": "Services that give AI agents a verified financial identity and the ability to transact in the real economy — paying for services, moving money, and being recognized as a legitimate, accountable economic actor.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/README.md",
-      "service_count": 35
+      "service_count": 36
     },
     {
       "id": "agent-runtime-and-infrastructure",
@@ -5339,6 +5340,38 @@
         "https://safetocall.xyz/accuracy",
         "https://safetocall.xyz/changelog"
       ]
+    },
+    {
+      "id": "commerce-and-payments/sato-agent",
+      "slug": "sato-agent",
+      "name": "Sato Agent",
+      "tagline": "Your agent. Everything onchain.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "commerce-and-payments",
+      "website": "https://satohub.ai/kit",
+      "repository": "https://github.com/satohubai/sato-agent",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/commerce-and-payments/sato-agent.md",
+      "source_path": "services/commerce-and-payments/sato-agent.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local MCP over stdio or CLI. ⚠️ An operator must provide a local runtime. Spending requires a configured wallet.",
+        "instruction": "npx -y sato-agent@0.8.0 mcp --read-only",
+        "url": "https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/practice.md"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "http"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "commerce-and-payments/secondsign-core",

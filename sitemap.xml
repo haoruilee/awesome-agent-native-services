@@ -1996,6 +1996,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/sato-agent/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/scalekit/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
