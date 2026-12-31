@@ -58,6 +58,7 @@ Agent-native tool access services solve all three problems with primitives that 
 | [API Anything](api-anything.md) [![⭐](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)](https://github.com/goodnight000/api-anything) | Give your agent an API for websites that don't have one | Local stdio MCP (`npx -y api-anything mcp`), CLI, JS/Python API, `--max-tier` HTTP-first + `--fields`, Agent Skill | ✅ |
 | [lean-lsp-mcp](lean-lsp-mcp.md) [![⭐](https://img.shields.io/github/stars/oOo0oOo/lean-lsp-mcp?style=social)](https://github.com/oOo0oOo/lean-lsp-mcp) | Lean Theorem Prover MCP | Local stdio/HTTP MCP (`uvx lean-lsp-mcp`), Lean 4 LSP proof states & diagnostics, multi-tactic probing, Mathlib premise search | ✅ |
 | [MakersMCP](makersmcp.md) [![⭐](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)](https://github.com/MakersMCP/makersmcp) | Free kits for makers. One MCP. | Local stdio MCP (`npx -y makersmcp`) · hosted Streamable HTTP MCP (OAuth) · an Agent Skill and a CLI for each kit | ✅ |
+| [Maraca](maraca.md) [![⭐](https://img.shields.io/github/stars/apenugon/maraca?style=social)](https://github.com/apenugon/maraca) | Only Formally Verified Build System & Registry for Rattle + AnTT | Zero-auth Streamable HTTP MCP (`https://maraca.dev/mcp`, 13 tools) · local 16-tool stdio MCP · proof scores, contract diffs, capability manifests & OSV advisories · `/skill.md` & `/llms.txt` | ✅ |
 
 
 
