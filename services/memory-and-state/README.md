@@ -70,6 +70,7 @@ Agent-native memory services solve this by providing:
 | [SoloPup Memory](solopup-memory.md) | Keep project decisions and preferences across DeepSeek Harness chats without repeating them. | Native DSH/Cordis plugin; `memory_search`, `memory_write`, `memory_status`, correction history and managed withdrawal | ❌ |
 | [EverOS](everos.md) [![⭐](https://img.shields.io/github/stars/EverMind-AI/EverOS?style=social)](https://github.com/EverMind-AI/EverOS) | Open-source memory OS for AI agents with editable Markdown memory | MCP server (`everos-mcp`), REST API, Claude Code and Codex plugins | ✅ |
 | [Augmem](augmem.md) [![⭐](https://img.shields.io/github/stars/augmentation-ai/augmem?style=social)](https://github.com/augmentation-ai/augmem) | A local, self-hosted long-term memory engine for AI agents. | Local stdio MCP (`memory_save`, `memory_query`, `memory_context`), hybrid/lexical search, signed supersession, Rust/Python/CLI (standalone AGPL-3.0 engine) | ✅ |
+| [Basira Memory](basira-memory.md) | Infrastructure for identity and context continuity in AI agents | Streamable HTTP MCP, REST API, Python SDK. ⚠️ Operator setup required for the project, service key and grants. | ✅ |
 
 
 ---

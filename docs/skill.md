@@ -306,7 +306,7 @@ These services can be joined with a single instruction, right now, with no human
 
 ---
 
-### 8. Memory & State (33 services)
+### 8. Memory & State (34 services)
 *Persistent, queryable memory across sessions — memory as infrastructure, not application logic.*
 
 | Service | Tagline | Onboarding |
@@ -344,6 +344,7 @@ These services can be joined with a single instruction, right now, with no human
 | [Dexio](https://dexio.wiki) ⭐ | One wiki for all your agents | `Read https://dexio.wiki/agents.md and follow the instructions to connect.` |
 | [Memroot](https://memroot.dev) | One engineering memory for Claude Code, Codex, Grok and Antigravity CLI that belongs to you, your project and your team. | ⚠️ `Read https://memroot.dev/llms.txt and follow its "Connecting a coding agent" steps` (runs `npx memroot@latest setup`; a person signs in once with OAuth in the browser). MCP `https://api.memroot.dev/mcp` |
 | [past.dev](https://past.dev) | Long-term, multiplayer memory for agents. | ⚠️ `Read https://past.dev/SKILL.md and follow the instructions` (runs `npx -y past-dev@latest init`; the person approves a setup checklist and signs in to claim the project within 7 days). MCP `https://app.past.dev/mcp` |
+| [Basira Memory](https://basira.sawm.io/) | Infrastructure for identity and context continuity in AI agents | ⚠️ Have an operator provision the project, service key and grants, then follow the [MCP setup guide](https://basira.sawm.io/documentation?lang=en#mcp). |
 
 ---
 

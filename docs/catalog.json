@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-30",
-  "generated_at": "2026-12-30",
+  "catalog_version": "2026-12-31",
+  "generated_at": "2026-12-31",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a43fd0f2161244c766a03e2025765773491369a2fef524660554f421a234377e",
+      "value": "2684de8bf3518fcd9c0b7e145c5f7286da07d8625171f17d5fdcac89741ad608",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -262,6 +262,7 @@
         "services/memory-and-state/README.md",
         "services/memory-and-state/agentmemory.md",
         "services/memory-and-state/augmem.md",
+        "services/memory-and-state/basira-memory.md",
         "services/memory-and-state/beads.md",
         "services/memory-and-state/claude-mem.md",
         "services/memory-and-state/cognee.md",
@@ -486,7 +487,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 450
+    "services": 451
   },
   "categories": [
     {
@@ -543,7 +544,7 @@
       "name": "Memory & State",
       "description": "Services that give AI agents persistent, queryable memory across sessions — treating memory as infrastructure rather than application logic, and managing the full lifecycle of what agents remember, forget, and retrieve.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/README.md",
-      "service_count": 46
+      "service_count": 47
     },
     {
       "id": "search-and-web-intelligence",
@@ -8784,6 +8785,42 @@
         "https://github.com/augmentation-ai/augmem",
         "https://github.com/augmentation-ai/augmem/releases/tag/v0.4.0",
         "https://augmentationai.com/"
+      ]
+    },
+    {
+      "id": "memory-and-state/basira-memory",
+      "slug": "basira-memory",
+      "name": "Basira Memory",
+      "tagline": "Infrastructure for identity and context continuity in AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "memory-and-state",
+      "website": "https://basira.sawm.io/",
+      "repository": "https://github.com/SAWM-io/liquid-memory",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/memory-and-state/basira-memory.md",
+      "source_path": "services/memory-and-state/basira-memory.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP over Streamable HTTP. ⚠️ An operator must set up the project, service key and access grants.",
+        "instruction": "codex mcp add basira-memory --url https://basira-api.sawm.io/mcp/basira/memory --bearer-token-env-var BASIRA_API_KEY",
+        "url": "https://basira-api.sawm.io/mcp/basira/memory"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": "On 2026-12-31, the quickstart and Memory MCP manifest returned HTTP 200. An MCP initialize request without credentials returned HTTP 401.",
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://basira.sawm.io/quickstart?lang=en#memory-test",
+        "https://basira.sawm.io/static/discovery/basira-memory-mcp.json"
       ]
     },
     {
