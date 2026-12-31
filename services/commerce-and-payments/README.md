@@ -52,6 +52,7 @@ No legacy payment processor was designed with these requirements. The services i
 | [PactKept](pactkept.md) | The record your AI agent earns | HTTP check + OpenAPI, remote MCP (open, no auth; full connector OAuth 2.1), agent-signed direct deals, signed receipts, Merkle log (free sandbox beta) | ✅ |
 | [TxGuard](txguard.md) | Know what a transaction or token will do before your agent signs. | URL onboarding (`/skill.md`), REST + OpenAPI, remote Streamable HTTP MCP (21 tools, no key), A2A JSON-RPC, Agent Skills, free signed verdicts, paid x402 reports in Base USDC | ✅ |
 | [SafeToCall](safetocall.md) | SafeToCall checks a token or contract before an AI agent sends money to it | URL onboarding (`/llms.txt`), remote Streamable HTTP MCP (1 tool, free, no key), REST + OpenAPI over x402 in Base USDC, A2A JSON-RPC, Agent Skill, npm/PyPI client packages, signed advisory verdicts with `not_checked[]` | ✅ |
+| [MarsEdge MCP](marsedge-mcp.md) [![⭐](https://img.shields.io/github/stars/akgod/marsedge-mcp?style=social)](https://github.com/akgod/marsedge-mcp) | Zero-Key Remote HTTP Perpetual Spread & Funding Rate Arbitrage MCP Server | URL onboarding (`/skill.md`), remote Streamable HTTP MCP (4 read-only tools, no key), REST + OpenAPI 3.0.3, A2A Agent Card, Agent Skill, 15-venue `Bid1/Ask1` spreads, `<= 45m` `FUNDING_TRAP` check & 4-leg dry-run net PnL verdict (`ACTIONABLE` / `MARGINAL_EDGE` / `FUNDING_TRAP` / `UNPROFITABLE_AFTER_FEES`) | ✅ |
 
 
 ---

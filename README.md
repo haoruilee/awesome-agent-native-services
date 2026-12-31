@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**451 services across 16 categories.**
+**452 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 43 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
-| 5 | [Commerce & Payments](#5-commerce--payment-services) | 34 | Agent-native wallets, identity, and transactions |
+| 5 | [Commerce & Payments](#5-commerce--payment-services) | 35 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 66 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 47 | Persistent agent memory across sessions |
@@ -316,6 +316,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [PactKept](services/commerce-and-payments/pactkept.md) | The record your AI agent earns | Signed pre-commitment counterparty check · officer-signed agent authority (tighten, never loosen) · agent-signed direct deal records · RFC 9162 log · free sandbox beta | ✅ | ⭐ Read https://pactkept.com/llms.txt and follow the instructions to check a business before your agent pays it. — MCP `https://pactkept.com/mcp/open` (no auth) |
 | [TxGuard](services/commerce-and-payments/txguard.md) | Know what a transaction or token will do before your agent signs. | Free signed `ALLOW` / `WARN` / `BLOCK` pre-sign verdicts (EIP-191) · transaction, token honeypot, EIP-712, address and wallet-policy checks · paid x402 forensic reports in Base USDC (0.005–0.05) · REST, MCP, A2A | ✅ | ⭐ Read https://txguard.aiutino-sfida.workers.dev/skill.md and follow the instructions for the 8 free, zero-signup core checks. Paid deep forensic/batch routes require an already authorized Base Mainnet x402 wallet and budget. — MCP `https://txguard.aiutino-sfida.workers.dev/mcp` (no key) |
 | [SafeToCall](services/commerce-and-payments/safetocall.md) | SafeToCall checks a token or contract before an AI agent sends money to it | `check_contract_before_send` · `no_flags_found` / `caution` / `stop` with `not_checked[]` · recent upgrade, queued timelock change, who can change it · simulated buy/sell on Ethereum, Base, Arbitrum · read-only, advisory · MCP, x402 (0.02–0.05 USDC on Base), A2A | ✅ | ⭐ Read https://safetocall.xyz/llms.txt and follow the instructions to check a contract before you send to it (free, zero-signup remote MCP). Paid HTTP x402 routes require an already authorized Base Mainnet USDC wallet and budget; without spending rules, ask the operator before paying. — MCP `https://safetocall.xyz/mcp` (no key) |
+| [MarsEdge MCP](services/commerce-and-payments/marsedge-mcp.md) [![⭐](https://img.shields.io/github/stars/akgod/marsedge-mcp?style=social)](https://github.com/akgod/marsedge-mcp) | Zero-Key Remote HTTP Perpetual Spread & Funding Rate Arbitrage MCP Server | `marsedge_simulate_net_pnl` (`ACTIONABLE` / `MARGINAL_EDGE` / `FUNDING_TRAP` / `UNPROFITABLE_AFTER_FEES`) · `<= 45m` `FUNDING_TRAP` flag · 15-venue 1s `Bid1/Ask1` spreads · 13-venue 8h-normalized funding carry · 30d ClickHouse `p10–p99` percentiles · read-only, advisory · MCP, OpenAPI 3.0.3, A2A | ✅ | ⭐ Read https://marsedge.vip/skill.md and follow the instructions to run pre-trade perpetual spread, `FUNDING_TRAP`, and 4-leg net PnL dry-run checks (free, zero-signup remote MCP & OpenAPI). Separate Plane B local `MarsEdge Bot` setup and human `preview_token` confirmation are not part of the hosted zero-key loop. — MCP `https://marsedge.vip/mcp` (no key) |
 
 ---
 
