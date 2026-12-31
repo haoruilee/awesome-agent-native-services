@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "3855376012d23ae9ff4c59525833ab6f8365aa0f85c6f8e7af5f115f7f382700",
+      "value": "2c3d34eff6df6ecd87d82c6ba356aba3ee7f62e72034e9f6483b9bbc330ac9cd",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -129,6 +129,7 @@
         "services/oversight-and-approval/oversia.md",
         "services/oversight-and-approval/pilot.md",
         "services/oversight-and-approval/pippin.md",
+        "services/oversight-and-approval/postroute.md",
         "services/oversight-and-approval/preloop.md",
         "services/oversight-and-approval/pushary.md",
         "services/oversight-and-approval/sallyport.md",
@@ -492,7 +493,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 456
+    "services": 457
   },
   "categories": [
     {
@@ -521,7 +522,7 @@
       "name": "Oversight & Approval",
       "description": "Services that give AI agents a structured, programmatic way to request human approval before executing high-stakes actions — turning human oversight from an ad-hoc interruption into a first-class, auditable primitive.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/README.md",
-      "service_count": 12
+      "service_count": 13
     },
     {
       "id": "commerce-and-payments",
@@ -4333,6 +4334,40 @@
         "https://pippin.chat/agents.md",
         "https://pippin.chat/mcp",
         "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cw12574/pippin"
+      ]
+    },
+    {
+      "id": "oversight-and-approval/postroute",
+      "slug": "postroute",
+      "name": "PostRoute",
+      "tagline": "Publish from your AI agent. You decide what goes live.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "oversight-and-approval",
+      "website": "https://postroute.app",
+      "repository": null,
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/oversight-and-approval/postroute.md",
+      "source_path": "services/oversight-and-approval/postroute.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP with OAuth 2.1, or REST with a workspace API key.",
+        "instruction": "claude mcp add -t http postroute https://api.postroute.app/mcp",
+        "url": "https://api.postroute.app/mcp"
+      },
+      "protocols": [
+        "mcp",
+        "rest",
+        "webhook",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://postroute.app"
       ]
     },
     {
