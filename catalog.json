@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "528b9b1fc4f7993e1e9f1e3bb41900586c60ad28c251060fd3ef87ff8c3998cd",
+      "value": "59be6e832281b6c884f224f4faa412cd83a4eba4d9b71bde14914cb3d5538190",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -93,6 +93,7 @@
         "services/tool-access-and-integration/contextforge.md",
         "services/tool-access-and-integration/corpusiq.md",
         "services/tool-access-and-integration/creativeclaw.md",
+        "services/tool-access-and-integration/fablo.md",
         "services/tool-access-and-integration/fmf-tools.md",
         "services/tool-access-and-integration/forma.md",
         "services/tool-access-and-integration/framelink-figma-mcp.md",
@@ -488,7 +489,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 452
+    "services": 453
   },
   "categories": [
     {
@@ -510,7 +511,7 @@
       "name": "Tool Access & Integration",
       "description": "Services that let AI agents discover, authenticate, and invoke external tools at runtime — without a human pre-configuring credentials or selecting which integrations to activate.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/README.md",
-      "service_count": 43
+      "service_count": 44
     },
     {
       "id": "oversight-and-approval",
@@ -3134,6 +3135,43 @@
         "https://app.creativeclaw.co/.well-known/oauth-protected-resource/mcp",
         "https://clerk.creativeclaw.co",
         "https://github.com/CreativeClawCo/creative-claw-marketplace"
+      ]
+    },
+    {
+      "id": "tool-access-and-integration/fablo",
+      "slug": "fablo",
+      "name": "Fablo",
+      "tagline": "Your whole ad team, in one chat.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "tool-access-and-integration",
+      "website": "https://fabloads.com/",
+      "repository": "https://github.com/Fablo-Ads/fablo-marketplace",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/tool-access-and-integration/fablo.md",
+      "source_path": "services/tool-access-and-integration/fablo.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Remote MCP with OAuth (⚠️ a person signs in to Fablo).",
+        "instruction": "claude mcp add --transport http --scope user fabloads https://fabloads.com/mcp",
+        "url": "https://fabloads.com/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "https://fabloads.com/llms.txt and https://fabloads.com/developers.md returned HTTP 200. An unauthenticated MCP initialize at https://fabloads.com/mcp returned HTTP 401 with OAuth protected-resource metadata. No paid generation was tested.",
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://fabloads.com/llms.txt",
+        "https://fabloads.com/developers.md",
+        "https://fabloads.com/mcp"
       ]
     },
     {
