@@ -21,6 +21,7 @@ The web was designed for humans sitting in front of browsers. AI agents that nee
 | [Hronaut](hronaut.md) | A browser your AI agent can come back to. | Local Streamable HTTP MCP · persistent task workspaces · human takeover | ✅ |
 | [Vercel Agent Browser](agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI, Chrome for Testing, scriptable browser control | ⚠️ |
 | [Browser MCP](browser-mcp.md) [![⭐](https://img.shields.io/github/stars/BrowserMCP/mcp?style=social)](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | Puppeteer MCP, accessibility-tree actions, optional vision | ✅ |
+| [emet-browser](emet-browser.md) | Open-source local browser for AI agents (Apache-2.0) | Page maps with refs, structured actions, verdict for each step; local CLI, MCP over stdio | ✅ |
 | [Browserbase](browserbase.md) | A web browser for AI agents & applications | REST, Playwright, Puppeteer, Selenium, CDP | ✅ |
 | [Firecrawl](firecrawl.md) | Web Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor, and data providers in Firecrawl Alexandria | Hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), REST API, Python/Node SDKs, CLI, Skills | ✅ |
 | [Bright Data Agent Browser](bright-data-agent-browser.md) | A cloud browser built for AI agents — with built-in website unlocking | REST API, AI SDK, MCP | ✅ |

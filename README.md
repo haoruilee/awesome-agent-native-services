@@ -88,12 +88,12 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**454 services across 16 categories.**
+**455 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
-| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 38 | Remote browser and web data extraction for agents |
+| 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 39 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 44 | Runtime tool discovery, auth, and execution |
 | 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 36 | Agent-native wallets, identity, and transactions |
@@ -160,6 +160,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Hronaut](services/browser-and-web-execution/hronaut.md) | A browser your AI agent can come back to. | Local task workspaces · resumption · semantic browser tools · human takeover | ✅ | [Local desktop setup](https://hronaut.dev/setup) |
 | [Vercel Agent Browser](services/browser-and-web-execution/agent-browser.md) [![⭐](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=social)](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Rust CLI · Chrome for Testing · scriptable browser control | ⚠️ | `npm install -g agent-browser` |
 | [Browser MCP](services/browser-and-web-execution/browser-mcp.md) [![⭐](https://img.shields.io/github/stars/BrowserMCP/mcp?style=social)](https://github.com/BrowserMCP/mcp) | Browser MCP server for AI agents | Puppeteer MCP · accessibility tree · optional vision | ✅ | `npx -y @browsermcp/mcp` |
+| [emet-browser](services/browser-and-web-execution/emet-browser.md) | Open-source local browser for AI agents (Apache-2.0) | Page maps with refs · structured actions · verdict for each step · local CLI and MCP | ✅ | ⚠️ Local setup required: `npx emet-browser setup claude` |
 | [Browserbase](services/browser-and-web-execution/browserbase.md) [![⭐](https://img.shields.io/github/stars/browserbase/stagehand?style=social)](https://github.com/browserbase/stagehand) | A web browser for AI agents & applications | Remote browser session · Stagehand NL actions · Session recording · Stealth mode | ✅ | `npx skills add browserbase/skills` |
 | [Firecrawl](services/browser-and-web-execution/firecrawl.md) | Web data API, hosted Keyless MCP, and Firecrawl Alexandria data providers | Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor · Firecrawl Alexandria | ✅ | `npx skills add firecrawl/skills` |
 | [Bright Data Agent Browser](services/browser-and-web-execution/bright-data-agent-browser.md) | Cloud browser for AI agents with built-in website unlocking | Built-in CAPTCHA/fingerprint unlocking · 150M+ proxy IPs · Parallel sessions | ✅ | Add Web MCP to config: `npx -y @brightdata/mcp` |

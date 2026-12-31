@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "a445a70429df1627164f03faaeedd79867e688e99a4921309bfdb649ed76b735",
+      "value": "a77bd5e1cfefde5818fe6275cc915a59dc17fe4f6af81de2e86f6df669261499",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -56,6 +56,7 @@
         "services/browser-and-web-execution/crawl4ai.md",
         "services/browser-and-web-execution/diting.md",
         "services/browser-and-web-execution/ego-lite.md",
+        "services/browser-and-web-execution/emet-browser.md",
         "services/browser-and-web-execution/firecrawl.md",
         "services/browser-and-web-execution/fsb.md",
         "services/browser-and-web-execution/grip.md",
@@ -490,7 +491,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 454
+    "services": 455
   },
   "categories": [
     {
@@ -505,7 +506,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 38
+      "service_count": 39
     },
     {
       "id": "tool-access-and-integration",
@@ -1912,6 +1913,38 @@
         "https://cdn.ego.app/setup/macos/x64/egolite-Y7MbxKIuhzFB.dmg",
         "https://raw.githubusercontent.com/citrolabs/ego-lite/main/skills/ego-browser/SKILL.md"
       ]
+    },
+    {
+      "id": "browser-and-web-execution/emet-browser",
+      "slug": "emet-browser",
+      "name": "emet-browser",
+      "tagline": "Open-source local browser for AI agents (Apache-2.0).",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://github.com/kobima6813/emet-browser",
+      "repository": "https://github.com/kobima6813/emet-browser",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/emet-browser.md",
+      "source_path": "services/browser-and-web-execution/emet-browser.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local CLI or stdio MCP",
+        "instruction": "# MCP:\nnpx emet-browser setup claude   # previews the MCP config; add --write to install",
+        "url": null
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "cli",
+        "stdio",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "browser-and-web-execution/firecrawl",
