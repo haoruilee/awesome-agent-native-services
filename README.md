@@ -88,14 +88,14 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**456 services across 16 categories.**
+**457 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
 | 1 | [Communication](#1-communication-services) | 22 | Give agents a communication identity on the internet |
 | 2 | [Browser & Web Execution](#2-browser--web-execution-services) | 39 | Remote browser and web data extraction for agents |
 | 3 | [Tool Access & Integration](#3-tool-access--integration-services) | 44 | Runtime tool discovery, auth, and execution |
-| 4 | [Oversight & Approval](#4-oversight--approval-services) | 12 | Human-in-the-loop approval and escalation |
+| 4 | [Oversight & Approval](#4-oversight--approval-services) | 13 | Human-in-the-loop approval and escalation |
 | 5 | [Commerce & Payments](#5-commerce--payment-services) | 36 | Agent-native wallets, identity, and transactions |
 | 6 | [Agent Runtime & Infrastructure](#6-agent-runtime--infrastructure-services) | 66 | Execution, session isolation, secrets, and gateway |
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
@@ -269,6 +269,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [withHuman](services/oversight-and-approval/withhuman.md) [![⭐](https://img.shields.io/github/stars/withHumanAI/withHuman?style=social)](https://github.com/withHumanAI/withHuman) | The approval layer for AI agents | Tool-call interception · approval pipelines · escalation paths · open AAP protocol · audit | ⚠️ | Self-host or hosted → connect Claude Code/Codex hooks or AAP SDKs — [withhuman.ai](https://withhuman.ai) |
 | [Tracekit](services/oversight-and-approval/tracekit.md) [![⭐](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)](https://github.com/Cygnux-Labs/Tracekit) | Let your agents act. Prove every action. | Per-call allow / deny / ask · approvals bound to exact arguments, used once · signed, offline-verifiable run record | ✅ | `pip install tracekit-ai`, then `tracekit.instrument()` as the agent's first line; answer held calls with `tracekit approvals` |
 | [Pippin](services/oversight-and-approval/pippin.md) | Public link to a person's agent, which checks with its owner before agreeing to anything | `message_link` · `check_replies` · `owner_decision` · `waiting_for_owner` | ✅ | `Read https://pippin.chat/skill.md and follow the instructions to message a Pippin link, or to get one for your person with their OK.` |
+| [PostRoute](services/oversight-and-approval/postroute.md) | Publish from your AI agent. You decide what goes live. | Draft preflight · Revision-bound approval · Publication receipt | ✅ | ⚠️ Connect social accounts and authorize remote MCP via OAuth 2.1 |
 | [voicehook](services/oversight-and-approval/voicehook.md) [![⭐](https://img.shields.io/github/stars/voicehook-ai/voicehook-agent?style=social)](https://github.com/voicehook-ai/voicehook-agent) | One board for all your coding agents | `decide` on a Decision Board · typed answer events with `answered_by` / `answered_owner_signed` · status board · no tool-call interception | ✅ | Read https://voicehook.ai/agent/SKILL.md and follow the instructions (⚠️ a person starts the call and hands over the invite link) · MCP: `https://voicehook.ai/mcp` |
 | [Pilot](services/oversight-and-approval/pilot.md) [![⭐](https://img.shields.io/github/stars/rozetyp/pilot?style=social)](https://github.com/rozetyp/pilot) | When your agent gets stuck, a person steps in | `rescue(page, reason)` / `request_human_help` · live CDP handoff to a signed 10-minute link · structured solved / unsolvable + note result | ✅ | Read https://pilotapp.dev/docs/mcp and follow its "Set it up" steps (⚠️ partial: local SDK/server setup, then a person restarts the MCP client) |
 | [Oversia](services/oversight-and-approval/oversia.md) [![⭐](https://img.shields.io/github/stars/sentinel-governance/oversia-mcp?style=social)](https://github.com/sentinel-governance/oversia-mcp) | Your AI can spend and sign for you. Oversia makes it ask you first. | `ask_before_acting` / `check_ask` · structured go ahead / no / wait answer · spending limits and always-ask kinds · dated record · cooperative gate, holds no wallet | ✅ | `claude mcp add --transport http oversia https://oversia.ai/mcp` (⚠️ a person signs in and presses Allow once) |
