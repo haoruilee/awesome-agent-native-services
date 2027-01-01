@@ -54,6 +54,7 @@ Agent-native code execution services solve this with:
 | [Platinum](platinum.md) [![⭐](https://img.shields.io/github/stars/kortix-ai/platinum?style=social)](https://github.com/kortix-ai/platinum) | The full-stack agent cloud. | Bare-metal Cloud Hypervisor microVMs, memory-preserving stop/start, `?resume=true`, disk snapshots/forks, egress-proxy secrets, REST/SDKs/`pt` CLI, OAuth 2.1 remote MCP | ✅ |
 | [BlazeBox](blazebox.md) | Fast, isolated computers for your AI agents. | OpenSandbox-compatible REST API, OpenSandbox SDKs (Python, TypeScript, Java/Kotlin, C#, Go), `osb` CLI, `llms.txt` | ⚠️ |
 | [Cubicle](cubicle.md) | The cheapest VM sandboxes for AI agents. | HTTP API (OpenAPI 3.1), TypeScript SDK (`@cubicle-hq/sdk`), CLI, `llms.txt` | ⚠️ |
+| [Agent37 Cloud](agent37.md) | The Cheapest Sandbox for Agents. | REST API, Python and TypeScript clients, CLI, Agent Skill | ⚠️ |
 
 
 ---
