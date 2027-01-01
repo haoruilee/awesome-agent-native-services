@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2c3d34eff6df6ecd87d82c6ba356aba3ee7f62e72034e9f6483b9bbc330ac9cd",
+      "value": "2895567d2cd06f5cb85191f713469dfbda462547867552ab320766ea4478292e",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -64,6 +64,7 @@
         "services/browser-and-web-execution/hyperbrowser.md",
         "services/browser-and-web-execution/jet-browser.md",
         "services/browser-and-web-execution/kernel.md",
+        "services/browser-and-web-execution/leantab.md",
         "services/browser-and-web-execution/lightpanda.md",
         "services/browser-and-web-execution/moli.md",
         "services/browser-and-web-execution/notte.md",
@@ -493,7 +494,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 457
+    "services": 458
   },
   "categories": [
     {
@@ -508,7 +509,7 @@
       "name": "Browser & Web Execution",
       "description": "Services that give AI agents a remote, managed browser runtime — so agents can navigate, interact with, and extract data from the web as an autonomous actor, without any human operating a browser on their behalf.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/README.md",
-      "service_count": 39
+      "service_count": 40
     },
     {
       "id": "tool-access-and-integration",
@@ -2189,6 +2190,35 @@
       "verification_sources": [
         "https://api.github.com/repos/kernel/kernel-images"
       ]
+    },
+    {
+      "id": "browser-and-web-execution/leantab",
+      "slug": "leantab",
+      "name": "LeanTab",
+      "tagline": "Let your AI agent use your real Chrome, as text instead of screenshots",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "browser-and-web-execution",
+      "website": "https://alexanderestrella.github.io/leantab/",
+      "repository": "https://github.com/AlexanderEstrella/leantab",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/browser-and-web-execution/leantab.md",
+      "source_path": "services/browser-and-web-execution/leantab.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "Local stdio MCP server plus a Chrome extension",
+        "instruction": "# MCP (Claude Code):\nclaude mcp add leantab -- npx -y leantab-mcp@latest\n\n# Print the pairing code, then paste it into the extension popup:\nnpx leantab-mcp pair",
+        "url": "https://chromewebstore.google.com/detail/leantab/mcmogfmabkcikchocpcbdglfbhdimjce"
+      },
+      "protocols": [
+        "mcp",
+        "stdio"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "browser-and-web-execution/lightpanda",
