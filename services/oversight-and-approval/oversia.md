@@ -120,7 +120,7 @@ Businesses get the same pattern for AI decisions: the agent logs a decision befo
 ## Identity and Delegation Model
 
 - Identity is per connected app, on the person's account. There is no separate identity for each agent or session.
-- A connected app can ask but not approve. A person says yes in Oversia or from their own email.
+- A connected app can ask but not approve. A person says yes signed in to Oversia. The link in an email can stop an ask, never approve it.
 - The person can disconnect one app, or all of them at once with Stop all.
 - Every answer is kept as a dated record.
 - **The gate is cooperative:** Oversia sees what the agent sends it. It cannot stop an action taken without asking.
