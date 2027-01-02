@@ -1,6 +1,8 @@
 # Awesome Agent-Native Services [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-<p align="center"> <a href="https://browser302.com/?ref=awesomeagentnative" rel="sponsored"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://browser302.com/assets/sponsors/github-sponsor-en-dark.png"> <source media="(prefers-color-scheme: light)" srcset="https://browser302.com/assets/sponsors/github-sponsor-en-light.png"> <img alt="Sponsored by Browser302 x Proxy302 — Cloud Chromium, 32-Tool Remote MCP &amp; 1:1 Dedicated Residential IPs" src="https://browser302.com/assets/sponsors/github-sponsor-en-light.png" width="100%"> </picture> </a> </p>
+<p align="center"> <a href="https://browser302.com/?ref=awesomeagentnative" rel="sponsored"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://browser302.com/assets/sponsors/github-sponsor-en-dark.png"> <source media="(prefers-color-scheme: light)" srcset="https://browser302.com/assets/sponsors/github-sponsor-en-light.png"> <img alt="Browser302 × Proxy302 sponsor banner — cloud browsers and residential IPs" src="https://browser302.com/assets/sponsors/github-sponsor-en-light.png" width="100%"> </picture> </a> </p>
+
+<p align="center"><sub>Paid sponsorship · Referral link (the project may earn a commission). Sponsor placement is separate from catalog admission and editorial review.</sub></p>
 
 > A curated list of **agent-native services and infrastructure for AI agents**: email, browsers, memory, sandboxes, payments, MCP tools, and more.
 
