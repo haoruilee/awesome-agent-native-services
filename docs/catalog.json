@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "04de25b4bd44f1b972c172a3d84503caa82be4646af9a6dd5e7164d55fd9a2d0",
+      "value": "b9de84b67ffa7bf364f0640d0199b14cc129aa1e0a0aa02d5846d46902e47c6f",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -369,6 +369,7 @@
         "services/code-execution/forkd.md",
         "services/code-execution/heaven.md",
         "services/code-execution/kimina-lean-server.md",
+        "services/code-execution/kookabox.md",
         "services/code-execution/kosa8.md",
         "services/code-execution/kubernetes-agent-sandbox.md",
         "services/code-execution/latchkey.md",
@@ -497,7 +498,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 461
+    "services": 462
   },
   "categories": [
     {
@@ -568,7 +569,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 36
+      "service_count": 37
     },
     {
       "id": "observability-and-tracing",
@@ -12479,6 +12480,39 @@
         "https://github.com/project-numina/kimina-lean-server",
         "https://pypi.org/project/kimina-client/"
       ]
+    },
+    {
+      "id": "code-execution/kookabox",
+      "slug": "kookabox",
+      "name": "KookaBox",
+      "tagline": "Box the chaos. Free the agent.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://kookabox.dev",
+      "repository": "https://github.com/kookabox/kookabox-sdk",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/kookabox.md",
+      "source_path": "services/code-execution/kookabox.md",
+      "onboarding": {
+        "type": "mcp",
+        "pattern": "MCP",
+        "instruction": "claude mcp add --transport http --scope user kookabox https://mcp.kookabox.dev\nclaude mcp login kookabox",
+        "url": "https://mcp.kookabox.dev"
+      },
+      "protocols": [
+        "mcp",
+        "cli",
+        "sdk",
+        "openapi",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "unavailable",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
     },
     {
       "id": "code-execution/kosa8",

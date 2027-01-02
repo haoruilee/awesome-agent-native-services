@@ -1221,6 +1221,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/kookabox/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/kosa8/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
