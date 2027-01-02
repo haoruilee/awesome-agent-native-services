@@ -39,9 +39,9 @@ Bonus signals do not replace a missing test. The contribution guide treats URL o
 
 Classification uses three labels. `agent-native` is the main list. `agent-adapted` is a human product with an agent layer added later. `agent-builder` is a product for people to construct agents. Only `agent-native` is in the main list. The other two, when they are worth pointing at so people stop proposing them, go in the excluded section of the repository README.
 
-## No paid placement
+## Sponsorship and editorial independence
 
-The repository does not describe a sponsorship, a featured slot, or a fee to be listed, moved, or removed. Listings are not sold. There is no way to pay for a kinder summary in a guide.
+The repository may display clearly labeled paid sponsorship banners, separate from the catalog. A banner or disclosed referral link may generate revenue for the project. Payment does not buy admission to the catalog, a change in category or ordering, removal of a listing, or favorable editorial coverage. Listings are not sold; sponsorship eligibility and catalog eligibility are independent.
 
 Contributors do have to disclose a financial interest. The contribution guide says that if you work for, invest in, or otherwise benefit from a service you propose, you say so in the issue and the pull request. Undisclosed interest is grounds for rejection. That rule is about honesty of the proposer. It is not a ban on maintainers later listing a service that happens to have a commercial vendor. Most of the catalog is commercial. The test is the admission track, applied to public documentation.
 
