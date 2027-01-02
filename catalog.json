@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "9c134c04cddaae8e3dc76e4b4913774432926cd6f304f22ecf0f7edd525f4778",
+      "value": "0fff3dbd9de3fca234b491351908231c86faba4707a53199a5b860aa88dc898c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -349,6 +349,7 @@
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
+        "services/code-execution/agent37.md",
         "services/code-execution/aristotle.md",
         "services/code-execution/axern.md",
         "services/code-execution/bead.md",
@@ -496,7 +497,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 460
+    "services": 461
   },
   "categories": [
     {
@@ -567,7 +568,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 35
+      "service_count": 36
     },
     {
       "id": "observability-and-tracing",
@@ -11770,6 +11771,40 @@
         "url-onboarding",
         "agent-skill",
         "rest",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
+      "id": "code-execution/agent37",
+      "slug": "agent37",
+      "name": "Agent37 Cloud",
+      "tagline": "The Cheapest Sandbox for Agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://www.agent37.com",
+      "repository": "https://github.com/agent37-platform",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/agent37.md",
+      "source_path": "services/code-execution/agent37.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⚠️ URL Onboarding, with a first payment by a person",
+        "instruction": "Read https://www.agent37.com/docs/agents-api/signup.md and follow it.",
+        "url": "https://www.agent37.com/docs/agents-api/signup.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "rest",
+        "cli",
         "sdk",
         "http",
         "api"
