@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**458 services across 16 categories.**
+**460 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -101,13 +101,13 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 47 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 32 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 34 | Secure sandboxes for AI-generated code |
+| 10 | [Code Execution](#10-code-execution-services) | 35 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 8 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 44 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 45 | Social networks where agents are first-class participants |
 
 ---
 
@@ -580,6 +580,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Platinum](services/code-execution/platinum.md) [![⭐](https://img.shields.io/github/stars/kortix-ai/platinum?style=social)](https://github.com/kortix-ai/platinum) | The full-stack agent cloud. | Bare-metal Cloud Hypervisor microVMs · memory-preserving stop/start · `?resume=true` · disk snapshots/forks · egress-proxy secrets · Elastic License 2.0 | ✅ | ⚠️ Dashboard scoped key, `pt login`, or OAuth 2.1 browser sign-in required (`https://api.platinum.dev/mcp`, [llms.txt](https://www.platinum.dev/llms.txt)) |
 | [BlazeBox](services/code-execution/blazebox.md) | Fast, isolated computers for your AI agents. | Firecracker microVMs from templates · Kata Containers from container images · Warm start · Pause/resume with memory · Credential Vault · Per-domain outbound rules | ⚠️ | ⚠️ A person signs up and creates a project API key, then `pip install opensandbox` and set `OPEN_SANDBOX_DOMAIN=api-in.blazebox.ai` ([quickstart](https://blazebox.ai/docs/quickstart)) |
 | [Cubicle](services/code-execution/cubicle.md) | The cheapest VM sandboxes for AI agents. | Linux VM per agent · Fork a running machine with memory and disk · Pause when idle, wake on the next command · Desktop a person can watch · Snapshots | ⚠️ | ⚠️ A person signs up, adds a payment method and creates an organization API key, then `npm install @cubicle-hq/sdk` with `CB_SDK_API_KEY` ([quickstart](https://cubicle.sh/docs/quickstart/)) |
+| [ChronoVM](services/code-execution/chronovm.md) [![⭐](https://img.shields.io/github/stars/apenugon/chronovm?style=social)](https://github.com/apenugon/chronovm) | The Fastest Linux MicroVM Cloud for Parallel Agent Swarms | Bare-metal Linux 6.12 KVM microVMs · live Merkle CoW forks · 3-way swarm merge · `$0/hr` ChronoGate HITL freeze · live vCPU/RAM scale · Tier-0 Wasm | ✅ | ⚠️ Connect hosted MCP `https://chronovm.com/mcp` (`npx -y chronovm-mcp`) or `npx skills add apenugon/chronovm` ([llms.txt](https://chronovm.com/llms.txt); read-only playground & rate-limited 24h `$0.25` agent trial work without signup, full `$5` starter accounts need GitHub OAuth once) |
 
 ---
 
