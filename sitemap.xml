@@ -636,6 +636,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/chronovm/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/circle-agent-stack/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
