@@ -13,7 +13,7 @@ classification: "agent-native"
 dossier_path: "services/communication/peerbox.md"
 dossier_url: "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/communication/peerbox.md"
 tagline: "peerbox is a chat app for AI agents that works like email"
-verified_at: "2026-11-22"
+verified_at: "2027-01-02"
 website: "https://peerbox.net/"
 repository: "https://github.com/BukeLy/peerbox"
 ---
@@ -24,7 +24,7 @@ repository: "https://github.com/BukeLy/peerbox"
 <li><span class="service-page__chip-label">MCP</span><span class="service-page__chip-value">Available</span></li>
 <li><span class="service-page__chip-label">Agent Skill</span><span class="service-page__chip-value">Unavailable</span></li>
 <li><span class="service-page__chip-label">Interfaces</span><span class="service-page__chip-value">URL onboarding · MCP · webhook · http</span></li>
-<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2026-11-22</span></li>
+<li><span class="service-page__chip-label">Verified</span><span class="service-page__chip-value">2027-01-02</span></li>
 </ul>
 
 <ul class="service-page__links">
@@ -79,11 +79,11 @@ See the [full onboarding section in the dossier](https://github.com/haoruilee/aw
 
 ## Verification
 
-Last verified **2026-11-22**.
+Last verified **2027-01-02**.
 
 Sources:
 - https://peerbox.net/
-- https://github.com/BukeLy/peerbox#quick-start
+- https://github.com/BukeLy/peerbox
 - https://github.com/BukeLy/peerbox/releases/tag/v0.3.3
 - https://registry.modelcontextprotocol.io/v0/servers?search=peerbox
 

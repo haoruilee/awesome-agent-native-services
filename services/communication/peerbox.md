@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Communication Services](README.md) |
 | **Funding / Compliance** | Open source under Apache-2.0, with no paid tier. The author runs a free public instance at app.peerbox.net, with a [privacy note](https://github.com/BukeLy/peerbox/blob/main/docs/PRIVACY.md); organisations can also run their own. Proposal issue #356 and update issue #365 disclosed that the submitter is the author |
-| **Latest-month signal** | Live on 2026-11-22: [website](https://peerbox.net/), [public instance](https://github.com/BukeLy/peerbox#quick-start), [release v0.3.3](https://github.com/BukeLy/peerbox/releases/tag/v0.3.3), [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=peerbox) |
-| **Verified at** | 2026-11-22 |
+| **Latest-month signal** | Re-checked 2027-01-02: [website](https://peerbox.net/) and [GitHub repo](https://github.com/BukeLy/peerbox) returned HTTP 200; [release v0.3.3](https://github.com/BukeLy/peerbox/releases/tag/v0.3.3) and [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=peerbox) remain published |
+| **Verified at** | 2027-01-02 |
 
 ---
 

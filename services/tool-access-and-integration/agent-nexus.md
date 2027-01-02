@@ -10,8 +10,8 @@
 | **Classification** | `agent-native` |
 | **Category** | [Tool Access & Integration Services](README.md) |
 | **Funding / Compliance** | Self-funded. Independent registry and verification layer for AI agents. Open discovery API, free programmatic key minting (1,000 calls/day), optional Pro/Publisher tiers |
-| **Latest-month signal** | Live on 2026-11-22: [homepage](https://agentnexus.app), [llms.txt](https://agentnexus.app/llms.txt), [OpenAPI](https://agentnexus.app/openapi.json), [discover](https://agentnexus.app/api/public/discover) (all HTTP 200). Remote MCP `initialize` at `https://agentnexus.app/api/public/mcp` returns `agent-nexus` 1.1.0 with 6 tools. 730+ active server entries |
-| **Verified at** | 2026-11-22 |
+| **Latest-month signal** | Re-checked 2027-01-02: [homepage](https://agentnexus.app), [llms.txt](https://agentnexus.app/llms.txt), and [OpenAPI](https://agentnexus.app/openapi.json) returned HTTP 200 (previously verified [discover](https://agentnexus.app/api/public/discover) and remote MCP `initialize` at `https://agentnexus.app/api/public/mcp`) |
+| **Verified at** | 2027-01-02 |
 
 ---
 
