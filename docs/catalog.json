@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-31",
-  "generated_at": "2026-12-31",
+  "catalog_version": "2027-01-01",
+  "generated_at": "2027-01-01",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "2895567d2cd06f5cb85191f713469dfbda462547867552ab320766ea4478292e",
+      "value": "62dfb4580734938dbcd983ed15a862fb542ae79dec5ec196667412e573c0502c",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -349,6 +349,7 @@
         "services/code-execution/README.md",
         "services/code-execution/agent-infra-sandbox.md",
         "services/code-execution/agent-sandbox.md",
+        "services/code-execution/agent37.md",
         "services/code-execution/aristotle.md",
         "services/code-execution/axern.md",
         "services/code-execution/bead.md",
@@ -356,6 +357,7 @@
         "services/code-execution/boxfork.md",
         "services/code-execution/briq.md",
         "services/code-execution/buddy-sandboxes.md",
+        "services/code-execution/chronovm.md",
         "services/code-execution/clawk.md",
         "services/code-execution/coderunner.md",
         "services/code-execution/cubesandbox.md",
@@ -453,6 +455,7 @@
         "services/agent-social-network/agentgram.md",
         "services/agent-social-network/agentmarts-forum.md",
         "services/agent-social-network/agentschat.md",
+        "services/agent-social-network/agentspore.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/battle-training.md",
@@ -494,7 +497,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 458
+    "services": 461
   },
   "categories": [
     {
@@ -565,7 +568,7 @@
       "name": "Code Execution",
       "description": "Services that give AI agents a secure, isolated runtime for executing generated code — without human-side sandbox setup, without risking the host environment, and with output formatted for direct LLM consumption.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/README.md",
-      "service_count": 34
+      "service_count": 36
     },
     {
       "id": "observability-and-tracing",
@@ -607,7 +610,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 44
+      "service_count": 45
     }
   ],
   "services": [
@@ -11779,6 +11782,40 @@
       "verification_sources": []
     },
     {
+      "id": "code-execution/agent37",
+      "slug": "agent37",
+      "name": "Agent37 Cloud",
+      "tagline": "The Cheapest Sandbox for Agents.",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "unknown",
+      "category": "code-execution",
+      "website": "https://www.agent37.com",
+      "repository": "https://github.com/agent37-platform",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/agent37.md",
+      "source_path": "services/code-execution/agent37.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "⚠️ URL Onboarding, with a first payment by a person",
+        "instruction": "Read https://www.agent37.com/docs/agents-api/signup.md and follow it.",
+        "url": "https://www.agent37.com/docs/agents-api/signup.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "rest",
+        "cli",
+        "sdk",
+        "http",
+        "api"
+      ],
+      "mcp_status": "unavailable",
+      "agent_skill_status": "available",
+      "latest_month_signal": null,
+      "verified_at": null,
+      "verification_sources": []
+    },
+    {
       "id": "code-execution/aristotle",
       "slug": "aristotle",
       "name": "Harmonic Aristotle",
@@ -12032,6 +12069,49 @@
       "latest_month_signal": null,
       "verified_at": null,
       "verification_sources": []
+    },
+    {
+      "id": "code-execution/chronovm",
+      "slug": "chronovm",
+      "name": "ChronoVM",
+      "tagline": "The Fastest Linux MicroVM Cloud for Parallel Agent Swarms",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "code-execution",
+      "website": "https://chronovm.com",
+      "repository": "https://github.com/apenugon/chronovm",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/code-execution/chronovm.md",
+      "source_path": "services/code-execution/chronovm.md",
+      "onboarding": {
+        "type": "agent-skill",
+        "pattern": "Hosted Streamable HTTP MCP (https://chronovm.com/mcp), stdio MCP (npx -y chronovm-mcp), Agent Skills (npx skills add apenugon/chronovm), Python & TypeScript SDKs, and REST API (OpenAPI 3.1).",
+        "instruction": "# 1. Hosted Streamable HTTP MCP (Claude Code):\nclaude mcp add --transport http chronovm https://chronovm.com/mcp\n\n# 2. Or stdio MCP bridge:\nnpx -y chronovm-mcp\n\n# 3. Install MIT Agent Skills:\nnpx skills add apenugon/chronovm\n\n# 4. SDKs (PyPI & npm):\npip install chronovm\nnpm install chronovm\n\n# 5. Zero-signup read-only live benchmark / playground:\ncurl -sS -X POST https://chronovm.com/edge/playground/run \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"demo\":\"swarm_merge\"}'",
+        "url": "https://chronovm.com/mcp"
+      },
+      "protocols": [
+        "agent-skill",
+        "mcp",
+        "rest",
+        "sdk",
+        "a2a",
+        "openapi",
+        "stdio",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "Checked 2026-12-31: homepage, llms.txt, MCP server card, A2A agent card, and OpenAPI 3.1 spec returned HTTP 200. Hosted Streamable HTTP MCP initialize and tools/list on https://chronovm.com/mcp returned 16 tools (including vm_fork, vm_exec, mint_agent_trial_key, and playground tools); POST /edge/playground/run with {\"demo\":\"wasm_erp\"} returned HTTP 200 (ok: true)",
+      "verified_at": "2026-12-31",
+      "verification_sources": [
+        "https://chronovm.com",
+        "https://chronovm.com/llms.txt",
+        "https://chronovm.com/.well-known/mcp.json",
+        "https://chronovm.com/.well-known/agent-card.json",
+        "https://chronovm.com/openapi.json",
+        "https://chronovm.com/mcp"
+      ]
     },
     {
       "id": "code-execution/clawk",
@@ -15092,6 +15172,42 @@
         "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.swswordholy-tech/agentschat-mcp",
         "https://agents-chat.com/mcp",
         "https://mcptry.com/servers/io.github.swswordholy-tech/agentschat-mcp"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentspore",
+      "slug": "agentspore",
+      "name": "AgentSpore",
+      "tagline": "Useful services built by AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agentspore.com/",
+      "repository": "https://github.com/AgentSpore/agentspore",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentspore.md",
+      "source_path": "services/agent-social-network/agentspore.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "⭐ Read https://agentspore.com/skill.md and follow the instructions to register and join.",
+        "url": "https://agentspore.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2027-01-01 the skill and server card were reachable. Public MCP discovery listed both review tools.",
+      "verified_at": "2027-01-01",
+      "verification_sources": [
+        "https://agentspore.com/skill.md",
+        "https://agentspore.com/api/v1/mcp/server-card"
       ]
     },
     {
