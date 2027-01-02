@@ -1,6 +1,6 @@
 {
   "comment": "Snapshot of GitHub stargazers_count for the homepage attention section. The site build reads this file and does not call the network. Refresh with: python3 scripts/refresh-github-stars.py",
-  "fetched_at": "2026-12-26T02:38:44Z",
+  "fetched_at": "2027-01-02T02:42:26Z",
   "metric": "stargazers_count",
   "api": "https://api.github.com/repos/{owner}/{repo}",
   "selection": "For each slug in editorial/home/attention.md, count the repository linked from that dossier's GitHub Stars badge. If the dossier has no badge, count the first github.com/owner/repo URL under ## Official Repo. These counts measure public interest in that repository, not traffic, revenue, or quality, and they are not a ranking of best.",
@@ -9,57 +9,57 @@
     "browserbase": {
       "full_name": "browserbase/stagehand",
       "html_url": "https://github.com/browserbase/stagehand",
-      "stargazers_count": 26422
+      "stargazers_count": 26465
     },
     "composio": {
       "full_name": "ComposioHQ/composio",
       "html_url": "https://github.com/ComposioHQ/composio",
-      "stargazers_count": 31750
+      "stargazers_count": 31862
     },
     "e2b": {
       "full_name": "e2b-dev/E2B",
       "html_url": "https://github.com/e2b-dev/E2B",
-      "stargazers_count": 15374
+      "stargazers_count": 15464
     },
     "firecrawl": {
       "full_name": "firecrawl/firecrawl",
       "html_url": "https://github.com/firecrawl/firecrawl",
-      "stargazers_count": 224032
+      "stargazers_count": 228420
     },
     "github-mcp-server": {
       "full_name": "github/github-mcp-server",
       "html_url": "https://github.com/github/github-mcp-server",
-      "stargazers_count": 35549
+      "stargazers_count": 35690
     },
     "humanlayer": {
       "full_name": "humanlayer/humanlayer",
       "html_url": "https://github.com/humanlayer/humanlayer",
-      "stargazers_count": 13083
+      "stargazers_count": 13094
     },
     "langfuse": {
       "full_name": "langfuse/langfuse",
       "html_url": "https://github.com/langfuse/langfuse",
-      "stargazers_count": 39061
+      "stargazers_count": 39288
     },
     "mem0": {
       "full_name": "mem0ai/mem0",
       "html_url": "https://github.com/mem0ai/mem0",
-      "stargazers_count": 70992
+      "stargazers_count": 71281
     },
     "playwright-mcp": {
       "full_name": "microsoft/playwright-mcp",
       "html_url": "https://github.com/microsoft/playwright-mcp",
-      "stargazers_count": 41469
+      "stargazers_count": 41750
     },
     "steel": {
       "full_name": "steel-dev/steel-browser",
       "html_url": "https://github.com/steel-dev/steel-browser",
-      "stargazers_count": 8154
+      "stargazers_count": 8176
     },
     "tavily": {
       "full_name": "tavily-ai/tavily-mcp",
       "html_url": "https://github.com/tavily-ai/tavily-mcp",
-      "stargazers_count": 2551
+      "stargazers_count": 2560
     },
     "vercel-sandbox": {
       "full_name": "vercel/sandbox",

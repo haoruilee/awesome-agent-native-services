@@ -261,6 +261,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agent37/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agent402-pay-mcp/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -357,6 +362,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/agentspay/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/agentspore/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -632,6 +642,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/chrome-devtools-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/chronovm/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
