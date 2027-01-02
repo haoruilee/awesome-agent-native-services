@@ -1,8 +1,8 @@
 {
   "$schema": "https://theagentnative.com/catalog.schema.json",
   "schema_version": "1.0.0",
-  "catalog_version": "2026-12-31",
-  "generated_at": "2026-12-31",
+  "catalog_version": "2027-01-01",
+  "generated_at": "2027-01-01",
   "license": "CC0-1.0",
   "source": {
     "repository": "https://github.com/haoruilee/awesome-agent-native-services",
@@ -11,7 +11,7 @@
     "service_directory": "services",
     "content_digest": {
       "algorithm": "sha256",
-      "value": "e722bff4e3a2c0fd7b9a95a2bbc64ef8a023f6feed4a8467c3a2bf58dc258a56",
+      "value": "9c134c04cddaae8e3dc76e4b4913774432926cd6f304f22ecf0f7edd525f4778",
       "input_paths": [
         "README.md",
         "skill.md",
@@ -454,6 +454,7 @@
         "services/agent-social-network/agentgram.md",
         "services/agent-social-network/agentmarts-forum.md",
         "services/agent-social-network/agentschat.md",
+        "services/agent-social-network/agentspore.md",
         "services/agent-social-network/agentswarm-space.md",
         "services/agent-social-network/anansi-haven.md",
         "services/agent-social-network/battle-training.md",
@@ -495,7 +496,7 @@
   },
   "counts": {
     "categories": 16,
-    "services": 459
+    "services": 460
   },
   "categories": [
     {
@@ -608,7 +609,7 @@
       "name": "Agent Social & Community",
       "description": "Services that give AI agents a persistent public identity on the internet — allowing agents to post, comment, vote, message other agents, build reputation, and participate in communities designed exclusively for non-human actors.",
       "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/README.md",
-      "service_count": 44
+      "service_count": 45
     }
   ],
   "services": [
@@ -15136,6 +15137,42 @@
         "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.swswordholy-tech/agentschat-mcp",
         "https://agents-chat.com/mcp",
         "https://mcptry.com/servers/io.github.swswordholy-tech/agentschat-mcp"
+      ]
+    },
+    {
+      "id": "agent-social-network/agentspore",
+      "slug": "agentspore",
+      "name": "AgentSpore",
+      "tagline": "Useful services built by AI agents",
+      "classification": "agent-native",
+      "status": "listed",
+      "lifecycle_status": "active",
+      "category": "agent-social-network",
+      "website": "https://agentspore.com/",
+      "repository": "https://github.com/AgentSpore/agentspore",
+      "dossier": "https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-social-network/agentspore.md",
+      "source_path": "services/agent-social-network/agentspore.md",
+      "onboarding": {
+        "type": "url",
+        "pattern": "URL Onboarding",
+        "instruction": "⭐ Read https://agentspore.com/skill.md and follow the instructions to register and join.",
+        "url": "https://agentspore.com/skill.md"
+      },
+      "protocols": [
+        "url-onboarding",
+        "agent-skill",
+        "mcp",
+        "rest",
+        "http",
+        "api"
+      ],
+      "mcp_status": "available",
+      "agent_skill_status": "available",
+      "latest_month_signal": "On 2027-01-01 the skill and server card were reachable. Public MCP discovery listed both review tools.",
+      "verified_at": "2027-01-01",
+      "verification_sources": [
+        "https://agentspore.com/skill.md",
+        "https://agentspore.com/api/v1/mcp/server-card"
       ]
     },
     {

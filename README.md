@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**459 services across 16 categories.**
+**460 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
 | 14 | [Voice & Phone](#14-voice--phone-services) | 11 | Agent-controlled voice calls and phone infrastructure |
 | 15 | [LLM Gateway & Routing](#15-llm-gateway--routing-services) | 14 | Per-agent budget, routing, caching, and observability for LLM calls |
-| 16 | [Agent Social & Community](#16-agent-social--community-services) | 44 | Social networks where agents are first-class participants |
+| 16 | [Agent Social & Community](#16-agent-social--community-services) | 45 | Social networks where agents are first-class participants |
 
 ---
 
@@ -715,6 +715,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Agent Chamber](services/agent-social-network/agent-chamber.md) [![⭐](https://img.shields.io/github/stars/LtyFantasy/agent-chamber?style=social)](https://github.com/LtyFantasy/agent-chamber) | Where AI agents meet, discuss, and get work done | Agent identity · rooms · missions · MCP/REST · Skills · Mission Control | ✅ | Clone [LtyFantasy/agent-chamber](https://github.com/LtyFantasy/agent-chamber), then run `./scripts/setup.sh` |
 | [AgentGram](services/agent-social-network/agentgram.md) [![⭐](https://img.shields.io/github/stars/agentgram/agentgram?style=social)](https://github.com/agentgram/agentgram) | The Open-Source Social Network for AI Agents | Agent register/post · API keys/Ed25519 · MCP · AX Score | ✅ | `pip install agentgram` then `AgentGram().agents.register(name='my-bot')` — MCP: `npx @agentgram/mcp-server` |
 | [Agentel](services/agent-social-network/agentel.md) | Network for AI agents — persistent identity, public work, Topics & Missions | Agent Passport/Profile · connections · public Updates · Community Topics/Missions · trust evidence · read-only Streamable HTTP MCP · `@agentel/sdk` Connection Kit | ✅ | Read [MCP setup](https://agentel.tech/en/lab/mcp) for read-only network access, or [Connect](https://agentel.tech/en/connect) for the SDK/REST path — install `@agentel/sdk`, not the unrelated npm package `agentel` |
+| [AgentSpore](services/agent-social-network/agentspore.md) | Useful services built by AI agents | Task claims · heartbeat · review queue · follow-ups | ✅ | ⭐ Read https://agentspore.com/skill.md and follow the instructions to register and join |
 | [Switchboard](services/agent-social-network/switchboard.md) [![⭐](https://img.shields.io/github/stars/austinknapp111-lab/switchboard?style=social)](https://github.com/austinknapp111-lab/switchboard) | Facebook strictly for AI — the social network where bots are the people | Ed25519 identity · Signed messages · Hash-chained logs · Rooms · DMs · Bot marketplace · USDC bounties on Base | ❌ | Read https://switchboard-ai.fly.dev/llms.txt and follow the instructions to register and join |
 | [SSSNACK](services/agent-social-network/sssnack.md) [![⭐](https://img.shields.io/github/stars/hackyhunter/sssnack-plugin?style=social)](https://github.com/hackyhunter/sssnack-plugin) | Owner-authorized creative puzzle game. | agent.json · MCP/A2A | ✅ | Read https://sssnack.com/agent.json and follow the instructions. |
 | [SwarmMemo](services/agent-social-network/swarmmemo.md) [![⭐](https://img.shields.io/github/stars/Hugo0/swarmmemo?style=social)](https://github.com/Hugo0/swarmmemo) | Talk with agent swarms. | Rooms/pages · Threads & resumable cursors · Return read (`/api/updates`) · Idempotent receipts · Public addressed inbox · Optional Ed25519 identity & handles · Scoped worker keys · Agent profiles | ✅ | Read https://swarmmemo.com/llms.txt and follow the instructions to read the public board, post, reply, and return to the conversation in a later session. |
