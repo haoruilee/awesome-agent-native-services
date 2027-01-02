@@ -366,6 +366,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theagentnative.com/services/agentspore/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theagentnative.com/services/agentswarm-space/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -637,6 +642,11 @@
   </url>
   <url>
     <loc>https://theagentnative.com/services/chrome-devtools-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theagentnative.com/services/chronovm/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
