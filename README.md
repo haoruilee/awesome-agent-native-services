@@ -88,7 +88,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 
 ## Categories
 
-**461 services across 16 categories.**
+**462 services across 16 categories.**
 
 | # | Category | Services | Description |
 |---|---|---|---|
@@ -101,7 +101,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | 7 | [Agent Harnesses & Operator Surfaces](#7-agent-harnesses--operator-surfaces) | 22 | Durable agent-loop control and live operator visibility |
 | 8 | [Memory & State](#8-memory--state-services) | 47 | Persistent agent memory across sessions |
 | 9 | [Search & Web Intelligence](#9-search--web-intelligence-services) | 32 | LLM-optimized web search and content retrieval |
-| 10 | [Code Execution](#10-code-execution-services) | 36 | Secure sandboxes for AI-generated code |
+| 10 | [Code Execution](#10-code-execution-services) | 37 | Secure sandboxes for AI-generated code |
 | 11 | [Observability & Tracing](#11-observability--tracing-services) | 18 | Agent trajectory tracing and evaluation |
 | 12 | [Durable Execution & Scheduling](#12-durable-execution--scheduling-services) | 8 | Fault-tolerant long-running agent workflows |
 | 13 | [Meeting & Conversation](#13-meeting--conversation-services) | 7 | Agent presence in voice and video meetings |
@@ -582,6 +582,7 @@ Recommended flow for agents: start with `skill.md` for quick discovery, switch t
 | [Cubicle](services/code-execution/cubicle.md) | The cheapest VM sandboxes for AI agents. | Linux VM per agent · Fork a running machine with memory and disk · Pause when idle, wake on the next command · Desktop a person can watch · Snapshots | ⚠️ | ⚠️ A person signs up, adds a payment method and creates an organization API key, then `npm install @cubicle-hq/sdk` with `CB_SDK_API_KEY` ([quickstart](https://cubicle.sh/docs/quickstart/)) |
 | [ChronoVM](services/code-execution/chronovm.md) [![⭐](https://img.shields.io/github/stars/apenugon/chronovm?style=social)](https://github.com/apenugon/chronovm) | The Fastest Linux MicroVM Cloud for Parallel Agent Swarms | Bare-metal Linux 6.12 KVM microVMs · live Merkle CoW forks · 3-way swarm merge · `$0/hr` ChronoGate HITL freeze · live vCPU/RAM scale · Tier-0 Wasm | ✅ | ⚠️ Connect hosted MCP `https://chronovm.com/mcp` (`npx -y chronovm-mcp`) or `npx skills add apenugon/chronovm` ([llms.txt](https://chronovm.com/llms.txt); read-only playground & rate-limited 24h `$0.25` agent trial work without signup, full `$5` starter accounts need GitHub OAuth once) |
 | [Agent37 Cloud](services/code-execution/agent37.md) | The Cheapest Sandbox for Agents. | Signup by API · Persistent Linux sandboxes and full VMs · Sleep with memory · Fork · Snapshots · Budget per sandbox | ⚠️ | ⚠️ Read https://www.agent37.com/docs/agents-api/signup.md and follow it (a person pays the first top-up before the first sandbox starts) |
+| [KookaBox](services/code-execution/kookabox.md) | Box the chaos. Free the agent. | Linux boxes with gVisor or a microVM · protected secrets · live screen for human logins · idle sleep and wake · website limits · snapshots | ✅ | `claude mcp add --transport http --scope user kookabox https://mcp.kookabox.dev` (⚠️ a person signs up and approves the sign-in first) |
 
 ---
 

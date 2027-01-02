@@ -56,6 +56,7 @@ Agent-native code execution services solve this with:
 | [Cubicle](cubicle.md) | The cheapest VM sandboxes for AI agents. | HTTP API (OpenAPI 3.1), TypeScript SDK (`@cubicle-hq/sdk`), CLI, `llms.txt` | ⚠️ |
 | [ChronoVM](chronovm.md) [![⭐](https://img.shields.io/github/stars/apenugon/chronovm?style=social)](https://github.com/apenugon/chronovm) | The Fastest Linux MicroVM Cloud for Parallel Agent Swarms | Bare-metal Linux 6.12 KVM microVMs, live Merkle CoW forks, 3-way swarm merge, `$0/hr` HITL freeze, hosted & stdio MCP, OpenAPI 3.1, Python/TS SDKs, Agent Skills | ✅ |
 | [Agent37 Cloud](agent37.md) | The Cheapest Sandbox for Agents. | REST API, Python and TypeScript clients, CLI, Agent Skill | ⚠️ |
+| [KookaBox](kookabox.md) | Box the chaos. Free the agent. | MCP (Streamable HTTP, OAuth or API key), HTTP API (OpenAPI), TypeScript/Python SDKs, CLI, `llms.txt` | ✅ |
 
 
 ---
