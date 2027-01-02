@@ -4,6 +4,14 @@ This note records the latest catalog-wide research and freshness pass. New
 services remain issue-first by default; this file records the scope, evidence
 window, and maintenance work that was actually completed.
 
+## Weekly stars refresh & dossier re-check — 2027-01-02
+
+- Refreshed `editorial/home/github-stars.json` via `scripts/refresh-github-stars.py` (previous snapshot `2026-12-26`) and bumped `catalog_version` (`skill.md` and `.skills/*/SKILL.md`) to `2027-01-02`.
+- Proactively re-checked all **3** dossiers aged 40–41 days (`2026-11-22` and `2026-11-23`) ahead of the 45-day freshness threshold; all 3 remain live (`verified_at` updated to `2027-01-02`):
+  - **peerbox** (`communication/peerbox.md`): `https://peerbox.net/` and `BukeLy/peerbox` returned HTTP 200.
+  - **Agent Nexus** (`tool-access-and-integration/agent-nexus.md`): `https://agentnexus.app`, `https://agentnexus.app/llms.txt`, and `https://agentnexus.app/openapi.json` returned HTTP 200.
+  - **Dexio** (`memory-and-state/dexio.md`): `https://dexio.wiki`, `https://dexio.wiki/agents.md`, and `dexio-wiki/dexio` returned HTTP 200.
+
 ## Dossier re-check — 2026-12-31
 
 - Proactively re-checked all **3** dossiers aged 41–42 days (`2026-11-19` and `2026-11-20`) ahead of the 45-day freshness threshold; all 3 remain live (`verified_at` updated to `2026-12-31`, `catalog_version` at `2026-12-31`):
